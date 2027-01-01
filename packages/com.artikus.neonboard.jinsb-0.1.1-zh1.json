@@ -3,8 +3,8 @@
   "name": "图标主题 · NeonBoard for jinsb",
   "version": "0.1.1-zh1",
   "author": "ArtikusHG、Nnnnnnn274 · 007over汉化",
-  "description": "选择主屏幕图标主题、导入自定义 IconBundles PNG 并调节 Dock 色调，为适配 iOS 27.0.1 的实验性移植。",
-  "section": "Nnnnnnn274",
+  "description": "⚠️实验性 · 选择主屏幕图标主题、导入自定义 IconBundles PNG 并调节 Dock 色调，为适配 iOS 27.0.1 的实验性移植。",
+  "section": "10 外观动画",
   "prefs": [
     {
       "key": "theme",

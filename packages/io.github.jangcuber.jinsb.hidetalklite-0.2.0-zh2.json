@@ -2,8 +2,8 @@
   "id": "io.github.jangcuber.jinsb.hidetalklite",
   "name": "KakaoTalk 隐藏设置精简版 · HideTalk Lite",
   "version": "0.2.0-zh2",
-  "description": "专用于 KakaoTalk 26.11.2，基于 HideTalk v2 提供 17 项界面与链接设置（未经真机验证）。",
-  "section": "jangcuber",
+  "description": "⚠️实验性 · 专用于 KakaoTalk 26.11.2，基于 HideTalk v2 提供 17 项界面与链接设置（未经真机验证）。",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.iwilab.KakaoTalk",
   "prefs": [
     {

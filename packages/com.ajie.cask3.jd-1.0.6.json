@@ -1,11 +1,11 @@
 {
   "id": "com.ajie.cask3.jd",
-  "name": "Cask 3（京东）",
+  "name": "京东 · Cask 3（",
   "version": "1.0.6",
   "author": "Ryan Nair、kyuuriq197",
-  "section": "kyuuriq197",
+  "section": "06 应用增强 · Cask 滚动动画",
   "app": "com.360buy.jdmobile",
-  "description": "京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。",
+  "description": "⚠️实验性 · 京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
   "prefs": [
     {
       "key": "style",

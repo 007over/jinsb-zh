@@ -4,7 +4,7 @@
   "version": "0.1.0-zh1",
   "author": "midkin、Nnnnnnn274 · 007over汉化",
   "description": "自定义硬件音量 HUD，提供胶囊、仪表、轨道三种样式，可调玻璃效果、不透明度和消失时间。",
-  "section": "Nnnnnnn274",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "style",

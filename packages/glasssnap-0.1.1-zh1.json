@@ -4,7 +4,7 @@
   "version": "0.1.1-zh1",
   "author": "Cue · 007over汉化",
   "description": "MilkyWay 窗口吸附与 Liquid Glass 标题栏；等待类加载并验证方法后安装 hooks。",
-  "section": "Cue",
+  "section": "08 效率与手势",
   "only": "bar",
   "prefs": [
     {

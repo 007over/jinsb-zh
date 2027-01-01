@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Ginsu、jbjfnb666 · 007over汉化",
   "description": "在 Dock 加入搜索栏，点按输入关键词或网址后回车即可搜索或打开，移植自 Ginsu 的 DockSearch。",
-  "section": "jbjfnb666",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "engine",
