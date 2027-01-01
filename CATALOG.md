@@ -96,7 +96,7 @@
 | BatteryPill 悬浮电池胶囊 | 悬浮显示电量百分比 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。创建高层级悬浮窗口（不拦截触摸），每 2 秒刷新电量。 |
 | BatteryTint 电池染色 | 给状态栏电池染色 | 1.0-zh1 | Shef · 007over汉化 / Shef Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | CarrierText 自定义运营商 | 状态栏运营商改自定义文字 | 1.2-zh1 | Shef · 007over汉化 / Shef Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
-| DuoBar 双卡胶囊 | 状态栏胶囊显示电量、双卡信号与网络类型。 | 1.2.4-zh1 | Lober26 · 007over汉化 / 非官方修改版 / x-dr 合集 | 分类已译中文。读取电量/信号状态显示，未见网络请求或隐私数据读取。 |
+| DuoBar 双卡胶囊（优化版：VPNIndicator 联动变绿） | 状态栏胶囊显示电量、双卡信号与网络类型。 | 1.2.4-zh1 | Lober26 · 007over汉化 / 非官方修改版 / x-dr 合集 | 分类已译中文。读取电量/信号状态显示，未见网络请求或隐私数据读取。 |
 | Heure et Date 状态栏日期 | 状态栏时钟下显示中文日期 | 1.0.1-zh1 | YV5B0 · 007over汉化 / YV5B0 Repo | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | NetHUD Adaptive 网速颜色自适应 | NetHUD 网速文字颜色自适应 | 1.0.3-zh1 | charlesqin7 · 007over汉化 / charlesqin7's jinsb Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | NetHUD 网速对比度 | 为状态栏网速文字搭配半透明底色以提高对比度。 | 1.3.2-zh1 | x-dr · 007over汉化 / x-dr 合集 | 分类已译中文。读取网速显示，未见网络请求或隐私数据读取。 |
@@ -256,3 +256,221 @@
 | 灵动岛通知 · Notisland | 通知显示在灵动岛上，展开看标题内容，点按打开。 | 1.0-zh1 | YangJiiii · 007over汉化 | 读取通知内容显示（功能预期），未见网络请求。 |
 | 图标名称淡化 · LabelFade | 淡化或隐藏主屏幕图标下方的名称。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
 | 隐藏页面圆点 · NoPageDots | 隐藏主屏幕底部的页面指示圆点。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
+
+## 2027-01-01 扩源新增（213）
+
+| 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
+|---|---|---|---|---|
+| 屏蔽测试版更新弹窗 · NoBetaBanner | 屏蔽 iOS 测试版弹出的“有新 iOS 更新可用”提示。 | 1.4-zh1 | gohu · 007over汉化 / slashgohu/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| DYYY Lite 精简版 | 抖音增强精简版（jinsb JS 版）：只保留去水印、最高画质、去广告三个最轻的功能。2.6 修双击：2.5 的双击钩子被方法存在性检查误判跳过了（方法名、类名没错，继承来的方法查不到），2.6 改成直接注册；想下载哪条就双击那条，无水印原始地址复制到剪贴板，画面上还会弹一行“无水印地址已复制”提示，2 秒消失，打开浏览器粘贴地址就能下载没水印的原片。注意：按钮在 jinsb JS 里接不上点按回调，所以用双击代替；双击完照常点赞，想下… | 2.6 | DYYY Lite 精简版（移植自 huami1314/DYYY 3.0.0） / dijia-ios/jinsb-source | 涉及剪贴板。 |
+| Facebook 增强精简版 · Facebook Plus Lite | 匿名看快拍且不自动跳下一条，去除动态、Reels、快拍与视频广告，隐藏商店、Messenger 卡片和不用标签页。 | 1.1-zh1 | 34306、Facebook Plus by S. SHAJON · 007over汉化 / jayed5/jinsb-tweaks-repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 飘雪壁纸 · Snow | 在主屏幕图标后方的壁纸上飘落雪花。 | 1.0-zh1 | 34306 · 007over汉化 / m3trika/tweaks-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 推荐页去广告 · TikTok Lite | 去除 TikTok 推荐信息流中的广告。 | 1.0-zh1 | 34306 · 007over汉化 / jayed5/jinsb-tweaks-repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| WeChat Lite | 微信增强精简版（jinsb JS 版）：液态玻璃 Duo 样式、大标题导航栏、Duo 样式搜索；消息防撤回是实验功能，默认关，8.0.81 里有没有这个方法还没确认。未在真机验证。 | 1.0 | WeChat Lite（钩点来自开源 WCDuoStyle / DKWechatHelper） / dijia-ios/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| X 去广告 · X Lite | 移除 X 时间线、搜索和回复中的推广帖子。 | 1.0-zh1 | 34306、NeoFreeBird · 007over汉化 / jayed5/jinsb-tweaks-repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| YouTube 精简版 · YouTube Lite | 去除视频前与视频内、动态流和搜索中的广告，并支持后台播放。 | 1.0-zh1 | 34306、YouTube-X by PoomSmart and YouMod by Tonwalter888 · 007over汉化 / jayed5/jinsb-tweaks-repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（支付宝） | 支付宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（高德地图） | 高德地图列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（App Store） | App Store列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（百度） | 百度列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（哔哩哔哩） | 哔哩哔哩列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（抖音） | 抖音列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（京东） | 京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（邮件） | 邮件列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（美团） | 美团列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（信息） | 信息列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（音乐） | 音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（网易云音乐） | 网易云音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（备忘录） | 备忘录列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（拼多多） | 拼多多列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（QQ） | QQ列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（QQ音乐） | QQ音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（Safari） | Safari列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（快捷指令） | 快捷指令列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（淘宝） | 淘宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（Telegram） | Telegram列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（微信） | 微信列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（微博） | 微博列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（闲鱼） | 闲鱼列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（小红书） | 小红书列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（YouTube） | YouTube列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Cask 3（知乎） | 知乎列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 | 1.0.6 | Ryan Nair、kyuuriq197 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Global120Hz | 把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。 | 1.0 | Muse / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 去粘贴弹窗 NoPaste | 去掉 App 粘贴时弹的「允许粘贴」提示，自动允许。跑在 SpringBoard，一份管全部 App，不用逐个注入。测试版，未真机验证；jinsb 须保持后台，划掉失效。 | 1.0.0 | 0xkuj（原版 NoPasteAlerts16）/ jinsb 移植 / linfu7427-hue/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 动漫时钟锁屏 · AniTime | 在 iOS 27.0–27.2.x 锁屏上用 AniTime 动漫少女数字精灵覆盖原系统时间，保留日期。 | 1.0.10-zh1 | AniTime 1.0.3 (Havoc) · port for jinsb、urzex-cool · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 图标主题 · NeonBoard for jinsb | 选择主屏幕图标主题、导入自定义 IconBundles PNG 并调节 Dock 色调，为适配 iOS 27.0.1 的实验性移植。 | 0.1.1-zh1 | ArtikusHG、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 后台电量显示 · Vaon for jinsb | 在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。 | 0.1.1-zh1 | atar13, SingleKeycap、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 通知美化 · Velvet 3 for jinsb | 自定义通知的颜色、圆角、边框、发光与强调条纹，是适配 iOS 27.0.1 的实验性移植。 | 0.1.1-zh1 | NoisyFlake, belubruh123、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 应用数据查看 · AppData | 长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。 | 1.1-zh1 | blueskycrb (port of Fouad Raheb's AppData) · 007over汉化 / blueskycrb/jinsb-source-appdata | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
+| 应用数据查看（应用内） · AppData (in-app) | 在目标应用右侧边缘添加 AD 按钮，点击查看 Bundle ID、版本及容器路径，并可复制 ID 或清理缓存与临时文件夹。 | 1.1-zh1 | blueskycrb (AppData by Fouad Raheb) · 007over汉化 / blueskycrb/jinsb-source-appdata | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
+| 手势动作绑定 · BS Activador | 类似经典 Activator，为按键、主屏幕手势、状态栏和事件分配动作，基于 Jond_ie 的 Triggr Lite，GPL-3.0。 | 1.4.3-zh1 | BS, Jond_ie · 007over汉化 / bernardojsm89/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 应用数据面板 · AppData Panel | 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。 | 1.0.0-zh1 | BS, Jond_ie · 007over汉化 / bernardojsm89/jinsb-tweaks | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
+| 快捷指令静默 · Atajos en silencio | 快捷指令自动化触发时隐藏「正在运行…」提示，自动化照常执行。 | 1.0.0-zh1 | BS · 007over汉化 / bernardojsm89/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 一键关闭全部应用 · Cerrar todo | 在多任务界面向下拖动任意卡片即可关闭全部应用。 | 1.0.1-zh1 | BS · 007over汉化 / bernardojsm89/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 自动滚动 · Scroll automático | 全系统悬浮小按钮，点一下页面自动向下滚动，再点停止，设置里也能用，实验性，GPL-3.0。 | 2.2.0-zh1 | BS · 007over汉化 / bernardojsm89/jinsb-tweaks | 涉及剪贴板。 |
+| 视频壁纸 · Video Wallpaper | 将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。 | 1.4-zh1 | butterflycrusader · 007over汉化 / butterflycrusader/jinsb-video-wallpaper | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 电池详情 · BVN • Chi tiết pin | 三击状态栏右上角查看电池信息，高级参数取决于 iOS 提供的数据。 | 1.0.1-zh1 | BVN · 007over汉化 / BVN | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Spotify 歌词增强 | 从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。 | 0.0.5 | ByteValley / ByteValley/jinsb-repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| iOS 18 风格控制中心 · CC18 — iOS 18 Control Center (Glassmorphic) | 将 iOS 26/27 控制中心还原为 iOS 18 的磨砂模块、圆形开关与胶囊滑块外观。 | 2.0.0-zh1 | Crux · 007over汉化 / rAze-ux/jinsb-cc18 | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| App Switcher Grid | Tác giả: Cyanide (ported to jinsb) — Chuyển App Switcher sang bố cục dạng lưới kiểu iPad. Có hiệu lực lần sau khi mở App Switcher. 🇬🇧 EN: Switches the App Switcher to the iPad-style grid layout. Takes effect the next tim… | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Carrier Alias | Tác giả: Cyanide (ported to jinsb) — Đổi tên nhà mạng trên thanh trạng thái bằng bảng StatusBarImages của chính SpringBoard. Hỗ trợ 2 SIM / eSIM. 🇬🇧 EN: Renames your carrier text in the status bar using SpringBoard's own… | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Disable App Library | Tác giả: Cyanide (ported to jinsb) — Xoá trang App Library ở cuối và chấm chỉ trang của nó khỏi màn hình chính. 🇬🇧 EN: Removes the trailing App Library page and its dot from the Home Screen. 🇨🇳 ZH: 从主屏幕移除末尾的 App Library … | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Disable Icon Fly-In | Tác giả: Cyanide (ported to jinsb) — Bỏ hiệu ứng nảy của icon màn hình chính sau khi mở khoá từ màn hình khoá. 🇬🇧 EN: Skips the Home Screen icon fly-in spring animation after unlocking from the Lock Screen. 🇨🇳 ZH: 从锁定屏幕解… | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Dock Icon Count | Tác giả: Cyanide (ported to jinsb) — Đặt số icon tối đa trong Dock (dọc và ngang). 🇬🇧 EN: Sets the maximum number of icons allowed in the Dock (portrait and landscape). 🇨🇳 ZH: 设置 Dock 中的最大图标数（竖屏和横屏）。 | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Zero Wake & Backlight Fade | Tác giả: Cyanide (ported to jinsb) — Bỏ hiệu ứng mờ dần của đèn nền và tăng tốc animation đánh thức khi bật/tắt màn hình. 🇬🇧 EN: Removes the backlight fade and speeds up the wake animation when turning the screen on or o… | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Hide Dock Background | Tác giả: Cyanide (ported to jinsb) — Xoá nền blur/kính sau Dock mà không ẩn icon. Hoạt động cho dock thường và dock nổi. 🇬🇧 EN: Removes the background blur/glass behind the Dock without hiding your Dock icons. Works on s… | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Hide Home Bar | Tác giả: Cyanide (ported to jinsb) — Ẩn thanh home bar (thanh vuốt) trên màn hình khoá và trong app. 🇬🇧 EN: Ẩn thanh home bar (thanh vuốt) trên màn hình khoá và trong app. 🇨🇳 ZH: 隐藏锁定屏幕和应用内的 home bar。 | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Hide New App Dots | Tác giả: Cyanide (ported to jinsb) — Ẩn chấm xanh bên cạnh app mới cài hoặc vừa cập nhật. 🇬🇧 EN: Hides the blue dots next to newly installed or recently updated apps. 🇨🇳 ZH: 隐藏新安装或最近更新应用旁的蓝点。 | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Hide Page Dots | Tác giả: Cyanide (ported to jinsb) — Che các chấm chỉ trang màn hình chính nhưng vẫn giữ nút Tìm kiếm và vuốt nhanh trên thanh trang hoạt động. 🇬🇧 EN: Masks the Home Screen page dots while keeping the Search button and f… | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Home Labels | Tác giả: Cyanide (ported to jinsb) — Bật/tắt nhãn app riêng biệt trên màn hình chính, trong Thư mục và trên Dock. 🇬🇧 EN: Show or hide app labels independently on the Home Screen, inside Folders, and on the Dock. 🇨🇳 ZH: 在… | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Home Layout Extras | Tác giả: Cyanide (ported to jinsb) — Co giãn icon màn hình chính và Dock, thêm khoảng đệm dọc dùng cấu hình bố cục của SpringBoard. 🇬🇧 EN: Scales Home Screen and Dock icons and adds extra vertical padding using SpringBoa… | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Lock Screen Timeout | Tác giả: Cyanide (ported to jinsb) — Kéo dài thời gian chờ tối thiểu của màn hình khoá trước khi màn hình mờ đi hoặc tắt. Cần respring để áp dụng. 🇬🇧 EN: Extends the minimum Lock Screen idle time before the display dims … | 1.0.0 | Cyanide / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 微博去广告增强 | 微博框架层去广告净化（v2.0.0）：UINavigationItem 原生零闪现去超话与右上角红包、开屏窗口 0ms 秒隐、WBS3 全线程信息流去广告、无损视频贴片拦截、去除视频 Tab、默认最新微博。 | 2.0.6 | EPHS / JourneyZzzzzz/jinsb-xhs-noads | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 小红书去广告 | 屏蔽小红书开屏广告、首页/发现信息流广告、视频流与中插广告、搜索结果广告及评论区广告，各项支持独立开关。 | 1.0.2 | EPHS / JourneyZzzzzz/jinsb-xhs-noads | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 圆形图标 · RoundIcons | 把主屏幕上的 App 图标变成圆形。 | 1.1-zh1 | Tirzuu · 007over汉化 / Tirzuu/Roundlcons_Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 锁屏音乐卡片 · Acies | 全新锁屏媒体播放器，在独立卡片上显示封面、标题、艺人、进度与播放控制。 | 1.0-zh1 | Ginsu、jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 模拟时钟锁屏 · Analog | 在锁屏上用模拟表盘时钟替代数字时钟。 | 1.0-zh1 | Ginsu、jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 安卓导航栏 · AndroBar | 添加安卓风格悬浮导航栏，提供返回、主页和最近应用按钮并隐藏系统小白条。 | 1.0-zh1 | Ginsu、jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Dock 搜索栏 · DockSearch | 在 Dock 加入搜索栏，点按输入关键词或网址后回车即可搜索或打开，移植自 Ginsu 的 DockSearch。 | 1.0-zh1 | Ginsu、jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 锁屏时钟下移 · Dodo | 将锁屏时钟与日期移至左下角并自定义格式，隐藏原生锁屏元素，通知上移至时钟上方。 | 1.0-zh1 | Ginsu、jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 一键杀后台 · KillControl | 在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。 | 1.0-zh1 | Ginsu、jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 运营商文字 | 把状态栏运营商文字换成你自己写的字，设置里随时改。 | 1.2 | iosjs / iosjs520/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Wi-Fi 名字 | 把状态栏 Wi-Fi 图标换成你自己写的文字或符号，支持纯文字、emoji+文字、纯符号、带括号等格式。 | 3.1 | iosjs / iosjs520/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 多任务网格布局 · AppSwitcherGrid (script port) | 让多任务切换器使用 SpringBoard 的网格/卡组样式。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 弹窗自动关闭 · AutoAlerts (script port) | 在可调延时后自动关闭 SpringBoard 弹窗。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 面容自动解锁 · AutoUnlockX (script port) | 锁屏时 Face ID 识别成功后自动解锁进入主屏幕。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 电池变色 · BatteryBuddy (script port) | 让状态栏电池变色：充电时绿色、低电量时红色、其余白色。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 隐藏图标占位 · BlankIcons (script port) | 隐藏指定 Bundle ID 的应用图标，但保留其桌面网格位置。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 大文件夹重生 · BoldersReborn (script port) | 更大无边框文件夹：隐藏背景、零圆角、更宽展开视图、可调行列槽位和大标题。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 经典文件夹 · ClassicFolders 3 (script port) | 在文件夹图标后显示浅色圆角面板，并隐藏原生文件夹背景。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 双时区时钟 · DualClock (script port) | 在锁屏时钟下方显示一个小巧的第二时区胶囊。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 文字替换 · Ersatz (script port) | 按“旧文字=>新文字”规则替换 SpringBoard 标签和按钮标题中的文字。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 锁屏今日胶囊 · Events (script port) | 在锁屏日期下方显示今日信息胶囊。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 通知精确时间 · ExactTime (script port) | 通知标题显示精确到达时间，而非相对时间。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 大文件夹 · Exsto15 (script port) | 更宽敞的圆角文件夹，容纳 5×4 个应用图标。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 文件夹外观定制 · FolderController14 (script port) | 自定义文件夹圆角半径并可设置透明文件夹背景。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 文件夹增强 · FolderPlus (script port) | 文件夹图标多行显示（4 列），可选择隐藏文件夹标题。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 时钟光晕 · Glow (script port) | 为锁屏时钟添加柔和的彩色光晕。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 弹窗震动提醒 · HapticAlert (script port) | SpringBoard 弹出系统警告框时触发一次触感震动。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 清空后台 · KillBackground13 (script port) | 多任务切换器出现时自动移除全部应用卡片。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 锁屏日期变色 · LegiBilly14 (script port) | 自定义锁屏日期标签的颜色。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 小写标签 · Lower (script port) | 将主屏幕标签与按钮标题的文字显示为小写。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 动画加速 · Speedster (script port) | 缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 多任务卡片染色 · SwitchShades (script port) | 为多任务切换器卡片添加半透明彩色覆层，色调由卡片哈希决定。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 角标变色 · TingeLite (script port) | 为主屏幕通知角标上色。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 后台电量胶囊 · Vaon (script port) | 在 App 切换器卡片上显示电池百分比胶囊。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 通知美化 · Velvet 2 (script port) | 美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。 | 1.0-zh1 | jbjfnb666 (script port of the Velvet 2 lite native tweak) · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 电池染色 · Vivy 2 (script port) | 将状态栏电池图标染成自选颜色。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 弹窗补取消键 · YourDismissedTY (script port) | 给没有取消按钮的弹窗（可选包括操作表）补上取消操作。 | 1.0-zh1 | jbjfnb666 · 007over汉化 / jbjfnb666/jinsb-ports | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 应用120帧 · JinsbPerf 120 | 在应用内锁定 120 fps、开启 ProMotion 并将温度状态报告为正常，关闭应用后失效。 | 1.0-zh1 | jinsb、ZDJDZDA · 007over汉化 / ZDJDZDA/ZDJDZDA.github.io | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| CameraClick | Tác giả: John Herry — Một, hai, ba lần bấm nút Camera Control mỗi lần chạy một hành động: Action Button, Đèn pin, Chế độ im lặng, Camera Control hoặc mở app theo bundle. 🇬🇧 EN: One, two or three presses of the Camera Con… | 1.3 | John Herry / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Dynamic Island Liquid Glass | Tác giả: John Herry — Xóa sạch nền đen, lớp kính, bóng đổ và mọi lớp phủ của Dynamic Island (kể cả khi quay màn hình); có tùy chọn ẩn hẳn Dynamic Island/viên thuốc. 🇬🇧 EN: Removes all black backgrounds, glass, shadows an… | 1.4 | John Herry / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| VivoStyle | Tác giả: John Herry — Nền màn hình khóa kiểu vivo OriginOS: nghiêng máy để chuyển ảnh (Flip Card) với hiệu ứng chuyển cảnh, hoặc video nền lặp. 🇬🇧 EN: vivo OriginOS-style Lock Screen wallpaper: tilt the phone to flip thr… | 1.2 | John Herry / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 无限 Dock · EndlessDock | Dock 可放入任意多应用，左右滑动切换。 | 1.0-zh1 | jzmxl · 007over汉化 / jzmxl/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 抖音界面净化 | 按 DYYY 的类名复刻的界面净化 + 底部液态玻璃胶囊底栏。 | 2.3.2 | 聪明的乐邦 / evelynnsb/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| NetHUD+ 样式 | 给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。 | 1.1 | Leslie & Muse / Lesliecheung1144/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| iOS 15 风格控制中心 · ControlCenter27 | 在 iOS 27 上呈现 iOS 15 圆形瓷砖样式的控制中心，可去除模块标签并选择玻璃或无背景。 | 1.0.0-zh1 | Lober26 · port of ControlCenter27 (Ning) for jinsb · 007over汉化 / urzex-cool/Lober26-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 细状态栏图标 · ThinBar | 让信号、Wi-Fi 和电池图标更细。 | 0.1.0-zh1 | Vastrilliant · 007over汉化 / Vastrilliant/Thinbar | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 电量变色 · Battery Mood | 电池图标颜色随电量从绿色渐变为红色。 | 1.0-zh1 | lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 时钟翻转 · Flip Time | 将时钟文字旋转 180 度倒着显示。 | 1.0-zh1 | lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 状态栏元素隐藏 · Ghost Bar | 选择性隐藏状态栏中的单个元素。 | 1.0-zh1 | lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 呼吸状态栏 · Pulse Clock | 让状态栏文字透明度呼吸脉动。 | 1.0-zh1 | lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 彩虹状态栏 · Rainbow Bar | 状态栏所有元素以平滑的 HSB 色相循环变色。 | 1.0-zh1 | lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 旧版控制中心 · LegacyCC | 关闭 Solarium 时呈现 iOS 18 风格的深色半透明控制中心。 | 1.7-zh1 | lxrenz、lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/LegacyCC | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 灵动岛下移 · Island Offset | 竖屏时将已有的灵动岛移到刘海下方（实验性，需灵动岛处于活动状态）。 | 0.5.2-zh1 | m3trika · 007over汉化 / m3trika/tweaks-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 全圆形图标 · Round Icons | 让主屏幕、文件夹内和 Dock 中的 App 图标与文件夹变圆。 | 1.7.0-zh1 | m3trika · 007over汉化 / m3trika/tweaks-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 相机按键三击 · CameraClick | 为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。 | 1.0.0-zh1 | elixss、martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 相机键手电筒 · CameraTorch | 按相机控制键立即开关原生手电筒，锁屏或解锁均可，无延迟无需先激活。 | 1.1.0-zh1 | elixss、martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 自由画中画 · FreePIP | 解除画中画窗口吸附限制，可任意拖动、双指缩放并长按锁定或解锁。 | 1.1.0-zh1 | Soh Satoh、martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 隐藏小白条 · NoHomeBar | 隐藏主屏幕、锁屏、App 内和后台切换器的小白条，同时保留上滑手势和原生安全区。 | 1.1.0-zh1 | martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 旋转锁定修复 · RotationLockFix | 修复 iOS 27.1 部分应用竖屏锁定失效，强制应用与主屏幕保持锁定方向。 | 1.0.0-zh1 | martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 隐藏小白条 · Hide Home Bar | 隐藏底部的 Home 指示条。 | 1.0.0-zh1 | MinePlayer16 (ported) · 007over汉化 / DjiN18/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Dock 背景淡化 · DockFade | 调节 Dock 背景强度，0 为完全透明、100 为保持原样。 | 1.0-zh1 | mingzi、mingzi88066 · 007over汉化 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 京东秒送骑士去广告 | 去除京东秒送骑士的开屏广告与 iMax 推送弹窗广告。移植自 roothide 版 com.apelin.dadastaffnoads。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 钉钉助手（去开屏 + 平板伪装） | 合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 驾校一点通去广告 | 去除驾校一点通的开屏广告（含启动期、热启动与回前台）。合并了 DriveADBlock 与 NoSplashAd 中针对该 App 的规则。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 飞猪旅游去广告 | 拦截飞猪旅游的启动开屏广告、启动弹窗和首页广告弹层，不影响正常预订功能。移植自 com.apelin.fliggynostartupads。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 开屏去广告 · 携程旅行 | 携程旅行开屏广告拦截（NoSplashAd 拆分）。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 开屏去广告 · 中国移动广东 | 中国移动广东 App 开屏广告拦截（NoSplashAd 拆分）。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 开屏去广告 · Xlife | Xlife 开屏广告页出现后自动点“跳过”（NoSplashAd 拆分）。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 一起作业去广告 | 去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 有道翻译官去广告 | 去除有道翻译官开屏广告（启动期与首屏广告判断）。移植自 com.mingzi88066.youdaonoads。 | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 隐藏角标 · NoBadges | 隐藏 App 图标、文件夹和 Dock 的角标，通知本身不受影响。 | 1.0-zh1 | mingzi、mingzi88066 · 007over汉化 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 微信滚动动画 · Cask 3 (WeChat) | 为微信添加 120Hz Core Animation 滚动过渡动画，共 9 种样式。 | 1.3-zh1 | Mr-P0tat00 · 007over汉化 / abs571/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Duo 展开动画 · Duo Unfold | 解锁时播放类似 iPhone Duo 的展开动画。 | 1.0.0-zh1 | baban-bomzh · 007over汉化 / baban-bomzh/my-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 一键关闭全部 · CloseAll | 在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。 | 1.1.6-zh1 | ETHN (nahtedetihw) · port for jinsb、urzex-cool · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 控制中心主题 · Magma Evo for jinsb | 为控制中心模块、控件、连接开关和滑杆换主题色，实验性移植，面向 iOS 27.0.1。 | 0.1.0-zh1 | NoisyFlake、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Atria 程序坞设置 · Atria Dock (no editor) | 在此设置 Atria 程序坞的列数、图标大小、间距与边距，替代其易崩溃的编辑器。 | 1.2-zh1 | port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 电池变色反色版 · BatteryBuddy (inverted) | BatteryBuddy 反色版：电池明亮、表情灰色，可实时调节灰度与背景亮度，使用时请关闭原版。 | 0.3-zh1 | skylo、port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Dock 定制 · Dock | 全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。 | 1.2-zh1 | port, glass part based on ClearDock by 34306 · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 动画速度调节 · Fluidity | 实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。 | 1.4-zh1 | ported from RomashkaTea · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 强制120Hz · Force120 | 将被限制的动画帧率请求提升至 ProMotion 120Hz。 | 1.0-zh1 | port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 图标圆角自定义 · IconRound | 自定义主屏幕图标圆角半径，0 为直角方形。 | 1.2-zh1 | port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Safari 120Hz 高刷 · Safari 120Hz | 在 Safari 内强制启用 ProMotion 120Hz 刷新率。 | 1.3-zh1 | port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| X 强制 120Hz · X 120Hz | 在 X（Twitter）内强制 ProMotion 120Hz，运行于 App 内而非 SpringBoard。 | 1.3-zh1 | port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| YouTube 强制120Hz · YouTube 120Hz | 在 YouTube 应用内强制开启 ProMotion 120Hz。 | 1.0-zh1 | port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| LeyTV 无限试看 · LeyTV Infinite Playback | 保持 LeyTV 播放试用状态常新，播放永不超时。 | 1.0-zh1 | smashz · 007over汉化 / smashz | ⚠️ 含删文件/清缓存功能。 |
+| Smash 应用插件 · Smash Tweaks | 将 SmasH / SHVision 的应用级插件注入到目标标签页所选应用中。 | 0.8.9.5-zh1 | smashz · 007over汉化 / smashz | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 桌面飘雪 · SnowTweak | 实验性 SpringBoard 飘雪效果，仅主屏幕，Alpha.11 修正了向右漂移的发射角度。 | 0.1.0-alpha.11-zh1 | SnowTweak Reborn · 007over汉化 / asuka1-1/snowtweak-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 主题引擎 · SnowBoard | SnowBoard 2.0.6 主题引擎移植版，从网页地址或主题 deb 读取图标、遮罩、程序坞等素材并应用到主屏幕。 | 2.0.6-zh1 | SparkDev · port for jinsb、urzex-cool · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| DoubleTapLock 双击锁屏 | 双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。 | 1.0.3 | 田 / GZTY959/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| NetFont 网速字体 | 给内置 NetHUD 网速换字体：大小、粗细可调。需先打开内置 NetHUD。 | 1.1.1 | 田 / GZTY959/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Live2D 透明桌寵 | 將 anon.zip、soyo.zip 放在 jinsb/live2d。選擇主角並預載另一位角色，點按時就有機會觸發雙人語音對話。 | 0.3.1 | ting / siesta9650/jinsb-source | ⚠️ 有网络请求（见简介功能）。 |
+| MyGO!!!!! 充電動畫 | 接上電源時播放一次透明的 MyGO!!!!! 手寫標誌，拔掉電源即停止。原速 2.8 秒，可獨立啟用。讓 jinsb 留在背景，熄屏時可能延至亮屏才顯示。 | 1.0 | ting / siesta9650/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| MyGO!!!!! × Ave Mujica 像素時鐘 | 十位成員舉起像素數字牌。MyGO!!!!! 藍牌，Ave Mujica 紅牌。1 燈、2 愛音、3 樂奈、4 爽世、5 祥子、6 立希、7 睦、8 初華、9 海鈴、0 若麥。jinsb 需留在背景，時間才會更新。 | 1.1 | ting / siesta9650/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Snapchat 悬浮菜单 · Snap Menu | Snapchat 悬浮菜单，可阻止截屏与录屏通知。 | 1.0-zh1 | Toopa · 007over汉化 / AGENT-02/jinsb-toopa-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| YouTube 悬浮菜单 · YouTube Menu | 为 YouTube 添加应用内悬浮菜单，含去广告开关和 Telegram 链接。 | 1.0-zh1 | Toopa · 007over汉化 / AGENT-02/jinsb-toopa-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 图片数字时钟 · FlexClock for jinsb | 用动态图片数字替换锁屏时钟，支持自定义 PNG 素材包，实验性移植，面向 iOS 27.0.1。 | 0.1.0-zh1 | tr3tol、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| UG 漂浮标志 · UG Float | 真实 UG 标志在屏幕上左右漂浮移动。 | 0.5.0-zh1 | UG 404 · 007over汉化 / UG404x/ug-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| iOS 18 风格控制中心 · ControlCenter18 | 在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。 | 2.0.0-zh1 | urzex-cool · iOS 18 Control Center for jinsb · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 上下分屏 · SplitScreen | 基于 MilkyWay 将两个悬浮窗应用吸附为上下分屏，支持比例预设与拖动分隔线调整大小或交换位置。 | 1.0.0-zh1 | JinsbSplitScreen · port for jinsb、urzex-cool · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 按键边框动画 · Bezel Pop-Out Animation | 为实体按键添加 iOS 18 风格的边框弹出动画。 | 2.4.0-zh1 | vex · 007over汉化 / jayed5/jinsb-tweaks-repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 相机键重映射 · Camera Remap | 重映射 iPhone 16/17 的相机控制键，按下执行自选动作而非打开相机。 | 1.1-zh1 | xandergreer · 007over汉化 / xandergreer/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| DoubleTapLock 双击锁屏 | 双击主屏幕空白处锁屏，不用按侧边键。 | 1.0.3 | 小豆包 / q4583136-source/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 百度网盘去广告+虚拟定位 | 百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 1.13 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Blued X 去广告+虚拟定位 | Blued X 去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 3.10 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 中国电信去广告+虚拟定位 | 中国电信去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 1.13 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 翻咔去广告+虚拟定位 | 翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 2.13 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 翻咔（新版）去广告+虚拟定位 | 翻咔（新版）去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 1.13 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 美图秀秀去广告+虚拟定位 | 美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 1.13 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 夸克网盘去广告+虚拟定位 | 夸克网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 1.13 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| DuoBar | 在状态栏中用圆弧显示电量，中央显示 Wi-Fi 信号或蜂窝网络类型。单卡显示一排信号点，双卡显示两排。请一次只启用一种样式。设计灵感来自 34306 的 DuoBar。 | 1.1.20 | F1Z / Xiemu129/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| HomeBar 手势条 | 仅在 App 内常驻显示底部手势条，尺寸和位置跟随系统。支持自动切换黑白、自定义颜色、渐变、流光和不透明度。 | 1.1.5 | F1Z / Xiemu129/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| iPad 程序坞 | 在 iPhone 上开启 iPad 风格悬浮程序坞（含资源库、位置和左右图标数量控制） | 3.1 | F1Z / Xiemu129/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| iPhone 分屏 · Dynamic Stage | 为 iPhone 带来 iPad 台前调度式分屏，拖动底部手柄将当前应用缩至上半屏，下方选择另一应用并排运行。 | 1.0-zh1 | Yaryk007 · 007over汉化 / Yaryk007/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 插件管理面板 · Tweak Installer | 三击状态栏打开越狱风格插件设置面板，在主屏幕直接查看和管理已装插件开关。 | 1.1-zh1 | Yaryk007 · 007over汉化 / Yaryk007/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 状态栏染色 · StatusTint | 把 SpringBoard 状态栏染成你选的颜色。 | 1.0-zh1 | R71il · 007over汉化 / R71il/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 桌面小宠物 | 奶龙在主屏幕散步：会走、坐、跳、睡觉，只在主屏幕显示，切换 App 淡入淡出。 | 1.2 | 常熟阿诺 / liu1694959932/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Instagram Lite | 擋掉 Instagram 動態、Reels、限動與探索頁的廣告。 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Pad Dock | 在 iPhone 上使用 iPad 的浮動 Dock，主畫面和 App 內都能用。提早放手也會留住 Dock。 | 0.1.6 | Jamie / jamie950315/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 上滑启动第二应用 · SwipeLaunch | 在主屏幕图标上上滑打开第二个应用，编辑模式下点按图标进行选择。 | 0.8.2-zh1 | HLVM · 007over汉化 / HLVM04/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 音量 HUD 自定义 · SmartVolumeControl3 for jinsb | 自定义硬件音量 HUD，提供胶囊、仪表、轨道三种样式，可调玻璃效果、不透明度和消失时间。 | 0.1.0-zh1 | midkin、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| WhatsApp 隐身在线 · Freeze Last Seen for WhatsApp | 阻止 WhatsApp 上报在线状态（早期测试版、非官方，使用有账号受限风险）。 | 0.1-zh1 | jinsbTweaks、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| GlassSnap | MilkyWay 窗口吸附与 Liquid Glass 标题栏；等待类加载并验证方法后安装 hooks。 | 0.1.1 | Cue / wujiyan09/GlassSnap-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| iPad 风格 Dock · PadDock | 实验性：在 iPhone 上使用 iPad 风格的 Dock。 | 0.1-zh1 | gohu · 007over汉化 / slashgohu/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| SF符号动画 · AnimatedSFSymbol | 为主屏幕 SF Symbols 添加弹跳效果，未经真机验证。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 双击锁屏 · DoubleTapToLock | 双击屏幕锁定设备（未经真机验证）。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| KakaoTalk 隐藏设置精简版 · HideTalk Lite | 专用于 KakaoTalk 26.11.2，基于 HideTalk v2 提供 17 项界面与链接设置（未经真机验证）。 | 0.2.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 敲击锁屏 · KnockControl | 双击或三击锁定屏幕（不含点亮/解锁），未经真机验证。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 单手手势 · OneHandiOS | 从主屏幕右边缘向左滑动触发震动反馈，未经真机验证。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 全景壁纸翻页 · PanoramaPages | 主屏幕背景随页面切换移动，形成全景效果（未经真机验证）。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 密码点动画 · PinAnim | 为密码输入圆点添加动画效果（未经真机验证）。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| T9 拨号搜索 · T9Dialer | 电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 通知光晕花开 · Bloom | 每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。 | 2.1.0-zh1 | Aiden · 007over汉化 / Aiden | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 动态壁纸 · Drift | 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。 | 1.0.7-zh1 | Aiden · 007over汉化 / Aiden | ⚠️ 含删文件/清缓存功能。 |
+| Drift 锁屏过渡视频 · Drift Clips | 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。 | 1.0.0-zh1 | Aiden · 007over汉化 / Aiden | ⚠️ 含删文件/清缓存功能。 |
+| Discord 精简增强 · Sunbird Lite | 集成 Sunbird 的链接清理、嵌入修复和去触觉反馈，关闭原生客户端遥测，并带实验性静默输入。 | 1.2-zh1 | Unofficial、Sunbird (EUPL-1.2)、stackrainbow · 007over汉化 / stackrainbow/sunbird-lite | ⚠️ 有网络请求（见简介功能）；涉及剪贴板。 |
+| 后台卡片圆角 · Aion (SpringBoard) | 调整 App 切换器卡片圆角的实验性视觉适配。 | 1.1-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Alpine 风格 · Alpine style (SpringBoard) | 在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。 | 0.2.0-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 应用数据路径复制 · AppData (SpringBoard) | 在主屏幕添加快捷方式，用于复制应用数据容器路径（实验性）。 | 1.1-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 涉及剪贴板。 |
+| FLEX 调试启动器 · FLEX Launcher and Explorer | 在 SpringBoard 中调用已加载的原生 FLEX，含只读视图检查，不加载 dylib 也不安装手势。 | 2.1.0-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 锁屏秒数 · LSSeconds | 在锁屏与状态栏显示秒数，未经真机验证。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 微信防撤回（核心版） | 对方撤回后原消息保留。v1.1 排查版：默认只挂主入口 MessageRevokeMgr，备用入口 CMessageMgr 默认关且不安装，主入口无效再开。自己撤回在本地也会被拦，没有自制提示和高亮。微信关闭后需重新 Inject。 | 1.1 | after chunqing-ios anti-revoke hooks (MIT) / yvettekitchin6-afk/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 朋友圈原图 | 独立插件：朋友圈发图菜单“从相册选择（原图）”、相册“原图”勾选框；图片跳过客户端压缩。视频由微信服务器压缩，不支持。 | 2.2 | QQ127 / QQ127/jinsb-my-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 微信助手 | 微信（com.tencent.xin）的 jinsb 注入插件：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情。滑动返回已拆为独立插件「左滑返回」。 | 3.0 | QQ127 / QQ127/jinsb-my-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 左滑返回 | 独立插件：从屏幕右边缘向左滑、左边缘向右滑都能返回上一页（直接 pop）。朋友圈右边缘带透明窄条，避免被微信自己的手势抢走。 | 1.3 | QQ127 / QQ127/jinsb-my-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Instagram 去广告 · NoAds for Instagram | 从 Instagram 信息流中移除赞助帖子，保留推荐帖子（测试版、非官方）。 | 0.1-zh1 | NoAds、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Reddit 去广告 · NoAds for Reddit | 折叠 Reddit 信息流中的广告（实验性、非官方）。 | 0.3-zh1 | NoAds for Reddit、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Spotify 去广告 · NoAds for Spotify | 实验性：过滤 Spotify 部分广告域名，可选前台静音已识别广告，部分广告仍会播放。 | 0.1-zh1 | jinsbTweaks、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | ⚠️ 有网络请求（见简介功能）。 |
+| 屏幕像素猫 · ScreenCat | 在主屏幕显示五只像素猫，需手动启用其中一只。 | 1.1.1-zh1 | ScreenCat · 007over汉化 / hmoodqisii/ScreenCat | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 全系统文字替换 · Ersatz | 全系统替换任意文字，标签、文本以及应用和文件夹名称都会显示为替换后的内容。 | 1.0-zh1 | Skitty, ported for jinsb、ezvxxx · 007over汉化 / ezvxxx/jinsb_source | 审计：未发现网络请求/删文件/剪贴板外传。 |
