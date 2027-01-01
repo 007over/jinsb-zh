@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "隐藏图标标签，调节图标不透明度与阴影。",
-  "section": "主屏幕",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "hideLabels",

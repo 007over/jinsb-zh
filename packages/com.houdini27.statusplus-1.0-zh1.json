@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。",
-  "section": "状态栏",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "hideTime",

@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。",
-  "section": "状态栏",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "battery",

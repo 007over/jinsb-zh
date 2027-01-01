@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "自定义锁屏时钟与日期视图：缩放时钟、隐藏日期/时间。",
-  "section": "锁屏",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "clockScale",

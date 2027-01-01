@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "主屏幕悬浮时钟，可调大小、位置、秒针与 24 小时制。",
-  "section": "主屏幕",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "size",

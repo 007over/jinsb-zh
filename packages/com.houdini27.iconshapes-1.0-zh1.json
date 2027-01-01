@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "改变主屏幕应用与文件夹图标的圆角形状。",
-  "section": "主屏幕",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "shape",

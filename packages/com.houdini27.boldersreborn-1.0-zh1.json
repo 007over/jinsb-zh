@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "Bolders 风格：调节文件夹行列数、图标缩放与标题位置。",
-  "section": "主屏幕",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "rows",

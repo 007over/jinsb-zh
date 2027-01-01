@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "自定义主屏幕图标圆角与缩放，保留原始图标。",
-  "section": "主屏幕",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "radius",

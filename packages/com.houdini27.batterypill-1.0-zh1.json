@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "在主屏幕上方悬浮显示电量百分比胶囊，充电时带闪电标记。",
-  "section": "状态栏",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "size",

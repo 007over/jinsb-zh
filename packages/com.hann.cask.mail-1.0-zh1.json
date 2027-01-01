@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Hann · 007over汉化",
   "description": "为 Mail 邮件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。",
-  "section": "动画与手势",
+  "section": "Hann",
   "app": "com.apple.mobilemail",
   "prefs": [
     {

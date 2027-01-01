@@ -4,7 +4,7 @@
   "version": "1.0.0-zh1",
   "author": "Jond_ie · 007over汉化",
   "description": "Face ID 解锁后无需上滑直接进入，还可加快解锁动画。",
-  "section": "锁屏",
+  "section": "Jond_ie",
   "prefs": [
     {
       "key": "speed",

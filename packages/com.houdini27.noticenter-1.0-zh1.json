@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "自定义通知卡片不透明度与圆角。",
-  "section": "通知",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "opacity",

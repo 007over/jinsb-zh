@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "缩放 Dock 图标列表，不改变应用排布。",
-  "section": "程序坞",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "scale",

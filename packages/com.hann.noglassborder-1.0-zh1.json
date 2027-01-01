@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Hann · 007over汉化",
   "description": "在 iOS 27.0–27.2.1 上去除主屏幕液态玻璃悬浮控件的深色黑边（未聚焦边框）。",
-  "section": "外观与界面",
+  "section": "Hann",
   "prefs": [
     {
       "default": 0,

@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "自定义多任务切换器卡片圆角与不透明度。",
-  "section": "多任务",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "radius",

@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "调节控制中心模块的不透明度与圆角。",
-  "section": "控制中心",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "opacity",

@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "隐藏状态栏常见项目组（运营商/时间/电池）。",
-  "section": "状态栏",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "hideCarrier",

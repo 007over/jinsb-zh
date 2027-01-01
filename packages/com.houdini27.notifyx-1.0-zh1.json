@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
   "description": "调节通知横幅圆角与半透明度。",
-  "section": "通知",
+  "section": "Houdini27",
   "prefs": [
     {
       "key": "radius",
