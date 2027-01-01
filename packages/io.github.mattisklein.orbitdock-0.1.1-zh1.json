@@ -1,10 +1,10 @@
 {
   "id": "io.github.mattisklein.orbitdock",
-  "name": "OrbitDock 轮盘程序坞",
+  "name": "轮盘程序坞 · OrbitDock",
   "version": "0.1.1-zh1",
   "author": "mattisklein · 007over汉化",
-  "description": "滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。",
-  "section": "mattisklein",
+  "description": "⚠️实验性 · 滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "kind": "note",

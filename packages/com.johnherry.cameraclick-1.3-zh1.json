@@ -3,8 +3,8 @@
   "name": "相机键连按动作 · CameraClick",
   "version": "1.3-zh1",
   "author": "John Herry · 007over汉化",
-  "description": "相机控制键按一下、两下、三下分别执行不同动作：操作按钮、手电筒、静音模式、相机控制或按包名打开应用。",
-  "section": "John Herry",
+  "description": "相机控制键按一下、两下、三下分别执行不同动作：操作按钮、手电筒、静音模式、相机控制或按包名打开应用。（同类「相机键动作」5 选 1，勿同时启用）",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "key": "enabled",

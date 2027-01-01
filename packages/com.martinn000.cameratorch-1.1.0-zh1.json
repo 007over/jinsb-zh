@@ -3,8 +3,8 @@
   "name": "相机键手电筒 · CameraTorch",
   "version": "1.1.0-zh1",
   "author": "elixss、martinn000 · 007over汉化",
-  "description": "按相机控制键立即开关原生手电筒，锁屏或解锁均可，无延迟无需先激活。",
-  "section": "martinn000",
+  "description": "按相机控制键立即开关原生手电筒，锁屏或解锁均可，无延迟无需先激活。（同类「相机键动作」5 选 1，勿同时启用）",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "kind": "note",

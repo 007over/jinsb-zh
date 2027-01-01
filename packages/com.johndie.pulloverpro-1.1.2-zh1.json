@@ -1,10 +1,10 @@
 {
   "id": "com.johndie.pulloverpro",
-  "name": "PullOver Pro 侧拉悬浮",
+  "name": "侧拉悬浮 · PullOver Pro",
   "version": "1.1.2-zh1",
   "author": "c1d3r、Jond_ie · 007over汉化",
   "description": "把第二个应用拉到当前应用上方悬浮使用。长按把手可从最近应用或收藏中选择。原作 c1d3r。",
-  "section": "Jond_ie",
+  "section": "08 效率与手势",
   "only": "bar",
   "prefs": [
     {

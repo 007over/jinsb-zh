@@ -3,8 +3,8 @@
   "name": "胶囊状态栏 · DuoBar Capsule",
   "version": "1.1.0-zh1",
   "author": "Lober26 · 007over汉化",
-  "description": "将电量、Wi-Fi 和蜂窝信号整合到状态栏右侧。可调整与灵动岛间距或锁定位置。受 34306 的 DuoBar 启发；一次仅启用一种样式。",
-  "section": "Lober26",
+  "description": "将电量、Wi-Fi 和蜂窝信号整合到状态栏右侧。可调整与灵动岛间距或锁定位置。受 34306 的 DuoBar 启发；一次仅启用一种样式。（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "key": "size",

@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
   "description": "锁屏时 Face ID 识别成功后自动解锁进入主屏幕。",
-  "section": "jbjfnb666",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "enabled",

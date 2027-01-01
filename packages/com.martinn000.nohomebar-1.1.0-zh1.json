@@ -3,8 +3,8 @@
   "name": "隐藏小白条 · NoHomeBar",
   "version": "1.1.0-zh1",
   "author": "martinn000 · 007over汉化",
-  "description": "隐藏主屏幕、锁屏、App 内和后台切换器的小白条，同时保留上滑手势和原生安全区。",
-  "section": "martinn000",
+  "description": "隐藏主屏幕、锁屏、App 内和后台切换器的小白条，同时保留上滑手势和原生安全区。（同类「小白条/手势条」7 选 1，勿同时启用）",
+  "section": "09 系统工具",
   "prefs": [
     {
       "kind": "note",

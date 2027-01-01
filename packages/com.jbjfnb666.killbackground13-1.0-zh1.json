@@ -3,8 +3,8 @@
   "name": "清空后台 · KillBackground13 (script port)",
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
-  "description": "多任务切换器出现时自动移除全部应用卡片。",
-  "section": "jbjfnb666",
+  "description": "多任务切换器出现时自动移除全部应用卡片。（同类「一键关闭全部」4 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "enabled",

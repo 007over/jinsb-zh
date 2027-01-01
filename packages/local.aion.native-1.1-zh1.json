@@ -2,8 +2,8 @@
   "id": "local.aion.native",
   "name": "后台卡片圆角 · Aion (SpringBoard)",
   "version": "1.1-zh1",
-  "description": "调整 App 切换器卡片圆角的实验性视觉适配。",
-  "section": "rmorozovs15",
+  "description": "⚠️实验性 · 调整 App 切换器卡片圆角的实验性视觉适配。（同类「多任务卡片」7 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "radius",

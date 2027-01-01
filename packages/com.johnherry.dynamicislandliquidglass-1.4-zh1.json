@@ -4,7 +4,7 @@
   "version": "1.4-zh1",
   "author": "John Herry · 007over汉化",
   "description": "去掉灵动岛的黑底、玻璃层、阴影和所有覆盖层（录屏时也生效），可选完全隐藏灵动岛。",
-  "section": "John Herry",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "key": "enabled",

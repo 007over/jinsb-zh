@@ -3,8 +3,8 @@
   "name": "双时区时钟 · DualClock (script port)",
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
-  "description": "在锁屏时钟下方显示一个小巧的第二时区胶囊。",
-  "section": "jbjfnb666",
+  "description": "在锁屏时钟下方显示一个小巧的第二时区胶囊。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "enabled",

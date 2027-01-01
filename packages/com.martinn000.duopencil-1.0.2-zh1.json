@@ -1,10 +1,10 @@
 {
   "id": "com.martinn000.duopencil",
-  "name": "DuoPencil Pencil 配对",
+  "name": "配对 · DuoPencil Pencil",
   "version": "1.0.2-zh1",
   "author": "martinn000 · 007over汉化",
-  "description": "仅 iPhone Duo。让 Apple Pencil（USB-C）在 iOS 27.1 上配对（苹果只在 iOS 27.2 启用）。在隐藏的 PencilPairing 应用内运行。",
-  "section": "martinn000",
+  "description": "⚠️Duo 专属 · 仅 iPhone Duo。让 Apple Pencil（USB-C）在 iOS 27.1 上配对（苹果只在 iOS 27.2 启用）。在隐藏的 PencilPairing 应用内运行。",
+  "section": "09 系统工具",
   "only": "duo",
   "app": "com.apple.pencil.pairing.app",
   "prefs": [

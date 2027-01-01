@@ -1,10 +1,10 @@
 {
   "id": "local.clockline.time",
-  "name": "Clockline 锁屏时钟字体",
+  "name": "锁屏时钟字体 · Clockline",
   "version": "0.3.1-zh1",
   "author": "skoobertsigma · 007over汉化",
-  "description": "八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。",
-  "section": "skoobertsigma",
+  "description": "八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "face",

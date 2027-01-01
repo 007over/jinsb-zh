@@ -3,7 +3,7 @@
   "name": "T9 拨号搜索 · T9Dialer",
   "version": "0.1.0-zh2",
   "description": "电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。",
-  "section": "jangcuber",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.apple.mobilephone",
   "prefs": [
     {

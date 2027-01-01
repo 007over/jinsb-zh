@@ -3,8 +3,8 @@
   "name": "多任务卡片染色 · SwitchShades (script port)",
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
-  "description": "为多任务切换器卡片添加半透明彩色覆层，色调由卡片哈希决定。",
-  "section": "jbjfnb666",
+  "description": "为多任务切换器卡片添加半透明彩色覆层，色调由卡片哈希决定。（同类「多任务卡片」7 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "enabled",

@@ -4,7 +4,7 @@
   "version": "1.4.3-zh1",
   "author": "BS, Jond_ie · 007over汉化",
   "description": "类似经典 Activator，为按键、主屏幕手势、状态栏和事件分配动作，基于 Jond_ie 的 Triggr Lite，GPL-3.0。",
-  "section": "BS",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "key": "vibrate",

@@ -3,8 +3,8 @@
   "name": "相机按键三击 · CameraClick",
   "version": "1.0.0-zh1",
   "author": "elixss、martinn000 · 007over汉化",
-  "description": "为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。",
-  "section": "martinn000",
+  "description": "为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。（同类「相机键动作」5 选 1，勿同时启用）",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "key": "one",

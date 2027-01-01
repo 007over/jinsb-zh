@@ -3,8 +3,8 @@
   "name": "七猫净化",
   "version": "1.2-zh1",
   "author": "JQ · 007over汉化",
-  "description": "七猫去广告",
-  "section": "JQ",
+  "description": "⚠️注意 · 七猫去广告（目标应用：阅读）",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.yueyou.cyreader",
   "prefs": [
     {

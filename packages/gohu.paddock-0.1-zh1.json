@@ -3,8 +3,8 @@
   "name": "iPad 风格 Dock · PadDock",
   "version": "0.1-zh1",
   "author": "gohu · 007over汉化",
-  "description": "实验性：在 iPhone 上使用 iPad 风格的 Dock。",
-  "section": "gohu",
+  "description": "⚠️实验性 · 实验性：在 iPhone 上使用 iPad 风格的 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "apps",

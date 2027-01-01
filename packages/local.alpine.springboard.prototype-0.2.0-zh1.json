@@ -2,8 +2,8 @@
   "id": "local.alpine.springboard.prototype",
   "name": "Alpine 风格 · Alpine style (SpringBoard)",
   "version": "0.2.0-zh1",
-  "description": "在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。",
-  "section": "rmorozovs15",
+  "description": "⚠️实验性 · 在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。",
+  "section": "10 外观动画",
   "prefs": [
     {
       "kind": "note",
