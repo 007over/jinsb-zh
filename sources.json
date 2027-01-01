@@ -253,7 +253,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "742cce1d9f58757a1865615828f2c40fd93030ec8bfc96b0b9c5b53d9c04251b"
+    "upstream_sha256": "e2a6b68a385152731d57aa993e30e201f7b8d3d242bca8d31fa82648233844e7"
   },
   {
     "id": "com.adnan120hz.applibraryfrosted",
@@ -261,7 +261,7 @@
     "upstream_version": "1.0.5",
     "our_version": "1.0.5-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "28a56149886deec2dc48586954ef5339f1474e96aab96a1970da1b640d396f2d"
+    "upstream_sha256": "cea0a6e81cc1d7d39080988528cb728842914d4ad5be06b627edc022d0b50480"
   },
   {
     "id": "com.adnan120hz.ccblurrestore",
@@ -269,7 +269,7 @@
     "upstream_version": "1.6.5",
     "our_version": "1.6.5-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "0e5d708d3cbe64e39c70f411e8b8d3b14f20d1015384394687b191a5662f1f3c"
+    "upstream_sha256": "6bedcd26188d2e4494d7ecd223818fab63614de2d4539a4573bc5639779ba06b"
   },
   {
     "id": "com.adnan120hz.dockfrosted",
@@ -277,7 +277,7 @@
     "upstream_version": "1.0.8",
     "our_version": "1.0.8-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "36c6e2ad4d5cf5f42d6874a414a7e2954680c0bc927d7b961061d4d00fc4a257"
+    "upstream_sha256": "fcee55e314efa8af5b53bd83047c4c62aa64b8e892913ea8f2d177de0acad0cb"
   },
   {
     "id": "com.adnan120hz.dynamicislandcredits",
@@ -285,7 +285,7 @@
     "upstream_version": "1.0.2",
     "our_version": "1.0.2-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "6e44ec40a20021fa596b18931c7d4c8a462050f42b098e88e02e87db0e6096ac"
+    "upstream_sha256": "fb02422525d2afd6f69e1183c315da1975cbe64364a2aebcb5f0e8bcd3285879"
   },
   {
     "id": "com.adnan120hz.dynamicislandcustomphoto",
@@ -301,7 +301,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "c6737f245d260c5b19c01df174daa2014bf44e4f1af09afd3ae96ab7f90a1b25"
+    "upstream_sha256": "257089302da999ae50998286078794953475f4c0d86e19d64ac9a0e80cd82d97"
   },
   {
     "id": "com.adnan120hz.dynamicislanddetectiveconan",
@@ -309,7 +309,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "909cb70c315718f6d5481d92103db606ab2eebc4f19b650d15b6ae0e51937194"
+    "upstream_sha256": "2edca97c73cd10592aa39918d97f0cfc74ea62d4b9730ee4b9fad1c37a9729aa"
   },
   {
     "id": "com.adnan120hz.dynamicislanddoraemon",
@@ -317,7 +317,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "ec4e848710877daf7de413f17d33064c85707721f481096d39f5727ee614a5e4"
+    "upstream_sha256": "af905c58ef966bd7cb8a7be5d1325ae463c8f4941f6699a88308dadba620fce2"
   },
   {
     "id": "com.adnan120hz.dynamicislanddragonball",
@@ -325,7 +325,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "99f2dd39f70e07e3cf5d173649f701d92228cf013c41ba46d6bdbe57090994cc"
+    "upstream_sha256": "10a93c5f80ed39a36801f0bbfe60a371e30f48feb4d0187876b9e7fa31839693"
   },
   {
     "id": "com.adnan120hz.dynamicislandjujutsukaisen",
@@ -333,7 +333,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "3114021f65f17cd48a00d755a3a2cc8c44f861fa8fc76bdd2d1033d580a21384"
+    "upstream_sha256": "d6bb5303553cdeee567d7de5e8eb5ebb180a8fd2f433e316337da04321510c92"
   },
   {
     "id": "com.adnan120hz.dynamicislandnaruto",
@@ -341,7 +341,7 @@
     "upstream_version": "1.0.1",
     "our_version": "1.0.1-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "d6546e3315198542d7373104784abb5d8d04d0fc508e5f30b694239751fb61a6"
+    "upstream_sha256": "ad65a2ffdc040f23f1a4df7f38fc99428f26c527ac6f67a90b54c5e3f88d058c"
   },
   {
     "id": "com.adnan120hz.dynamicislandonepiece",
@@ -349,7 +349,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "d9991afa399d7c65fb37d1a46f6f67f8d1e165a464fd387abd680ab6a0065854"
+    "upstream_sha256": "6a711cf4cd792d356f22556ec8854eb9a212c566332c9a679d262527ada0090d"
   },
   {
     "id": "com.adnan120hz.dynamicislandpokemon",
@@ -357,7 +357,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "2d8ac1f9a7b8b026892fa9d47e19908e8fe8a4ecd461e4dccfdfaf0227c6f84c"
+    "upstream_sha256": "533c03d918b54d7aecc888ccc4383b5029941c707ec6879174ceee02b1bdcd70"
   },
   {
     "id": "com.adnan120hz.dynamicislandshinchan",
@@ -365,7 +365,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "498a185b0462e46689a7b1f2603ed139e36d90561a249193291779f35973d53d"
+    "upstream_sha256": "6927d9590a1e4b55ea0bfe8fb6d5b6f30d7764b06f7552ee089ba8e656063ffe"
   },
   {
     "id": "com.adnan120hz.dynamicislandupinipin",
@@ -373,7 +373,7 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "d1eb9ca3357742813a3506e272bfce9f0a5b1654f3cae6278112bd8b2697337d"
+    "upstream_sha256": "2469172ac38ff2a7fb18ccef7c3902e7c0b6c33309c7d7040314f6ed69436ad9"
   },
   {
     "id": "com.adnan120hz.notificationfrosted",
@@ -862,6 +862,14 @@
     "our_version": "2.0.0-zh1",
     "author": "Crux",
     "upstream_sha256": "b927290b1b713d32063611cb017db6f6ead5d5de264d990b1ad6bd61924fedac"
+  },
+  {
+    "id": "com.custom.liquidisland",
+    "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
+    "author": "John Herry",
+    "upstream_sha256": "809483120a2531ad9e19e5099be92806a0bd7bacafb39570f6ca21566983fc6a"
   },
   {
     "id": "com.custom.sbsize",
@@ -1918,6 +1926,14 @@
     "upstream_sha256": "d6c4baefce0fdfd362798a8aa9b1ac007c600de3e245c25e885e9400a7d24c19"
   },
   {
+    "id": "com.johnherry.cameracontrol",
+    "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
+    "author": "John Herry",
+    "upstream_sha256": "2be3eac7e9a4e72b751825d70e684c67f5ecdc796c27dc8fa6cca8224a4023fa"
+  },
+  {
     "id": "com.johnherry.dynamicislandliquidglass",
     "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
     "upstream_version": "1.4",
@@ -2032,10 +2048,10 @@
   {
     "id": "com.leslie.duobarjs",
     "upstream_source": "https://raw.githubusercontent.com/Lesliecheung1144/jinsb-tweaks/main/repo.json",
-    "upstream_version": "1.1",
-    "our_version": "1.1",
+    "upstream_version": "1.4",
+    "our_version": "1.4",
     "author": "Leslie & Muse, after 34306/DuoBar",
-    "upstream_sha256": "dd5454301724ab3aa853ab2e529c7b47ad1975669d047f817c52f9f6417d4fc3"
+    "upstream_sha256": "581ca031b77acbe95fc33fad59b0a9d2ff0ec29013fde1625506fcb6b9be27cb"
   },
   {
     "id": "com.leslie.nethudplus",
@@ -2721,10 +2737,10 @@
   {
     "id": "com.skylo.sproutling",
     "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
-    "upstream_version": "0.2",
-    "our_version": "0.2-zh1",
+    "upstream_version": "0.12",
+    "our_version": "0.12-zh1",
     "author": "Skylo",
-    "upstream_sha256": "7a5603a64dd137b3d37b68239bcd01418990ecad56d7adac704ae7cc9be49ffa"
+    "upstream_sha256": "e9a1bb98e0beccb8d8f0f1947b71e7cb75232023c5c0519f0d17957c80929a0d"
   },
   {
     "id": "com.smash.leytv.infinite",
@@ -3055,6 +3071,22 @@
     "upstream_sha256": "9fcd8539875a0646c785bfb43baaa44fdae4801d58c6b101f5b7923d0ce104ee"
   },
   {
+    "id": "com.yv5b0.dockbounce",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "YV5B0",
+    "upstream_sha256": null
+  },
+  {
+    "id": "com.yv5b0.minibar",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.0.2",
+    "our_version": "1.0.2-zh1",
+    "author": "YV5B0",
+    "upstream_sha256": null
+  },
+  {
     "id": "dev.0ruka.charge",
     "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
     "upstream_version": "0.1.0",
@@ -3071,12 +3103,28 @@
     "upstream_sha256": "7b7db6204a8c1da702b39097d9454d00d99949534e6b8d53312d0f7860889778"
   },
   {
+    "id": "dev.0ruka.crt",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0-zh1",
+    "author": "Jamie",
+    "upstream_sha256": "e59ed094a7d87b33ee19f01828e055feac438eb6ad583bafa778a75b4285996b"
+  },
+  {
     "id": "dev.0ruka.edgy",
     "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
     "upstream_version": "0.1.0",
     "our_version": "0.1.0-zh1",
     "author": "Jamie",
     "upstream_sha256": "b2ef4476a6acfb3496a83736b3d4535b48ebd24d2e9b42ba39f515134051e2a6"
+  },
+  {
+    "id": "dev.0ruka.flurry",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0-zh1",
+    "author": "Jamie",
+    "upstream_sha256": "11d124cfccb32e9deee99e23e2ea01182a62a67d503112c83762b4984d4c016a"
   },
   {
     "id": "dev.0ruka.goose",
@@ -3103,12 +3151,52 @@
     "upstream_sha256": "5b5c9de7f3d8cf311e45c624e457f0f218702d2d1da5bb4766e12de49dc472be"
   },
   {
+    "id": "dev.0ruka.livewall",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0-zh1",
+    "author": "Jamie",
+    "upstream_sha256": "5690073b1db666a7f90bec0180daa84ba8bf867382a1e1af021a0801d585b50f"
+  },
+  {
     "id": "dev.0ruka.paddock",
     "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
     "upstream_version": "0.1.7",
     "our_version": "0.1.7-zh1",
     "author": "Jamie",
     "upstream_sha256": "0caf5c79c95e0cbcd9d48dc63e8e7f34e7dbe9dacf6c749095ba15c8d8fc13e0"
+  },
+  {
+    "id": "dev.0ruka.perapp",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0-zh1",
+    "author": "Jamie",
+    "upstream_sha256": "e334e0dd5573fc534443d8f2fd77ed95cc154442ef163198f24e748b541016ec"
+  },
+  {
+    "id": "dev.0ruka.skipbuttons",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0-zh1",
+    "author": "Jamie",
+    "upstream_sha256": "0659615ccdc354d3a5ef368b4d4df85d5d9f56f05bd8822ef0b44f66fcab4460"
+  },
+  {
+    "id": "dev.0ruka.taplock",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0-zh1",
+    "author": "Jamie",
+    "upstream_sha256": "b2aae789c5d7d4eea29078fd6bc344f4c626bdba647291fa01e1f6d51fef8779"
+  },
+  {
+    "id": "dev.0ruka.waves",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0-zh1",
+    "author": "Jamie",
+    "upstream_sha256": "21a5ecf443469650ff052603f13594ffc60a8ddd63ab251a00c3f3e8d373772e"
   },
   {
     "id": "dk.hlvm.swipelaunch",
@@ -3129,51 +3217,51 @@
   {
     "id": "fr.perso.heuredate",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.1.2",
-    "our_version": "1.1.2-zh1",
+    "upstream_version": "1.1.4",
+    "our_version": "1.1.4-zh1",
     "author": "YV5B0"
   },
   {
     "id": "fr.perso.horloge",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.2.2",
-    "our_version": "1.2.2-zh1",
+    "upstream_version": "1.2.4",
+    "our_version": "1.2.4-zh1",
     "author": "YV5B0"
   },
   {
     "id": "fr.yv5b0.badges",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.3",
-    "our_version": "1.3-zh1",
+    "upstream_version": "1.3.2",
+    "our_version": "1.3.2-zh1",
     "author": "YV5B0"
   },
   {
     "id": "fr.yv5b0.barrebatterie",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.1.4",
-    "our_version": "1.1.4-zh1",
+    "upstream_version": "1.1.6",
+    "our_version": "1.1.6-zh1",
     "author": "YV5B0",
     "upstream_sha256": null
   },
   {
     "id": "fr.yv5b0.hidebar",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.0.3",
-    "our_version": "1.0.3-zh1",
+    "upstream_version": "1.0.5",
+    "our_version": "1.0.5-zh1",
     "author": "Alaaaya ; version FR : YV5B0"
   },
   {
     "id": "fr.yv5b0.testtheme",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.1.1",
-    "our_version": "1.1.1-zh1",
+    "upstream_version": "1.1.3",
+    "our_version": "1.1.3-zh1",
     "author": "YV5B0"
   },
   {
     "id": "fr.yv5b0.toutfermer",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.1.1",
-    "our_version": "1.1.1-zh1",
+    "upstream_version": "1.2.2",
+    "our_version": "1.2.2-zh1",
     "author": "YV5B0",
     "upstream_sha256": null
   },

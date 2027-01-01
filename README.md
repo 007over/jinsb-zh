@@ -1,6 +1,6 @@
 # jinsb 中文插件合集
 
-把各开源 jinsb 插件源里能用的插件汇集、去重、汉化成一个合集源，共 443 个插件。每个插件的功能说明见 [CATALOG.md](CATALOG.md)，上游源与许可证见 [SOURCES.md](SOURCES.md)，机器可读同步清单见 sources.json。
+把各开源 jinsb 插件源里能用的插件汇集、去重、汉化成一个合集源，共 454 个插件。每个插件的功能说明见 [CATALOG.md](CATALOG.md)，上游源与许可证见 [SOURCES.md](SOURCES.md)，机器可读同步清单见 sources.json。
 
 ## 添加源
 
