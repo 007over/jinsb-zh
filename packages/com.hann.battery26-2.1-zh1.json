@@ -4,7 +4,7 @@
   "version": "2.1-zh1",
   "author": "Hann · 007over汉化",
   "description": "把状态栏电池换成 iOS 26 样式：描边圆角胶囊、按比例填充、内部无数字；充电绿色、低电量模式黄色、低电红色。",
-  "section": "状态栏",
+  "section": "Hann",
   "prefs": [
     {
       "default": false,
