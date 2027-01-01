@@ -4,7 +4,7 @@
   "version": "1.0.0-zh1",
   "author": "Lober26 · port of ControlCenter27 (Ning) for jinsb · 007over汉化",
   "section": "05 控制中心",
-  "description": "在 iOS 27 上呈现 iOS 15 圆形瓷砖样式的控制中心，可去除模块标签并选择玻璃或无背景。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "description": "在 iOS 27 上呈现 iOS 15 圆形瓷砖样式的控制中心，可去除模块标签并选择玻璃或无背景。（同类「控制中心样式」11 选 1，勿同时启用）",
   "prefs": [
     {
       "key": "style",
