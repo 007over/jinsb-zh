@@ -92,7 +92,7 @@
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
-| 2nd Plus 状态栏日期农历 | 状态栏时钟下日期农历、网速与 GlobalRefresh PiP 标记 | 1.2.1-zh1 | charlesqin7 · 007over汉化 / charlesqin7's jinsb Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
+| 2nd Plus 状态栏日期农历 | 状态栏时钟下日期农历、网速（第三行可单选上传/下载）与 GlobalRefresh PiP 标记 | 1.3.0-zh1 | charlesqin7 · 007over汉化 / charlesqin7's jinsb Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | Battery26 iOS 26 电池样式 | 状态栏电池换成 iOS 26 胶囊样式 | 2.1-zh1 | Hann · 007over汉化 / Hann Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | BatteryLab 电池百分比开关 | 开关状态栏电池百分比 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.5 秒轮询应用。 |
 | BatteryPill 悬浮电池胶囊 | 悬浮显示电量百分比 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。创建高层级悬浮窗口（不拦截触摸），每 2 秒刷新电量。 |
@@ -138,7 +138,7 @@
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
-| CC Blur Restore 控制中心模糊恢复 | 关闭液态玻璃后恢复控制中心毛玻璃 | 1.3.2-zh1 | Adnan · 007over汉化 / Adnan.120hz CC Fix | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。注：仓库 LICENSE 为专有，脚本头注释自称 GPL-3.0，两者不一致。 |
+| iOS 18 控制中心 · iOS 18 Control Center | 关闭液态玻璃后恢复深色半透明控制中心磁贴（原 CC Blur Restore，上游 1.5.3 改名） | 1.5.3-zh1 | Adnan · 007over汉化 / Adnan.120hz CC Fix | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。注：仓库 LICENSE 为专有，脚本头注释自称 GPL-3.0，两者不一致。 |
 | CCEnhancer 控制中心模块美化 | 调节控制中心模块透明度与圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 ControlX 功能基本相同，请只启用一个。 |
 | CCSquircle 控制中心方圆角 | 减小控制中心模块圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.2 秒轮询应用。 |
 | ControlX 控制中心模块调节 | 调节控制中心模块透明度与圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 CCEnhancer 功能基本相同，请只启用一个。 |
@@ -165,7 +165,7 @@
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
 | Bounce It! 图标弹跳 | 打开/关闭应用时图标弹跳 | 1.0.1-zh1 | Jake James · 007over汉化 / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。；lhhlzz JinSource 亦有中文版（1.0.1），已去重 |
-| Motion 图标律动 | 主屏幕图标持续动画 | 1.0.0-zh1 | Johnny Corbett、Joel Einbinder · 007over汉化 / Motion | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
+| Motion 图标律动 | 主屏幕图标持续动画 | 1.0.1-zh1 | Johnny Corbett、Joel Einbinder、Ashwin Narayanan（jinsb 移植）· 007over汉化 / Motion | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | 禁用今日视图 📅 | 阻止主屏幕第一页左滑进入今日视图 | 1.0.5-zh1 | ZYN · 007over汉化 / ZYN（NightVibes33）汉化 |  |
 | 重力图标精简版 · Gravity Lite | 倾斜手机时桌面图标下落弹跳的重力效果 | 1.1-zh1 | Mr-P0tat00 · 007over汉化 / Tieyingcai1汉化合集/duobar | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 滚动动画 · Cask 3 (Discord) | Discord 120Hz 滚动过渡动画 | 1.3-zh1 | Mr-P0tat00 · 007over汉化 / Tieyingcai1汉化合集/duobar | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
@@ -254,7 +254,7 @@
 | DYYY Lite (抖音) | 抖音去广告、屏蔽更新与青少年模式弹窗、自动播放等。 | 3.0.2-lite.1 | huami1314 | DYYY 精简移植（MIT）；未见网络请求。 |
 | 微信去广告 (WeChat Ad Blocker) | 微信公众号、朋友圈、视频号与开屏广告拦截。 | 1.1.8 | abox.plus | FuckWeChatAdBlocker 移植；含绕过越狱/Hook 检测选项，未见数据外传。 |
 | 微信 iPad 登录+Duo120帧 | 微信 iPad 模式扫码登录伪装。 | 3.1 | YY | ⚠️ 设备伪装有封号风险，作者已注明；需未登录状态注入。 |
-| 微信消息防撤回（带提示） | 微信消息防撤回，保留原文并插入本地提示；2.6 加强自己撤回识别（自己撤回不提示、正常撤回）。 | 2.6 | YY | 原作 cpdd18/纯情の助手，基础版 alexis；作者称 2.3 已真机验证提示成功。读取微信消息数据（防撤回功能预期）；未见网络外传。 |
+| 微信消息防撤回（带提示） | 微信消息防撤回，保留原文并插入本地提示；2.7 加强自己撤回识别（isSender/数值ID/文案，识别不到只保留不提示）。 | 2.7 | YY | 原作 cpdd18/纯情の助手，基础版 alexis；作者称 2.3 已真机验证提示成功。读取微信消息数据（防撤回功能预期）；未见网络外传。 |
 | 灵动岛通知 · Notisland | 通知显示在灵动岛上，展开看标题内容，点按打开。 | 1.0-zh1 | YangJiiii · 007over汉化 | 读取通知内容显示（功能预期），未见网络请求。 |
 | 图标名称淡化 · LabelFade | 淡化或隐藏主屏幕图标下方的名称。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
 | 隐藏页面圆点 · NoPageDots | 隐藏主屏幕底部的页面指示圆点。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
@@ -309,7 +309,7 @@
 | 应用数据面板 · AppData Panel | 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。 | 1.0.0-zh1 | BS, Jond_ie · 007over汉化 / bernardojsm89/jinsb-tweaks | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
 | 快捷指令静默 · Atajos en silencio | 快捷指令自动化触发时隐藏「正在运行…」提示，自动化照常执行。 | 1.0.0-zh1 | BS · 007over汉化 / bernardojsm89/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 一键关闭全部应用 · Cerrar todo | 在多任务界面向下拖动任意卡片即可关闭全部应用。 | 1.0.1-zh1 | BS · 007over汉化 / bernardojsm89/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| 自动滚动 · Scroll automático | 全系统悬浮小按钮，点一下页面自动向下滚动，再点停止，设置里也能用，实验性，GPL-3.0。 | 2.2.0-zh1 | BS · 007over汉化 / bernardojsm89/jinsb-tweaks | 涉及剪贴板。 |
+| 自动滚动 · Scroll automático | 全系统悬浮小按钮，点一下页面自动向下滚动，再点停止，设置里也能用，实验性，GPL-3.0。 | 2.3.0-zh1 | BS · 007over汉化 / bernardojsm89/jinsb-tweaks | 涉及剪贴板。 |
 | 视频壁纸 · Video Wallpaper | 将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。 | 1.4-zh1 | butterflycrusader · 007over汉化 / butterflycrusader/jinsb-video-wallpaper | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 电池详情 · BVN • Chi tiết pin | 三击状态栏右上角查看电池信息，高级参数取决于 iOS 提供的数据。 | 1.0.1-zh1 | BVN · 007over汉化 / BVN | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Spotify 歌词增强 | 从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。 | 0.0.5 | ByteValley / ByteValley/jinsb-repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
@@ -458,9 +458,9 @@
 | 全景壁纸翻页 · PanoramaPages | 主屏幕背景随页面切换移动，形成全景效果（未经真机验证）。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 密码点动画 · PinAnim | 为密码输入圆点添加动画效果（未经真机验证）。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | T9 拨号搜索 · T9Dialer | 电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| 通知光晕花开 · Bloom | 每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。 | 2.1.0-zh1 | Aiden · 007over汉化 / Aiden | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| 动态壁纸 · Drift | 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。 | 1.0.7-zh1 | Aiden · 007over汉化 / Aiden | ⚠️ 含删文件/清缓存功能。 |
-| Drift 锁屏过渡视频 · Drift Clips | 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。 | 1.0.0-zh1 | Aiden · 007over汉化 / Aiden | ⚠️ 含删文件/清缓存功能。 |
+| 通知光晕花开 · Bloom | 每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。 | 2.1.1-zh1 | Aiden · 007over汉化 / Aiden | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 动态壁纸 · Drift | 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景；1.0.8 视频与其他音频混音。 | 1.0.8-zh1 | Aiden · 007over汉化 / Aiden | ⚠️ 含删文件/清缓存功能。 |
+| Drift 锁屏过渡视频 · Drift Clips | 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放；1.0.1 片段静音混音。 | 1.0.1-zh1 | Aiden · 007over汉化 / Aiden | ⚠️ 含删文件/清缓存功能。 |
 | Discord 精简增强 · Sunbird Lite | 集成 Sunbird 的链接清理、嵌入修复和去触觉反馈，关闭原生客户端遥测，并带实验性静默输入。 | 1.2-zh1 | Unofficial、Sunbird (EUPL-1.2)、stackrainbow · 007over汉化 / stackrainbow/sunbird-lite | ⚠️ 有网络请求（见简介功能）；涉及剪贴板。 |
 | 后台卡片圆角 · Aion (SpringBoard) | 调整 App 切换器卡片圆角的实验性视觉适配。 | 1.1-zh2 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Alpine 风格 · Alpine style (SpringBoard) | 在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。 | 0.2.0-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
