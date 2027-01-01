@@ -114,8 +114,8 @@
   {
     "id": "cn.yy.antirevoke",
     "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/repo.json",
-    "upstream_version": "3.1",
-    "our_version": "3.1",
+    "upstream_version": "3.3",
+    "our_version": "3.3",
     "author": "YY",
     "upstream_sha256": null
   },
@@ -240,12 +240,20 @@
     "upstream_sha256": "80a2a21429eee1890cf84cfc538e77992d2c2cf72224774782bcead2a7bfbd63"
   },
   {
+    "id": "com.abs571.iconisland",
+    "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0",
+    "author": "Muse",
+    "upstream_sha256": "228698db5764e0a436b4b677393d8a4459cc08543c82e6c28e8ab6b1cfb81e43"
+  },
+  {
     "id": "com.adnan120hz.alwaysshowdynamicisland",
     "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "f9394e3962c1f0f65b9fbbf5970c8f7eb63b458d8954c9c5542b45ff5e3c768a"
+    "upstream_sha256": "742cce1d9f58757a1865615828f2c40fd93030ec8bfc96b0b9c5b53d9c04251b"
   },
   {
     "id": "com.adnan120hz.applibraryfrosted",
@@ -272,12 +280,36 @@
     "upstream_sha256": "36c6e2ad4d5cf5f42d6874a414a7e2954680c0bc927d7b961061d4d00fc4a257"
   },
   {
+    "id": "com.adnan120hz.dynamicislandcredits",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.2",
+    "our_version": "1.0.2-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": "6e44ec40a20021fa596b18931c7d4c8a462050f42b098e88e02e87db0e6096ac"
+  },
+  {
     "id": "com.adnan120hz.dynamicislandcustomphoto",
     "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
     "upstream_version": "1.1.1",
     "our_version": "1.1.1-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "d4c6e1bed3bc38d6930e04d6b6e17aa0e08cfd2bdc2b48dd6f12bf3f13c8a430"
+    "upstream_sha256": "fb09632909121e11451dc4c602f31f0a93672484cbc65baead85e9079f70b7b3"
+  },
+  {
+    "id": "com.adnan120hz.dynamicislanddemonslayer",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": "c6737f245d260c5b19c01df174daa2014bf44e4f1af09afd3ae96ab7f90a1b25"
+  },
+  {
+    "id": "com.adnan120hz.dynamicislanddetectiveconan",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": "909cb70c315718f6d5481d92103db606ab2eebc4f19b650d15b6ae0e51937194"
   },
   {
     "id": "com.adnan120hz.dynamicislanddoraemon",
@@ -285,7 +317,23 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "fb703a23e976ad1d2c257f98ba2489577549b1d30704faa3d0a0d211f461d74d"
+    "upstream_sha256": "ec4e848710877daf7de413f17d33064c85707721f481096d39f5727ee614a5e4"
+  },
+  {
+    "id": "com.adnan120hz.dynamicislanddragonball",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": "99f2dd39f70e07e3cf5d173649f701d92228cf013c41ba46d6bdbe57090994cc"
+  },
+  {
+    "id": "com.adnan120hz.dynamicislandjujutsukaisen",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": "3114021f65f17cd48a00d755a3a2cc8c44f861fa8fc76bdd2d1033d580a21384"
   },
   {
     "id": "com.adnan120hz.dynamicislandnaruto",
@@ -293,7 +341,7 @@
     "upstream_version": "1.0.1",
     "our_version": "1.0.1-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "5a38c40f1a8b43ebbe2987440a90e867b90721010957751e70e6a943b8ba5871"
+    "upstream_sha256": "d6546e3315198542d7373104784abb5d8d04d0fc508e5f30b694239751fb61a6"
   },
   {
     "id": "com.adnan120hz.dynamicislandonepiece",
@@ -301,7 +349,39 @@
     "upstream_version": "1.0.0",
     "our_version": "1.0.0-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "bb148db277c74ca0bf63ac26ddea5eff42f8cce528d860f9dbcfe38af6e5ef98"
+    "upstream_sha256": "d9991afa399d7c65fb37d1a46f6f67f8d1e165a464fd387abd680ab6a0065854"
+  },
+  {
+    "id": "com.adnan120hz.dynamicislandpokemon",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": "2d8ac1f9a7b8b026892fa9d47e19908e8fe8a4ecd461e4dccfdfaf0227c6f84c"
+  },
+  {
+    "id": "com.adnan120hz.dynamicislandshinchan",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": "498a185b0462e46689a7b1f2603ed139e36d90561a249193291779f35973d53d"
+  },
+  {
+    "id": "com.adnan120hz.dynamicislandupinipin",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": "d1eb9ca3357742813a3506e272bfce9f0a5b1654f3cae6278112bd8b2697337d"
+  },
+  {
+    "id": "com.adnan120hz.notificationfrosted",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.2",
+    "our_version": "1.0.2-zh1",
+    "author": "Adnan (adnan120hz)",
+    "upstream_sha256": null
   },
   {
     "id": "com.afnas.badgehider",
@@ -1950,6 +2030,14 @@
     "upstream_sha256": "060ed1c9d4e99956cf5e4a326d3c5ccb65444fb1fce3e02827254b3db1730a2a"
   },
   {
+    "id": "com.leslie.duobarjs",
+    "upstream_source": "https://raw.githubusercontent.com/Lesliecheung1144/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1",
+    "author": "Leslie & Muse, after 34306/DuoBar",
+    "upstream_sha256": "dd5454301724ab3aa853ab2e529c7b47ad1975669d047f817c52f9f6417d4fc3"
+  },
+  {
     "id": "com.leslie.nethudplus",
     "upstream_source": "https://raw.githubusercontent.com/Lesliecheung1144/jinsb-tweaks/main/repo.json",
     "upstream_version": "1.1",
@@ -2977,10 +3065,10 @@
   {
     "id": "dev.0ruka.chroma",
     "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
-    "upstream_version": "0.1.0",
-    "our_version": "0.1.0-zh1",
+    "upstream_version": "0.1.2",
+    "our_version": "0.1.2-zh1",
     "author": "Jamie",
-    "upstream_sha256": "88d33dc20750581e0aac819beb7e7df66035ec443e6304ff3a0c91ed07cbf2d6"
+    "upstream_sha256": "7b7db6204a8c1da702b39097d9454d00d99949534e6b8d53312d0f7860889778"
   },
   {
     "id": "dev.0ruka.edgy",
@@ -3017,10 +3105,10 @@
   {
     "id": "dev.0ruka.paddock",
     "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
-    "upstream_version": "0.1.6",
-    "our_version": "0.1.6-zh1",
+    "upstream_version": "0.1.7",
+    "our_version": "0.1.7-zh1",
     "author": "Jamie",
-    "upstream_sha256": "3f0efb2ad39512c3c574868d94446ae78de2b30c51f7e9fac713fdcdeed99810"
+    "upstream_sha256": "0caf5c79c95e0cbcd9d48dc63e8e7f34e7dbe9dacf6c749095ba15c8d8fc13e0"
   },
   {
     "id": "dk.hlvm.swipelaunch",
@@ -3041,37 +3129,53 @@
   {
     "id": "fr.perso.heuredate",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.0.1",
-    "our_version": "1.0.1-zh1",
+    "upstream_version": "1.1.2",
+    "our_version": "1.1.2-zh1",
     "author": "YV5B0"
   },
   {
     "id": "fr.perso.horloge",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.2.2",
+    "our_version": "1.2.2-zh1",
+    "author": "YV5B0"
+  },
+  {
+    "id": "fr.yv5b0.badges",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "YV5B0"
+  },
+  {
+    "id": "fr.yv5b0.barrebatterie",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.1.4",
+    "our_version": "1.1.4-zh1",
+    "author": "YV5B0",
+    "upstream_sha256": null
+  },
+  {
+    "id": "fr.yv5b0.hidebar",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.0.3",
+    "our_version": "1.0.3-zh1",
+    "author": "Alaaaya ; version FR : YV5B0"
+  },
+  {
+    "id": "fr.yv5b0.testtheme",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
     "upstream_version": "1.1.1",
     "our_version": "1.1.1-zh1",
     "author": "YV5B0"
   },
   {
-    "id": "fr.yv5b0.badges",
+    "id": "fr.yv5b0.toutfermer",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.2",
-    "our_version": "1.2-zh1",
-    "author": "YV5B0"
-  },
-  {
-    "id": "fr.yv5b0.hidebar",
-    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.0",
-    "our_version": "1.0-zh1",
-    "author": "Alaaaya ; version FR : YV5B0"
-  },
-  {
-    "id": "fr.yv5b0.testtheme",
-    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.1",
-    "our_version": "1.1-zh1",
-    "author": "YV5B0"
+    "upstream_version": "1.1.1",
+    "our_version": "1.1.1-zh1",
+    "author": "YV5B0",
+    "upstream_sha256": null
   },
   {
     "id": "freeze-last-seen-for-whatsapp",
@@ -3329,10 +3433,10 @@
   {
     "id": "my.source.wechatantigroup",
     "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-    "upstream_version": "1.0.2",
-    "our_version": "1.0.2",
+    "upstream_version": "1.0.3",
+    "our_version": "1.0.3",
     "author": "QQ127",
-    "upstream_sha256": "0da7ebbbcd00344126408b7946ade8b307c0d039c7515e3c13eae508a9c6e3be"
+    "upstream_sha256": "8846f95042eecc062efda662e537cf562a3e4269fd02044c14b093712b4dcceb"
   },
   {
     "id": "my.source.wechatantirevoke",
