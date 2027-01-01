@@ -242,10 +242,10 @@
   {
     "id": "com.abs571.iconisland",
     "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
-    "upstream_version": "1.0.0",
-    "our_version": "1.0.0",
+    "upstream_version": "2.0.0",
+    "our_version": "2.0.0",
     "author": "Muse",
-    "upstream_sha256": "228698db5764e0a436b4b677393d8a4459cc08543c82e6c28e8ab6b1cfb81e43"
+    "upstream_sha256": "fd8386f5af3b2afc8486b067c82ca1c6c10d3f8c814271819d37645a7686252a"
   },
   {
     "id": "com.adnan120hz.alwaysshowdynamicisland",
@@ -610,10 +610,10 @@
   {
     "id": "com.ajie.islandexit",
     "upstream_source": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json",
-    "upstream_version": "1.0.7",
-    "our_version": "1.0.7",
+    "upstream_version": "1.0.8",
+    "our_version": "1.0.8",
     "author": "Muse 为阿杰制作",
-    "upstream_sha256": "784a17d970f7502876a84a6ed8a7a6e83697417e3f6c7a7ea7db49954a9715c2"
+    "upstream_sha256": "de616ccba871e19c73d24f3f3f83a77803b3a038c1856cb0f08feb95dcbeab38"
   },
   {
     "id": "com.ajie.nopaste",
@@ -741,7 +741,7 @@
     "upstream_version": "1.0",
     "our_version": "1.0",
     "author": "boshao1996",
-    "upstream_sha256": "9ced60922535a47958bee1d999a2edd20c14be74c8dcf7554e2a956ee9ff9cea"
+    "upstream_sha256": "ebb520373a7804d401f3349250aad6baab9724439d042b5ef2d4033d06a469eb"
   },
   {
     "id": "com.bs.activador",
@@ -905,9 +905,10 @@
   {
     "id": "com.custom.sidedock",
     "upstream_source": "https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json",
-    "upstream_version": "2.1",
-    "our_version": "2.1-zh1",
-    "author": "H250604"
+    "upstream_version": "2.2",
+    "our_version": "2.2-zh1",
+    "author": "H250604",
+    "upstream_sha256": null
   },
   {
     "id": "com.cyanide.appswitchergrid",
@@ -3009,8 +3010,8 @@
   {
     "id": "com.urzex.glassisland",
     "upstream_source": "https://urzex-cool.github.io/AniTime-Source/repo.json",
-    "upstream_version": "2.0.0",
-    "our_version": "2.0.0-zh1",
+    "upstream_version": "2.0.2",
+    "our_version": "2.0.2-zh1",
     "author": "urzex-cool",
     "upstream_sha256": null
   },
@@ -3145,10 +3146,10 @@
   {
     "id": "com.xiemu.islandlyrics",
     "upstream_source": "https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json",
-    "upstream_version": "0.2.0",
-    "our_version": "0.2.0",
+    "upstream_version": "0.4.3",
+    "our_version": "0.4.3",
     "author": "F1Z",
-    "upstream_sha256": "427fcc431bc7d4b57ab154f77ab73a8291f987f25f65b85e32a40e3804812b16"
+    "upstream_sha256": "05eec4df55b7411cd8805ca19aec2f66b6b76ccb838aa2edadd8c585e41d75ef"
   },
   {
     "id": "com.xiemu.notisland",
@@ -3606,10 +3607,10 @@
   {
     "id": "io.github.justaiden9.snowfall",
     "upstream_source": "https://justaiden9.github.io/repo.json",
-    "upstream_version": "1.1.0",
-    "our_version": "1.1.0-zh1",
+    "upstream_version": "1.2.0",
+    "our_version": "1.2.0-zh1",
     "author": "Aiden",
-    "upstream_sha256": "f1d5124745448bca57b81b675292a102ea6e3bece25c0ebc741bda7ca6388141"
+    "upstream_sha256": "b6592ed3b4408478516dd707a084aba7b8893d2f47691167606a5d308af4d6e2"
   },
   {
     "id": "io.github.mattisklein.appinfo",
@@ -3678,9 +3679,10 @@
   {
     "id": "local.clockline.time",
     "upstream_source": "https://raw.githubusercontent.com/skoobertsigma/clockline/main/docs/repo.json",
-    "upstream_version": "0.3.1",
-    "our_version": "0.3.1-zh1",
-    "author": "skoobertsigma"
+    "upstream_version": "0.3.2",
+    "our_version": "0.3.2-zh1",
+    "author": "skoobertsigma",
+    "upstream_sha256": null
   },
   {
     "id": "local.duobar.capsule.dualsim",
@@ -3723,10 +3725,10 @@
   {
     "id": "my.source.islandlyrics",
     "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-    "upstream_version": "0.28.0",
-    "our_version": "0.28.0",
+    "upstream_version": "0.33.0",
+    "our_version": "0.33.0",
     "author": "QQ127",
-    "upstream_sha256": "c69c5682d6f6d8541742413cffd7e29d0ff9177fa1c021ced4c6f83dc42cb395"
+    "upstream_sha256": "1a043d47f2fa14cb3bedf55bb87c039111315370150037e1ba595f02e58dda8b"
   },
   {
     "id": "my.source.momentsoriginal",
@@ -3863,5 +3865,199 @@
     "our_version": "1.0-zh1",
     "author": "Skitty, ported for jinsb",
     "upstream_sha256": "24a985518657a3b1320c4ebdd15be5a3f94c94a81f558529a0a79f416f5d2c0d"
+  },
+  {
+    "id": "com.abs571.clippa",
+    "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0",
+    "author": "Muse",
+    "upstream_sha256": "e7206c8932b686e1b21b0f60e89a4bd49cdc55209f2d3e99d0ceca7158f07beb"
+  },
+  {
+    "id": "com.jxyytf.slidetounlock",
+    "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "jxyytf",
+    "upstream_sha256": "86dc5f81b445367e201b96b4b1929019d985a1ed1ac994d4e45cb5212a66469a"
+  },
+  {
+    "id": "io.github.justaiden9.cove",
+    "upstream_source": "https://justaiden9.github.io/repo.json",
+    "upstream_version": "2.0.0",
+    "our_version": "2.0.0-zh1",
+    "author": "Aiden",
+    "upstream_sha256": "1057c25be45731b483a31d201dac7745d6b6c84d4800a6bf5bb83b0cff673965"
+  },
+  {
+    "id": "com.ajie.cask3.settings",
+    "upstream_source": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json",
+    "upstream_version": "1.0.6",
+    "our_version": null,
+    "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
+    "upstream_sha256": "341b612349e72853be4262455ced7da9acd9fc200c4d08dd47ef5e16cbce32c7",
+    "excluded": true,
+    "exclude_reason": "作者自述 jinsb 暂无法注入设置 App、装了无效果，暂不收录"
+  },
+  {
+    "id": "com.jinsb.iap.armor",
+    "upstream_source": "https://raw.githubusercontent.com/ZDJDZDA/ZDJDZDA.github.io/main/jinsb-source/repo.json",
+    "upstream_version": "1.0",
+    "our_version": null,
+    "author": "jinsb",
+    "upstream_sha256": null,
+    "excluded": true,
+    "exclude_reason": "内购解锁，不收录"
+  },
+  {
+    "id": "com.jinsb.iap.matter",
+    "upstream_source": "https://raw.githubusercontent.com/ZDJDZDA/ZDJDZDA.github.io/main/jinsb-source/repo.json",
+    "upstream_version": "1.0",
+    "our_version": null,
+    "author": "jinsb",
+    "upstream_sha256": null,
+    "excluded": true,
+    "exclude_reason": "内购解锁，不收录"
+  },
+  {
+    "id": "com.lxr.diagnostic",
+    "upstream_source": "https://raw.githubusercontent.com/lxreeeeeeeeenz/jinsb-tweaks/master/source.json",
+    "upstream_version": "1.0",
+    "our_version": null,
+    "author": null,
+    "upstream_sha256": null,
+    "excluded": true,
+    "exclude_reason": "诊断日志工具，非用户功能，不收录"
+  },
+  {
+    "id": "com.lxrenz.legacycc-diag",
+    "upstream_source": "https://raw.githubusercontent.com/lxreeeeeeeeenz/LegacyCC/main/LegacyCC_source.json",
+    "upstream_version": "1.1",
+    "our_version": null,
+    "author": "lxrenz",
+    "upstream_sha256": null,
+    "excluded": true,
+    "exclude_reason": "诊断日志工具，非用户功能，不收录"
+  },
+  {
+    "id": "com.smash.sh-reversed",
+    "upstream_source": "https://smashz.github.io/tweaks/repo.json",
+    "upstream_version": "0.8.9.5",
+    "our_version": null,
+    "author": "smashz",
+    "upstream_sha256": "d5b10128b0556c0724999f202d415e661e44f0726a3c4d25628c9e4d444046f6",
+    "excluded": true,
+    "exclude_reason": "二进制 apptweak（.deb），非 JS 插件，不收录"
+  },
+  {
+    "id": "com.ug404.ugtest",
+    "upstream_source": "https://raw.githubusercontent.com/UG404x/ug-jinsb-source/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": null,
+    "author": "UG 404",
+    "upstream_sha256": "d70f0f825809c82241c12b3ba05de0162e5289ed192af4bb9610382d04315bf5",
+    "excluded": true,
+    "exclude_reason": "测试插件，不收录"
+  },
+  {
+    "id": "com.vex.popoutbezelbackup",
+    "upstream_source": "https://raw.githubusercontent.com/jayed5/jinsb-tweaks-repo/main/repo.json",
+    "upstream_version": "2.2.0",
+    "our_version": null,
+    "author": "vex",
+    "upstream_sha256": "1addd654f9981b36f82ef8a4c986e79d9bc23d1d0f21a2b71ec5fd0e0fbb0d28",
+    "excluded": true,
+    "exclude_reason": "与已收录 com.vex.popoutbezel 2.4.0 重复的旧版备份，不收录"
+  },
+  {
+    "id": "com.yu.memberquery",
+    "upstream_source": "https://raw.githubusercontent.com/liu1694959932/jinsb-source/main/repo.json",
+    "upstream_version": "0.1.2",
+    "our_version": null,
+    "author": "常熟阿诺",
+    "upstream_sha256": "580e9436d2271eac531873202cfb4d30e93bc056d50410dffb63a953e2492b71",
+    "excluded": true,
+    "exclude_reason": "特定门店业务工具，需令牌并向外部服务器发送手机号查询会员信息，不收录"
+  },
+  {
+    "id": "glasssnap-sm-probe",
+    "upstream_source": "https://raw.githubusercontent.com/wujiyan09/GlassSnap-jinsb-source/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": null,
+    "author": "Cue",
+    "upstream_sha256": "0e3843708e6eae4e54d4938fd9f9d56a60e36dd7b4e0c238677fa2bb60935cd3",
+    "excluded": true,
+    "exclude_reason": "只读诊断探针，不收录"
+  },
+  {
+    "id": "my.source.hello",
+    "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": null,
+    "author": "me",
+    "upstream_sha256": "a903b9aefdaf8d6600f49dd834e74fc1f302ada8a2415e9c5a1dc4af97b41c76",
+    "excluded": true,
+    "exclude_reason": "示例插件，不收录"
+  },
+  {
+    "id": "my.source.mytest",
+    "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": null,
+    "author": "me",
+    "upstream_sha256": "5bc62ab7c1afa52ea1733c44614b64378fcabb8dbd8213938f7b3fc808e56fde",
+    "excluded": true,
+    "exclude_reason": "测试插件（只打日志），不收录"
+  },
+  {
+    "id": "my.source.neteaselyrics",
+    "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": null,
+    "author": "QQ127",
+    "upstream_sha256": "b0f1ece05617f6256b33e30833e08077ce50d02877027875b92d2b45db2cf0a1",
+    "excluded": true,
+    "exclude_reason": "歌词读取探测版（只写日志），不收录"
+  },
+  {
+    "id": "my.source.qqmusiclyrics",
+    "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
+    "upstream_version": "0.2.0",
+    "our_version": null,
+    "author": "QQ127",
+    "upstream_sha256": "4e12bdd4262e49e48cb620ee18be48fee2012dc087865da31293b470c067cbca",
+    "excluded": true,
+    "exclude_reason": "歌词读取探测版（只写日志），不收录"
+  },
+  {
+    "id": "softedge-probe-drive",
+    "upstream_source": "https://raw.githubusercontent.com/wujiyan09/GlassSnap-jinsb-source/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": null,
+    "author": "Cue",
+    "upstream_sha256": "0ecd196c9fb7bfd0eb3946e8d5832208d361e2a9074d4c65ad6d9225f7e41306",
+    "excluded": true,
+    "exclude_reason": "滚动边缘效果探针，不收录"
+  },
+  {
+    "id": "softedge-probe-notes-plus",
+    "upstream_source": "https://raw.githubusercontent.com/wujiyan09/GlassSnap-jinsb-source/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": null,
+    "author": "Cue",
+    "upstream_sha256": "5849f57fe6d98e684275adc82b5e563e0ad38b1e33c1851d2e079f4b6128f34b",
+    "excluded": true,
+    "exclude_reason": "滚动边缘效果探针，不收录"
+  },
+  {
+    "id": "softedge-probe-settings",
+    "upstream_source": "https://raw.githubusercontent.com/wujiyan09/GlassSnap-jinsb-source/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": null,
+    "author": "Cue",
+    "upstream_sha256": "e0cedbb5a0cf095777c320f74e0aca93be2efef92632e00170299eb1c72623d1",
+    "excluded": true,
+    "exclude_reason": "滚动边缘效果探针，不收录"
   }
 ]

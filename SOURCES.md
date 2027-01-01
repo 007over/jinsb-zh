@@ -30,7 +30,7 @@
 | charlesqin7's jinsb Source | https://raw.githubusercontent.com/charlesqin7/jinsb-vpnindicator/main/docs/repo.json | https://github.com/charlesqin7/jinsb-vpnindicator | MIT | 3 |
 | Adnan.120hz CC Fix | https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json | https://github.com/adnan120hz/jinsb-cc-fix | 专有（All Rights Reserved） | 18 |
 | amania's tweaks | https://raw.githubusercontent.com/amania-Jailbreak/jinsb-source/main/repo.json | https://github.com/amania-Jailbreak/jinsb-source | 无许可证 | 2 |
-| jxyytf's Repo | https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json | https://github.com/JayyBG/jinsb-cooltweaks | 无许可证 | 5 |
+| jxyytf's Repo | https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json | https://github.com/JayyBG/jinsb-cooltweaks | 无许可证 | 6 |
 | cla33ic | https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json | https://github.com/Cla33ic/jinsb-tweaks | MIT | 3 |
 | My jinsb Tweaks | https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json | https://github.com/H250604/jinsb-source | 无许可证 | 2 |
 | elixss | https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json | https://github.com/elixss/jinsb-source | GPL-3.0 | 2 |
@@ -72,7 +72,7 @@
 | martinn000/jinsb-tweaks | https://raw.githubusercontent.com/martinn000/jinsb-tweaks/main/repo.json | https://github.com/martinn000/jinsb-tweaks | 见上游 | 8 |
 | DjiN18/jinsb-source | https://raw.githubusercontent.com/DjiN18/jinsb-source/main/repo.json | https://github.com/DjiN18/jinsb-source | 见上游 | 1 |
 | mingzi88066/jinsb-source | https://raw.githubusercontent.com/mingzi88066/jinsb-source/main/docs/repo.json | https://github.com/mingzi88066/jinsb-source | 见上游 | 23 |
-| abs571/jinsb-source | https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json | https://github.com/abs571/jinsb-source | 见上游 | 4 |
+| abs571/jinsb-source | https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json | https://github.com/abs571/jinsb-source | 见上游 | 5 |
 | baban-bomzh/my-jinsb-source | https://raw.githubusercontent.com/baban-bomzh/my-jinsb-source/main/stable.json | https://github.com/baban-bomzh/my-jinsb-source | 见上游 | 1 |
 | stephendaddario/jinsb-tweaks | https://raw.githubusercontent.com/stephendaddario/jinsb-tweaks/main/repo.json | https://github.com/stephendaddario/jinsb-tweaks | 见上游 | 9 |
 | smashz | https://smashz.github.io/tweaks/repo.json | https://smashz.github.io/tweaks/repo.json | 见上游 | 1 |
@@ -93,7 +93,7 @@
 | yedhu-afk/noads-for-reddit | https://raw.githubusercontent.com/yedhu-afk/noads-for-reddit/main/docs/repo.json | https://github.com/yedhu-afk/noads-for-reddit | 见上游 | 4 |
 | wujiyan09/GlassSnap-jinsb-source | https://raw.githubusercontent.com/wujiyan09/GlassSnap-jinsb-source/main/repo.json | https://github.com/wujiyan09/GlassSnap-jinsb-source | 见上游 | 1 |
 | jangcuber | https://jangcuber.github.io/jinsb/repo.json | https://jangcuber.github.io/jinsb/repo.json | 见上游 | 9 |
-| Aiden | https://justaiden9.github.io/repo.json | https://justaiden9.github.io/repo.json | 见上游 | 4 |
+| Aiden | https://justaiden9.github.io/repo.json | https://justaiden9.github.io/repo.json | 见上游 | 5 |
 | stackrainbow/sunbird-lite | https://raw.githubusercontent.com/stackrainbow/sunbird-lite/main/source.json | https://github.com/stackrainbow/sunbird-lite | 见上游 | 1 |
 | rmorozovs15/alpine-jinsb-source | https://raw.githubusercontent.com/rmorozovs15/alpine-jinsb-source/main/repo.json | https://github.com/rmorozovs15/alpine-jinsb-source | 见上游 | 4 |
 | yvettekitchin6-afk/jinsb-source | https://raw.githubusercontent.com/yvettekitchin6-afk/jinsb-source/main/repo.json | https://github.com/yvettekitchin6-afk/jinsb-source | 见上游 | 1 |
