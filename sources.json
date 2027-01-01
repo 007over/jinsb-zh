@@ -146,10 +146,10 @@
   {
     "id": "com.adnan120hz.ccblurrestore",
     "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
-    "upstream_version": "1.6.4",
-    "our_version": "1.6.4-zh1",
+    "upstream_version": "1.6.5",
+    "our_version": "1.6.5-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "94ce6e63b2181d29c62a4da6210ba8301b022fa4411c24d6a2ceb9c5383427a8"
+    "upstream_sha256": "0e5d708d3cbe64e39c70f411e8b8d3b14f20d1015384394687b191a5662f1f3c"
   },
   {
     "id": "com.adnan120hz.dockfrosted",
@@ -162,10 +162,10 @@
   {
     "id": "com.afnas.badgehider",
     "upstream_source": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",
-    "upstream_version": "0.3",
-    "our_version": "0.3-zh1",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
     "author": "Afnas",
-    "upstream_sha256": "6e4769138a4f9e5eb64c04a9aed90553f32e1949dc2f5e09b6a7ca89d79cd031"
+    "upstream_sha256": "dc3fac32fda39c0faf3996d05af5414c01275cca0e3cb09439a71695eb04344a"
   },
   {
     "id": "com.alaaya.arcdock",
@@ -1904,10 +1904,10 @@
   {
     "id": "com.bytevalley.spotify.lyrics",
     "upstream_source": "https://raw.githubusercontent.com/ByteValley/jinsb-repo/master/repo.json",
-    "upstream_version": "0.0.5",
-    "our_version": "0.0.5",
+    "upstream_version": "0.0.6",
+    "our_version": "0.0.6",
     "author": "ByteValley",
-    "upstream_sha256": "0f705e5e25a3183750909abce439457f61ee5b305e0695bb901cac09135548a2"
+    "upstream_sha256": "7469ebe834a724227a961518d7ebb1e2fb6d11d7d7e98f63bec6150840d6ccb5"
   },
   {
     "id": "com.crux.cc18",
@@ -3308,5 +3308,37 @@
     "our_version": "0.2-zh1",
     "author": "Skylo",
     "upstream_sha256": "9bd8f7d08bcd8280ceba5bf18b01f3c56289b829a279eb8174d0cac3299714bd"
+  },
+  {
+    "id": "com.nightvibes33.cranelite",
+    "upstream_source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "upstream_version": "1.0.13",
+    "our_version": "1.0.13-zh1",
+    "author": "ZYN",
+    "upstream_sha256": "a50e951848df75484e1e38c2c004f29d36e9da5c350bb64c7dc7b71500491b88"
+  },
+  {
+    "id": "com.johnherry.snowboard",
+    "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "John Herry",
+    "upstream_sha256": "939eccbddafd58b8f06eab433a26dc068bc4190855501188d7b599409c9f92dc"
+  },
+  {
+    "id": "com.ting.appdata-zh",
+    "upstream_source": "https://raw.githubusercontent.com/siesta9650/jinsb-source/main/source.json",
+    "upstream_version": "1.2.7-zh",
+    "our_version": "1.2.7-zh1",
+    "author": "ting",
+    "upstream_sha256": ""
+  },
+  {
+    "id": "com.xiemu.notisland",
+    "upstream_source": "https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0.3",
+    "our_version": "1.0.3-zh1",
+    "author": "F1Z",
+    "upstream_sha256": "a78f2a2c612f4d893d32fcbd691cf53dc43a44a41ed1b2ed2eee76ea9e55e6e8"
   }
 ]

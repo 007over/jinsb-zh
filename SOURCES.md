@@ -56,7 +56,7 @@
 | BVN | https://bvnrepo999.github.io/repo.json | https://bvnrepo999.github.io/repo.json | 见上游 | 1 |
 | ByteValley/jinsb-repo | https://raw.githubusercontent.com/ByteValley/jinsb-repo/master/repo.json | https://github.com/ByteValley/jinsb-repo | 见上游 | 1 |
 | rAze-ux/jinsb-cc18 | https://raw.githubusercontent.com/rAze-ux/jinsb-cc18/main/repo.json | https://github.com/rAze-ux/jinsb-cc18 | 见上游 | 1 |
-| minhdepzai11200-hash/John-Herry-Repo | https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json | https://github.com/minhdepzai11200-hash/John-Herry-Repo | 见上游 | 16 |
+| minhdepzai11200-hash/John-Herry-Repo | https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json | https://github.com/minhdepzai11200-hash/John-Herry-Repo | 见上游 | 17 |
 | JourneyZzzzzz/jinsb-xhs-noads | https://raw.githubusercontent.com/JourneyZzzzzz/jinsb-xhs-noads/main/docs/repo.json | https://github.com/JourneyZzzzzz/jinsb-xhs-noads | 见上游 | 2 |
 | Tirzuu/Roundlcons_Source | https://raw.githubusercontent.com/Tirzuu/Roundlcons_Source/main/source.json | https://github.com/Tirzuu/Roundlcons_Source | 见上游 | 1 |
 | jbjfnb666/jinsb-ports | https://raw.githubusercontent.com/jbjfnb666/jinsb-ports/main/source-repo/repo.json | https://github.com/jbjfnb666/jinsb-ports | 见上游 | 32 |
@@ -78,13 +78,13 @@
 | smashz | https://smashz.github.io/tweaks/repo.json | https://smashz.github.io/tweaks/repo.json | 见上游 | 2 |
 | asuka1-1/snowtweak-jinsb-source | https://raw.githubusercontent.com/asuka1-1/snowtweak-jinsb-source/main/repo.json | https://github.com/asuka1-1/snowtweak-jinsb-source | 见上游 | 1 |
 | GZTY959/jinsb-source | https://raw.githubusercontent.com/GZTY959/jinsb-source/main/repo.json | https://github.com/GZTY959/jinsb-source | 见上游 | 2 |
-| siesta9650/jinsb-source | https://raw.githubusercontent.com/siesta9650/jinsb-source/main/source.json | https://github.com/siesta9650/jinsb-source | 见上游 | 3 |
+| siesta9650/jinsb-source | https://raw.githubusercontent.com/siesta9650/jinsb-source/main/source.json | https://github.com/siesta9650/jinsb-source | 见上游 | 4 |
 | AGENT-02/jinsb-toopa-source | https://agent-02.github.io/jinsb-toopa-source/repo.json | https://github.com/AGENT-02/jinsb-toopa-source | 见上游 | 2 |
 | UG404x/ug-jinsb-source | https://raw.githubusercontent.com/UG404x/ug-jinsb-source/main/repo.json | https://github.com/UG404x/ug-jinsb-source | 见上游 | 1 |
 | xandergreer/jinsb-source | https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json | https://github.com/xandergreer/jinsb-source | 见上游 | 1 |
 | q4583136-source/jinsb-source | https://raw.githubusercontent.com/q4583136-source/jinsb-source/main/repo.json | https://github.com/q4583136-source/jinsb-source | 见上游 | 1 |
 | wang-guang42/jinsb-adloc-source | https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json | https://github.com/wang-guang42/jinsb-adloc-source | 见上游 | 7 |
-| Xiemu129/jinsb-tweaks | https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json | https://github.com/Xiemu129/jinsb-tweaks | 见上游 | 3 |
+| Xiemu129/jinsb-tweaks | https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json | https://github.com/Xiemu129/jinsb-tweaks | 见上游 | 4 |
 | Yaryk007/jinsb-source | https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json | https://github.com/Yaryk007/jinsb-source | 见上游 | 2 |
 | R71il/jinsb-source | https://raw.githubusercontent.com/R71il/jinsb-source/main/repo.json | https://github.com/R71il/jinsb-source | 见上游 | 1 |
 | liu1694959932/jinsb-source | https://raw.githubusercontent.com/liu1694959932/jinsb-source/main/repo.json | https://github.com/liu1694959932/jinsb-source | 见上游 | 1 |

@@ -2,7 +2,7 @@
 
 > 2027-01-01 补汉化：50 个插件补齐中文名/简介/设置项（Cyanide 13、jangcuber 9、Jamie 7、John Herry 3、Cask 3 系列 5、ting 3、Aiden 3 等），汉化修订版号递增（-zh1/-zh2）。
 
-共 416 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
+共 420 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
 
 ## 主屏幕（32）
 
@@ -29,7 +29,7 @@
 | AppLibraryPlus App 资源库增强 | 调节 App 资源库背景与搜索框 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.5 秒轮询应用样式。 |
 | GhostIcons 图标幽灵化 | 半透明图标并可隐藏标签/阴影 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 CleanLabels 隐藏标签功能重叠。 |
 | GridMaster 主屏幕图标缩放 | 缩放主屏幕图标 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。仅缩放，无间距调节。 |
-| Badge Hider 隐藏角标 | 隐藏主屏幕图标角标 | 0.3-zh1 | Afnas · 007over汉化 / Afnas Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
+| Badge Hider 隐藏/玻璃角标 | 隐藏主屏幕图标角标，或改成玻璃/紫色/蓝色/黑色角标样式（默认开玻璃角标；样式全关则隐藏） | 0.5-zh1 | Afnas · 007over汉化 / Afnas Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | Bolders Reborn 文件夹网格增强 | 调节文件夹网格与图标大小 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 ClassicFolders 2、FolderFlow 同改文件夹视图，请只启用一个。JS 适配，非原版二进制移植。 |
 | ClassicFolders 2 经典文件夹 | 经典风格文件夹外观 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 Bolders Reborn、FolderFlow 同改文件夹视图，请只启用一个。仅样式适配，不替换系统文件夹控制器。 |
 | FolderFlow 文件夹样式调节 | 调节文件夹形状与图标缩放 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 Bolders Reborn、ClassicFolders 2 同改文件夹视图，请只启用一个。 |
@@ -138,7 +138,7 @@
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
-| iOS 18 控制中心 · iOS 18 Control Center | 关闭液态玻璃后恢复深色半透明控制中心磁贴，可调磁贴圆角（原 CC Blur Restore） | 1.6.4-zh1 | Adnan · 007over汉化 / Adnan.120hz CC Fix | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。注：仓库 LICENSE 为专有，脚本头注释自称 GPL-3.0，两者不一致。 |
+| iOS 18 控制中心 · iOS 18 Control Center | 关闭液态玻璃后恢复深色半透明控制中心磁贴，可调磁贴圆角，拖动滑杆时圆角保持（原 CC Blur Restore） | 1.6.5-zh1 | Adnan · 007over汉化 / Adnan.120hz CC Fix | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。注：仓库 LICENSE 为专有，脚本头注释自称 GPL-3.0，两者不一致。 |
 | CCEnhancer 控制中心模块美化 | 调节控制中心模块透明度与圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 ControlX 功能基本相同，请只启用一个。 |
 | CCSquircle 控制中心方圆角 | 减小控制中心模块圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.2 秒轮询应用。 |
 | ControlX 控制中心模块调节 | 调节控制中心模块透明度与圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 CCEnhancer 功能基本相同，请只启用一个。 |
@@ -493,3 +493,14 @@
 | Gravity 图标重力 | 主屏幕两指双击图标掉落堆叠、随倾斜滚动，再双击飞回 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
 | 微信语音转发 | 微信长按语音消息转发给好友/群，对方收到可播放语音 | 1.7 | QQ127 / QQ127/jinsb-my-source | 读取微信语音消息数据（转发功能预期）；未见网络外传。 |
 | 嫩芽小石头 · Sproutling | 主屏幕上长着嫩芽的小石头宠物：会走、会爬、会小睡，可抓起扔出；可加载自己的 Shimeji 包 | 0.2-zh1 | Skylo · 007over汉化 / minhdepzai11200-hash/John-Herry-Repo | ⚠️ 自定义宠物地址填了才会向该 https 地址请求文件；未见剪贴板/通讯录/定位/删文件。灵感来自 pixelomer 的 Shijima，未使用其代码与角色。 |
+
+## 2027-01-01 同步新增
+
+| 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
+|---|---|---|---|---|
+| 应用多开容器 · CraneLite | 每应用多个本地数据容器，长按图标新建/切换/重置/删除（多开多账号） | 1.0.13-zh1 | ZYN · 007over汉化 / NightVibes33 | ⚠️ 会移动/删除应用数据容器与 App 群组，切换前请备份；钥匙串不随容器隔离。面板已汉化。 |
+| 图标主题引擎 · SnowBoard | 读取 SnowBoard/Anemone/WinterBoard 主题覆盖主屏幕图标 | 1.0-zh1 | Spark、Dennis D. Bednarz、John Herry · 007over汉化 / John-Herry-Repo | 审计：只读主题文件，无网络请求。需自备主题。 |
+| 应用数据管理（中文版） · AppData | 长按图标管理面板：角标/清数据/重置权限/卸载/容器信息 | 1.2.7-zh1 | ZYN、ting · 007over汉化 / siesta9650 | ⚠️ 可清除应用数据与卸载应用，操作前确认。繁体转简体。 |
+| 灵动岛通知（F1Z 版） · Notisland | 通知显示在灵动岛，展开看标题内容，点按打开 | 1.0.3-zh1 | F1Z · 007over汉化 / Xiemu129 | 与 YangJiiii 版同功能，请只启用一个。无网络请求。 |
+| Badge Hider 隐藏/玻璃角标 | 更新至 1.1：隐藏或玻璃/紫/蓝/黑角标 | 1.1-zh1 | Afnas · 007over汉化 | 无网络请求。 |
+| Spotify 歌词增强 | 更新至 0.0.6：多源同步歌词/翻译/发音 | 0.0.6 | ByteValley | ⚠️ 联网查歌词 API（QQ/网易云/酷狗/LRCLIB）与 Google 翻译。 |
