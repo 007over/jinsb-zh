@@ -1993,18 +1993,18 @@
  {
   "id": "com.jq.fanqielite",
   "upstream_source": "https://jqjunqi.github.io/jinsb-source/repo.json",
-  "upstream_version": "1.5",
-  "our_version": "1.5-zh1",
+  "upstream_version": "1.6",
+  "our_version": "1.6-zh1",
   "author": "JQ",
-  "upstream_sha256": "7c3b628111c547c5a70e1886cfdf18ed746d2be399901a6666943d5d2859b4eb"
+  "upstream_sha256": "bf33022078a959543fffea8bd4ba0f79398c65e5ae5549bd3ef0dad91008cfe8"
  },
  {
   "id": "com.jq.qimaolite",
   "upstream_source": "https://jqjunqi.github.io/jinsb-source/repo.json",
-  "upstream_version": "1.2",
-  "our_version": "1.2-zh1",
+  "upstream_version": "1.5.11",
+  "our_version": "1.5.11-zh1",
   "author": "JQ",
-  "upstream_sha256": "5b9bf63feea27555bfb2ad9021301d7dc43fc03556ea0864511e06afc277cfc0"
+  "upstream_sha256": "669fc15d5a8a3a90250e8be134022a91516806ab4a7ea8091db0b625298d43bf"
  },
  {
   "id": "com.jq.spotifylite",
