@@ -4,7 +4,7 @@
   "version": "0.3-zh1",
   "author": "Skylo · 007over汉化",
   "description": "在桌面第一页底部显示正在播放的歌曲封面、标题、艺人、时间及控制按钮；没有播放内容时隐藏。",
-  "section": "Skylo",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "stay",

@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.ccsquircle",
-  "name": "CCSquircle 控制中心方圆角",
+  "name": "控制中心方圆角 · CCSquircle",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "让控制中心模块更方正但保留圆角，接近 iOS 18 观感。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 让控制中心模块更方正但保留圆角，接近 iOS 18 观感。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "section": "05 控制中心",
   "prefs": [
     {
       "key": "radius",

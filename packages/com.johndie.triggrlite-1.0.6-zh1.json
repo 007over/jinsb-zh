@@ -1,10 +1,10 @@
 {
   "id": "com.johndie.triggrlite",
-  "name": "Triggr Lite 按键动作",
+  "name": "按键动作 · Triggr Lite",
   "version": "1.0.6-zh1",
   "author": "Jond_ie · 007over汉化",
-  "description": "自定义操作按钮、锁屏键和音量键的功能，支持单击、双击和长按。",
-  "section": "Jond_ie",
+  "description": "⚠️注意 · 自定义操作按钮、锁屏键和音量键的功能，支持单击、双击和长按。",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "key": "actionPress",

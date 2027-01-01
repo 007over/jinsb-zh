@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.retroos",
-  "name": "RetroOS 复古系统风格",
+  "name": "复古系统风格 · RetroOS",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "经典 iOS 风格的面板圆角与图标阴影。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 经典 iOS 风格的面板圆角与图标阴影。",
+  "section": "10 外观动画",
   "prefs": [
     {
       "key": "gloss",

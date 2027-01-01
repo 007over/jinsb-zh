@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.multitaskx",
-  "name": "MultiTaskX 多任务卡片美化",
+  "name": "多任务卡片美化 · MultiTaskX",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "调节多任务切换器卡片不透明度与圆角。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 调节多任务切换器卡片不透明度与圆角。（同类「多任务卡片」7 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "opacity",

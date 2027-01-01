@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.controlx",
-  "name": "ControlX 控制中心模块调节",
+  "name": "控制中心模块调节 · ControlX",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "调节控制中心模块的不透明度与圆角。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 调节控制中心模块的不透明度与圆角。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "section": "05 控制中心",
   "prefs": [
     {
       "key": "opacity",

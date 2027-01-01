@@ -1,10 +1,10 @@
 {
   "id": "com.jq.spotifylite",
-  "name": "Spotify净化",
+  "name": "净化 · Spotify",
   "version": "1.1-zh1",
   "author": "JQ · 007over汉化",
-  "description": "藏推广，广告静音",
-  "section": "JQ",
+  "description": "⚠️注意 · 藏推广，广告静音",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.spotify.client",
   "prefs": [
     {

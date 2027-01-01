@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.ghosticons",
-  "name": "GhostIcons 图标幽灵化",
+  "name": "图标幽灵化 · GhostIcons",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "隐藏图标标签，调节图标不透明度与阴影。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 隐藏图标标签，调节图标不透明度与阴影。",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "hideLabels",

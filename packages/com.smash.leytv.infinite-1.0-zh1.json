@@ -3,8 +3,8 @@
   "name": "LeyTV 无限试看 · LeyTV Infinite Playback",
   "version": "1.0-zh1",
   "author": "smashz · 007over汉化",
-  "description": "保持 LeyTV 播放试用状态常新，播放永不超时。",
-  "section": "smashz",
+  "description": "⚠️注意 · 保持 LeyTV 播放试用状态常新，播放永不超时。（目标应用：com.keremdemirkol.LeyTV）",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.keremdemirkol.LeyTV",
   "prefs": [
     {

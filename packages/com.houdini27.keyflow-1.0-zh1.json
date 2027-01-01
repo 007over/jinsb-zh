@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.keyflow",
-  "name": "KeyFlow 键盘外观",
+  "name": "键盘外观 · KeyFlow",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "实验性键盘外观：调节按键不透明度与圆角。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 实验性键盘外观：调节按键不透明度与圆角。",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "key": "keyOpacity",

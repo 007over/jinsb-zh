@@ -1,10 +1,10 @@
 {
   "id": "com.johndie.edgelauncher",
-  "name": "Edge Launcher 边缘启动器（Jond_ie 版）",
+  "name": "边缘启动器（Jond_ie 版 · Edge Launcher",
   "version": "1.1.1-zh1",
   "author": "Jond_ie · 007over汉化",
-  "description": "从屏幕边缘的把手打开应用，主屏幕和应用内都能用：拉出、滑到应用、松手。源自 Jonathan Winger-Lang 的 InstaLauncher 创意。",
-  "section": "Jond_ie",
+  "description": "★推荐 · 从屏幕边缘的把手打开应用，主屏幕和应用内都能用：拉出、滑到应用、松手。源自 Jonathan Winger-Lang 的 InstaLauncher 创意。",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "key": "side",

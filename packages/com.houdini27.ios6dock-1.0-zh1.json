@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.ios6dock",
-  "name": "iOS 6 Dock 经典玻璃 Dock",
+  "name": "经典玻璃 Dock · iOS 6 Dock",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "iOS 6 风格玻璃面板 Dock。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · iOS 6 风格玻璃面板 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "opacity",

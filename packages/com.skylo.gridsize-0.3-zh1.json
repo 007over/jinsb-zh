@@ -4,7 +4,7 @@
   "version": "0.3-zh1",
   "author": "Skylo · 007over汉化",
   "description": "设置主屏幕图标的列数、行数及大小。",
-  "section": "Skylo",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "columns",

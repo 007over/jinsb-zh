@@ -4,7 +4,7 @@
   "version": "1.0.5-zh1",
   "author": "ZYN · 007over汉化",
   "description": "强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。",
-  "section": "ZYN",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "blockHomeScreen",

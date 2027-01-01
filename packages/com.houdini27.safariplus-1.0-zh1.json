@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.safariplus",
-  "name": "SafariPlus Safari 工具栏",
+  "name": "工具栏 · SafariPlus Safari",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "Safari 工具栏控制：隐藏底部工具栏、紧凑控件。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · Safari 工具栏控制：隐藏底部工具栏、紧凑控件。",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.apple.mobilesafari",
   "prefs": [
     {

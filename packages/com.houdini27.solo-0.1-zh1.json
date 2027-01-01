@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.solo",
-  "name": "Solo 风格 Dock",
+  "name": "风格 Dock · Solo",
   "version": "0.1-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "保守的 Solo 风格主屏幕 Dock 与状态样式移植，未验证的布局功能已剔除。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 保守的 Solo 风格主屏幕 Dock 与状态样式移植，未验证的布局功能已剔除。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "dockScale",

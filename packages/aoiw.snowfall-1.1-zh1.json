@@ -1,10 +1,10 @@
 {
   "id": "aoiw.snowfall",
-  "name": "Snowfall 主屏幕飘雪",
+  "name": "主屏幕飘雪 · Snowfall",
   "version": "1.1-zh1",
   "author": "Aoiw · 007over汉化",
-  "description": "主屏幕上飘雪。",
-  "section": "Aoiw",
+  "description": "主屏幕上飘雪。（同类「飘雪」3 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "count",

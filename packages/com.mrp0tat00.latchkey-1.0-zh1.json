@@ -1,10 +1,10 @@
 {
   "id": "com.mrp0tat00.latchkey",
-  "name": "LatchKey 锁屏锁图标调节",
+  "name": "锁屏锁图标调节 · LatchKey",
   "version": "1.0-zh1",
   "author": "Mr-P0tat00 · 007over汉化",
   "description": "自定义锁屏 Face ID 锁图标：移动位置、缩放、改颜色、隐藏锁图标，或隐藏运营商文字。原作 MDausch。",
-  "section": "Mr-P0tat00",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "hideLock",

@@ -1,10 +1,10 @@
 {
   "id": "com.shef.nobadges",
-  "name": "NoBadges 隐藏角标",
+  "name": "隐藏角标 · NoBadges",
   "version": "1.0-zh1",
   "author": "Shef · 007over汉化",
-  "description": "隐藏主屏幕图标上的红色数字角标。",
-  "section": "Shef",
+  "description": "⚠️实验性 · 隐藏主屏幕图标上的红色数字角标。（同类「隐藏角标」4 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "opacity",

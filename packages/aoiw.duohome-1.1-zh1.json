@@ -1,10 +1,10 @@
 {
   "id": "aoiw.duohome",
-  "name": "Duo Home 主屏幕",
+  "name": "主屏幕 · Duo Home",
   "version": "1.1-zh1",
   "author": "Aoiw · 007over汉化",
   "description": "iPhone Duo 风格主屏幕：右侧竖排 Dock、飘雪、左上角大时钟。",
-  "section": "Aoiw",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "default": true,

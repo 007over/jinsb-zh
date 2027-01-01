@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.foldercustomizer",
-  "name": "FolderCustomizer 文件夹外观调节",
+  "name": "文件夹外观调节 · FolderCustomizer",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "调节主屏幕文件夹不透明度与圆角。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 调节主屏幕文件夹不透明度与圆角。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "opacity",

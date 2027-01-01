@@ -3,8 +3,8 @@
   "name": "动漫锁屏时钟 · Anime Clock",
   "version": "4.3.0-zh1",
   "author": "rAze-ux · 007over汉化",
-  "description": "锁屏动漫时钟，使用独立计时器每秒更新。",
-  "section": "rAze-ux",
+  "description": "⚠️注意 · 锁屏动漫时钟，使用独立计时器每秒更新。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "enabled",

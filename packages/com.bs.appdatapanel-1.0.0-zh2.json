@@ -3,8 +3,8 @@
   "name": "应用数据面板 · AppData Panel",
   "version": "1.0.0-zh2",
   "author": "BS, Jond_ie · 007over汉化",
-  "description": "在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。",
-  "section": "BS",
+  "description": "★推荐 · 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "swipe",

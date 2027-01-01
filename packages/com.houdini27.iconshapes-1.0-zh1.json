@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.iconshapes",
-  "name": "IconShapes 图标形状",
+  "name": "图标形状 · IconShapes",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "改变主屏幕应用与文件夹图标的圆角形状。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 改变主屏幕应用与文件夹图标的圆角形状。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "shape",

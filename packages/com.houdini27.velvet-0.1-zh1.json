@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.velvet",
-  "name": "Velvet 液态玻璃通知",
+  "name": "液态玻璃通知 · Velvet",
   "version": "0.1-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。（同类「通知样式」5 选 1，勿同时启用）",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "cornerRadius",

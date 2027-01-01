@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.ersatz",
-  "name": "Ersatz 全局文本替换",
+  "name": "全局文本替换 · Ersatz",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "受 Skitty 的 Ersatz 启发：按规则替换系统内 UIKit 标签中的文本。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 受 Skitty 的 Ersatz 启发：按规则替换系统内 UIKit 标签中的文本。",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "rules",

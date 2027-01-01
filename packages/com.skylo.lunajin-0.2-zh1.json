@@ -3,8 +3,8 @@
   "name": "三行锁屏时钟 · Lunajin",
   "version": "0.2-zh1",
   "author": "Skylo · 007over汉化",
-  "description": "紧凑的锁屏时钟：分别显示日期、时间及电量。",
-  "section": "Skylo",
+  "description": "紧凑的锁屏时钟：分别显示日期、时间及电量。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "align",

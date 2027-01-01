@@ -1,10 +1,10 @@
 {
   "id": "com.hann.cask.music",
-  "name": "Cask 列表动画（Music 音乐）",
+  "name": "列表动画（Music 音乐 · Cask",
   "version": "1.0-zh1",
   "author": "Hann · 007over汉化",
-  "description": "为 Music 音乐 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。",
-  "section": "Hann",
+  "description": "为 Music 音乐 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "section": "06 应用增强 · Cask 滚动动画",
   "app": "com.apple.Music",
   "prefs": [
     {

@@ -4,7 +4,7 @@
   "version": "1.0.5-zh1",
   "author": "ZYN · 007over汉化",
   "description": "在 iOS 27 上禁用灵动岛实时活动和展开弹窗，直到下次注销主屏幕（Respring）后恢复。原名 NoIslandActivities。",
-  "section": "ZYN",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "key": "hideWindow",

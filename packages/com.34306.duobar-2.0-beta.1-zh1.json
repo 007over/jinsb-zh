@@ -3,8 +3,8 @@
   "name": "三合一状态栏 · DuoBar",
   "version": "2.0-beta.1-zh1",
   "author": "34306 · 007over汉化",
-  "description": "iPhone Duo 风格的圆形电池、Wi-Fi、蜂窝网络及飞行模式综合指示器。",
-  "section": "34306",
+  "description": "iPhone Duo 风格的圆形电池、Wi-Fi、蜂窝网络及飞行模式综合指示器。（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
+  "section": "01 状态栏与灵动岛",
   "only": "bar",
   "prefs": [
     {

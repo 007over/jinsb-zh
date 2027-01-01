@@ -3,8 +3,8 @@
   "name": "多任务卡片风格 · SwitcherStyle",
   "version": "1.3-zh1",
   "author": "Alaaaya · 007over汉化",
-  "description": "为应用切换器卡片提供十种样式，可改变圆角、面板颜色、描边、阴影及扇形、堆叠、展开或环形布局。",
-  "section": "Alaaaya",
+  "description": "为应用切换器卡片提供十种样式，可改变圆角、面板颜色、描边、阴影及扇形、堆叠、展开或环形布局。（同类「多任务卡片」7 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "enabled",

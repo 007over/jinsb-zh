@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.statuskit",
-  "name": "StatusKit 状态栏隐藏工具",
+  "name": "状态栏隐藏工具 · StatusKit",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "隐藏状态栏常见项目组（运营商/时间/电池）。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 隐藏状态栏常见项目组（运营商/时间/电池）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "key": "hideCarrier",

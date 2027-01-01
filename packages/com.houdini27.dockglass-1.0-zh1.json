@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.dockglass",
-  "name": "DockGlass Dock 玻璃效果",
+  "name": "玻璃效果 · DockGlass Dock",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "自定义 Dock 透明度、模糊呈现与圆角。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 自定义 Dock 透明度、模糊呈现与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "opacity",

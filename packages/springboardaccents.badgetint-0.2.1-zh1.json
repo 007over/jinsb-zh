@@ -4,7 +4,7 @@
   "version": "0.2.1-zh1",
   "author": "xnucade · 007over汉化",
   "description": "更改主屏幕应用通知角标的背景颜色。",
-  "section": "xnucade",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "color",

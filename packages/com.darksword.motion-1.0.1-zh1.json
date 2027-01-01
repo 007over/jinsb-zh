@@ -1,10 +1,10 @@
 {
   "id": "com.darksword.motion",
-  "name": "Motion 图标律动",
+  "name": "图标律动 · Motion",
   "version": "1.0.1-zh1",
   "author": "Johnny Corbett、Joel Einbinder、Ashwin Narayanan（jinsb 移植）· 007over汉化",
   "description": "让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。",
-  "section": "Johnny Corbett、Joel Einbinder",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "rotation",
