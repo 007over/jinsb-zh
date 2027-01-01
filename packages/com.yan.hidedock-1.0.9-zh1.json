@@ -2,7 +2,7 @@
   "id": "com.yan.hidedock",
   "name": "隐藏程序坞底板（HideDock）",
   "version": "1.0.9-zh1",
-  "author": "Yan",
+  "author": "Yan · 007over汉化",
   "description": "隐藏程序坞图标后方的底板，让图标直接显示在墙纸上。图标及其布局保持不变。关闭此插件即可恢复底板，注销同样会恢复。",
   "section": "程序坞",
   "prefs": [],

@@ -2,7 +2,7 @@
   "id": "com.skylo.atrialite",
   "name": "桌面布局增强精简版 · Atria Lite",
   "version": "0.4-zh1",
-  "author": "Skylo",
+  "author": "Skylo · 007over汉化",
   "description": "低延迟桌面布局自定义：列数、行数、图标大小、边距、Dock、应用名称以及带天气的问候语。受 ren7995 的 Atria 启发。",
   "section": "主屏幕",
   "prefs": [

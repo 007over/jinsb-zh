@@ -2,7 +2,7 @@
   "id": "com.alaaya.dockmotion",
   "name": "Dock 动画 · DockMotion",
   "version": "1.0-zh1",
-  "author": "Alaaaya",
+  "author": "Alaaaya · 007over汉化",
   "description": "让 Dock 上下浮动、轻微缩放或摆动。仅在 Dock 图层应用动画，不保存状态，注销后恢复。",
   "section": "程序坞",
   "prefs": [

@@ -2,7 +2,7 @@
   "id": "com.custom.sidedock",
   "name": "SideDock 侧边程序坞",
   "version": "1.0-zh1",
-  "author": "H250604",
+  "author": "H250604 · 007over汉化",
   "description": "把程序坞移到左侧或右侧，呈类似 iPhone Duo 的竖向玻璃胶囊，自动推移 App 网格并保留打开/关闭 App 动画。",
   "section": "程序坞",
   "prefs": [
