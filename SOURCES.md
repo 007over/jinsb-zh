@@ -4,6 +4,7 @@
 
 | 源 | 入口 URL | 仓库 | 许可证 | 收录 |
 |---|---|---|---|---|
+| 樂樂觀 实用源 | https://jinsb-plugins.leguandev.com/repo.json | https://github.com/Ryderwe/leguan-jinsb-repo | 无许可证 | 3 |
 | Tieyingcai1汉化合集/duobar | https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json | https://github.com/Tieyingcai1/jinsb-zh-sources | 无许可证 | 14 |
 | Tieyingcai1汉化合集/alaa | https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/alaa.json | https://github.com/Tieyingcai1/jinsb-zh-sources | 无许可证 | 6 |
 | Tieyingcai1汉化合集/lober | https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/lober.json | https://github.com/Tieyingcai1/jinsb-zh-sources | 无许可证 | 5 |
