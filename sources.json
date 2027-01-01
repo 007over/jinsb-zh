@@ -1492,5 +1492,21 @@
     "our_version": "1.0-zh1",
     "author": "YangJiiii",
     "upstream_sha256": "73dd97b0125d63c11ca6b82195f0b6dd1fe410151ef3269c1a11629459662620"
+  },
+  {
+    "id": "com.34306.labelfade",
+    "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "34306",
+    "upstream_sha256": "ff2df22d933bb92fa9fa4644ffdf56953b72816ee51323dc6f6b62868ebefce1"
+  },
+  {
+    "id": "com.34306.nopagedots",
+    "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "34306",
+    "upstream_sha256": "5dfa94902137ec46532fef7896af092316ed56e10a2e843054d1312bf4a4feec"
   }
 ]
