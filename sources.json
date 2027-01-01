@@ -250,10 +250,10 @@
   {
     "id": "com.charlesqin7.secondplus",
     "upstream_source": "https://raw.githubusercontent.com/charlesqin7/jinsb-vpnindicator/main/docs/repo.json",
-    "upstream_version": "1.1.0",
-    "our_version": "1.1.0-zh1",
+    "upstream_version": "1.2.1",
+    "our_version": "1.2.1-zh1",
     "author": "charlesqin7",
-    "upstream_sha256": "9a9d53e1711bbe28afbecb8ad83fee2e90e7d76230f6124a6684ed34f0fb3a84"
+    "upstream_sha256": "c75fd86080021b5a8c8956b72b3143a60f7a3ac54a36ecda66c0da75508a2d41"
   },
   {
     "id": "com.charlesqin7.vpnindicator",
@@ -1480,8 +1480,8 @@
   {
     "id": "cn.yy.antirevoke",
     "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/repo.json",
-    "upstream_version": "2.5",
-    "our_version": "2.5",
+    "upstream_version": "2.6",
+    "our_version": "2.6",
     "author": "YY",
     "upstream_sha256": null
   },
@@ -1857,7 +1857,7 @@
     "id": "com.bs.appdatapanel",
     "upstream_source": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
     "upstream_version": "1.0.0",
-    "our_version": "1.0.0-zh1",
+    "our_version": "1.0.0-zh2",
     "author": "BS, Jond_ie",
     "upstream_sha256": null
   },
@@ -3200,10 +3200,10 @@
   {
     "id": "screen-cat",
     "upstream_source": "https://raw.githubusercontent.com/hmoodqisii/ScreenCat/main/repo.json",
-    "upstream_version": "1.1.2",
-    "our_version": "1.1.2-zh1",
+    "upstream_version": "1.5.0",
+    "our_version": "1.5.0-zh1",
     "author": "ScreenCat",
-    "upstream_sha256": "e5260708fd99dbb6ccb50e173ed5f27ff99d750dc2d58bf8b3fcd699c28a7201"
+    "upstream_sha256": "9d16a780dcae9ebf2bd4254981569dd3222c90a86c86a883fff0b0c577d35a2a"
   },
   {
     "id": "xyz.skitty.ersatz",
@@ -3216,10 +3216,10 @@
   {
     "id": "io.github.elixss.duoleft",
     "upstream_source": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json",
-    "upstream_version": "1.0",
-    "our_version": "1.0-zh1",
+    "upstream_version": "1.4",
+    "our_version": "1.4-zh1",
     "author": "elixss",
-    "upstream_sha256": "9c50f331c4fa4787eee3447629ce9df0b3ad4c30c3d30b15f84fb3dd3bfcee5f"
+    "upstream_sha256": "7ea569919182b516663e3416c56faf2b5fbd6acbcb4724dd0ac6e984358bf844"
   },
   {
     "id": "com.martinn000.alwaysfocus",
@@ -3300,5 +3300,13 @@
     "our_version": "1.7",
     "author": "QQ127",
     "upstream_sha256": "5bb282adb428345586c7ce280928a60fe25af1de5c021c09c00fd79aaa523833"
+  },
+  {
+    "id": "com.skylo.sproutling",
+    "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
+    "upstream_version": "0.2",
+    "our_version": "0.2-zh1",
+    "author": "Skylo",
+    "upstream_sha256": "9bd8f7d08bcd8280ceba5bf18b01f3c56289b829a279eb8174d0cac3299714bd"
   }
 ]
