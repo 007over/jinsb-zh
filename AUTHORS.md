@@ -1,0 +1,52 @@
+# 按作者拆分的子源
+
+共 48 个作者子源，与合集源内容一致，只含该作者的插件。合集源（按作者分类）：https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
+
+- 34306（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/34306.json
+- Adnan（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/adnan.json
+- Afnas（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/afnas.json
+- Alaaaya（7 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/alaaaya.json
+- Alexandra、Neil Sardesai（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/alexandra-neil.json
+- Aoiw（5 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/aoiw.json
+- Echtar（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/echtar.json
+- H250604（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/h250604.json
+- Hann（15 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/hann.json
+- Houdini27（43 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/houdini27.json
+- JQ（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jq.json
+- Jake James（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jake-james.json
+- Jaxson（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jaxson.json
+- Johnny Corbett、Joel Einbinder（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/johnny-joel.json
+- Jond_ie（13 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jond-ie.json
+- Kobe（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/kobe.json
+- Lober26（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lober26.json
+- Mr-P0tat00（15 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mr-p0tat00.json
+- RomashkaTea（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/romashkatea.json
+- Shef（8 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/shef.json
+- SimplyRin（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/simplyrin.json
+- Skylo（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/skylo.json
+- YV5B0（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/yv5b0.json
+- YY（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/yy.json
+- Yan（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/yan.json
+- ZYN（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/zyn.json
+- abox.plus（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/abox-plus.json
+- alexis（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/alexis.json
+- amania（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/amania.json
+- boshao1996（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/boshao1996.json
+- c1d3r（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/c1d3r.json
+- charlesqin7（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/charlesqin7.json
+- cla33ic（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cla33ic.json
+- cpdd18（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cpdd18.json
+- elixss（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/elixss.json
+- huami1314（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/huami1314.json
+- ichitaso（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/ichitaso.json
+- jxyytf（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jxyytf.json
+- lhhlzz（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lhhlzz.json
+- mattisklein（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mattisklein.json
+- rAze-ux（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/raze-ux.json
+- skoobertsigma（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/skoobertsigma.json
+- x-dr（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/x-dr.json
+- xnucade（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/xnucade.json
+- 佚名（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/anonymous.json
+- 君临（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/junlin.json
+- 来了老弟（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lailelaodi.json
+- 神话（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/shenhua.json
