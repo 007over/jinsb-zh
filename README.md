@@ -6,8 +6,16 @@
 
 在 jinsb 的 Sources（插件源）页添加：
 
+GitHub 直链（更新有约 5 分钟缓存）：
+
 ```
 https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
+```
+
+jsdelivr CDN 镜像（同步后主动刷新缓存，更新更快；内容与直链完全一致，二选一添加即可）：
+
+```
+https://cdn.jsdelivr.net/gh/007over/jinsb-zh@main/repo.json
 ```
 
 ## Duo 专属合集
@@ -16,6 +24,7 @@ iPhone Duo 专属插件（普通 iPhone 无法使用）单独成源：
 
 ```
 https://raw.githubusercontent.com/007over/jinsb-zh/main/duo.json
+https://cdn.jsdelivr.net/gh/007over/jinsb-zh@main/duo.json
 ```
 
 ## 展示与标记规则
