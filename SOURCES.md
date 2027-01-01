@@ -30,7 +30,7 @@
 | charlesqin7's jinsb Source | https://raw.githubusercontent.com/charlesqin7/jinsb-vpnindicator/main/docs/repo.json | https://github.com/charlesqin7/jinsb-vpnindicator | MIT | 3 |
 | Adnan.120hz CC Fix | https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json | https://github.com/adnan120hz/jinsb-cc-fix | 专有（All Rights Reserved） | 18 |
 | amania's tweaks | https://raw.githubusercontent.com/amania-Jailbreak/jinsb-source/main/repo.json | https://github.com/amania-Jailbreak/jinsb-source | 无许可证 | 2 |
-| jxyytf's Repo | https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json | https://github.com/JayyBG/jinsb-cooltweaks | 无许可证 | 4 |
+| jxyytf's Repo | https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json | https://github.com/JayyBG/jinsb-cooltweaks | 无许可证 | 5 |
 | cla33ic | https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json | https://github.com/Cla33ic/jinsb-tweaks | MIT | 3 |
 | My jinsb Tweaks | https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json | https://github.com/H250604/jinsb-source | 无许可证 | 2 |
 | elixss | https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json | https://github.com/elixss/jinsb-source | GPL-3.0 | 2 |
@@ -56,7 +56,7 @@
 | BVN | https://bvnrepo999.github.io/repo.json | https://bvnrepo999.github.io/repo.json | 见上游 | 1 |
 | ByteValley/jinsb-repo | https://raw.githubusercontent.com/ByteValley/jinsb-repo/master/repo.json | https://github.com/ByteValley/jinsb-repo | 见上游 | 1 |
 | rAze-ux/jinsb-cc18 | https://raw.githubusercontent.com/rAze-ux/jinsb-cc18/main/repo.json | https://github.com/rAze-ux/jinsb-cc18 | 见上游 | 1 |
-| minhdepzai11200-hash/John-Herry-Repo | https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json | https://github.com/minhdepzai11200-hash/John-Herry-Repo | 见上游 | 20 |
+| minhdepzai11200-hash/John-Herry-Repo | https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json | https://github.com/minhdepzai11200-hash/John-Herry-Repo | 见上游 | 21 |
 | JourneyZzzzzz/jinsb-xhs-noads | https://raw.githubusercontent.com/JourneyZzzzzz/jinsb-xhs-noads/main/docs/repo.json | https://github.com/JourneyZzzzzz/jinsb-xhs-noads | 见上游 | 2 |
 | Tirzuu/Roundlcons_Source | https://raw.githubusercontent.com/Tirzuu/Roundlcons_Source/main/source.json | https://github.com/Tirzuu/Roundlcons_Source | 见上游 | 1 |
 | jbjfnb666/jinsb-ports | https://raw.githubusercontent.com/jbjfnb666/jinsb-ports/main/source-repo/repo.json | https://github.com/jbjfnb666/jinsb-ports | 见上游 | 32 |
@@ -84,7 +84,7 @@
 | xandergreer/jinsb-source | https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json | https://github.com/xandergreer/jinsb-source | 见上游 | 1 |
 | q4583136-source/jinsb-source | https://raw.githubusercontent.com/q4583136-source/jinsb-source/main/repo.json | https://github.com/q4583136-source/jinsb-source | 见上游 | 3 |
 | wang-guang42/jinsb-adloc-source | https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json | https://github.com/wang-guang42/jinsb-adloc-source | 见上游 | 7 |
-| Xiemu129/jinsb-tweaks | https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json | https://github.com/Xiemu129/jinsb-tweaks | 见上游 | 4 |
+| Xiemu129/jinsb-tweaks | https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json | https://github.com/Xiemu129/jinsb-tweaks | 见上游 | 5 |
 | Yaryk007/jinsb-source | https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json | https://github.com/Yaryk007/jinsb-source | 见上游 | 2 |
 | R71il/jinsb-source | https://raw.githubusercontent.com/R71il/jinsb-source/main/repo.json | https://github.com/R71il/jinsb-source | 见上游 | 1 |
 | liu1694959932/jinsb-source | https://raw.githubusercontent.com/liu1694959932/jinsb-source/main/repo.json | https://github.com/liu1694959932/jinsb-source | 见上游 | 1 |

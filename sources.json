@@ -610,10 +610,10 @@
   {
     "id": "com.ajie.islandexit",
     "upstream_source": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json",
-    "upstream_version": "1.0.0",
-    "our_version": "1.0.0",
+    "upstream_version": "1.0.7",
+    "our_version": "1.0.7",
     "author": "Muse 为阿杰制作",
-    "upstream_sha256": "0d1c4ea6a41d9389c7ab4437868aa804d69110ae5415c8f5d65f56d0e50cac1a"
+    "upstream_sha256": "784a17d970f7502876a84a6ed8a7a6e83697417e3f6c7a7ea7db49954a9715c2"
   },
   {
     "id": "com.ajie.nopaste",
@@ -741,7 +741,7 @@
     "upstream_version": "1.0",
     "our_version": "1.0",
     "author": "boshao1996",
-    "upstream_sha256": "3a39a5e0931f44954d5a6187c613d3df2926cb4746910d239f56489b47f953ec"
+    "upstream_sha256": "9ced60922535a47958bee1d999a2edd20c14be74c8dcf7554e2a956ee9ff9cea"
   },
   {
     "id": "com.bs.activador",
@@ -778,8 +778,8 @@
   {
     "id": "com.bs.ccrapido",
     "upstream_source": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
-    "upstream_version": "1.1.0",
-    "our_version": "1.1.0-zh1",
+    "upstream_version": "1.3.0",
+    "our_version": "1.3.0-zh1",
     "author": "BS",
     "upstream_sha256": null
   },
@@ -874,10 +874,10 @@
   {
     "id": "com.cla33ic.locklyrics",
     "upstream_source": "https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json",
-    "upstream_version": "0.9.1",
-    "our_version": "0.9.1-zh1",
+    "upstream_version": "0.9.2",
+    "our_version": "0.9.2-zh1",
     "author": "cla33ic",
-    "upstream_sha256": "7c1533e8ea053afe76dd24b48ab8041af5133aa17a71669f567be5222df29a95"
+    "upstream_sha256": "8e599205168cc655c47ae4038a60ea7765b0eecd7cd5a272ecab309aa16d73b5"
   },
   {
     "id": "com.crux.cc18",
@@ -905,8 +905,8 @@
   {
     "id": "com.custom.sidedock",
     "upstream_source": "https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json",
-    "upstream_version": "1.0",
-    "our_version": "1.0-zh1",
+    "upstream_version": "2.1",
+    "our_version": "2.1-zh1",
     "author": "H250604"
   },
   {
@@ -2046,6 +2046,14 @@
     "upstream_sha256": "9ba874088224cd6141490a85fd5a06e93197a06cc64886bec287308e4d17d7a8"
   },
   {
+    "id": "com.jxyytf.zeppelin",
+    "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "jxyytf",
+    "upstream_sha256": "4bccc906c2494f19dcd25d25d1420a36f0c92272e3457ca73ee6e062d0783879"
+  },
+  {
     "id": "com.jzmxl.badgewords",
     "upstream_source": "https://raw.githubusercontent.com/jzmxl/jinsb-tweaks/main/repo/repo.json",
     "upstream_version": "1.0",
@@ -2967,6 +2975,14 @@
     "upstream_sha256": "2a5f9c4018a07476df468bb7a892758db98e058ece0bc3f1912b8f6559a3c410"
   },
   {
+    "id": "com.tweakhay.chatheads",
+    "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
+    "upstream_version": "1.8.7",
+    "our_version": "1.8.7-zh1",
+    "author": "Trần Hữu Long",
+    "upstream_sha256": "ba585659f9879ecf14f95930ee109f62d106053b0e63054fde49548b745e52ae"
+  },
+  {
     "id": "com.ug404.ugfloat",
     "upstream_source": "https://raw.githubusercontent.com/UG404x/ug-jinsb-source/main/repo.json",
     "upstream_version": "0.5.0",
@@ -2993,8 +3009,8 @@
   {
     "id": "com.urzex.glassisland",
     "upstream_source": "https://urzex-cool.github.io/AniTime-Source/repo.json",
-    "upstream_version": "1.2.3",
-    "our_version": "1.2.3-zh1",
+    "upstream_version": "2.0.0",
+    "our_version": "2.0.0-zh1",
     "author": "urzex-cool",
     "upstream_sha256": null
   },
@@ -3125,6 +3141,14 @@
     "our_version": "3.1",
     "author": "F1Z",
     "upstream_sha256": "1d94a30f8fb5c06c6671f0457c8af87fc8199e8a687efb9c9e273a212fb236b2"
+  },
+  {
+    "id": "com.xiemu.islandlyrics",
+    "upstream_source": "https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.2.0",
+    "our_version": "0.2.0",
+    "author": "F1Z",
+    "upstream_sha256": "427fcc431bc7d4b57ab154f77ab73a8291f987f25f65b85e32a40e3804812b16"
   },
   {
     "id": "com.xiemu.notisland",
@@ -3582,10 +3606,10 @@
   {
     "id": "io.github.justaiden9.snowfall",
     "upstream_source": "https://justaiden9.github.io/repo.json",
-    "upstream_version": "1.0.0",
-    "our_version": "1.0.0-zh1",
+    "upstream_version": "1.1.0",
+    "our_version": "1.1.0-zh1",
     "author": "Aiden",
-    "upstream_sha256": "aeeeeeaecb07abc1189433e79fa830a360ee68a99d93b47a4b440af8ff31b7b8"
+    "upstream_sha256": "f1d5124745448bca57b81b675292a102ea6e3bece25c0ebc741bda7ca6388141"
   },
   {
     "id": "io.github.mattisklein.appinfo",
@@ -3699,10 +3723,10 @@
   {
     "id": "my.source.islandlyrics",
     "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-    "upstream_version": "0.22.0",
-    "our_version": "0.22.0",
+    "upstream_version": "0.28.0",
+    "our_version": "0.28.0",
     "author": "QQ127",
-    "upstream_sha256": "daceae04b22e127f3a715396d8c112b8539eff4fb350454466e13e168e6e6eaf"
+    "upstream_sha256": "c69c5682d6f6d8541742413cffd7e29d0ff9177fa1c021ced4c6f83dc42cb395"
   },
   {
     "id": "my.source.momentsoriginal",
