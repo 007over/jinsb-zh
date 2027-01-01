@@ -242,10 +242,10 @@
   {
     "id": "com.abs571.iconisland",
     "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
-    "upstream_version": "2.0.0",
-    "our_version": "2.0.0",
+    "upstream_version": "2.0.2",
+    "our_version": "2.0.2",
     "author": "Muse",
-    "upstream_sha256": "fd8386f5af3b2afc8486b067c82ca1c6c10d3f8c814271819d37645a7686252a"
+    "upstream_sha256": "26db5fd719ec287f9296929b2c361e2c7b1e1c24227a2ebc86ca6f9cccedfa13"
   },
   {
     "id": "com.adnan120hz.alwaysshowdynamicisland",
@@ -258,10 +258,10 @@
   {
     "id": "com.adnan120hz.applibraryfrosted",
     "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
-    "upstream_version": "1.0.5",
-    "our_version": "1.0.5-zh1",
+    "upstream_version": "1.0.7",
+    "our_version": "1.0.7-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "cea0a6e81cc1d7d39080988528cb728842914d4ad5be06b627edc022d0b50480"
+    "upstream_sha256": "74cc64909e3cabad90faf523380d5a93913266b707186ddc19c5dc2d349bf3f6"
   },
   {
     "id": "com.adnan120hz.ccblurrestore",
@@ -274,10 +274,10 @@
   {
     "id": "com.adnan120hz.dockfrosted",
     "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
-    "upstream_version": "1.0.8",
-    "our_version": "1.0.8-zh1",
+    "upstream_version": "1.0.16",
+    "our_version": "1.0.16-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "fcee55e314efa8af5b53bd83047c4c62aa64b8e892913ea8f2d177de0acad0cb"
+    "upstream_sha256": "380c598408a66f7cef87baf852dbe7522b590718ac942e70f3fd07940b7e2d0e"
   },
   {
     "id": "com.adnan120hz.dynamicislandcredits",
@@ -905,8 +905,8 @@
   {
     "id": "com.custom.sidedock",
     "upstream_source": "https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json",
-    "upstream_version": "2.2",
-    "our_version": "2.2-zh1",
+    "upstream_version": "2.3",
+    "our_version": "2.3-zh1",
     "author": "H250604",
     "upstream_sha256": null
   },
@@ -2049,10 +2049,10 @@
   {
     "id": "com.jxyytf.zeppelin",
     "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
-    "upstream_version": "1.0",
-    "our_version": "1.0-zh1",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
     "author": "jxyytf",
-    "upstream_sha256": "4bccc906c2494f19dcd25d25d1420a36f0c92272e3457ca73ee6e062d0783879"
+    "upstream_sha256": "43e562789183700422a2c1bf282c82b22c0f71decd36fac15f4daa56761501ce"
   },
   {
     "id": "com.jzmxl.badgewords",
@@ -3146,10 +3146,10 @@
   {
     "id": "com.xiemu.islandlyrics",
     "upstream_source": "https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json",
-    "upstream_version": "0.4.3",
-    "our_version": "0.4.3",
+    "upstream_version": "0.6.2",
+    "our_version": "0.6.2",
     "author": "F1Z",
-    "upstream_sha256": "05eec4df55b7411cd8805ca19aec2f66b6b76ccb838aa2edadd8c585e41d75ef"
+    "upstream_sha256": "4392be619db47713a72f9d817776da9e1b065993bfd851ba31ddaa83fc8a4108"
   },
   {
     "id": "com.xiemu.notisland",
@@ -3725,10 +3725,10 @@
   {
     "id": "my.source.islandlyrics",
     "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-    "upstream_version": "0.33.0",
-    "our_version": "0.33.0",
+    "upstream_version": "0.38.0",
+    "our_version": "0.38.0",
     "author": "QQ127",
-    "upstream_sha256": "1a043d47f2fa14cb3bedf55bb87c039111315370150037e1ba595f02e58dda8b"
+    "upstream_sha256": "122057bfcb5c595b628b74301a1eb17229c9108b816b95baa7416d8fc1025695"
   },
   {
     "id": "my.source.momentsoriginal",
@@ -3877,10 +3877,10 @@
   {
     "id": "com.jxyytf.slidetounlock",
     "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
-    "upstream_version": "1.0",
-    "our_version": "1.0-zh1",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
     "author": "jxyytf",
-    "upstream_sha256": "86dc5f81b445367e201b96b4b1929019d985a1ed1ac994d4e45cb5212a66469a"
+    "upstream_sha256": "63b4ef0bd5b9e6a0c78680fae4acb1d5487f5aa53dc8936a03e5af3e82ce98c2"
   },
   {
     "id": "io.github.justaiden9.cove",
@@ -4059,5 +4059,13 @@
     "upstream_sha256": "e0cedbb5a0cf095777c320f74e0aca93be2efef92632e00170299eb1c72623d1",
     "excluded": true,
     "exclude_reason": "滚动边缘效果探针，不收录"
+  },
+  {
+    "id": "com.abs571.fanhuadate",
+    "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Muse",
+    "upstream_sha256": "7f7c9cf392c4d2a0358ca6d156e48bbddc981ed25b712e6f5e6b65759cc2253b"
   }
 ]

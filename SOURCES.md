@@ -72,7 +72,7 @@
 | martinn000/jinsb-tweaks | https://raw.githubusercontent.com/martinn000/jinsb-tweaks/main/repo.json | https://github.com/martinn000/jinsb-tweaks | 见上游 | 8 |
 | DjiN18/jinsb-source | https://raw.githubusercontent.com/DjiN18/jinsb-source/main/repo.json | https://github.com/DjiN18/jinsb-source | 见上游 | 1 |
 | mingzi88066/jinsb-source | https://raw.githubusercontent.com/mingzi88066/jinsb-source/main/docs/repo.json | https://github.com/mingzi88066/jinsb-source | 见上游 | 23 |
-| abs571/jinsb-source | https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json | https://github.com/abs571/jinsb-source | 见上游 | 5 |
+| abs571/jinsb-source | https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json | https://github.com/abs571/jinsb-source | 见上游 | 6 |
 | baban-bomzh/my-jinsb-source | https://raw.githubusercontent.com/baban-bomzh/my-jinsb-source/main/stable.json | https://github.com/baban-bomzh/my-jinsb-source | 见上游 | 1 |
 | stephendaddario/jinsb-tweaks | https://raw.githubusercontent.com/stephendaddario/jinsb-tweaks/main/repo.json | https://github.com/stephendaddario/jinsb-tweaks | 见上游 | 9 |
 | smashz | https://smashz.github.io/tweaks/repo.json | https://smashz.github.io/tweaks/repo.json | 见上游 | 1 |
