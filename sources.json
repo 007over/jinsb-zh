@@ -1833,7 +1833,7 @@
     "id": "com.blueskycrb.appdata",
     "upstream_source": "https://raw.githubusercontent.com/blueskycrb/jinsb-source-appdata/main/repo.json",
     "upstream_version": "1.1",
-    "our_version": "1.1-zh1",
+    "our_version": "1.1-zh2",
     "author": "blueskycrb (port of Fouad Raheb's AppData)",
     "upstream_sha256": null
   },
@@ -1841,7 +1841,7 @@
     "id": "com.blueskycrb.appdata.app",
     "upstream_source": "https://raw.githubusercontent.com/blueskycrb/jinsb-source-appdata/main/repo.json",
     "upstream_version": "1.1",
-    "our_version": "1.1-zh1",
+    "our_version": "1.1-zh2",
     "author": "blueskycrb (AppData by Fouad Raheb)",
     "upstream_sha256": null
   },
@@ -3121,7 +3121,7 @@
     "id": "local.appdata.native",
     "upstream_source": "https://raw.githubusercontent.com/rmorozovs15/alpine-jinsb-source/main/repo.json",
     "upstream_version": "1.1",
-    "our_version": "1.1-zh1",
+    "our_version": "1.1-zh2",
     "author": "rmorozovs15",
     "upstream_sha256": null
   },

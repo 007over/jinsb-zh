@@ -2,7 +2,7 @@
 
 > 2027-01-01 补汉化：50 个插件补齐中文名/简介/设置项（Cyanide 13、jangcuber 9、Jamie 7、John Herry 3、Cask 3 系列 5、ting 3、Aiden 3 等），汉化修订版号递增（-zh1/-zh2）。
 
-共 415 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
+共 416 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
 
 ## 主屏幕（32）
 
@@ -92,7 +92,7 @@
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
-| 2nd Plus 状态栏日期农历 | 状态栏时钟下日期农历与网速 | 1.1.0-zh1 | charlesqin7 · 007over汉化 / charlesqin7's jinsb Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
+| 2nd Plus 状态栏日期农历 | 状态栏时钟下日期农历、网速与 GlobalRefresh PiP 标记 | 1.2.1-zh1 | charlesqin7 · 007over汉化 / charlesqin7's jinsb Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | Battery26 iOS 26 电池样式 | 状态栏电池换成 iOS 26 胶囊样式 | 2.1-zh1 | Hann · 007over汉化 / Hann Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | BatteryLab 电池百分比开关 | 开关状态栏电池百分比 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.5 秒轮询应用。 |
 | BatteryPill 悬浮电池胶囊 | 悬浮显示电量百分比 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。创建高层级悬浮窗口（不拦截触摸），每 2 秒刷新电量。 |
@@ -254,7 +254,7 @@
 | DYYY Lite (抖音) | 抖音去广告、屏蔽更新与青少年模式弹窗、自动播放等。 | 3.0.2-lite.1 | huami1314 | DYYY 精简移植（MIT）；未见网络请求。 |
 | 微信去广告 (WeChat Ad Blocker) | 微信公众号、朋友圈、视频号与开屏广告拦截。 | 1.1.8 | abox.plus | FuckWeChatAdBlocker 移植；含绕过越狱/Hook 检测选项，未见数据外传。 |
 | 微信 iPad 登录+Duo120帧 | 微信 iPad 模式扫码登录伪装。 | 3.1 | YY | ⚠️ 设备伪装有封号风险，作者已注明；需未登录状态注入。 |
-| 微信消息防撤回（带提示） | 微信消息防撤回，保留原文并插入本地提示；2.5 删紫色气泡钩子修掉帧。 | 2.5 | YY | 原作 cpdd18/纯情の助手；作者称 2.3 已真机验证提示成功。读取微信消息数据（防撤回功能预期）；未见网络外传。 |
+| 微信消息防撤回（带提示） | 微信消息防撤回，保留原文并插入本地提示；2.6 加强自己撤回识别（自己撤回不提示、正常撤回）。 | 2.6 | YY | 原作 cpdd18/纯情の助手，基础版 alexis；作者称 2.3 已真机验证提示成功。读取微信消息数据（防撤回功能预期）；未见网络外传。 |
 | 灵动岛通知 · Notisland | 通知显示在灵动岛上，展开看标题内容，点按打开。 | 1.0-zh1 | YangJiiii · 007over汉化 | 读取通知内容显示（功能预期），未见网络请求。 |
 | 图标名称淡化 · LabelFade | 淡化或隐藏主屏幕图标下方的名称。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
 | 隐藏页面圆点 · NoPageDots | 隐藏主屏幕底部的页面指示圆点。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
@@ -303,8 +303,8 @@
 | 图标主题 · NeonBoard for jinsb | 选择主屏幕图标主题、导入自定义 IconBundles PNG 并调节 Dock 色调，为适配 iOS 27.0.1 的实验性移植。 | 0.1.1-zh1 | ArtikusHG、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 后台电量显示 · Vaon for jinsb | 在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。 | 0.1.1-zh1 | atar13, SingleKeycap、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 通知美化 · Velvet 3 for jinsb | 自定义通知的颜色、圆角、边框、发光与强调条纹，是适配 iOS 27.0.1 的实验性移植。 | 0.1.1-zh1 | NoisyFlake, belubruh123、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| 应用数据查看 · AppData | 长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。 | 1.1-zh1 | blueskycrb (port of Fouad Raheb's AppData) · 007over汉化 / blueskycrb/jinsb-source-appdata | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
-| 应用数据查看（应用内） · AppData (in-app) | 在目标应用右侧边缘添加 AD 按钮，点击查看 Bundle ID、版本及容器路径，并可复制 ID 或清理缓存与临时文件夹。 | 1.1-zh1 | blueskycrb (AppData by Fouad Raheb) · 007over汉化 / blueskycrb/jinsb-source-appdata | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
+| 应用数据查看 · AppData | 长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。 | 1.1-zh2 | blueskycrb (port of Fouad Raheb's AppData) · 007over汉化 / blueskycrb/jinsb-source-appdata | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
+| 应用数据查看（应用内） · AppData (in-app) | 在目标应用右侧边缘添加 AD 按钮，点击查看 Bundle ID、版本及容器路径，并可复制 ID 或清理缓存与临时文件夹。 | 1.1-zh2 | blueskycrb (AppData by Fouad Raheb) · 007over汉化 / blueskycrb/jinsb-source-appdata | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
 | 手势动作绑定 · BS Activador | 类似经典 Activator，为按键、主屏幕手势、状态栏和事件分配动作，基于 Jond_ie 的 Triggr Lite，GPL-3.0。 | 1.4.3-zh1 | BS, Jond_ie · 007over汉化 / bernardojsm89/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 应用数据面板 · AppData Panel | 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。 | 1.0.0-zh1 | BS, Jond_ie · 007over汉化 / bernardojsm89/jinsb-tweaks | ⚠️ 含删文件/清缓存功能；涉及剪贴板。 |
 | 快捷指令静默 · Atajos en silencio | 快捷指令自动化触发时隐藏「正在运行…」提示，自动化照常执行。 | 1.0.0-zh1 | BS · 007over汉化 / bernardojsm89/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
@@ -462,9 +462,9 @@
 | 动态壁纸 · Drift | 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。 | 1.0.7-zh1 | Aiden · 007over汉化 / Aiden | ⚠️ 含删文件/清缓存功能。 |
 | Drift 锁屏过渡视频 · Drift Clips | 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。 | 1.0.0-zh1 | Aiden · 007over汉化 / Aiden | ⚠️ 含删文件/清缓存功能。 |
 | Discord 精简增强 · Sunbird Lite | 集成 Sunbird 的链接清理、嵌入修复和去触觉反馈，关闭原生客户端遥测，并带实验性静默输入。 | 1.2-zh1 | Unofficial、Sunbird (EUPL-1.2)、stackrainbow · 007over汉化 / stackrainbow/sunbird-lite | ⚠️ 有网络请求（见简介功能）；涉及剪贴板。 |
-| 后台卡片圆角 · Aion (SpringBoard) | 调整 App 切换器卡片圆角的实验性视觉适配。 | 1.1-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 后台卡片圆角 · Aion (SpringBoard) | 调整 App 切换器卡片圆角的实验性视觉适配。 | 1.1-zh2 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Alpine 风格 · Alpine style (SpringBoard) | 在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。 | 0.2.0-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| 应用数据路径复制 · AppData (SpringBoard) | 在主屏幕添加快捷方式，用于复制应用数据容器路径（实验性）。 | 1.1-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 涉及剪贴板。 |
+| 应用数据路径复制 · AppData (SpringBoard) | 在主屏幕添加快捷方式，用于复制应用数据容器路径（实验性）。 | 1.1-zh2 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 涉及剪贴板。 |
 | FLEX 调试启动器 · FLEX Launcher and Explorer | 在 SpringBoard 中调用已加载的原生 FLEX，含只读视图检查，不加载 dylib 也不安装手势。 | 2.1.0-zh1 | rmorozovs15 · 007over汉化 / rmorozovs15/alpine-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 锁屏秒数 · LSSeconds | 在锁屏与状态栏显示秒数，未经真机验证。 | 0.1.0-zh1 | jangcuber · 007over汉化 / jangcuber | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 微信防撤回（核心版） | 对方撤回后原消息保留。v1.1 排查版：默认只挂主入口 MessageRevokeMgr，备用入口 CMessageMgr 默认关且不安装，主入口无效再开。自己撤回在本地也会被拦，没有自制提示和高亮。微信关闭后需重新 Inject。 | 1.1 | after chunqing-ios anti-revoke hooks (MIT) / yvettekitchin6-afk/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
@@ -474,14 +474,14 @@
 | Instagram 去广告 · NoAds for Instagram | 从 Instagram 信息流中移除赞助帖子，保留推荐帖子（测试版、非官方）。 | 0.1-zh1 | NoAds、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Reddit 去广告 · NoAds for Reddit | 折叠 Reddit 信息流中的广告（实验性、非官方）。 | 0.3-zh1 | NoAds for Reddit、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Spotify 去广告 · NoAds for Spotify | 实验性：过滤 Spotify 部分广告域名，可选前台静音已识别广告，部分广告仍会播放。 | 0.1-zh1 | jinsbTweaks、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | ⚠️ 有网络请求（见简介功能）。 |
-| 屏幕像素猫 · ScreenCat | 在主屏幕显示五只像素猫，需手动启用其中一只。 | 1.1.2-zh1 | ScreenCat · 007over汉化 / hmoodqisii/ScreenCat | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 屏幕像素猫 · ScreenCat | 在主屏幕显示五只像素猫，需手动启用其中一只；支持预设、玩耍模式与恶作剧模式。 | 1.5.0-zh1 | ScreenCat · 007over汉化 / hmoodqisii/ScreenCat | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 全系统文字替换 · Ersatz | 全系统替换任意文字，标签、文本以及应用和文件夹名称都会显示为替换后的内容。 | 1.0-zh1 | Skitty, ported for jinsb、ezvxxx · 007over汉化 / ezvxxx/jinsb_source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 
 ## 2027-01-01 同步新增（11）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
-| DuoLeft 左手模式 | 左手使用闭合的 iPhone Duo：Dock、时钟、状态图标、灵动岛和 App 控件移到左侧，双击边缘切换 | 1.0-zh1 | elixss · 007over汉化 / elixss | 审计：未发现网络请求/删文件/剪贴板外传。勿与 martinn000 版同时启用。 |
+| DuoLeft 左手模式 | 左手使用闭合的 iPhone Duo：Dock、时钟、状态图标、灵动岛和 App 控件移到左侧，双击边缘切换 | 1.4-zh1 | elixss · 007over汉化 / elixss | 审计：未发现网络请求/删文件/剪贴板外传。勿与 martinn000 版同时启用。 |
 | DuoLeft 左手模式（martinn000 版） | 同上，另含锁屏快捷按钮左移、通知右移、App 内隐藏状态区 | 0.7.0-zh1 | elixss、martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。勿与 elixss 版同时启用。 |
 | AlwaysFocus 锁屏专注常驻 | iPhone Duo 锁屏专注模式按钮常驻显示 | 1.2.0-zh1 | martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | DuoPencil Pencil 配对 | iPhone Duo 在 iOS 27.1 配对 Apple Pencil（USB-C） | 1.0.2-zh1 | martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。需能注入系统应用的 jinsb。 |
@@ -492,3 +492,4 @@
 | Goose 大鹅 | 几只大鹅在主屏幕与 App 上闲晃、叫 HONK、留泥脚印，不挡触控 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
 | Gravity 图标重力 | 主屏幕两指双击图标掉落堆叠、随倾斜滚动，再双击飞回 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
 | 微信语音转发 | 微信长按语音消息转发给好友/群，对方收到可播放语音 | 1.7 | QQ127 / QQ127/jinsb-my-source | 读取微信语音消息数据（转发功能预期）；未见网络外传。 |
+| 嫩芽小石头 · Sproutling | 主屏幕上长着嫩芽的小石头宠物：会走、会爬、会小睡，可抓起扔出；可加载自己的 Shimeji 包 | 0.2-zh1 | Skylo · 007over汉化 / minhdepzai11200-hash/John-Herry-Repo | ⚠️ 自定义宠物地址填了才会向该 https 地址请求文件；未见剪贴板/通讯录/定位/删文件。灵感来自 pixelomer 的 Shijima，未使用其代码与角色。 |
