@@ -1436,5 +1436,53 @@
     "our_version": "1.0-zh1",
     "author": "Mr-P0tat00",
     "upstream_sha256": "b63d267e05e820f879db81760273d70a48687e2a836a82f2d36ec0c858ea313e"
+  },
+  {
+    "id": "com.laoda.wechathelper",
+    "upstream_source": "https://raw.githubusercontent.com/nichuanyangzz-coder/jinsb-wechat-source/main/repo.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3",
+    "author": "神话",
+    "upstream_sha256": "782b1bf922590d8a72376425470a2ee51107404fae2327d224970ee3df434fda"
+  },
+  {
+    "id": "com.qimiao.wcrefine.lite",
+    "upstream_source": "https://raw.githubusercontent.com/nichuanyangzz-coder/jinsb-wechat-source/main/wcrefine/repo.json",
+    "upstream_version": "0.2.3",
+    "our_version": "0.2.3",
+    "author": "君临",
+    "upstream_sha256": "c1280ea42af8aeef0f4f0e8dd66563142efb7bdf00cd1df6681b7da0432645c2"
+  },
+  {
+    "id": "com.dyyy.lite",
+    "upstream_source": "https://raw.githubusercontent.com/cz2028/jinsb-wechat-adblocker/main/public/repo.json",
+    "upstream_version": "3.0.2-lite.1",
+    "our_version": "3.0.2-lite.1",
+    "author": "huami1314",
+    "upstream_sha256": "c2fa395962c64906696c6ddc50a40d4ac6be9e74ccc01b6a80e0a7c991278a26"
+  },
+  {
+    "id": "com.abox.wechatadblocker",
+    "upstream_source": "https://raw.githubusercontent.com/cz2028/jinsb-wechat-adblocker/main/public/repo.json",
+    "upstream_version": "1.1.8",
+    "our_version": "1.1.8",
+    "author": "abox.plus",
+    "upstream_sha256": "80a2a21429eee1890cf84cfc538e77992d2c2cf72224774782bcead2a7bfbd63"
+  },
+  {
+    "id": "cn.yy.ipadlogin",
+    "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/jinsb-ipadlogin-repo.json",
+    "upstream_version": "3.1",
+    "our_version": "3.1",
+    "author": "YY",
+    "upstream_sha256": null
+  },
+  {
+    "id": "cn.yy.antirevoke",
+    "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/jinsb-ipadlogin-repo.json",
+    "upstream_version": "2.4",
+    "our_version": "2.4",
+    "author": "YY",
+    "upstream_sha256": null
   }
 ]
