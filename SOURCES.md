@@ -101,3 +101,17 @@
 | QQ127/jinsb-my-source | https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json | https://github.com/QQ127/jinsb-my-source | 见上游 | 9 |
 | hmoodqisii/ScreenCat | https://raw.githubusercontent.com/hmoodqisii/ScreenCat/main/repo.json | https://github.com/hmoodqisii/ScreenCat | 见上游 | 1 |
 | ezvxxx/jinsb_source | https://ezvxxx.github.io/jinsb_source/repo.json | https://github.com/ezvxxx/jinsb_source | 见上游 | 2 |
+
+## 2027-01-02 源大全核对新增上游
+
+| 源 | 入口 | 仓库 | 许可证 | 收录数 |
+|---|---|---|---|---|
+| Nexium Tweaks | https://nexiumdevv.github.io/nexium-repo/repo.json | https://github.com/nexiumdevv/nexium-repo | 见上游 | 6 |
+| 8DCool · JinSB | https://8dcool.github.io/jinsb/repo.json | https://github.com/8dcool/jinsb | 见上游 | 1 |
+| Licht's Tweaks | https://licht.dev/jinsb/repo.json | https://licht.dev/jinsb/repo.json | 见上游 | 2 |
+| Strezzy Tweaks | https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json | https://github.com/Strezzy/jinsb-tweaks | LGPL（脚本内声明） | 3 |
+| Romashka tweaks | https://romashkatea.github.io/jinsb-tweaks/repo.json | https://github.com/romashkatea/jinsb-tweaks | 见上游 | 1 |
+| Thinh Dao | https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json | https://github.com/daokethinh-tech/jinsb-thinh | 见上游 | 3 |
+| TrollStoreX Jinsb 源（TrollSpeed 汉化） | https://trollstorex.github.io/TrollStoreX-Jinsb-Source/repo.json | https://github.com/trollstorex/TrollStoreX-Jinsb-Source | 见上游 | 1 |
+| Ginsu | https://noahlittle.net/jinsb/repo.json | https://noahlittle.net/jinsb/repo.json | 见上游 | 1 |
+| Alaa（Alaaaya 分支源） | https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json | https://github.com/Alaaaya/jinsb | 见上游 | 1 |

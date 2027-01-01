@@ -1095,14 +1095,6 @@
   "upstream_sha256": "e977e9bb2ad929307c6fe279aaf6848c1ddd72fe75b71191b9732762d9accc76"
  },
  {
-  "id": "com.ginsu.killcontrol",
-  "upstream_source": "https://raw.githubusercontent.com/jbjfnb666/jinsb-ports/main/source-repo/repo.json",
-  "upstream_version": "1.0",
-  "our_version": "1.0-zh1",
-  "author": "Ginsu、jbjfnb666",
-  "upstream_sha256": "1336d986f9ee55cb79b6b3bdda82ea79ccef7717d38483c6109a9676d5dc7aa1"
- },
- {
   "id": "com.hann.battery26",
   "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
   "upstream_version": "2.1",
@@ -2031,28 +2023,12 @@
   "upstream_sha256": "5ec5c3b6195e15d490a334f2a5200f8df93e2daf2e59d69f4f46a4da76688c10"
  },
  {
-  "id": "com.jxyytf.edgeglow",
-  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
-  "upstream_version": "1.0",
-  "our_version": "1.0-zh1",
-  "author": "jxyytf",
-  "upstream_sha256": "6d5f823cb3b29d46a5795c17c08ed22d58d8fcec94ad6c12b9a31f2e3c66aba8"
- },
- {
   "id": "com.jxyytf.volumebar",
   "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
   "upstream_version": "1.0",
   "our_version": "1.0-zh1",
   "author": "jxyytf",
   "upstream_sha256": "9ba874088224cd6141490a85fd5a06e93197a06cc64886bec287308e4d17d7a8"
- },
- {
-  "id": "com.jxyytf.zeppelin",
-  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
-  "upstream_version": "1.1",
-  "our_version": "1.1-zh1",
-  "author": "jxyytf",
-  "upstream_sha256": "43e562789183700422a2c1bf282c82b22c0f71decd36fac15f4daa56761501ce"
  },
  {
   "id": "com.jzmxl.badgewords",
@@ -2646,30 +2622,6 @@
   "our_version": "1.1.6-zh1",
   "author": "ETHN (nahtedetihw)",
   "upstream_sha256": null
- },
- {
-  "id": "com.nightvibes33.appdata",
-  "upstream_source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
-  "upstream_version": "1.2.7",
-  "our_version": "1.2.7-zh1",
-  "author": "ZYN",
-  "upstream_sha256": "58d696d0ac5725c423a898321ca6e22e084dbde573b930bbcaa28b49fb1efec0"
- },
- {
-  "id": "com.nightvibes33.cranelite",
-  "upstream_source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
-  "upstream_version": "1.0.13",
-  "our_version": "1.0.13-zh1",
-  "author": "ZYN",
-  "upstream_sha256": "a50e951848df75484e1e38c2c004f29d36e9da5c350bb64c7dc7b71500491b88"
- },
- {
-  "id": "com.nightvibes33.noisland",
-  "upstream_source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
-  "upstream_version": "1.0.5",
-  "our_version": "1.0.5-zh1",
-  "author": "ZYN",
-  "upstream_sha256": "dba01b42eaec3a7a87630cb455c515c7ddea460340d0fa4b19a5b0b18ddeb707"
  },
  {
   "id": "com.nightvibes33.notodayview",
@@ -3272,14 +3224,6 @@
   "upstream_sha256": null
  },
  {
-  "id": "com.yv5b0.labelbadge",
-  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-  "upstream_version": "1.2",
-  "our_version": "1.2-zh1",
-  "author": "YV5B0",
-  "upstream_sha256": null
- },
- {
   "id": "com.yv5b0.minibar",
   "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
   "upstream_version": "1.1",
@@ -3420,14 +3364,6 @@
   "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
   "upstream_version": "1.2",
   "our_version": "1.2-zh1",
-  "author": "YV5B0",
-  "upstream_sha256": null
- },
- {
-  "id": "fr.perso.horloge",
-  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-  "upstream_version": "1.3",
-  "our_version": "1.3-zh1",
   "author": "YV5B0",
   "upstream_sha256": null
  },
@@ -4075,14 +4011,6 @@
   "upstream_sha256": "2ad4b798aa5287d897eea21c08e1c4c626405965e508647719f143821a6afdd0"
  },
  {
-  "id": "com.yv5b0.weatherlock",
-  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-  "upstream_version": "1.1",
-  "our_version": "1.1-zh1",
-  "author": "YV5B0",
-  "upstream_sha256": null
- },
- {
   "id": "com.leguan.jinsb.edgemusic",
   "upstream_source": "https://jinsb-plugins.leguandev.com/repo.json",
   "upstream_version": "1.4.0",
@@ -4105,5 +4033,293 @@
   "our_version": "1.0.0",
   "author": "樂樂觀",
   "upstream_sha256": "52c0f61c3f52b889dbd061d9b0f8cbf2abbb9171cfa06990f490aee0b218279d"
+ },
+ {
+  "id": "com.yv5b0.colorbattery",
+  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+  "upstream_version": "1.0",
+  "our_version": "1.0-zh1",
+  "author": "YV5B0",
+  "upstream_sha256": "2c42521fe8472c0dc7d8cd9b66470a78800287e2aa86030765dda97592c76a3d"
+ },
+ {
+  "id": "com.yv5b0.hidewidgy",
+  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+  "upstream_version": "1.0",
+  "our_version": "1.0-zh1",
+  "author": "YV5B0",
+  "upstream_sha256": "89e0ee0e93e6880dbd45a67b31444eb7e29167bd4a3741baf973b31f53a1dfc8"
+ },
+ {
+  "id": "com.alaaya.craneliteplus",
+  "upstream_source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
+  "upstream_version": "1.1.2",
+  "our_version": "1.1.2-zh1",
+  "author": "Alaaaya",
+  "upstream_sha256": "d4cb8aef9153e3bf7b66b96ad6649d56fe6447a06eb25f7200d31c49729772c0"
+ },
+ {
+  "id": "com.xandergreer.lockhtmltouch",
+  "upstream_source": "https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json",
+  "upstream_version": "1.0",
+  "our_version": "1.0-zh1",
+  "author": "xandergreer",
+  "upstream_sha256": "f34d46bbba1a5000933c137477da29aab15e89fb06ba74d24a03ec1ad90a98c7"
+ },
+ {
+  "id": "com.8dcool.blurtune",
+  "upstream_source": "https://8dcool.github.io/jinsb/repo.json",
+  "upstream_version": "0.1.29",
+  "our_version": "0.1.29-zh1",
+  "author": "8DCool",
+  "upstream_sha256": "15e1f98911019e4a485bc0d840bdbf4da867a0c1576584b64c4f1fc31d3ffd2d"
+ },
+ {
+  "id": "com.nexium.bannerdrop",
+  "upstream_source": "https://nexiumdevv.github.io/nexium-repo/repo.json",
+  "upstream_version": "1.0.0",
+  "our_version": "1.0.0-zh1",
+  "author": "nexium",
+  "upstream_sha256": "e0940aaf8af4321eac7581989dd23ae3e237feb095ecfd18068280bdf4dbd984"
+ },
+ {
+  "id": "com.nexium.cchud",
+  "upstream_source": "https://nexiumdevv.github.io/nexium-repo/repo.json",
+  "upstream_version": "1.3.0",
+  "our_version": "1.3.0-zh1",
+  "author": "nexium",
+  "upstream_sha256": "8e6463994cf7c1996649a1d2c6db110ddb5ad6b63e9c62a89783eb5b7c0b267c"
+ },
+ {
+  "id": "com.nexium.homebar",
+  "upstream_source": "https://nexiumdevv.github.io/nexium-repo/repo.json",
+  "upstream_version": "1.1.1",
+  "our_version": "1.1.1-zh1",
+  "author": "nexium",
+  "upstream_sha256": "9cfd8b2ea276fbdb4d159180dbce3b1ac2828122c49c51bd9fc9e758d509178c"
+ },
+ {
+  "id": "com.nexium.notifypop",
+  "upstream_source": "https://nexiumdevv.github.io/nexium-repo/repo.json",
+  "upstream_version": "1.0.0",
+  "our_version": "1.0.0-zh1",
+  "author": "nexium",
+  "upstream_sha256": "a3da387e9558bca654bbbac7e562ed5c832c093c21259b40c1a6a1c174c4f938"
+ },
+ {
+  "id": "com.nexium.suckclose",
+  "upstream_source": "https://nexiumdevv.github.io/nexium-repo/repo.json",
+  "upstream_version": "1.0.3",
+  "our_version": "1.0.3-zh1",
+  "author": "nexium",
+  "upstream_sha256": "4cec0638aa48d70bea28052547c8a9c36b5a26076551bc2c46da3177e5ea3988"
+ },
+ {
+  "id": "com.nexium.switcherpop",
+  "upstream_source": "https://nexiumdevv.github.io/nexium-repo/repo.json",
+  "upstream_version": "1.0.2",
+  "our_version": "1.0.2-zh1",
+  "author": "nexium",
+  "upstream_sha256": "6d23bd560e174b4de1b849e1829bce79586b67069500a9c7fc33b6ab0a5b6c0c"
+ },
+ {
+  "id": "io.github.strezzy.drift",
+  "upstream_source": "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
+  "upstream_version": "0.1.11",
+  "our_version": "0.1.11-zh1",
+  "author": "Strezzy",
+  "upstream_sha256": "f7c01715299fc06e06e2526641ecab9748962776a0dfd992ae784753005def61"
+ },
+ {
+  "id": "io.github.strezzy.pulse",
+  "upstream_source": "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
+  "upstream_version": "0.1.23",
+  "our_version": "0.1.23-zh1",
+  "author": "Strezzy",
+  "upstream_sha256": "51122d234c9fd8ee1e7ceb330f2fce239013269e6de70636175b7f3251e9ded8"
+ },
+ {
+  "id": "com.jxyytf.shortlook",
+  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+  "upstream_version": "1.2",
+  "our_version": "1.2-zh1",
+  "author": "jxyytf",
+  "upstream_sha256": "d1421da234cfe5094487422f2a58e84ab422f9893c9caeaadfdcc0a606fba463"
+ },
+ {
+  "id": "ch.xxtou.trollspeed.jinsb",
+  "upstream_source": "https://trollstorex.github.io/TrollStoreX-Jinsb-Source/repo.json",
+  "upstream_version": "1.0.1",
+  "our_version": "1.0.1-zh1",
+  "author": "TrollSpeed Jinsb port（汉化：TrollStoreX，007over补译）",
+  "upstream_sha256": "76d49e379b050f830262fd41e5067f9d6e83f72d5bc3fd4552f8d02ee3820fb9"
+ },
+ {
+  "id": "vn.thinh.huyhieumau",
+  "upstream_source": "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json",
+  "upstream_version": "1.1.1",
+  "our_version": "1.1.1-zh1",
+  "author": "Thinh Dao, YV5B0, Jond_ie",
+  "upstream_sha256": "e6ec23aa911d59616a5871105c188a3231a3aeca6872d05e906840e86ffa6574"
+ },
+ {
+  "id": "vn.thinh.0xclip",
+  "upstream_source": "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json",
+  "upstream_version": "1.2",
+  "our_version": "1.2-zh1",
+  "author": "Thinh Dao",
+  "upstream_sha256": "a141f0765d2b1eb037a9ed5f35db62ce96b54a4c0fc12087f2875fe25342d73a"
+ },
+ {
+  "id": "vn.thinh.ngayamduong",
+  "upstream_source": "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json",
+  "upstream_version": "1.2.3",
+  "our_version": "1.2.3-zh1",
+  "author": "Thinh Dao, YV5B0",
+  "upstream_sha256": "9ffcc9db8576a6395439f3086865cb6ca7fdae289b7bad576b196cd82d21c377"
+ },
+ {
+  "id": "com.jxyytf.carriername",
+  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+  "upstream_version": "1.0",
+  "our_version": "1.0-zh1",
+  "author": "jxyytf",
+  "upstream_sha256": "d21d6f22cb391fb90d14cde66753df2517e7280551a8ae40c9b82ecfd01943db"
+ },
+ {
+  "id": "com.jxyytf.iconchanger",
+  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+  "upstream_version": "1.0",
+  "our_version": "1.0-zh1",
+  "author": "jxyytf",
+  "upstream_sha256": "fb26d207313a49eeeb159e09f19d7aaaaeccef7279eadea1b652cdb426a953a9"
+ },
+ {
+  "id": "com.jxyytf.lagoon",
+  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+  "upstream_version": "1.1",
+  "our_version": "1.1-zh1",
+  "author": "jxyytf",
+  "upstream_sha256": "2678895c71ada413769a5247d39faab35d2e9171e423f2090e85ef562c998f65"
+ },
+ {
+  "id": "com.jxyytf.lastlook",
+  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+  "upstream_version": "1.0",
+  "our_version": "1.0-zh1",
+  "author": "jxyytf",
+  "upstream_sha256": "00cf12728b11f1e9078a77c63fa5de73aac23b94036246b3576d12941e453aac"
+ },
+ {
+  "id": "com.jxyytf.locationtoggle",
+  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+  "upstream_version": "1.0",
+  "our_version": "1.0-zh1",
+  "author": "jxyytf",
+  "upstream_sha256": "8097375bcc5e4350e8875029ca4f4474414b7f0c64a4fec2f4b9ced5bc6a4a7e"
+ },
+ {
+  "id": "dev.licht.glassisland",
+  "upstream_source": "https://licht.dev/jinsb/repo.json",
+  "upstream_version": "0.1.1",
+  "our_version": "0.1.1-zh1",
+  "author": "Licht",
+  "upstream_sha256": "e1cb916d3f62dad0f1fe5f5458370bf051832a5d21b40eb0a59e433b1be2076b"
+ },
+ {
+  "id": "dev.licht.noface",
+  "upstream_source": "https://licht.dev/jinsb/repo.json",
+  "upstream_version": "0.1.0",
+  "our_version": "0.1.0-zh1",
+  "author": "Licht",
+  "upstream_sha256": "7121ae20c2d33a1e52b4452289c2de966c735c6477d32d0ed8dbaf36fb897922"
+ },
+ {
+  "id": "io.github.strezzy.dragcoefficient",
+  "upstream_source": "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
+  "upstream_version": "0.1.0",
+  "our_version": "0.1.0-zh1",
+  "author": "Strezzy",
+  "upstream_sha256": "2c6a40a3764e09d9da68bc879886780f945fae21c12ffa6791beaffc2bcadceb"
+ },
+ {
+  "id": "com.romashkatea.fluidity",
+  "upstream_source": "https://romashkatea.github.io/jinsb-tweaks/repo.json",
+  "upstream_version": "1.0",
+  "our_version": "1.0-zh1",
+  "author": "Romashka",
+  "upstream_sha256": "95a15e709f1cfbef3f8a39be988f293fc8bc7f13ca62d32c40e8bc69a9622529"
+ },
+ {
+  "id": "fr.perso.horloge",
+  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+  "upstream_version": "1.3.1",
+  "our_version": "1.3.1-zh1",
+  "author": "YV5B0",
+  "upstream_sha256": "cca4e53ee37a9f5ecc690738afde1a196124f691d9d2b28362ecf5702d2395c8"
+ },
+ {
+  "id": "com.yv5b0.labelbadge",
+  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+  "upstream_version": "1.4",
+  "our_version": "1.4-zh1",
+  "author": "YV5B0",
+  "upstream_sha256": "a19466042a906de030f3db5460a86a13bb14a5d5946e48891d7f1881f828552e"
+ },
+ {
+  "id": "com.yv5b0.weatherlock",
+  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+  "upstream_version": "2.0",
+  "our_version": "2.0-zh1",
+  "author": "YV5B0",
+  "upstream_sha256": "7c7688edfb6bd1c0380a9c29f86012372ee12a41a999964be5496609e0b67c27"
+ },
+ {
+  "id": "com.nightvibes33.noisland",
+  "upstream_source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+  "upstream_version": "1.0.6",
+  "our_version": "1.0.6-zh1",
+  "author": "ZYN",
+  "upstream_sha256": "1f6fd8c4e6fb1814212e2ae805608e3bcef2cce3e8b5cc79f63bc1bb6fa81038"
+ },
+ {
+  "id": "com.nightvibes33.appdata",
+  "upstream_source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+  "upstream_version": "1.2.8",
+  "our_version": "1.2.8-zh1",
+  "author": "ZYN",
+  "upstream_sha256": "e747b1c662d45a6a04db5d3c00fa1a6c8234d097b226bab2a2fe7f784ea3e25e"
+ },
+ {
+  "id": "com.nightvibes33.cranelite",
+  "upstream_source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+  "upstream_version": "1.0.14",
+  "our_version": "1.0.14-zh1",
+  "author": "ZYN",
+  "upstream_sha256": "c6397449a5b5b09502f7faca69e36e5eb13d89afb2d33fe3ad3ed6562c60901a"
+ },
+ {
+  "id": "com.ginsu.killcontrol",
+  "upstream_source": "https://noahlittle.net/jinsb/repo.json",
+  "upstream_version": "2.1.0",
+  "our_version": "2.1.0-zh1",
+  "author": "Ginsu",
+  "upstream_sha256": "01759545d22a568ef056d494ff88444f3b0e1d26e75d64fb7420ee75fc9fc2be"
+ },
+ {
+  "id": "com.jxyytf.edgeglow",
+  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+  "upstream_version": "1.1",
+  "our_version": "1.1-zh1",
+  "author": "jxyytf",
+  "upstream_sha256": "898d0211cb87a03b4f3d09db601c4be945cac497c7e5176bb0c74a372d2c5db3"
+ },
+ {
+  "id": "com.jxyytf.zeppelin",
+  "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+  "upstream_version": "1.2",
+  "our_version": "1.2-zh1",
+  "author": "jxyytf",
+  "upstream_sha256": "f1ae17b89afe984adf91cabb86e051a05be08881385135fbb7707cb646acb08b"
  }
 ]
