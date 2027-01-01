@@ -3,8 +3,8 @@
   "name": "小写标签 · Lower (script port)",
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
-  "description": "将主屏幕标签与按钮标题的文字显示为小写。",
-  "section": "jbjfnb666",
+  "description": "将主屏幕标签与按钮标题的文字显示为小写。（同类「图标名称显隐」5 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "enabled",
