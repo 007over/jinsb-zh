@@ -1,10 +1,10 @@
 {
   "id": "com.xiaodoubao.doubletaplock",
-  "name": "DoubleTapLock 双击锁屏",
+  "name": "双击锁屏 · DoubleTapLock",
   "version": "1.0.3",
   "author": "小豆包",
-  "description": "双击主屏幕空白处锁屏，不用按侧边键。",
-  "section": "小豆包",
+  "description": "双击主屏幕空白处锁屏，不用按侧边键。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "key": "home",

@@ -3,8 +3,8 @@
   "name": "微信 iPad 登录+Duo120帧",
   "version": "3.1",
   "author": "YY",
-  "description": "照黄白助手拆解：钩微信内部 DeviceInfo 判定 isiPad/isiPhone/deviceType。需未登录注入。",
-  "section": "YY",
+  "description": "⚠️注意 · 微信 iPad 模式扫码登录伪装。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+  "section": "06 应用增强 · 微信",
   "app": "com.tencent.xin",
   "prefs": [
     {

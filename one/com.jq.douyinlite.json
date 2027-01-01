@@ -1,1 +1,16 @@
-{"name":"抖音净化 · 007over汉化","description":"抖音去广告","packages":[{"id":"com.jq.douyinlite","name":"抖音净化","version":"3.3-zh1","author":"JQ · 007over汉化","description":"抖音去广告","section":"JQ","file":"../packages/com.jq.douyinlite-3.3-zh1.json","sha256":"ec0846ca7900e3fd652738eced04389deb42cc7a6d432522d23b5403432a5f11"}]}
+{
+  "name": "抖音净化 · 007over汉化",
+  "description": "⚠️注意 · 抖音去广告",
+  "packages": [
+    {
+      "id": "com.jq.douyinlite",
+      "name": "抖音净化",
+      "version": "3.3-zh1",
+      "author": "JQ · 007over汉化",
+      "description": "⚠️注意 · 抖音去广告",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.jq.douyinlite-3.3-zh1.json",
+      "sha256": "d9d5701ae0828e9e3d8e8299ce905982d365870dd058faa750fb805b8b3ecbbd"
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "id": "io.github.jangcuber.jinsb.knockcontrol",
   "name": "敲击锁屏 · KnockControl",
   "version": "0.1.0-zh2",
-  "description": "双击或三击锁定屏幕（不含点亮/解锁），未经真机验证。",
-  "section": "jangcuber",
+  "description": "双击或三击锁定屏幕（不含点亮/解锁），未经真机验证。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "kind": "switch",

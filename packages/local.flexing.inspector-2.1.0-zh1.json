@@ -3,7 +3,7 @@
   "name": "FLEX 调试启动器 · FLEX Launcher and Explorer",
   "version": "2.1.0-zh1",
   "description": "在 SpringBoard 中调用已加载的原生 FLEX，含只读视图检查，不加载 dylib 也不安装手势。",
-  "section": "rmorozovs15",
+  "section": "09 系统工具",
   "prefs": [
     {
       "kind": "note",

@@ -3,7 +3,7 @@
   "name": "SF符号动画 · AnimatedSFSymbol",
   "version": "0.1.0-zh2",
   "description": "为主屏幕 SF Symbols 添加弹跳效果，未经真机验证。",
-  "section": "jangcuber",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "kind": "slider",

@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
   "description": "通知标题显示精确到达时间，而非相对时间。",
-  "section": "jbjfnb666",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "enabled",

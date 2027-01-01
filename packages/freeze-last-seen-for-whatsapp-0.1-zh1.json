@@ -3,8 +3,8 @@
   "name": "WhatsApp 隐身在线 · Freeze Last Seen for WhatsApp",
   "version": "0.1-zh1",
   "author": "jinsbTweaks、yedhu-afk · 007over汉化",
-  "description": "阻止 WhatsApp 上报在线状态（早期测试版、非官方，使用有账号受限风险）。",
-  "section": "yedhu-afk",
+  "description": "⚠️实验性 · 阻止 WhatsApp 上报在线状态（早期测试版、非官方，使用有账号受限风险）。",
+  "section": "06 应用增强 · 其他应用",
   "app": "net.whatsapp.WhatsApp",
   "prefs": [
     {

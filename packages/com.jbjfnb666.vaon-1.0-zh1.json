@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
   "description": "在 App 切换器卡片上显示电池百分比胶囊。",
-  "section": "jbjfnb666",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "enabled",

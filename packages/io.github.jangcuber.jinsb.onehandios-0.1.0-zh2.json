@@ -3,7 +3,7 @@
   "name": "单手手势 · OneHandiOS",
   "version": "0.1.0-zh2",
   "description": "从主屏幕右边缘向左滑动触发震动反馈，未经真机验证。",
-  "section": "jangcuber",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "kind": "slider",

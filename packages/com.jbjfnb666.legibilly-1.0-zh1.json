@@ -3,8 +3,8 @@
   "name": "锁屏日期变色 · LegiBilly14 (script port)",
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
-  "description": "自定义锁屏日期标签的颜色。",
-  "section": "jbjfnb666",
+  "description": "自定义锁屏日期标签的颜色。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "enabled",

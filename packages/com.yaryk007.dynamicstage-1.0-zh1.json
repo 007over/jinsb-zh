@@ -3,7 +3,7 @@
   "name": "iPhone 分屏 · Dynamic Stage",
   "version": "1.0-zh1",
   "author": "Yaryk007 · 007over汉化",
-  "section": "Yaryk007",
+  "section": "08 效率与手势",
   "description": "为 iPhone 带来 iPad 台前调度式分屏，拖动底部手柄将当前应用缩至上半屏，下方选择另一应用并排运行。",
   "prefs": [
     {

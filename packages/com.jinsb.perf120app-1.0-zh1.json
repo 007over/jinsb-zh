@@ -3,9 +3,9 @@
   "name": "应用120帧 · JinsbPerf 120",
   "version": "1.0-zh1",
   "author": "jinsb、ZDJDZDA · 007over汉化",
-  "section": "ZDJDZDA",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.yhhy.neon",
-  "description": "在应用内锁定 120 fps、开启 ProMotion 并将温度状态报告为正常，关闭应用后失效。",
+  "description": "在应用内锁定 120 fps、开启 ProMotion 并将温度状态报告为正常，关闭应用后失效。（目标应用：com.yhhy.neon）（同类「120Hz 高刷」7 选 1，勿同时启用）",
   "prefs": [
     {
       "key": "fps",

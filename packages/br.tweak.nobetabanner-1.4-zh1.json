@@ -3,8 +3,8 @@
   "name": "屏蔽测试版更新弹窗 · NoBetaBanner",
   "version": "1.4-zh1",
   "author": "gohu · 007over汉化",
-  "description": "屏蔽 iOS 测试版弹出的“有新 iOS 更新可用”提示。",
-  "section": "gohu",
+  "description": "⚠️实验性 · 屏蔽 iOS 测试版弹出的“有新 iOS 更新可用”提示。",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "enabled",

@@ -3,8 +3,8 @@
   "name": "隐藏小白条 · Hide Home Bar",
   "version": "1.0.0-zh1",
   "author": "MinePlayer16 (ported) · 007over汉化",
-  "description": "隐藏底部的 Home 指示条。",
-  "section": "MinePlayer16",
+  "description": "隐藏底部的 Home 指示条。（同类「小白条/手势条」7 选 1，勿同时启用）",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "enabled",

@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
   "description": "隐藏指定 Bundle ID 的应用图标，但保留其桌面网格位置。",
-  "section": "jbjfnb666",
+  "section": "07 隐私与隐藏",
   "prefs": [
     {
       "key": "enabled",
