@@ -1265,5 +1265,12 @@
     "upstream_version": "0.1.1",
     "our_version": "0.1.1-zh1",
     "author": ""
+  },
+  {
+    "id": "com.mrp0tat00.latchkey",
+    "upstream_source": "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Mr-P0tat00"
   }
 ]
