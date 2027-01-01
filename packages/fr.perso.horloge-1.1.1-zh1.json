@@ -1,0 +1,104 @@
+{
+  "id": "fr.perso.horloge",
+  "name": "Horloge 锁屏时钟",
+  "version": "1.1.1-zh1",
+  "author": "YV5B0",
+  "description": "锁屏显示中文日期、时间和电量，灵感来自 Lunajin（Skylo）。",
+  "section": "锁屏",
+  "prefs": [
+    {
+      "key": "position",
+      "title": "对齐方式",
+      "kind": "choice",
+      "default": "左",
+      "options": [
+        "左",
+        "居中",
+        "右"
+      ]
+    },
+    {
+      "key": "voirDate",
+      "title": "显示日期",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "voirBatterie",
+      "title": "显示电量",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "batterieCentree",
+      "title": "电量居中于时间下方",
+      "kind": "switch",
+      "default": true
+    },
+    {
+      "key": "tailleHeure",
+      "title": "时间大小",
+      "kind": "slider",
+      "default": 72,
+      "min": 40,
+      "max": 110,
+      "step": 1
+    },
+    {
+      "key": "tailleTexte",
+      "title": "日期与电量大小",
+      "kind": "slider",
+      "default": 22,
+      "min": 12,
+      "max": 34,
+      "step": 1
+    },
+    {
+      "key": "haut",
+      "title": "垂直偏移",
+      "kind": "slider",
+      "default": 0,
+      "min": -40,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "key": "marge",
+      "title": "两侧边距",
+      "kind": "slider",
+      "default": 24,
+      "min": 0,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "key": "opacite",
+      "title": "不透明度（%）",
+      "kind": "slider",
+      "default": 100,
+      "min": 10,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "couleur",
+      "title": "颜色（十六进制）",
+      "kind": "text",
+      "default": "FFFFFF"
+    },
+    {
+      "kind": "note",
+      "title": "与原时钟关联的小组件会随之隐藏。"
+    },
+    {
+      "kind": "note",
+      "title": "不要与 Lunajin 同时开启。"
+    },
+    {
+      "kind": "note",
+      "title": "作者 YV5B0 · Twitter/X：@YV5B0"
+    }
+  ],
+  "script": "// 汉化：choice 中文新值映射回原值，旧值直通（双值兼容）\ntry{var __zhO=pref;pref=function(k){var v=__zhO(k);var m={\"position\": {\"左\": \"Gauche\", \"居中\": \"Centre\", \"右\": \"Droite\"}};return (m[k]&&m[k][v]!==undefined)?m[k][v]:v;};}catch(e){}\n// Horloge FR : date, heure et batterie en français sur l'écran verrouillé.\nconst CLASSE = \"SBFLockScreenDateView\";\nconst TAG = 730200;            // le bloc ; ses trois lignes portent TAG+1, TAG+2, TAG+3\nlet actif = true, enCours = false, dernierTexte = \"\", derniereMinute = 0;\n\nconst nombre = cle => Number(pref(cle)) || 0;\nconst minuteActuelle = () => Math.floor(Date.now() / 60000);\n\n// ---- textes ----\nconst JOURS = [\"星期日\", \"星期一\", \"星期二\", \"星期三\", \"星期四\", \"星期五\", \"星期六\"];\nconst MOIS = [\"1月\", \"2月\", \"3月\", \"4月\", \"5月\", \"6月\", \"7月\", \"8月\", \"9月\", \"10月\", \"11月\", \"12月\"];\nfunction texteDate(d) {\n  const j = d.getDate();\n  return JOURS[d.getDay()] + \" \" + (j === 1 ? \"1er\" : j) + \" \" + MOIS[d.getMonth()];\n}\nconst texteHeure = d => String(d.getHours()).padStart(2, \"0\") + \":\" + String(d.getMinutes()).padStart(2, \"0\");\nfunction texteBatterie() {\n  const appareil = cls(\"UIDevice\").currentDevice();\n  appareil.setBatteryMonitoringEnabled_(true);\n  const niveau = appareil.batteryLevel(), etat = appareil.batteryState();\n  if (niveau < 0) return \"\";\n  const mot = etat === 3 ? \"已充满\" : etat === 2 ? \"充电中\" : \"电量\";\n  return mot + \" \" + Math.round(niveau * 100) + \" %\";\n}\nfunction lignes() {\n  const d = new Date();\n  return [pref(\"voirDate\") ? texteDate(d) : \"\", texteHeure(d), pref(\"voirBatterie\") ? texteBatterie() : \"\"];\n}\n\n// ---- vues ----\nfunction creerPile(hote) {\n  const pile = cls(\"UIView\").alloc().init();\n  pile.setTag_(TAG);\n  pile.setUserInteractionEnabled_(false);\n  for (let i = 1; i <= 3; i++) {\n    const ligne = cls(\"UILabel\").alloc().init();\n    ligne.setTag_(TAG + i);\n    ligne.setAdjustsFontSizeToFitWidth_(true);\n    pile.addSubview_(ligne);\n  }\n  whenGone(pile, \"removeFromSuperview\", 0);   // si jinsb se ferme, l'horloge d'iOS revient\n  hote.addSubview_(pile);\n  return pile;\n}\nfunction masquerOriginal(hote, masquer) {\n  for (const vue of hote.subviews()) {\n    if (vue.tag() === TAG || vue.isHidden() === masquer) continue;\n    if (masquer) whenGone(vue, \"setHidden:\", 0);\n    vue.setHidden_(masquer);\n  }\n}\nfunction teinte(alpha) {\n  const code = String(pref(\"couleur\") || \"\").replace(\"#\", \"\").trim();\n  const v = /^[0-9a-f]{6}$/i.test(code) ? parseInt(code, 16) : 0xffffff;\n  return cls(\"UIColor\").call(\"colorWithRed:green:blue:alpha:\", ((v >> 16) & 255) / 255, ((v >> 8) & 255) / 255, (v & 255) / 255, alpha);\n}\nfunction placer(hote, pile, textes) {\n  const parent = hote.superview(), cadre = hote.frame();\n  const largeur = parent ? parent.bounds()[2] : hote.bounds()[2];\n  const fenetre = hote.window(), encoche = Math.max(20, fenetre ? fenetre.safeAreaInsets()[0] : 47);\n  const marge = nombre(\"marge\");\n  let hauteur = 0;\n  textes.forEach((t, i) => { if (t) hauteur += Math.ceil(nombre(i === 1 ? \"tailleHeure\" : \"tailleTexte\") * 1.25); });\n  const voulu = [marge - (parent ? cadre[0] : 0), Math.max(0, encoche + 20 - cadre[1]) + nombre(\"haut\"), Math.max(80, largeur - 2 * marge), hauteur];\n  const actuel = pile.frame();\n  if (!voulu.some((v, i) => Math.abs(v - actuel[i]) > 0.5)) return false;\n  pile.setFrame_(voulu);\n  return true;\n}\nfunction remplir(pile, textes) {\n  const alignement = Math.max(0, [\"Gauche\", \"Centre\", \"Droite\"].indexOf(pref(\"position\")));\n  const alpha = nombre(\"opacite\") / 100, largeur = pile.bounds()[2];\n  let y = 0, centreHeure = largeur / 2;\n  textes.forEach((texte, i) => {\n    const ligne = pile.viewWithTag_(TAG + 1 + i), heure = i === 1;\n    ligne.setText_(texte);\n    ligne.setHidden_(!texte);\n    ligne.setTextAlignment_(alignement);\n    ligne.setFont_(cls(\"UIFont\").call(\"systemFontOfSize:weight:\", nombre(heure ? \"tailleHeure\" : \"tailleTexte\"), heure ? 0.4 : 0.23));\n    ligne.setTextColor_(teinte(heure ? alpha : alpha * 0.75));\n    if (!texte) return;\n    // chaque ligne a la largeur exacte de son texte, pour connaître le milieu de l'heure\n    const l = Math.min(largeur, Math.ceil(ligne.intrinsicContentSize()[0]) + 1);\n    const h = Math.ceil(nombre(heure ? \"tailleHeure\" : \"tailleTexte\") * 1.25);\n    let x = (largeur - l) * alignement / 2;\n    if (heure) centreHeure = x + l / 2;\n    if (i === 2 && pref(\"batterieCentree\")) x = Math.min(Math.max(0, centreHeure - l / 2), largeur - l);\n    ligne.setFrame_([x, y, l, h]);\n    y += h;\n  });\n}\nfunction suivreFondu(hote, pile) { pile.setAlpha_(hote.timeAlpha()); }\n\nfunction afficher(hote, textes, toutRefaire) {\n  let pile = hote.viewWithTag_(TAG);\n  const neuve = !pile;\n  if (neuve) pile = creerPile(hote);\n  const deplacee = placer(hote, pile, textes);\n  if (neuve || toutRefaire || deplacee) remplir(pile, textes);\n  masquerOriginal(hote, true);\n  suivreFondu(hote, pile);\n}\nfunction toutAfficher() {\n  if (!actif) return;\n  const textes = lignes();\n  dernierTexte = JSON.stringify(textes); derniereMinute = minuteActuelle();\n  for (const hote of views(CLASSE)) afficher(hote, textes, true);\n}\nfunction toutRetirer() {\n  for (const hote of views(CLASSE)) {\n    const pile = hote.viewWithTag_(TAG);\n    if (pile) pile.removeFromSuperview();\n    masquerOriginal(hote, false);\n  }\n}\n\n// ---- branchements ----\nhook(CLASSE, \"layoutSubviews\", (hote, orig) => {\n  orig();\n  if (!actif || enCours) return;\n  enCours = true;\n  try {\n    const change = !dernierTexte || derniereMinute !== minuteActuelle();\n    if (change) { dernierTexte = JSON.stringify(lignes()); derniereMinute = minuteActuelle(); }\n    afficher(hote, JSON.parse(dernierTexte), change);\n  } finally { enCours = false; }\n});\nhook(CLASSE, \"_updateLabelAlpha\", (hote, orig) => {   // fondu quand les notifications passent dessus\n  orig();\n  const pile = actif && hote.viewWithTag_(TAG);\n  if (pile) suivreFondu(hote, pile);\n});\nonPrefs(toutAfficher);\nonSwitch(etat => { actif = etat; etat ? toutAfficher() : toutRetirer(); });\nevery(5, () => { if (actif && JSON.stringify(lignes()) !== dernierTexte) toutAfficher(); });\ntoutAfficher();\nlog(\"Horloge FR : horloges trouvées\", views(CLASSE).length);\n",
+  "iconData": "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"
+}
