@@ -4,7 +4,7 @@
   "version": "1.2-zh1",
   "author": "JQ",
   "description": "七猫去广告",
-  "section": "应用",
+  "section": "净化去广告",
   "app": "com.yueyou.cyreader",
   "prefs": [
     {

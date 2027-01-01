@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Hann, after Ryan Nair",
   "description": "为 Messages 信息 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。",
-  "section": "动画",
+  "section": "动画与手势",
   "app": "com.apple.MobileSMS",
   "prefs": [
     {

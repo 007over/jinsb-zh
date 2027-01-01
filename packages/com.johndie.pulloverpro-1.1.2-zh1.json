@@ -4,7 +4,7 @@
   "version": "1.1.2-zh1",
   "author": "c1d3r, Jond_ie",
   "description": "把第二个应用拉到当前应用上方悬浮使用。长按把手可从最近应用或收藏中选择。原作 c1d3r。",
-  "section": "系统",
+  "section": "系统工具",
   "only": "bar",
   "prefs": [
     {

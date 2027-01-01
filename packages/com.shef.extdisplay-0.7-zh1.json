@@ -4,7 +4,7 @@
   "version": "0.7-zh1",
   "author": "Shef",
   "description": "外接屏幕：在外接显示场景中创建自己的 1920×1080 窗口，覆盖镜像画面。",
-  "section": "显示",
+  "section": "系统工具",
   "prefs": [
     {
       "key": "orient",

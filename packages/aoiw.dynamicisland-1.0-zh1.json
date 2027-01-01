@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Aoiw",
   "description": "在刘海处显示灵动岛风格状态胶囊：时间、信号、Wi-Fi 与电池。",
-  "section": "状态栏",
+  "section": "灵动岛",
   "prefs": [
     {
       "default": true,

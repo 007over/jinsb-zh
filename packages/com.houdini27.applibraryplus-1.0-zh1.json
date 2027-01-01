@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。",
-  "section": "主屏幕系统",
+  "section": "主屏幕",
   "prefs": [
     {
       "key": "opacity",

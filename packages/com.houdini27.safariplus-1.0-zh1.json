@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "Safari 工具栏控制：隐藏底部工具栏、紧凑控件。",
-  "section": "Safari",
+  "section": "应用增强",
   "app": "com.apple.mobilesafari",
   "prefs": [
     {

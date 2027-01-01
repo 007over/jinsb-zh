@@ -4,7 +4,7 @@
   "version": "1.0.1",
   "author": "lhhlzz",
   "description": "自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。",
-  "section": "自创插件",
+  "section": "状态栏",
   "prefs": [
     {
       "kind": "text",

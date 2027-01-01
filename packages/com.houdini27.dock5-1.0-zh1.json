@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "缩放 Dock 图标列表，不改变应用排布。",
-  "section": "主屏幕",
+  "section": "程序坞",
   "prefs": [
     {
       "key": "scale",

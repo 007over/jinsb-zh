@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "iOS 6 风格玻璃面板 Dock。",
-  "section": "主屏幕",
+  "section": "程序坞",
   "prefs": [
     {
       "key": "opacity",

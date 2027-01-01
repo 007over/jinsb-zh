@@ -4,7 +4,7 @@
   "version": "1.15-zh1",
   "author": "Alaaaya",
   "description": "增加 Dock 图标数量，支持多种形状和外观，并提供滑动与动态效果。",
-  "section": "Dock",
+  "section": "程序坞",
   "prefs": [
     {
       "key": "enabled",

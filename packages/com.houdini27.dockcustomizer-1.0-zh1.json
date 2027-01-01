@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "调节主屏幕 Dock 背景不透明度与圆角。",
-  "section": "主屏幕",
+  "section": "程序坞",
   "prefs": [
     {
       "key": "opacity",

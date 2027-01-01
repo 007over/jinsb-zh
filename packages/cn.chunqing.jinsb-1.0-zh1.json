@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "jinsb 移植（原作 cpdd18 / 纯情の助手）",
   "description": "在微信里拦截撤回消息：对方撤回的消息仍保留在聊天中。基于纯情の助手 2.0 的防撤回实现做简化移植。",
-  "section": "应用",
+  "section": "应用增强",
   "app": "com.tencent.xin",
   "prefs": [
     {

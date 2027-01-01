@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "实验性键盘外观：调节按键不透明度与圆角。",
-  "section": "键盘",
+  "section": "外观与界面",
   "prefs": [
     {
       "key": "keyOpacity",

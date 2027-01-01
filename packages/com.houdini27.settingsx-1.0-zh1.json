@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "「设置」列表外观：单元格圆角、隐藏分隔线。",
-  "section": "设置",
+  "section": "外观与界面",
   "app": "com.apple.Preferences",
   "prefs": [
     {

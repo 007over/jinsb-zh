@@ -4,7 +4,7 @@
   "version": "1.1.0-zh1",
   "author": "Jond_ie",
   "description": "程序坞最多放六个应用，旁边带最近使用与 App 资源库，像 iPad 一样。仅主屏幕。源自 nahtedetihw 的 FloatingDockXVI 创意。",
-  "section": "主屏幕",
+  "section": "程序坞",
   "prefs": [
     {
       "key": "icons",

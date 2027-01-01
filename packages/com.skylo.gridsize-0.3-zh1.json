@@ -4,7 +4,7 @@
   "version": "0.3-zh1",
   "author": "Skylo",
   "description": "设置主屏幕图标的列数、行数及大小。",
-  "section": "桌面",
+  "section": "主屏幕",
   "prefs": [
     {
       "key": "columns",

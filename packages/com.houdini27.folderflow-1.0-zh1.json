@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "自定义文件夹面板形状、不透明度与图标网格缩放。",
-  "section": "文件夹",
+  "section": "主屏幕",
   "prefs": [
     {
       "key": "radius",

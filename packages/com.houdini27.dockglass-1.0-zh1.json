@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "自定义 Dock 透明度、模糊呈现与圆角。",
-  "section": "主屏幕系统",
+  "section": "程序坞",
   "prefs": [
     {
       "key": "opacity",

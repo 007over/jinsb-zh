@@ -4,7 +4,7 @@
   "version": "1.1.1-zh1",
   "author": "Jond_ie",
   "description": "分别隐藏锁屏的手电筒与相机按钮、时间、日期或状态栏，每个都有独立开关。",
-  "section": "锁屏",
+  "section": "净化去广告",
   "prefs": [
     {
       "key": "buttons",

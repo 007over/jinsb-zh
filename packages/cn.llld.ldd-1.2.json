@@ -4,7 +4,7 @@
   "version": "1.2",
   "author": "来了老弟",
   "description": "调节灵动岛（SBSystemApertureWindow）的左右/上下偏移，以及大小（transform 的 a/d 值）。",
-  "section": "界面",
+  "section": "灵动岛",
   "prefs": [
     {
       "key": "kqlddhx",
