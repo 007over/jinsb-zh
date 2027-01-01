@@ -1,0 +1,1269 @@
+[
+  {
+    "id": "aoiw.dockalpha",
+    "upstream_source": "https://raw.githubusercontent.com/AoiwWSG/aoiw-jinsb-source/main/repo.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "Aoiw"
+  },
+  {
+    "id": "aoiw.duohome",
+    "upstream_source": "https://raw.githubusercontent.com/AoiwWSG/aoiw-jinsb-source/main/repo.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "Aoiw"
+  },
+  {
+    "id": "aoiw.dynamicisland",
+    "upstream_source": "https://raw.githubusercontent.com/AoiwWSG/aoiw-jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Aoiw"
+  },
+  {
+    "id": "aoiw.labelalpha",
+    "upstream_source": "https://raw.githubusercontent.com/AoiwWSG/aoiw-jinsb-source/main/repo.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "Aoiw"
+  },
+  {
+    "id": "aoiw.snowfall",
+    "upstream_source": "https://raw.githubusercontent.com/AoiwWSG/aoiw-jinsb-source/main/repo.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "Aoiw"
+  },
+  {
+    "id": "be.kobe.clearfolders",
+    "upstream_source": "https://raw.githubusercontent.com/TheTeacherK/jinsb-repo/main/repo.json",
+    "upstream_version": "0.2.1",
+    "our_version": "0.2.1-zh1",
+    "author": "Kobe"
+  },
+  {
+    "id": "cn.animspeed.jinsb",
+    "upstream_source": "https://raw.githubusercontent.com/a2058668308-oss/jinsb-source/main/repo.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1",
+    "author": "jinsb 移植"
+  },
+  {
+    "id": "cn.chunqing.jinsb",
+    "upstream_source": "https://raw.githubusercontent.com/a2058668308-oss/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "jinsb 移植（原作 cpdd18 / 纯情の助手）"
+  },
+  {
+    "id": "cn.glasser.jinsb",
+    "upstream_source": "https://raw.githubusercontent.com/a2058668308-oss/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0",
+    "author": "jinsb 移植（原作 Mr-P0tat00 / Glasser）"
+  },
+  {
+    "id": "cn.hidesn.jinsb",
+    "upstream_source": "https://raw.githubusercontent.com/a2058668308-oss/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "jinsb 移植（原作 ichitaso / HideSerialNumber）"
+  },
+  {
+    "id": "cn.llld.ldd",
+    "upstream_source": "https://raw.githubusercontent.com/a2058668308-oss/jinsb-source/main/repo.json",
+    "upstream_version": "1.2",
+    "our_version": "1.2",
+    "author": "来了老弟"
+  },
+  {
+    "id": "cn.metalhud.jinsb",
+    "upstream_source": "https://raw.githubusercontent.com/a2058668308-oss/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0",
+    "author": "jinsb 移植"
+  },
+  {
+    "id": "cn.nodim.jinsb",
+    "upstream_source": "https://raw.githubusercontent.com/a2058668308-oss/jinsb-source/main/repo.json",
+    "upstream_version": "1.4",
+    "our_version": "1.4",
+    "author": "jinsb 移植"
+  },
+  {
+    "id": "com.34306.cleardock",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
+    "author": "34306"
+  },
+  {
+    "id": "com.34306.duobar",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "2.0-beta.1",
+    "our_version": "2.0-beta.1-zh1",
+    "author": "34306"
+  },
+  {
+    "id": "com.34306.lockhtml",
+    "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "jxyytf"
+  },
+  {
+    "id": "com.34306.videolockscreen",
+    "upstream_source": "https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json",
+    "upstream_version": "1.8",
+    "our_version": "1.8-zh1",
+    "author": "jxyytf"
+  },
+  {
+    "id": "com.adnan120hz.applibraryfrosted",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.5",
+    "our_version": "1.0.5-zh1",
+    "author": "Adnan (adnan120hz)"
+  },
+  {
+    "id": "com.adnan120hz.ccblurrestore",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.3.2",
+    "our_version": "1.3.2-zh1",
+    "author": "Adnan (adnan120hz)"
+  },
+  {
+    "id": "com.adnan120hz.dockfrosted",
+    "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+    "upstream_version": "1.0.8",
+    "our_version": "1.0.8-zh1",
+    "author": "Adnan (adnan120hz)"
+  },
+  {
+    "id": "com.afnas.badgehider",
+    "upstream_source": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",
+    "upstream_version": "0.2",
+    "our_version": "0.2-zh1",
+    "author": "Afnas"
+  },
+  {
+    "id": "com.alaaya.arcdock",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/alaa.json",
+    "upstream_version": "1.15",
+    "our_version": "1.15-zh1",
+    "author": "Alaaaya"
+  },
+  {
+    "id": "com.alaaya.dockmotion",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/alaa.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Alaaaya"
+  },
+  {
+    "id": "com.alaaya.hidebar",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/alaa.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Alaaaya"
+  },
+  {
+    "id": "com.alaaya.islandpets",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/alaa.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "Alaaaya"
+  },
+  {
+    "id": "com.alaaya.milkywaypro",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/alaa.json",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
+    "author": "Alaaaya"
+  },
+  {
+    "id": "com.alaaya.switcherstyle",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/alaa.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Alaaaya"
+  },
+  {
+    "id": "com.amania.islandoffset",
+    "upstream_source": "https://raw.githubusercontent.com/amania-Jailbreak/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "amania"
+  },
+  {
+    "id": "com.amania.videowallpaper",
+    "upstream_source": "https://raw.githubusercontent.com/amania-Jailbreak/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "amania"
+  },
+  {
+    "id": "com.boshao.wechatlite",
+    "upstream_source": "https://raw.githubusercontent.com/boshao1996/jinsb-wechatlite/main/repo.json",
+    "upstream_version": "0.3",
+    "our_version": "0.3-zh1",
+    "author": "boshao1996"
+  },
+  {
+    "id": "com.charlesqin7.nethudadaptive",
+    "upstream_source": "https://raw.githubusercontent.com/charlesqin7/jinsb-vpnindicator/main/docs/repo.json",
+    "upstream_version": "1.0.3",
+    "our_version": "1.0.3-zh1",
+    "author": "charlesqin7"
+  },
+  {
+    "id": "com.charlesqin7.secondplus",
+    "upstream_source": "https://raw.githubusercontent.com/charlesqin7/jinsb-vpnindicator/main/docs/repo.json",
+    "upstream_version": "1.1.0",
+    "our_version": "1.1.0-zh1",
+    "author": "charlesqin7"
+  },
+  {
+    "id": "com.charlesqin7.vpnindicator",
+    "upstream_source": "https://raw.githubusercontent.com/charlesqin7/jinsb-vpnindicator/main/docs/repo.json",
+    "upstream_version": "1.1.1",
+    "our_version": "1.1.1-zh1",
+    "author": "charlesqin7"
+  },
+  {
+    "id": "com.cla33ic.dockplus",
+    "upstream_source": "https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json",
+    "upstream_version": "1.0.1",
+    "our_version": "1.0.1-zh1",
+    "author": "cla33ic"
+  },
+  {
+    "id": "com.cla33ic.lockicon",
+    "upstream_source": "https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json",
+    "upstream_version": "1.2.1",
+    "our_version": "1.2.1-zh1",
+    "author": "cla33ic"
+  },
+  {
+    "id": "com.custom.sbsize",
+    "upstream_source": "https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json",
+    "upstream_version": "2.2",
+    "our_version": "2.2-zh1",
+    "author": "H250604"
+  },
+  {
+    "id": "com.custom.sidedock",
+    "upstream_source": "https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "H250604"
+  },
+  {
+    "id": "com.darksword.motion",
+    "upstream_source": "https://raw.githubusercontent.com/AshwinNarayanan2011/motion-jinsb/main/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Johnny Corbett & Joel Einbinder (2012); jinsb port"
+  },
+  {
+    "id": "com.hann.battery26",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "2.1",
+    "our_version": "2.1-zh1",
+    "author": "Hann"
+  },
+  {
+    "id": "com.hann.cask.appstore",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.files",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.mail",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.messages",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.music",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.notes",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.photos",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.qq",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.safari",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.settings",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.springboard",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.cask.wechat",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann, after Ryan Nair"
+  },
+  {
+    "id": "com.hann.glassisland",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann"
+  },
+  {
+    "id": "com.hann.noglassborder",
+    "upstream_source": "https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Hann"
+  },
+  {
+    "id": "com.houdini27.aboutcustomizer",
+    "upstream_source": "",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.applibraryplus",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.batterylab",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.batterypill",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.boldersreborn",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.ccenhancer",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.ccsquircle",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.classicfolders2",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.cleanlabels",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.controlx",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.depthx",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.dock5",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.dockcustomizer",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.dockglass",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.ersatz",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.floatingclock",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.foldercustomizer",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.folderflow",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.ghosticons",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.gridmaster",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.iconify",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.iconshapes",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.ios6dock",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.keyflow",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.lockscreenx",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.multitaskx",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.nobadges",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.nonewdots",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.noticenter",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.notifyx",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.retroos",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.safariplus",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.settingsplus",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.settingsx",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.solo",
+    "upstream_source": "",
+    "upstream_version": "0.1",
+    "our_version": "0.1-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.springmotion",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.squarelock",
+    "upstream_source": "",
+    "upstream_version": "0.2",
+    "our_version": "0.2-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.statusbarcustomizer",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.statuskit",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.statusplus",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.switcherplus",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.velvet",
+    "upstream_source": "",
+    "upstream_version": "0.1",
+    "our_version": "0.1-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.houdini27.volumex",
+    "upstream_source": "",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Houdini27"
+  },
+  {
+    "id": "com.jaxson.wx.antirecall",
+    "upstream_source": "https://raw.githubusercontent.com/JaxsonWang/jinsb-tweaks/main/public/repo.json",
+    "upstream_version": "1.1.0",
+    "our_version": "1.1.0",
+    "author": "Jaxson"
+  },
+  {
+    "id": "com.johndie.appdata",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.1.1",
+    "our_version": "1.1.1-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.bounceit",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.0.1",
+    "our_version": "1.0.1-zh1",
+    "author": "Jake James, Jond_ie"
+  },
+  {
+    "id": "com.johndie.cleanlock",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.1.1",
+    "our_version": "1.1.1-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.dotbadges",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.2.0",
+    "our_version": "1.2.0-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.edgelauncher",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.1.1",
+    "our_version": "1.1.1-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.faceskip",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.floatingdock",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.1.0",
+    "our_version": "1.1.0-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.iconshapes",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.0.3",
+    "our_version": "1.0.3-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.noapplibrary",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.nocameraswipe",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.nodockbackground",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.nohomebar",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.1.0",
+    "our_version": "1.1.0-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.pulloverpro",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.1.2",
+    "our_version": "1.1.2-zh1",
+    "author": "c1d3r, Jond_ie"
+  },
+  {
+    "id": "com.johndie.taptolock",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.johndie.triggrlite",
+    "upstream_source": "https://jond-ie.github.io/jinsb-repo",
+    "upstream_version": "1.0.6",
+    "our_version": "1.0.6-zh1",
+    "author": "Jond_ie"
+  },
+  {
+    "id": "com.jq.douyinlite",
+    "upstream_source": "https://jqjunqi.github.io/jinsb-source/",
+    "upstream_version": "3.3",
+    "our_version": "3.3-zh1",
+    "author": "JQ"
+  },
+  {
+    "id": "com.jq.fanqielite",
+    "upstream_source": "https://jqjunqi.github.io/jinsb-source/",
+    "upstream_version": "1.5",
+    "our_version": "1.5-zh1",
+    "author": "JQ"
+  },
+  {
+    "id": "com.jq.qimaolite",
+    "upstream_source": "https://jqjunqi.github.io/jinsb-source/",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
+    "author": "JQ"
+  },
+  {
+    "id": "com.jq.spotifylite",
+    "upstream_source": "https://jqjunqi.github.io/jinsb-source/",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "JQ"
+  },
+  {
+    "id": "com.jq.wechatstep",
+    "upstream_source": "https://jqjunqi.github.io/jinsb-source/",
+    "upstream_version": "3.4.14",
+    "our_version": "3.4.14-zh1",
+    "author": "JQ"
+  },
+  {
+    "id": "com.jq.youtubelite",
+    "upstream_source": "https://jqjunqi.github.io/jinsb-source/",
+    "upstream_version": "1.8",
+    "our_version": "1.8-zh1",
+    "author": "JQ"
+  },
+  {
+    "id": "com.langshiyunyi.fluidity",
+    "upstream_source": "https://raw.githubusercontent.com/langshiyunyi/jinsb-source/main/repo.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "RomashkaTea"
+  },
+  {
+    "id": "com.lhhlzz.clockformat",
+    "upstream_source": "https://raw.githubusercontent.com/lhhlzz/JinSource/main/docs/repo.json",
+    "upstream_version": "1.0.1",
+    "our_version": "1.0.1",
+    "author": "lhhlzz"
+  },
+  {
+    "id": "com.lhhlzz.duobarring.dualsim",
+    "upstream_source": "https://raw.githubusercontent.com/lhhlzz/JinSource/main/docs/repo.json",
+    "upstream_version": "1.1.2",
+    "our_version": "1.1.2",
+    "author": "lhhlzz"
+  },
+  {
+    "id": "com.lober26.anitime",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/lober.json",
+    "upstream_version": "0.1.3",
+    "our_version": "0.1.3-zh1",
+    "author": "Lober26 · AniTime by yan"
+  },
+  {
+    "id": "com.lober26.clockfix",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/lober.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Lober26"
+  },
+  {
+    "id": "com.lober26.dockplus",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/lober.json",
+    "upstream_version": "0.1.1",
+    "our_version": "0.1.1-zh1",
+    "author": "Lober26"
+  },
+  {
+    "id": "com.lober26.duobar.capsule",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/lober.json",
+    "upstream_version": "1.1.0",
+    "our_version": "1.1.0-zh1",
+    "author": "Lober26"
+  },
+  {
+    "id": "com.lober26.duobar.ring",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/lober.json",
+    "upstream_version": "1.1.0",
+    "our_version": "1.1.0-zh1",
+    "author": "Lober26"
+  },
+  {
+    "id": "com.local.islandbreath",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/dynamic.json",
+    "upstream_version": "4.3",
+    "our_version": "4.3-zh1",
+    "author": "me"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.discord",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.facebook",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.instagram",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.reddit",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.spotify",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.telegram",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.tiktok",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.whatsapp",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.x",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.cask3.youtube",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.gravitylite",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.iconradius",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.mrp0tat00.timemover",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/duobar.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Mr-P0tat00"
+  },
+  {
+    "id": "com.nightvibes33.appdata",
+    "upstream_source": "",
+    "upstream_version": "1.2.7",
+    "our_version": "1.2.7-zh1",
+    "author": "ZYN"
+  },
+  {
+    "id": "com.nightvibes33.noisland",
+    "upstream_source": "",
+    "upstream_version": "1.0.5",
+    "our_version": "1.0.5-zh1",
+    "author": "ZYN"
+  },
+  {
+    "id": "com.nightvibes33.notodayview",
+    "upstream_source": "",
+    "upstream_version": "1.0.5",
+    "our_version": "1.0.5-zh1",
+    "author": "ZYN"
+  },
+  {
+    "id": "com.shef.batterytint",
+    "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Shef"
+  },
+  {
+    "id": "com.shef.carriertext",
+    "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
+    "author": "Shef"
+  },
+  {
+    "id": "com.shef.extdisplay",
+    "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
+    "upstream_version": "0.7",
+    "our_version": "0.7-zh1",
+    "author": "Shef"
+  },
+  {
+    "id": "com.shef.nobadges",
+    "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Shef"
+  },
+  {
+    "id": "com.shef.nobattery",
+    "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Shef"
+  },
+  {
+    "id": "com.shef.nobolt",
+    "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Shef"
+  },
+  {
+    "id": "com.shef.noclock",
+    "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Shef"
+  },
+  {
+    "id": "com.shef.nostatusbar",
+    "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Shef"
+  },
+  {
+    "id": "com.skylo.atrialite",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
+    "upstream_version": "0.4",
+    "our_version": "0.4-zh1",
+    "author": "Skylo"
+  },
+  {
+    "id": "com.skylo.batterybuddy",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
+    "upstream_version": "0.2",
+    "our_version": "0.2-zh1",
+    "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo"
+  },
+  {
+    "id": "com.skylo.gridsize",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
+    "upstream_version": "0.3",
+    "our_version": "0.3-zh1",
+    "author": "Skylo"
+  },
+  {
+    "id": "com.skylo.lunajin",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
+    "upstream_version": "0.2",
+    "our_version": "0.2-zh1",
+    "author": "Skylo"
+  },
+  {
+    "id": "com.skylo.nowplaying",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
+    "upstream_version": "0.3",
+    "our_version": "0.3-zh1",
+    "author": "Skylo"
+  },
+  {
+    "id": "com.user.edgelauncher",
+    "upstream_source": "https://raw.githubusercontent.com/Echtar/Launcher/main/repo.json",
+    "upstream_version": "2.0",
+    "our_version": "2.0-zh1",
+    "author": "You"
+  },
+  {
+    "id": "com.yan.doubletaplock",
+    "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Yan"
+  },
+  {
+    "id": "com.yan.hello",
+    "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+    "upstream_version": "1.0.1",
+    "our_version": "1.0.1-zh1",
+    "author": "Yan"
+  },
+  {
+    "id": "com.yan.hidedock",
+    "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+    "upstream_version": "1.0.9",
+    "our_version": "1.0.9-zh1",
+    "author": "Yan"
+  },
+  {
+    "id": "com.yan.hidenewappdots",
+    "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Yan"
+  },
+  {
+    "id": "com.yan.hidewidgetlabels",
+    "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+    "upstream_version": "1.0.3",
+    "our_version": "1.0.3-zh1",
+    "author": "Yan"
+  },
+  {
+    "id": "com.yan.quietstatus",
+    "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "Yan"
+  },
+  {
+    "id": "fr.perso.heuredate",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.0.1",
+    "our_version": "1.0.1-zh1",
+    "author": "YV5B0"
+  },
+  {
+    "id": "fr.perso.horloge",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.1.1",
+    "our_version": "1.1.1-zh1",
+    "author": "YV5B0"
+  },
+  {
+    "id": "fr.yv5b0.badges",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
+    "author": "YV5B0"
+  },
+  {
+    "id": "fr.yv5b0.hidebar",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "Alaaaya ; version FR : YV5B0"
+  },
+  {
+    "id": "fr.yv5b0.testtheme",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
+    "author": "YV5B0"
+  },
+  {
+    "id": "hvrizxn.animeclock",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/hvrizxn.json",
+    "upstream_version": "4.3.0",
+    "our_version": "4.3.0-zh1",
+    "author": "rAze-ux"
+  },
+  {
+    "id": "io.github.elixss.cameraclick",
+    "upstream_source": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "elixss"
+  },
+  {
+    "id": "io.github.mattisklein.appinfo",
+    "upstream_source": "https://raw.githubusercontent.com/mattisklein/jinsb-source/main/repo.json",
+    "upstream_version": "0.2.1",
+    "our_version": "0.2.1-zh1",
+    "author": "mattisklein"
+  },
+  {
+    "id": "io.github.mattisklein.dawn.display",
+    "upstream_source": "https://raw.githubusercontent.com/mattisklein/jinsb-source/main/repo.json",
+    "upstream_version": "0.2.3",
+    "our_version": "0.2.3-zh1",
+    "author": "mattisklein"
+  },
+  {
+    "id": "io.github.mattisklein.orbitdock",
+    "upstream_source": "https://raw.githubusercontent.com/mattisklein/jinsb-source/main/repo.json",
+    "upstream_version": "0.1.1",
+    "our_version": "0.1.1-zh1",
+    "author": "mattisklein"
+  },
+  {
+    "id": "io.github.mattisklein.seconds.bar",
+    "upstream_source": "https://raw.githubusercontent.com/mattisklein/jinsb-source/main/repo.json",
+    "upstream_version": "0.2.2",
+    "our_version": "0.2.2-zh1",
+    "author": "mattisklein"
+  },
+  {
+    "id": "local.clockline.time",
+    "upstream_source": "https://raw.githubusercontent.com/skoobertsigma/clockline/main/docs/repo.json",
+    "upstream_version": "0.3.1",
+    "our_version": "0.3.1-zh1",
+    "author": "skoobertsigma"
+  },
+  {
+    "id": "local.duobar.capsule.dualsim",
+    "upstream_source": "https://raw.githubusercontent.com/x-dr/jinsb-source/main/source.json",
+    "upstream_version": "1.2.4",
+    "our_version": "1.2.4-zh1",
+    "author": "Lober26（原作） / 非官方修改版"
+  },
+  {
+    "id": "local.nethud.contrast",
+    "upstream_source": "https://raw.githubusercontent.com/x-dr/jinsb-source/main/source.json",
+    "upstream_version": "1.3.2",
+    "our_version": "1.3.2-zh1",
+    "author": "x-dr"
+  },
+  {
+    "id": "pink.rin.batterygif",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/rin.json",
+    "upstream_version": "1.0.0",
+    "our_version": "1.0.0-zh1",
+    "author": "SimplyRin"
+  },
+  {
+    "id": "springboardaccents.badgetint",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/accents.json",
+    "upstream_version": "0.2.1",
+    "our_version": "0.2.1-zh1",
+    "author": ""
+  },
+  {
+    "id": "springboardaccents.lowbatteryclock",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/accents.json",
+    "upstream_version": "0.1.1",
+    "our_version": "0.1.1-zh1",
+    "author": ""
+  },
+  {
+    "id": "springboardaccents.quietbar",
+    "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/accents.json",
+    "upstream_version": "0.1.1",
+    "our_version": "0.1.1-zh1",
+    "author": ""
+  }
+]
