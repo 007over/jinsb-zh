@@ -1,1 +1,16 @@
-{"name":"SpringMotion 主屏幕动画速度 · 007over汉化","description":"调节主屏幕图标与文件夹动画速度，可减少图标弹跳。","packages":[{"id":"com.houdini27.springmotion","name":"SpringMotion 主屏幕动画速度","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"调节主屏幕图标与文件夹动画速度，可减少图标弹跳。","section":"Houdini27","file":"../packages/com.houdini27.springmotion-1.0-zh1.json","sha256":"1cecace5e4b20ed6d2a5d96284c2251daa258ef60bc5008f5d3faa97411c5b48"}]}
+{
+  "name": "主屏幕动画速度 · SpringMotion · 007over汉化",
+  "description": "⚠️实验性 · 调节主屏幕图标与文件夹动画速度，可减少图标弹跳。（同类「动画速度」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.springmotion",
+      "name": "主屏幕动画速度 · SpringMotion",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 调节主屏幕图标与文件夹动画速度，可减少图标弹跳。（同类「动画速度」5 选 1，勿同时启用）",
+      "section": "10 外观动画",
+      "file": "../packages/com.houdini27.springmotion-1.0-zh1.json",
+      "sha256": "68b4d229d76088a1045c489e19612789f4094a0c2930ba88fea6c82d2cfedd3e"
+    }
+  ]
+}

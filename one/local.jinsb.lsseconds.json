@@ -1,1 +1,16 @@
-{"name":"锁屏秒数 · LSSeconds · 007over汉化","description":"在锁屏与状态栏显示秒数，未经真机验证。","packages":[{"id":"local.jinsb.lsseconds","name":"锁屏秒数 · LSSeconds","version":"0.1.0-zh2","author":"jangcuber · 007over汉化","description":"在锁屏与状态栏显示秒数，未经真机验证。","section":"jangcuber","file":"../packages/local.jinsb.lsseconds-0.1.0-zh2.json","sha256":"0e97e9efe02ec2f89e066c7dcd7b58dd2b9d199fe05dd0a1e4b0e15032ae62e4"}]}
+{
+  "name": "锁屏秒数 · LSSeconds · 007over汉化",
+  "description": "⚠️实验性 · 在锁屏与状态栏显示秒数，未经真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "local.jinsb.lsseconds",
+      "name": "锁屏秒数 · LSSeconds",
+      "version": "0.1.0-zh2",
+      "author": "jangcuber · 007over汉化",
+      "description": "⚠️实验性 · 在锁屏与状态栏显示秒数，未经真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/local.jinsb.lsseconds-0.1.0-zh2.json",
+      "sha256": "5c1a40444aac2f2e2c065fcca2250632c44905e70c951ed956c84ab4e5ccbf87"
+    }
+  ]
+}

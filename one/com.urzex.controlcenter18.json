@@ -1,1 +1,16 @@
-{"name":"iOS 18 风格控制中心 · ControlCenter18 · 007over汉化","description":"在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。","packages":[{"id":"com.urzex.controlcenter18","name":"iOS 18 风格控制中心 · ControlCenter18","version":"2.0.0-zh1","author":"urzex-cool · iOS 18 Control Center for jinsb · 007over汉化","description":"在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。","section":"urzex-cool","file":"../packages/com.urzex.controlcenter18-2.0.0-zh1.json","sha256":"85829c0d032d29b9bf52a2070e73a4dbc5688afc2ff20164a206fffd0d41a1d3"}]}
+{
+  "name": "iOS 18 风格控制中心 · ControlCenter18 · 007over汉化",
+  "description": "在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.urzex.controlcenter18",
+      "name": "iOS 18 风格控制中心 · ControlCenter18",
+      "version": "2.0.0-zh1",
+      "author": "urzex-cool · iOS 18 Control Center for jinsb · 007over汉化",
+      "description": "在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。（同类「控制中心样式」9 选 1，勿同时启用）",
+      "section": "05 控制中心",
+      "file": "../packages/com.urzex.controlcenter18-2.0.0-zh1.json",
+      "sha256": "60784205bd029a3b83f74f6831318c2ef7bb4ada987e67c3ca0bd3b42247f3b3"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"SafariPlus Safari 工具栏 · 007over汉化","description":"Safari 工具栏控制：隐藏底部工具栏、紧凑控件。","packages":[{"id":"com.houdini27.safariplus","name":"SafariPlus Safari 工具栏","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"Safari 工具栏控制：隐藏底部工具栏、紧凑控件。","section":"Houdini27","file":"../packages/com.houdini27.safariplus-1.0-zh1.json","sha256":"83e301d1a043ad11182c93fa4835de7a53513f9d12a69f76fe05797167c2435c"}]}
+{
+  "name": "工具栏 · SafariPlus Safari · 007over汉化",
+  "description": "⚠️实验性 · Safari 工具栏控制：隐藏底部工具栏、紧凑控件。",
+  "packages": [
+    {
+      "id": "com.houdini27.safariplus",
+      "name": "工具栏 · SafariPlus Safari",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · Safari 工具栏控制：隐藏底部工具栏、紧凑控件。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.houdini27.safariplus-1.0-zh1.json",
+      "sha256": "5683db6903e1d85fbe620cf637bbf282f1ba45261c76a3d0fd20e6b1ae901292"
+    }
+  ]
+}

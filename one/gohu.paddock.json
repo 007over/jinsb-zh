@@ -1,1 +1,16 @@
-{"name":"iPad 风格 Dock · PadDock · 007over汉化","description":"实验性：在 iPhone 上使用 iPad 风格的 Dock。","packages":[{"id":"gohu.paddock","name":"iPad 风格 Dock · PadDock","version":"0.1-zh1","author":"gohu · 007over汉化","description":"实验性：在 iPhone 上使用 iPad 风格的 Dock。","section":"gohu","file":"../packages/gohu.paddock-0.1-zh1.json","sha256":"2f531317617c5d0213f030584f45d8ce0fa1ea46fcf4e944c0b864f4785a9ee8"}]}
+{
+  "name": "iPad 风格 Dock · PadDock · 007over汉化",
+  "description": "⚠️实验性 · 实验性：在 iPhone 上使用 iPad 风格的 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "gohu.paddock",
+      "name": "iPad 风格 Dock · PadDock",
+      "version": "0.1-zh1",
+      "author": "gohu · 007over汉化",
+      "description": "⚠️实验性 · 实验性：在 iPhone 上使用 iPad 风格的 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/gohu.paddock-0.1-zh1.json",
+      "sha256": "117cc7a296c476e3122112b814a1980e101db1a051f669d5113c42188ce3bda0"
+    }
+  ]
+}

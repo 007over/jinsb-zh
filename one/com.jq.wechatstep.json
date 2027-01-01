@@ -1,1 +1,17 @@
-{"name":"微信增强 · 007over汉化","description":"步数、朋友圈转发、语音转发","packages":[{"id":"com.jq.wechatstep","name":"微信增强","version":"3.4.27-zh1","author":"JQ · 007over汉化","description":"步数、朋友圈转发、语音转发","section":"JQ","file":"../packages/com.jq.wechatstep-3.4.27-zh1.json","sha256":"08dfe3b87b41dfb114da0a9a9978f3dcd4ceb76e6b0cebb3d511aa108910f846"}]}
+{
+  "name": "微信增强 · 007over汉化",
+  "description": "⚠️注意 · 步数、朋友圈转发、语音转发",
+  "packages": [
+    {
+      "id": "com.jq.wechatstep",
+      "name": "微信增强",
+      "version": "3.4.31-zh1",
+      "author": "JQ · 007over汉化",
+      "description": "⚠️注意 · 步数、朋友圈转发、语音转发",
+      "section": "06 应用增强 · 微信",
+      "file": "../packages/com.jq.wechatstep-3.4.31-zh1.json",
+      "sha256": "647eb976126c818dadbbd6182c6ef16292da306527db136a86d9b548d4faeae7",
+      "app": "com.tencent.xin"
+    }
+  ]
+}

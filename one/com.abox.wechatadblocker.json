@@ -1,1 +1,16 @@
-{"name":"微信去广告 (WeChat Ad Blocker) · 007over汉化","description":"微信公众号、朋友圈、视频号与开屏广告拦截。","packages":[{"id":"com.abox.wechatadblocker","name":"微信去广告 (WeChat Ad Blocker)","version":"1.1.8","author":"abox.plus、cz2028","description":"微信公众号、朋友圈、视频号与开屏广告拦截。","section":"cz2028","file":"../packages/com.abox.wechatadblocker-1.1.8.json","sha256":"f3eb869953217039e31584b1c35eabba7632d2b9910e555da8e03aa797e723a0"}]}
+{
+  "name": "微信去广告 (WeChat Ad Blocker) · 007over汉化",
+  "description": "微信公众号、朋友圈、视频号与开屏广告拦截。",
+  "packages": [
+    {
+      "id": "com.abox.wechatadblocker",
+      "name": "微信去广告 (WeChat Ad Blocker)",
+      "version": "1.1.8",
+      "author": "abox.plus、cz2028",
+      "description": "微信公众号、朋友圈、视频号与开屏广告拦截。",
+      "section": "06 应用增强 · 微信",
+      "file": "../packages/com.abox.wechatadblocker-1.1.8.json",
+      "sha256": "18d2bc7ae934c0507187d9c8715e70a2927bb154bcbf41202a05a21b7f15e53a"
+    }
+  ]
+}

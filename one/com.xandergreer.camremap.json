@@ -1,1 +1,16 @@
-{"name":"相机键重映射 · Camera Remap · 007over汉化","description":"重映射 iPhone 16/17 的相机控制键，按下执行自选动作而非打开相机。","packages":[{"id":"com.xandergreer.camremap","name":"相机键重映射 · Camera Remap","version":"1.1-zh1","author":"xandergreer · 007over汉化","description":"重映射 iPhone 16/17 的相机控制键，按下执行自选动作而非打开相机。","section":"xandergreer","file":"../packages/com.xandergreer.camremap-1.1-zh1.json","sha256":"eaab768778e4371b16ec7cd89ec92180a292913436887aba85642086c03f4679"}]}
+{
+  "name": "相机键重映射 · Camera Remap · 007over汉化",
+  "description": "重映射 iPhone 16/17 的相机控制键，按下执行自选动作而非打开相机。（同类「相机键动作」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.xandergreer.camremap",
+      "name": "相机键重映射 · Camera Remap",
+      "version": "1.1-zh1",
+      "author": "xandergreer · 007over汉化",
+      "description": "重映射 iPhone 16/17 的相机控制键，按下执行自选动作而非打开相机。（同类「相机键动作」5 选 1，勿同时启用）",
+      "section": "08 效率与手势",
+      "file": "../packages/com.xandergreer.camremap-1.1-zh1.json",
+      "sha256": "3aa62efe99f17b4eb2fe261ede598ae2cc5930dc6dac16fb508d4517593d1c77"
+    }
+  ]
+}

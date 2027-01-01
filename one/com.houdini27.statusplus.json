@@ -1,1 +1,16 @@
-{"name":"StatusPlus 状态栏元素控制 · 007over汉化","description":"状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。","packages":[{"id":"com.houdini27.statusplus","name":"StatusPlus 状态栏元素控制","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。","section":"Houdini27","file":"../packages/com.houdini27.statusplus-1.0-zh1.json","sha256":"578d5e8250054918e20bcea4453515f112533847c8e9444c0bda746e776b3691"}]}
+{
+  "name": "状态栏元素控制 · StatusPlus · 007over汉化",
+  "description": "⚠️实验性 · 状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.statusplus",
+      "name": "状态栏元素控制 · StatusPlus",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.houdini27.statusplus-1.0-zh1.json",
+      "sha256": "e30647f78dd0d2ec4b2c7036fdfb3f67792cbb3f10e50fbc0bf565098b203b8d"
+    }
+  ]
+}

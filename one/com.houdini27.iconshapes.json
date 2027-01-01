@@ -1,1 +1,16 @@
-{"name":"IconShapes 图标形状 · 007over汉化","description":"改变主屏幕应用与文件夹图标的圆角形状。","packages":[{"id":"com.houdini27.iconshapes","name":"IconShapes 图标形状","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"改变主屏幕应用与文件夹图标的圆角形状。","section":"Houdini27","file":"../packages/com.houdini27.iconshapes-1.0-zh1.json","sha256":"5ea38a8bb5a278355d43f792380a943069fdda469eb910e399001e85925f9c90"}]}
+{
+  "name": "图标形状 · IconShapes · 007over汉化",
+  "description": "⚠️实验性 · 改变主屏幕应用与文件夹图标的圆角形状。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.iconshapes",
+      "name": "图标形状 · IconShapes",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 改变主屏幕应用与文件夹图标的圆角形状。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.houdini27.iconshapes-1.0-zh1.json",
+      "sha256": "6ee62a9fc3409034fd710f5717288612fb92e218120b2205d3a3274032ac70ed"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"双时区时钟 · DualClock (script port) · 007over汉化","description":"在锁屏时钟下方显示一个小巧的第二时区胶囊。","packages":[{"id":"com.jbjfnb666.dualclock","name":"双时区时钟 · DualClock (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"在锁屏时钟下方显示一个小巧的第二时区胶囊。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.dualclock-1.0-zh1.json","sha256":"f55495a51690c8244ca68de7ef3134b0372211c84fbddb49f27808a09d82bc0a"}]}
+{
+  "name": "双时区时钟 · DualClock (script port) · 007over汉化",
+  "description": "在锁屏时钟下方显示一个小巧的第二时区胶囊。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.dualclock",
+      "name": "双时区时钟 · DualClock (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "在锁屏时钟下方显示一个小巧的第二时区胶囊。（同类「锁屏时钟」16 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.jbjfnb666.dualclock-1.0-zh1.json",
+      "sha256": "84e755c04c550b270c9a55681515bee775399252349a96516cd50404f25c8c3c"
+    }
+  ]
+}

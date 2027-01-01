@@ -1,1 +1,16 @@
-{"name":"DockGlass Dock 玻璃效果 · 007over汉化","description":"自定义 Dock 透明度、模糊呈现与圆角。","packages":[{"id":"com.houdini27.dockglass","name":"DockGlass Dock 玻璃效果","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"自定义 Dock 透明度、模糊呈现与圆角。","section":"Houdini27","file":"../packages/com.houdini27.dockglass-1.0-zh1.json","sha256":"5494f8d5ff6791cc3cd80489206de4c6837f9c1d8d4760f7a1d77be521a8692d"}]}
+{
+  "name": "玻璃效果 · DockGlass Dock · 007over汉化",
+  "description": "⚠️实验性 · 自定义 Dock 透明度、模糊呈现与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.dockglass",
+      "name": "玻璃效果 · DockGlass Dock",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 自定义 Dock 透明度、模糊呈现与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.houdini27.dockglass-1.0-zh1.json",
+      "sha256": "a8720e5dfbecdfc63a365e22bed0edb01f075aec91d048a618b3ecc42e072075"
+    }
+  ]
+}

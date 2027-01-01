@@ -1,1 +1,16 @@
-{"name":"NoBattery 隐藏电池图标 · 007over汉化","description":"隐藏状态栏电池图标，百分比保留。","packages":[{"id":"com.shef.nobattery","name":"NoBattery 隐藏电池图标","version":"1.0-zh1","author":"Shef · 007over汉化","description":"隐藏状态栏电池图标，百分比保留。","section":"Shef","file":"../packages/com.shef.nobattery-1.0-zh1.json","sha256":"e572dc0bfb5f928b744bfc606f20dd24bc0c32e14ec6c9b096a6421974c7c1e7"}]}
+{
+  "name": "隐藏电池图标 · NoBattery · 007over汉化",
+  "description": "隐藏状态栏电池图标，百分比保留。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.shef.nobattery",
+      "name": "隐藏电池图标 · NoBattery",
+      "version": "1.0-zh1",
+      "author": "Shef · 007over汉化",
+      "description": "隐藏状态栏电池图标，百分比保留。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.shef.nobattery-1.0-zh1.json",
+      "sha256": "a6b93f9d4abf2f0ed0f6fbb4107d6276eeb8cd64be5010bb33fcf19c4b8668be"
+    }
+  ]
+}

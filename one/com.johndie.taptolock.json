@@ -1,1 +1,16 @@
-{"name":"Tap to Lock 双击锁屏 · 007over汉化","description":"双击主屏幕空白处锁定手机。","packages":[{"id":"com.johndie.taptolock","name":"Tap to Lock 双击锁屏","version":"1.0.0-zh1","author":"Jond_ie · 007over汉化","description":"双击主屏幕空白处锁定手机。","section":"Jond_ie","file":"../packages/com.johndie.taptolock-1.0.0-zh1.json","sha256":"e12e187d402cd2239d6c394c5010a34ff799d5a584d325366ce3d13355efd41e"}]}
+{
+  "name": "双击锁屏 · Tap to Lock · 007over汉化",
+  "description": "双击主屏幕空白处锁定手机。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.johndie.taptolock",
+      "name": "双击锁屏 · Tap to Lock",
+      "version": "1.0.0-zh1",
+      "author": "Jond_ie · 007over汉化",
+      "description": "双击主屏幕空白处锁定手机。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+      "section": "08 效率与手势",
+      "file": "../packages/com.johndie.taptolock-1.0.0-zh1.json",
+      "sha256": "ed4d07d0e9a600b9c18d877ca3ee3d0977f2a43fa5ba024f2eab47a7c204181f"
+    }
+  ]
+}

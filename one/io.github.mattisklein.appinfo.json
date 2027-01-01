@@ -1,1 +1,16 @@
-{"name":"App-Infos 应用信息 · 007over汉化","description":"在 App 图标上上滑，弹出液态玻璃卡片显示 App 详情、存储占用，以及打开、分享、复制等操作。","packages":[{"id":"io.github.mattisklein.appinfo","name":"App-Infos 应用信息","version":"0.2.1-zh1","author":"mattisklein · 007over汉化","description":"在 App 图标上上滑，弹出液态玻璃卡片显示 App 详情、存储占用，以及打开、分享、复制等操作。","section":"mattisklein","file":"../packages/io.github.mattisklein.appinfo-0.2.1-zh1.json","sha256":"a9913a07d65e9ff9004501ae584a8f7c91fd38b190bc0d52c447dc6d7ae04aa0"}]}
+{
+  "name": "应用信息 · App-Infos · 007over汉化",
+  "description": "⚠️注意 · 在 App 图标上上滑，弹出液态玻璃卡片显示 App 详情、存储占用，以及打开、分享、复制等操作。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "io.github.mattisklein.appinfo",
+      "name": "应用信息 · App-Infos",
+      "version": "0.2.1-zh1",
+      "author": "mattisklein · 007over汉化",
+      "description": "⚠️注意 · 在 App 图标上上滑，弹出液态玻璃卡片显示 App 详情、存储占用，以及打开、分享、复制等操作。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+      "section": "09 系统工具",
+      "file": "../packages/io.github.mattisklein.appinfo-0.2.1-zh1.json",
+      "sha256": "61a92df61d739d31a383a15f72df9816a142c110ba417235836e9fa261c2b76a"
+    }
+  ]
+}

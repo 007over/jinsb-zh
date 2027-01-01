@@ -4,7 +4,7 @@
   "version": "0.1.1-zh1",
   "author": "xnucade · 007over汉化",
   "description": "低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。",
-  "section": "xnucade",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "key": "threshold",

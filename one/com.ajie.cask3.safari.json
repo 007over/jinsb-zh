@@ -1,1 +1,16 @@
-{"name":"滚动动画 · Cask 3（Safari） · 007over汉化","description":"Safari列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.safari","name":"滚动动画 · Cask 3（Safari）","version":"1.0.6-zh1","author":"Ryan Nair、kyuuriq197 · 007over汉化","description":"Safari列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.safari-1.0.6-zh1.json","sha256":"925850b37d54c5600e9f8c8b0e6b5ef684815318a006848f9e0275257caba6e5"}]}
+{
+  "name": "滚动动画 · Cask 3（Safari） · 007over汉化",
+  "description": "⚠️实验性 · Safari列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.safari",
+      "name": "滚动动画 · Cask 3（Safari）",
+      "version": "1.0.6-zh1",
+      "author": "Ryan Nair、kyuuriq197 · 007over汉化",
+      "description": "⚠️实验性 · Safari列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.safari-1.0.6-zh1.json",
+      "sha256": "002fe5c1ee5f3fc0108600197626577d0af9b30fe44f44e89d1acadea94010c0"
+    }
+  ]
+}

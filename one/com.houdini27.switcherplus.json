@@ -1,1 +1,16 @@
-{"name":"SwitcherPlus 多任务切换器美化 · 007over汉化","description":"自定义多任务切换器卡片圆角与不透明度。","packages":[{"id":"com.houdini27.switcherplus","name":"SwitcherPlus 多任务切换器美化","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"自定义多任务切换器卡片圆角与不透明度。","section":"Houdini27","file":"../packages/com.houdini27.switcherplus-1.0-zh1.json","sha256":"5b979a08b226d4ee7189e6f996f14ee426cb6555a7b2d6366db52b5632652234"}]}
+{
+  "name": "多任务切换器美化 · SwitcherPlus · 007over汉化",
+  "description": "⚠️实验性 · 自定义多任务切换器卡片圆角与不透明度。（同类「多任务卡片」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.switcherplus",
+      "name": "多任务切换器美化 · SwitcherPlus",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 自定义多任务切换器卡片圆角与不透明度。（同类「多任务卡片」7 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.houdini27.switcherplus-1.0-zh1.json",
+      "sha256": "3cad35417b663f5b3181382c0f533629d6def75c849fc9bf732f4957ce9e6c7b"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name": "应用多开容器 · CraneLite · 007over汉化", "description": "给每个应用多个本地数据容器：长按图标点「容器」即可新建、切换、重置或删除，相当于应用多开/多账号。依赖钥匙串、iCloud 或设备登录的应用无法隔离账号。", "packages": [{"id": "com.nightvibes33.cranelite", "name": "应用多开容器 · CraneLite", "version": "1.0.13-zh1", "author": "ZYN · 007over汉化", "description": "给每个应用多个本地数据容器：长按图标点「容器」即可新建、切换、重置或删除，相当于应用多开/多账号。依赖钥匙串、iCloud 或设备登录的应用无法隔离账号。", "section": "ZYN", "file": "../packages/com.nightvibes33.cranelite-1.0.13-zh1.json", "sha256": "af9b9fffda3174a220c703156a8f9ec6e196ef05dc78e4f547e619b655413e5d"}]}
+{
+  "name": "应用多开容器 · CraneLite · 007over汉化",
+  "description": "⚠️注意 · 给每个应用多个本地数据容器：长按图标点「容器」即可新建、切换、重置或删除，相当于应用多开/多账号。依赖钥匙串、iCloud 或设备登录的应用无法隔离账号。",
+  "packages": [
+    {
+      "id": "com.nightvibes33.cranelite",
+      "name": "应用多开容器 · CraneLite",
+      "version": "1.0.13-zh1",
+      "author": "ZYN · 007over汉化",
+      "description": "⚠️注意 · 给每个应用多个本地数据容器：长按图标点「容器」即可新建、切换、重置或删除，相当于应用多开/多账号。依赖钥匙串、iCloud 或设备登录的应用无法隔离账号。",
+      "section": "09 系统工具",
+      "file": "../packages/com.nightvibes33.cranelite-1.0.13-zh1.json",
+      "sha256": "17e1660013056e15a83b6c52f92a9e349a92fa81a23f154a0ebcf17479760c0c"
+    }
+  ]
+}

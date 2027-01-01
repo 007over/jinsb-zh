@@ -1,10 +1,10 @@
 {
   "id": "fr.yv5b0.hidebar",
-  "name": "HideBar 隐藏横条",
+  "name": "隐藏横条 · HideBar",
   "version": "1.0-zh1",
   "author": "Alaaaya · 007over汉化",
-  "description": "隐藏锁屏底部的横条，可选同时隐藏主屏幕和 App 内的横条，上滑手势照常可用。",
-  "section": "Alaaaya",
+  "description": "隐藏锁屏底部的横条，可选同时隐藏主屏幕和 App 内的横条，上滑手势照常可用。（与「隐藏底部横条 · HideBar」功能相同，二选一）",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "enabled",

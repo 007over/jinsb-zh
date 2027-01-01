@@ -1,1 +1,16 @@
-{"name":"Dock 背景淡化 · DockFade · 007over汉化","description":"调节 Dock 背景强度，0 为完全透明、100 为保持原样。","packages":[{"id":"com.mingzi.dockfade","name":"Dock 背景淡化 · DockFade","version":"1.0-zh1","author":"mingzi、mingzi88066 · 007over汉化","description":"调节 Dock 背景强度，0 为完全透明、100 为保持原样。","section":"mingzi88066","file":"../packages/com.mingzi.dockfade-1.0-zh1.json","sha256":"66af202ea94d3382c702678ce80e3db1f3d0bd8986946a7dfb5fa490c335636f"}]}
+{
+  "name": "Dock 背景淡化 · DockFade · 007over汉化",
+  "description": "调节 Dock 背景强度，0 为完全透明、100 为保持原样。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.mingzi.dockfade",
+      "name": "Dock 背景淡化 · DockFade",
+      "version": "1.0-zh1",
+      "author": "mingzi、mingzi88066 · 007over汉化",
+      "description": "调节 Dock 背景强度，0 为完全透明、100 为保持原样。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.mingzi.dockfade-1.0-zh1.json",
+      "sha256": "aa470aa4920ed7892821357c3ced4a2efe9c669788507cac040e18a11fb61a82"
+    }
+  ]
+}

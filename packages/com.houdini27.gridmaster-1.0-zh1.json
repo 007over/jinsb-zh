@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.gridmaster",
-  "name": "GridMaster 主屏幕图标缩放",
+  "name": "主屏幕图标缩放 · GridMaster",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "缩放主屏幕图标列表（间距控制因无已验证的 iOS 27 接口已移除）。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 缩放主屏幕图标列表（间距控制因无已验证的 iOS 27 接口已移除）。",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "scale",

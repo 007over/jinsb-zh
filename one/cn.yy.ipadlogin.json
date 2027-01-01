@@ -1,1 +1,16 @@
-{"name":"微信 iPad 登录+Duo120帧 · 007over汉化","description":"微信 iPad 模式扫码登录伪装。","packages":[{"id":"cn.yy.ipadlogin","name":"微信 iPad 登录+Duo120帧","version":"3.1","author":"YY","description":"微信 iPad 模式扫码登录伪装。","section":"YY","file":"../packages/cn.yy.ipadlogin-3.1.json","sha256":"65384c42e73956e53701d3f730521c8fe409c4ac17873b84603529e6df33ef20"}]}
+{
+  "name": "微信 iPad 登录+Duo120帧 · 007over汉化",
+  "description": "⚠️注意 · 微信 iPad 模式扫码登录伪装。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "cn.yy.ipadlogin",
+      "name": "微信 iPad 登录+Duo120帧",
+      "version": "3.1",
+      "author": "YY",
+      "description": "⚠️注意 · 微信 iPad 模式扫码登录伪装。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+      "section": "06 应用增强 · 微信",
+      "file": "../packages/cn.yy.ipadlogin-3.1.json",
+      "sha256": "aa6a88ada0ec2218dbbc183382daf8bc60400014b5e029456248853932609b61"
+    }
+  ]
+}

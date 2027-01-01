@@ -1,1 +1,16 @@
-{"name":"NoBolt 隐藏充电闪电 · 007over汉化","description":"隐藏充电时电池图标内的闪电。","packages":[{"id":"com.shef.nobolt","name":"NoBolt 隐藏充电闪电","version":"1.0-zh1","author":"Shef · 007over汉化","description":"隐藏充电时电池图标内的闪电。","section":"Shef","file":"../packages/com.shef.nobolt-1.0-zh1.json","sha256":"d407bd7e2fd845cad27dd18d1387db1869cf4aa7ffdded60cfbbf4b722f721b3"}]}
+{
+  "name": "隐藏充电闪电 · NoBolt · 007over汉化",
+  "description": "隐藏充电时电池图标内的闪电。",
+  "packages": [
+    {
+      "id": "com.shef.nobolt",
+      "name": "隐藏充电闪电 · NoBolt",
+      "version": "1.0-zh1",
+      "author": "Shef · 007over汉化",
+      "description": "隐藏充电时电池图标内的闪电。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.shef.nobolt-1.0-zh1.json",
+      "sha256": "ac285667871e714a0fa9f1fabd0f610834514e3d93ff9fb9841c46da2f83382a"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"桌面图标圆角 · IconRadius · 007over汉化","description":"自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。","packages":[{"id":"com.mrp0tat00.iconradius","name":"桌面图标圆角 · IconRadius","version":"1.0-zh1","author":"Mr-P0tat00 · 007over汉化","description":"自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。","section":"Mr-P0tat00","file":"../packages/com.mrp0tat00.iconradius-1.0-zh1.json","sha256":"047b9ef3d538362c0b65a72b225f7eb2cb342658f94875b0681810d7feb4bad3"}]}
+{
+  "name": "桌面图标圆角 · IconRadius · 007over汉化",
+  "description": "自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.mrp0tat00.iconradius",
+      "name": "桌面图标圆角 · IconRadius",
+      "version": "1.0-zh1",
+      "author": "Mr-P0tat00 · 007over汉化",
+      "description": "自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.mrp0tat00.iconradius-1.0-zh1.json",
+      "sha256": "a3c2b5a890ab28e3048172e0770723d58563b008565bc3ba39989ea2c59ec478"
+    }
+  ]
+}

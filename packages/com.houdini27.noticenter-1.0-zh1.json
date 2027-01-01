@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.noticenter",
-  "name": "NotiCenter 通知卡片美化",
+  "name": "通知卡片美化 · NotiCenter",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "自定义通知卡片不透明度与圆角。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 自定义通知卡片不透明度与圆角。（同类「通知样式」5 选 1，勿同时启用）",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "opacity",

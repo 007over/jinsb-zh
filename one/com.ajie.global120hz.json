@@ -1,1 +1,16 @@
-{"name":"全局120Hz · Global120Hz · 007over汉化","description":"把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。","packages":[{"id":"com.ajie.global120hz","name":"全局120Hz · Global120Hz","version":"1.0-zh1","author":"Muse · 007over汉化","description":"把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。","section":"kyuuriq197","file":"../packages/com.ajie.global120hz-1.0-zh1.json","sha256":"a1d79e148fde22b5f35bbc349aa655307a7e3af7158ed058a3b3645b647d7ea0"}]}
+{
+  "name": "全局120Hz · Global120Hz · 007over汉化",
+  "description": "把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.ajie.global120hz",
+      "name": "全局120Hz · Global120Hz",
+      "version": "1.0-zh1",
+      "author": "Muse · 007over汉化",
+      "description": "把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+      "section": "09 系统工具",
+      "file": "../packages/com.ajie.global120hz-1.0-zh1.json",
+      "sha256": "dc8ae1884324042a371b54c9014d969b439da1612d0bd574bbdcac471a9780ff"
+    }
+  ]
+}

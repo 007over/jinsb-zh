@@ -1,1 +1,16 @@
-{"name":"时钟翻转 · Flip Time · 007over汉化","description":"将时钟文字旋转 180 度倒着显示。","packages":[{"id":"com.lxr.fliptime","name":"时钟翻转 · Flip Time","version":"1.0-zh1","author":"lxreeeeeeeeenz · 007over汉化","description":"将时钟文字旋转 180 度倒着显示。","section":"lxreeeeeeeeenz","file":"../packages/com.lxr.fliptime-1.0-zh1.json","sha256":"69ce124f6e16bdd3bcd8920e93c84cc10d54f081644a01b7d2c3628d3e428379"}]}
+{
+  "name": "时钟翻转 · Flip Time · 007over汉化",
+  "description": "将时钟文字旋转 180 度倒着显示。",
+  "packages": [
+    {
+      "id": "com.lxr.fliptime",
+      "name": "时钟翻转 · Flip Time",
+      "version": "1.0-zh1",
+      "author": "lxreeeeeeeeenz · 007over汉化",
+      "description": "将时钟文字旋转 180 度倒着显示。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.lxr.fliptime-1.0-zh1.json",
+      "sha256": "ac91fdf1fe3b6362290d82b5f1f62a78373b8430449543bff560bd33096db512"
+    }
+  ]
+}

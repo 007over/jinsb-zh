@@ -1,1 +1,16 @@
-{"name":"飘雪壁纸 · Snow · 007over汉化","description":"在主屏幕图标后方的壁纸上飘落雪花。","packages":[{"id":"com.34306.snow","name":"飘雪壁纸 · Snow","version":"1.0-zh1","author":"34306 · 007over汉化","description":"在主屏幕图标后方的壁纸上飘落雪花。","section":"34306","file":"../packages/com.34306.snow-1.0-zh1.json","sha256":"2e2f588fba3fd5cf7a0df58f2f790edeeb3669f8d7122f891547ef93cdd773cf"}]}
+{
+  "name": "飘雪壁纸 · Snow · 007over汉化",
+  "description": "在主屏幕图标后方的壁纸上飘落雪花。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.34306.snow",
+      "name": "飘雪壁纸 · Snow",
+      "version": "1.0-zh1",
+      "author": "34306 · 007over汉化",
+      "description": "在主屏幕图标后方的壁纸上飘落雪花。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.34306.snow-1.0-zh1.json",
+      "sha256": "6f4f973ba9051d45d583ec894bd191cc4c67d6b6f2b1f6c850438f844f5bc199"
+    }
+  ]
+}

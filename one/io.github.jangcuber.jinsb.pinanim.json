@@ -1,1 +1,16 @@
-{"name":"密码点动画 · PinAnim · 007over汉化","description":"为密码输入圆点添加动画效果（未经真机验证）。","packages":[{"id":"io.github.jangcuber.jinsb.pinanim","name":"密码点动画 · PinAnim","version":"0.1.0-zh2","author":"jangcuber · 007over汉化","description":"为密码输入圆点添加动画效果（未经真机验证）。","section":"jangcuber","file":"../packages/io.github.jangcuber.jinsb.pinanim-0.1.0-zh2.json","sha256":"51174d864c4212284223aa33234669accd24d12219cd15198e4b508b1c2a7c44"}]}
+{
+  "name": "密码点动画 · PinAnim · 007over汉化",
+  "description": "为密码输入圆点添加动画效果（未经真机验证）。",
+  "packages": [
+    {
+      "id": "io.github.jangcuber.jinsb.pinanim",
+      "name": "密码点动画 · PinAnim",
+      "version": "0.1.0-zh2",
+      "author": "jangcuber · 007over汉化",
+      "description": "为密码输入圆点添加动画效果（未经真机验证）。",
+      "section": "10 外观动画",
+      "file": "../packages/io.github.jangcuber.jinsb.pinanim-0.1.0-zh2.json",
+      "sha256": "046ab79a0d0044db36bc7a33fd78a3b19b10d3189f3526cdc0ba2300e8c580db"
+    }
+  ]
+}

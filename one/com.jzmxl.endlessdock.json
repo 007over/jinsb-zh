@@ -1,1 +1,16 @@
-{"name":"无限 Dock · EndlessDock · 007over汉化","description":"Dock 可放入任意多应用，左右滑动切换。","packages":[{"id":"com.jzmxl.endlessdock","name":"无限 Dock · EndlessDock","version":"1.0-zh2","author":"jzmxl · 007over汉化","description":"Dock 可放入任意多应用，左右滑动切换。","section":"jzmxl","file":"../packages/com.jzmxl.endlessdock-1.0-zh2.json","sha256":"130a304f23f0f7a1f57c24d2ef00afae27f4b82bbd35f03b644c6a2a613fa351"}]}
+{
+  "name": "无限 Dock · EndlessDock · 007over汉化",
+  "description": "Dock 可放入任意多应用，左右滑动切换。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jzmxl.endlessdock",
+      "name": "无限 Dock · EndlessDock",
+      "version": "1.0-zh2",
+      "author": "jzmxl · 007over汉化",
+      "description": "Dock 可放入任意多应用，左右滑动切换。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.jzmxl.endlessdock-1.0-zh2.json",
+      "sha256": "a2f3e413105ec83d3fba2b17584192a4d32bef651e92f83846fc25d9c1bda9bb"
+    }
+  ]
+}

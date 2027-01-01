@@ -1,1 +1,16 @@
-{"name":"清空后台 · KillBackground13 (script port) · 007over汉化","description":"多任务切换器出现时自动移除全部应用卡片。","packages":[{"id":"com.jbjfnb666.killbackground13","name":"清空后台 · KillBackground13 (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"多任务切换器出现时自动移除全部应用卡片。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.killbackground13-1.0-zh1.json","sha256":"2deb1c83e9f55ac3b6e653556c068732d4b999bcbd87aaf2e8fa6a3589ec23a6"}]}
+{
+  "name": "清空后台 · KillBackground13 (script port) · 007over汉化",
+  "description": "多任务切换器出现时自动移除全部应用卡片。（同类「一键关闭全部」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.killbackground13",
+      "name": "清空后台 · KillBackground13 (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "多任务切换器出现时自动移除全部应用卡片。（同类「一键关闭全部」4 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.jbjfnb666.killbackground13-1.0-zh1.json",
+      "sha256": "1f98e8908bbb2585cc9e324baa841ef67d5c467d33e75716b244721f8a70ca46"
+    }
+  ]
+}

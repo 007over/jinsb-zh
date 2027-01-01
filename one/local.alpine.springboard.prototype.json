@@ -1,1 +1,16 @@
-{"name":"Alpine 风格 · Alpine style (SpringBoard) · 007over汉化","description":"在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。","packages":[{"id":"local.alpine.springboard.prototype","name":"Alpine 风格 · Alpine style (SpringBoard)","version":"0.2.0-zh1","author":"rmorozovs15 · 007over汉化","description":"在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。","section":"rmorozovs15","file":"../packages/local.alpine.springboard.prototype-0.2.0-zh1.json","sha256":"05decea61edf9db2fac24da1822f8adb4e2764ad1dab3149b08a7d887b5b60db"}]}
+{
+  "name": "Alpine 风格 · Alpine style (SpringBoard) · 007over汉化",
+  "description": "⚠️实验性 · 在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。",
+  "packages": [
+    {
+      "id": "local.alpine.springboard.prototype",
+      "name": "Alpine 风格 · Alpine style (SpringBoard)",
+      "version": "0.2.0-zh1",
+      "author": "rmorozovs15 · 007over汉化",
+      "description": "⚠️实验性 · 在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。",
+      "section": "10 外观动画",
+      "file": "../packages/local.alpine.springboard.prototype-0.2.0-zh1.json",
+      "sha256": "47a5f43c32fecaea3974ee3d65bbf719c78836cad9de275d97ac8e10d8a0ef6b"
+    }
+  ]
+}

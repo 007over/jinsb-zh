@@ -1,1 +1,16 @@
-{"name":"相机按键三击 · CameraClick · 007over汉化","description":"为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。","packages":[{"id":"com.martinn000.cameraclick","name":"相机按键三击 · CameraClick","version":"1.0.0-zh1","author":"elixss、martinn000 · 007over汉化","description":"为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。","section":"martinn000","file":"../packages/com.martinn000.cameraclick-1.0.0-zh1.json","sha256":"bca5edca7e888b77b6b2c1da2fd8719fd251b7f034425e060fd8b182bf5b3516"}]}
+{
+  "name": "相机按键三击 · CameraClick · 007over汉化",
+  "description": "为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。（同类「相机键动作」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.martinn000.cameraclick",
+      "name": "相机按键三击 · CameraClick",
+      "version": "1.0.0-zh1",
+      "author": "elixss、martinn000 · 007over汉化",
+      "description": "为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。（同类「相机键动作」5 选 1，勿同时启用）",
+      "section": "08 效率与手势",
+      "file": "../packages/com.martinn000.cameraclick-1.0.0-zh1.json",
+      "sha256": "d8fd790f412fd0e58a700248fff825078f0b848b2c1219fae594aaffcf3568d2"
+    }
+  ]
+}

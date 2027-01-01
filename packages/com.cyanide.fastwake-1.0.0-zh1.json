@@ -4,7 +4,7 @@
   "version": "1.0.0-zh1",
   "author": "Cyanide · 007over汉化",
   "description": "去掉背光淡入淡出，加速亮屏/熄屏的唤醒动画。",
-  "section": "Cyanide",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "backlightFade",

@@ -1,1 +1,16 @@
-{"name":"Snowfall 主屏幕飘雪 · 007over汉化","description":"主屏幕上飘雪。","packages":[{"id":"aoiw.snowfall","name":"Snowfall 主屏幕飘雪","version":"1.1-zh1","author":"Aoiw · 007over汉化","description":"主屏幕上飘雪。","section":"Aoiw","file":"../packages/aoiw.snowfall-1.1-zh1.json","sha256":"9f4fc8536d5c3ccca5eb37a9eef43997aa1ed2dc9cfa821bb1c64acfb84cdda5"}]}
+{
+  "name": "主屏幕飘雪 · Snowfall · 007over汉化",
+  "description": "主屏幕上飘雪。（同类「飘雪」3 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "aoiw.snowfall",
+      "name": "主屏幕飘雪 · Snowfall",
+      "version": "1.1-zh1",
+      "author": "Aoiw · 007over汉化",
+      "description": "主屏幕上飘雪。（同类「飘雪」3 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/aoiw.snowfall-1.1-zh1.json",
+      "sha256": "ccc4267d4854717420336f1f8a25a0d87208c213e584e108fadbe173b6d8dadf"
+    }
+  ]
+}

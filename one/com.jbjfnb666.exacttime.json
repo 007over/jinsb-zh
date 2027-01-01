@@ -1,1 +1,16 @@
-{"name":"通知精确时间 · ExactTime (script port) · 007over汉化","description":"通知标题显示精确到达时间，而非相对时间。","packages":[{"id":"com.jbjfnb666.exacttime","name":"通知精确时间 · ExactTime (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"通知标题显示精确到达时间，而非相对时间。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.exacttime-1.0-zh1.json","sha256":"97a4452f5c1858b87ebe8eecb8428bc53e00bdfb08ae20255e98c4d7027c9053"}]}
+{
+  "name": "通知精确时间 · ExactTime (script port) · 007over汉化",
+  "description": "通知标题显示精确到达时间，而非相对时间。",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.exacttime",
+      "name": "通知精确时间 · ExactTime (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "通知标题显示精确到达时间，而非相对时间。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.jbjfnb666.exacttime-1.0-zh1.json",
+      "sha256": "df0d91d57d11ca0d8b98603f86a123361b4eca69e31a8f37f1ce50edb4fc1640"
+    }
+  ]
+}

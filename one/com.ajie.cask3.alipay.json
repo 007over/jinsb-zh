@@ -1,1 +1,16 @@
-{"name":"Cask 3（支付宝） · 007over汉化","description":"支付宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.alipay","name":"Cask 3（支付宝）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"支付宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.alipay-1.0.6.json","sha256":"ac3d5687142747c6a05e21a088645226b827d60bd2e1118c0313e83707f914e1"}]}
+{
+  "name": "支付宝 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 支付宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.alipay",
+      "name": "支付宝 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 支付宝列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.alipay-1.0.6.json",
+      "sha256": "1d1d1b05829fdfa2671a52b20bf3d9b806cd0cf11e225b336eba873bfa5605d4"
+    }
+  ]
+}

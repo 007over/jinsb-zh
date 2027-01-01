@@ -3,8 +3,8 @@
   "name": "应用切换器网格布局 · App Switcher Grid",
   "version": "1.0.0-zh1",
   "author": "Cyanide · 007over汉化",
-  "description": "把应用切换器改成 iPad 风格的网格布局，下次打开切换器时生效。",
-  "section": "Cyanide",
+  "description": "把应用切换器改成 iPad 风格的网格布局，下次打开切换器时生效。（同类「多任务卡片」7 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "style",

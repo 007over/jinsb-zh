@@ -1,1 +1,16 @@
-{"name":"CCEnhancer 控制中心模块美化 · 007over汉化","description":"调节控制中心模块的不透明度与圆角。","packages":[{"id":"com.houdini27.ccenhancer","name":"CCEnhancer 控制中心模块美化","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"调节控制中心模块的不透明度与圆角。","section":"Houdini27","file":"../packages/com.houdini27.ccenhancer-1.0-zh1.json","sha256":"6bc88138c2bd9100d35c01f40d4bd6af480bbf6169ddb8b9f2f2f038c962ea96"}]}
+{
+  "name": "控制中心模块美化 · CCEnhancer · 007over汉化",
+  "description": "⚠️实验性 · 调节控制中心模块的不透明度与圆角。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.ccenhancer",
+      "name": "控制中心模块美化 · CCEnhancer",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 调节控制中心模块的不透明度与圆角。（同类「控制中心样式」9 选 1，勿同时启用）",
+      "section": "05 控制中心",
+      "file": "../packages/com.houdini27.ccenhancer-1.0-zh1.json",
+      "sha256": "cd844ba8fa46b13795fa2cd30e086dfaf3f6a5741db9530942829bf76d89641d"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"dotto+ 圆点角标 · 007over汉化","description":"用圆点代替角标数字，颜色可随每个应用图标匹配。原作 ConorTheDev 与 Mirac。","packages":[{"id":"com.johndie.dotbadges","name":"dotto+ 圆点角标","version":"1.2.0-zh1","author":"Jond_ie · 007over汉化","description":"用圆点代替角标数字，颜色可随每个应用图标匹配。原作 ConorTheDev 与 Mirac。","section":"Jond_ie","file":"../packages/com.johndie.dotbadges-1.2.0-zh1.json","sha256":"ff82fb8beb77cc3cc955d92025713e74ad15e3cffd14b41a3f7bb9e7ae1af5bb"}]}
+{
+  "name": "圆点角标 · dotto+ · 007over汉化",
+  "description": "用圆点代替角标数字，颜色可随每个应用图标匹配。原作 ConorTheDev 与 Mirac。",
+  "packages": [
+    {
+      "id": "com.johndie.dotbadges",
+      "name": "圆点角标 · dotto+",
+      "version": "1.2.0-zh1",
+      "author": "Jond_ie · 007over汉化",
+      "description": "用圆点代替角标数字，颜色可随每个应用图标匹配。原作 ConorTheDev 与 Mirac。",
+      "section": "03 主屏幕",
+      "file": "../packages/com.johndie.dotbadges-1.2.0-zh1.json",
+      "sha256": "42e77b9b01e42416a17fa2d27c081cbc748b8cf801d548fdde4c8371316b3383"
+    }
+  ]
+}

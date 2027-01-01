@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.applibraryplus",
-  "name": "AppLibraryPlus App 资源库增强",
+  "name": "资源库增强 · AppLibraryPlus App",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。（同类「App 资源库」4 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "opacity",

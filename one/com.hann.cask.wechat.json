@@ -1,1 +1,16 @@
-{"name":"Cask 列表动画（WeChat 微信） · 007over汉化","description":"为 WeChat 微信 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","packages":[{"id":"com.hann.cask.wechat","name":"Cask 列表动画（WeChat 微信）","version":"1.0-zh1","author":"Hann · 007over汉化","description":"为 WeChat 微信 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","section":"Hann","file":"../packages/com.hann.cask.wechat-1.0-zh1.json","sha256":"fe83e119a7ff29aab744634de75b60e289c3637bd98a4f9cb58e292a14eabc71"}]}
+{
+  "name": "列表动画（WeChat 微信 · Cask · 007over汉化",
+  "description": "为 WeChat 微信 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.hann.cask.wechat",
+      "name": "列表动画（WeChat 微信 · Cask",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "为 WeChat 微信 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.hann.cask.wechat-1.0-zh1.json",
+      "sha256": "8c4d4d29370185526443d1cface96aad0d8c2f56c6b6ecae177ccddcc90ef649"
+    }
+  ]
+}

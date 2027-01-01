@@ -1,1 +1,16 @@
-{"name":"Cask 3（音乐） · 007over汉化","description":"音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.music","name":"Cask 3（音乐）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.music-1.0.6.json","sha256":"b950abb623ccacd3553003399200bcce3a6d3ff6ce21299a0837ace6a9190603"}]}
+{
+  "name": "音乐 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.music",
+      "name": "音乐 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.music-1.0.6.json",
+      "sha256": "d804e6197b2d970fe18239c45ae0451f6920f19a9a390274e33149f0eb6b9411"
+    }
+  ]
+}

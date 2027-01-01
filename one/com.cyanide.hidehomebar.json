@@ -1,1 +1,16 @@
-{"name":"隐藏小白条 · Hide Home Bar · 007over汉化","description":"隐藏锁屏和 App 内的底部小白条（手势条）。","packages":[{"id":"com.cyanide.hidehomebar","name":"隐藏小白条 · Hide Home Bar","version":"1.0.0-zh1","author":"Cyanide · 007over汉化","description":"隐藏锁屏和 App 内的底部小白条（手势条）。","section":"Cyanide","file":"../packages/com.cyanide.hidehomebar-1.0.0-zh1.json","sha256":"724d5dce557551fd97c7ad611a85b1d3bb0e6bf0b28565b92fe5d23901093456"}]}
+{
+  "name": "隐藏小白条 · Hide Home Bar · 007over汉化",
+  "description": "隐藏锁屏和 App 内的底部小白条（手势条）。（同类「小白条/手势条」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.cyanide.hidehomebar",
+      "name": "隐藏小白条 · Hide Home Bar",
+      "version": "1.0.0-zh1",
+      "author": "Cyanide · 007over汉化",
+      "description": "隐藏锁屏和 App 内的底部小白条（手势条）。（同类「小白条/手势条」7 选 1，勿同时启用）",
+      "section": "09 系统工具",
+      "file": "../packages/com.cyanide.hidehomebar-1.0.0-zh1.json",
+      "sha256": "641f64e3050478811a4de5a0dc318a9be7f9436b5e9502ee7b5906517375b84a"
+    }
+  ]
+}

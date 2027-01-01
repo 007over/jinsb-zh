@@ -1,1 +1,16 @@
-{"name":"Badges Couleur 彩色角标 · 007over汉化","description":"每个通知角标按所属 App 的颜色显示，如 WhatsApp 绿色、Facebook 蓝色。","packages":[{"id":"fr.yv5b0.badges","name":"Badges Couleur 彩色角标","version":"1.2-zh1","author":"YV5B0 · 007over汉化","description":"每个通知角标按所属 App 的颜色显示，如 WhatsApp 绿色、Facebook 蓝色。","section":"YV5B0","file":"../packages/fr.yv5b0.badges-1.2-zh1.json","sha256":"94198385f4f06bd3e4c910bd8e27b0de965ead8fc3e39352c420fac4404b362a"}]}
+{
+  "name": "彩色角标 · Badges Couleur · 007over汉化",
+  "description": "每个通知角标按所属 App 的颜色显示，如 WhatsApp 绿色、Facebook 蓝色。",
+  "packages": [
+    {
+      "id": "fr.yv5b0.badges",
+      "name": "彩色角标 · Badges Couleur",
+      "version": "1.2-zh1",
+      "author": "YV5B0 · 007over汉化",
+      "description": "每个通知角标按所属 App 的颜色显示，如 WhatsApp 绿色、Facebook 蓝色。",
+      "section": "03 主屏幕",
+      "file": "../packages/fr.yv5b0.badges-1.2-zh1.json",
+      "sha256": "51faa6859ca4946977574b4a91929d824eaa6aef93aae1f6a112cff1e99c8532"
+    }
+  ]
+}

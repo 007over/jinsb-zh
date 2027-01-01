@@ -1,1 +1,16 @@
-{"name":"有道翻译官去广告 · 007over汉化","description":"去除有道翻译官开屏广告（启动期与首屏广告判断）。移植自 com.mingzi88066.youdaonoads。","packages":[{"id":"com.mingzi.jinsb.youdao","name":"有道翻译官去广告","version":"1.0","author":"mingzi88066","description":"去除有道翻译官开屏广告（启动期与首屏广告判断）。移植自 com.mingzi88066.youdaonoads。","section":"mingzi88066","file":"../packages/com.mingzi.jinsb.youdao-1.0.json","sha256":"091af214902306a7cd95f60ded2e8f61b1d2e49638e12c66ad51d2cff75a8318"}]}
+{
+  "name": "有道翻译官去广告 · 007over汉化",
+  "description": "去除有道翻译官开屏广告（启动期与首屏广告判断）。移植自 com.mingzi88066.youdaonoads。（目标应用：youdao.trans）",
+  "packages": [
+    {
+      "id": "com.mingzi.jinsb.youdao",
+      "name": "有道翻译官去广告",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "去除有道翻译官开屏广告（启动期与首屏广告判断）。移植自 com.mingzi88066.youdaonoads。（目标应用：youdao.trans）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.mingzi.jinsb.youdao-1.0.json",
+      "sha256": "e36cef7b93bb610d7a9cd210381a9a93dc6b1c8d6e2d3d9308b6d69fadec6abb"
+    }
+  ]
+}

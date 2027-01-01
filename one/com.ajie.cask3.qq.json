@@ -1,1 +1,16 @@
-{"name":"滚动动画 · Cask 3（QQ） · 007over汉化","description":"QQ列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.qq","name":"滚动动画 · Cask 3（QQ）","version":"1.0.6-zh1","author":"Ryan Nair、kyuuriq197 · 007over汉化","description":"QQ列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.qq-1.0.6-zh1.json","sha256":"bc2703550b54999830c28acc9b5bd9e183513fe231138866c8c8ab955c138a33"}]}
+{
+  "name": "滚动动画 · Cask 3（QQ） · 007over汉化",
+  "description": "⚠️实验性 · QQ列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.qq",
+      "name": "滚动动画 · Cask 3（QQ）",
+      "version": "1.0.6-zh1",
+      "author": "Ryan Nair、kyuuriq197 · 007over汉化",
+      "description": "⚠️实验性 · QQ列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.qq-1.0.6-zh1.json",
+      "sha256": "9f599397c18e91b65e6f9ac882427e53dfd4a4e355875814a12850118fba3224"
+    }
+  ]
+}

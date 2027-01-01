@@ -1,1 +1,16 @@
-{"name":"NetHUD+ 样式 · 007over汉化","description":"给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。","packages":[{"id":"com.leslie.nethudplus","name":"NetHUD+ 样式","version":"1.1","author":"Leslie & Muse","description":"给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。","section":"Leslie","file":"../packages/com.leslie.nethudplus-1.1.json","sha256":"80ecdf63c95147cd9b2f8212ce70276df81573efbf17e62d2575dad722aba138"}]}
+{
+  "name": "样式 · NetHUD+ · 007over汉化",
+  "description": "给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.leslie.nethudplus",
+      "name": "样式 · NetHUD+",
+      "version": "1.1",
+      "author": "Leslie & Muse",
+      "description": "给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.leslie.nethudplus-1.1.json",
+      "sha256": "e5dafaa848a6cec2ce77ab30b6a620263931e549cc3b4f98631f5c276a660179"
+    }
+  ]
+}

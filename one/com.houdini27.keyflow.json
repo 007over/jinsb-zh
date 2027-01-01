@@ -1,1 +1,16 @@
-{"name":"KeyFlow 键盘外观 · 007over汉化","description":"实验性键盘外观：调节按键不透明度与圆角。","packages":[{"id":"com.houdini27.keyflow","name":"KeyFlow 键盘外观","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"实验性键盘外观：调节按键不透明度与圆角。","section":"Houdini27","file":"../packages/com.houdini27.keyflow-1.0-zh1.json","sha256":"8f95ddd644548da332bd73f1203deb0a5112572bd60406559d4e7bf1470f05e2"}]}
+{
+  "name": "键盘外观 · KeyFlow · 007over汉化",
+  "description": "⚠️实验性 · 实验性键盘外观：调节按键不透明度与圆角。",
+  "packages": [
+    {
+      "id": "com.houdini27.keyflow",
+      "name": "键盘外观 · KeyFlow",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 实验性键盘外观：调节按键不透明度与圆角。",
+      "section": "08 效率与手势",
+      "file": "../packages/com.houdini27.keyflow-1.0-zh1.json",
+      "sha256": "20665a963364120f275c54d65bbe94cc6c6dbb69cd251b63da45734b243dd084"
+    }
+  ]
+}

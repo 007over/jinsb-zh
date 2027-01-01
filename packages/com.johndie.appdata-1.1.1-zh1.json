@@ -1,10 +1,10 @@
 {
   "id": "com.johndie.appdata",
-  "name": "AppData 应用数据",
+  "name": "应用数据 · AppData",
   "version": "1.1.1-zh1",
   "author": "Jond_ie · 007over汉化",
-  "description": "长按或上滑应用图标查看版本、文件夹与 Bundle ID，还可改角标、清缓存或跳转该应用设置。源自 Fouad Raheb 的 AppData 创意。",
-  "section": "Jond_ie",
+  "description": "⚠️注意 · 长按或上滑应用图标查看版本、文件夹与 Bundle ID，还可改角标、清缓存或跳转该应用设置。源自 Fouad Raheb 的 AppData 创意。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "swipe",

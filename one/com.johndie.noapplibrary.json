@@ -1,1 +1,16 @@
-{"name":"No App Library 隐藏资源库 · 007over汉化","description":"主屏幕最后一页之后不再出现 App 资源库。","packages":[{"id":"com.johndie.noapplibrary","name":"No App Library 隐藏资源库","version":"1.0.0-zh1","author":"Jond_ie · 007over汉化","description":"主屏幕最后一页之后不再出现 App 资源库。","section":"Jond_ie","file":"../packages/com.johndie.noapplibrary-1.0.0-zh1.json","sha256":"c4cc4a38dc8be43f7c78171cd959bd3d614bf669377dcd234204484a4f60ac67"}]}
+{
+  "name": "隐藏资源库 · No App Library · 007over汉化",
+  "description": "主屏幕最后一页之后不再出现 App 资源库。（同类「App 资源库」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.johndie.noapplibrary",
+      "name": "隐藏资源库 · No App Library",
+      "version": "1.0.0-zh1",
+      "author": "Jond_ie · 007over汉化",
+      "description": "主屏幕最后一页之后不再出现 App 资源库。（同类「App 资源库」4 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.johndie.noapplibrary-1.0.0-zh1.json",
+      "sha256": "0ca386e36d7f248b5af70dc75887fe1ab97c582d833dd4ecf0470638b31976a6"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"文件夹增强 · FolderPlus (script port) · 007over汉化","description":"文件夹图标多行显示（4 列），可选择隐藏文件夹标题。","packages":[{"id":"com.jbjfnb666.folderplus","name":"文件夹增强 · FolderPlus (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"文件夹图标多行显示（4 列），可选择隐藏文件夹标题。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.folderplus-1.0-zh1.json","sha256":"94a69022d857cd3eeffa16aaa651ea7cfaf3bfa02dfda11648f8dadb36896cca"}]}
+{
+  "name": "文件夹增强 · FolderPlus (script port) · 007over汉化",
+  "description": "文件夹图标多行显示（4 列），可选择隐藏文件夹标题。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.folderplus",
+      "name": "文件夹增强 · FolderPlus (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "文件夹图标多行显示（4 列），可选择隐藏文件夹标题。（同类「文件夹样式」10 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.jbjfnb666.folderplus-1.0-zh1.json",
+      "sha256": "6d9dde5cf96e6cae6507f2b75e482bdf5936bbbad45476f91453f441ba30b8a7"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"后台电量显示 · Vaon for jinsb · 007over汉化","description":"在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。","packages":[{"id":"com.atar13.vaon.jinsb","name":"后台电量显示 · Vaon for jinsb","version":"0.1.1-zh1","author":"atar13, SingleKeycap、Nnnnnnn274 · 007over汉化","description":"在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。","section":"Nnnnnnn274","file":"../packages/com.atar13.vaon.jinsb-0.1.1-zh1.json","sha256":"bb11c93471d060be3b71991d8608b7b0a3d9b26d5259ea1fa059055f670b6787"}]}
+{
+  "name": "后台电量显示 · Vaon for jinsb · 007over汉化",
+  "description": "⚠️实验性 · 在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。",
+  "packages": [
+    {
+      "id": "com.atar13.vaon.jinsb",
+      "name": "后台电量显示 · Vaon for jinsb",
+      "version": "0.1.1-zh1",
+      "author": "atar13, SingleKeycap、Nnnnnnn274 · 007over汉化",
+      "description": "⚠️实验性 · 在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.atar13.vaon.jinsb-0.1.1-zh1.json",
+      "sha256": "1dd3a5e128177c2ed51d80e579b7d5efc6fb1efb54ee2cc3e6fe8229f561de1a"
+    }
+  ]
+}

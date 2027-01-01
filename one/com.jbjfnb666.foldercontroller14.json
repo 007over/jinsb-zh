@@ -1,1 +1,16 @@
-{"name":"文件夹外观定制 · FolderController14 (script port) · 007over汉化","description":"自定义文件夹圆角半径并可设置透明文件夹背景。","packages":[{"id":"com.jbjfnb666.foldercontroller14","name":"文件夹外观定制 · FolderController14 (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"自定义文件夹圆角半径并可设置透明文件夹背景。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.foldercontroller14-1.0-zh1.json","sha256":"6d120cbbfb4e6622c9188dc9785a9603f0f297b63765ab1d56d1cf5faac1a8d2"}]}
+{
+  "name": "文件夹外观定制 · FolderController14 (script port) · 007over汉化",
+  "description": "自定义文件夹圆角半径并可设置透明文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.foldercontroller14",
+      "name": "文件夹外观定制 · FolderController14 (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "自定义文件夹圆角半径并可设置透明文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.jbjfnb666.foldercontroller14-1.0-zh1.json",
+      "sha256": "0d3d5a205c7edb1393f1d7c1a6d6471540534593495de883747b945ae284b120"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"Snapchat 悬浮菜单 · Snap Menu · 007over汉化","description":"Snapchat 悬浮菜单，可阻止截屏与录屏通知。","packages":[{"id":"com.toopa.snapmenu","name":"Snapchat 悬浮菜单 · Snap Menu","version":"1.0-zh1","author":"Toopa · 007over汉化","description":"Snapchat 悬浮菜单，可阻止截屏与录屏通知。","section":"Toopa","file":"../packages/com.toopa.snapmenu-1.0-zh1.json","sha256":"297dbc306e62d14afa895ffc294b1580832260c343d34a28b5e711e6f7df9357"}]}
+{
+  "name": "Snapchat 悬浮菜单 · Snap Menu · 007over汉化",
+  "description": "Snapchat 悬浮菜单，可阻止截屏与录屏通知。（目标应用：com.toyopagroup.picaboo）",
+  "packages": [
+    {
+      "id": "com.toopa.snapmenu",
+      "name": "Snapchat 悬浮菜单 · Snap Menu",
+      "version": "1.0-zh1",
+      "author": "Toopa · 007over汉化",
+      "description": "Snapchat 悬浮菜单，可阻止截屏与录屏通知。（目标应用：com.toyopagroup.picaboo）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.toopa.snapmenu-1.0-zh1.json",
+      "sha256": "c2a4727f6a616e8b29acc04dd5e666124545c89be8daeba6dbf0edf3d4b91f9e"
+    }
+  ]
+}

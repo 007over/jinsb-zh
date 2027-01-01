@@ -1,1 +1,16 @@
-{"name":"滚动动画 · Cask 3（Telegram） · 007over汉化","description":"Telegram列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.telegram","name":"滚动动画 · Cask 3（Telegram）","version":"1.0.6-zh1","author":"Ryan Nair、kyuuriq197 · 007over汉化","description":"Telegram列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.telegram-1.0.6-zh1.json","sha256":"fe0854738d5c5d981063b708bc18bb7ed7dcc223bf9dbf0690a792d65c2c5192"}]}
+{
+  "name": "滚动动画 · Cask 3（Telegram） · 007over汉化",
+  "description": "⚠️实验性 · Telegram列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.telegram",
+      "name": "滚动动画 · Cask 3（Telegram）",
+      "version": "1.0.6-zh1",
+      "author": "Ryan Nair、kyuuriq197 · 007over汉化",
+      "description": "⚠️实验性 · Telegram列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.telegram-1.0.6-zh1.json",
+      "sha256": "82cd94133d2adc7654b5b3794954b2b61a20120311bc782126cc05e42af04c7c"
+    }
+  ]
+}

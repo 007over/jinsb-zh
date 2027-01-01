@@ -1,1 +1,16 @@
-{"name":"DockPlus 程序坞增强 · 007over汉化","description":"隐藏程序坞背景，最多容纳八个图标并自动缩小让位。不适用于 iPad 或 iPhone Duo。","packages":[{"id":"com.cla33ic.dockplus","name":"DockPlus 程序坞增强","version":"1.0.1-zh1","author":"cla33ic · 007over汉化","description":"隐藏程序坞背景，最多容纳八个图标并自动缩小让位。不适用于 iPad 或 iPhone Duo。","section":"cla33ic","file":"../packages/com.cla33ic.dockplus-1.0.1-zh1.json","sha256":"f1fe0e4cb32fa91f5d892afe63afa75e66188dd41861a3e4223de5ddba7411c3"}]}
+{
+  "name": "程序坞增强 · DockPlus · 007over汉化",
+  "description": "隐藏程序坞背景，最多容纳八个图标并自动缩小让位。不适用于 iPad 或 iPhone Duo。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.cla33ic.dockplus",
+      "name": "程序坞增强 · DockPlus",
+      "version": "1.0.1-zh1",
+      "author": "cla33ic · 007over汉化",
+      "description": "隐藏程序坞背景，最多容纳八个图标并自动缩小让位。不适用于 iPad 或 iPhone Duo。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.cla33ic.dockplus-1.0.1-zh1.json",
+      "sha256": "49d2e63268af4fce99531cbecefc1e33bac435bf72652c40029c4a63dc3bce8b"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Skitty, ported for jinsb、ezvxxx · 007over汉化",
   "description": "全系统替换任意文字，标签、文本以及应用和文件夹名称都会显示为替换后的内容。",
-  "section": "ezvxxx",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "list",

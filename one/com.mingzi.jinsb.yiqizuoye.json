@@ -1,1 +1,16 @@
-{"name":"一起作业去广告 · 007over汉化","description":"去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。","packages":[{"id":"com.mingzi.jinsb.yiqizuoye","name":"一起作业去广告","version":"1.0","author":"mingzi88066","description":"去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。","section":"mingzi88066","file":"../packages/com.mingzi.jinsb.yiqizuoye-1.0.json","sha256":"de7d85e6ff4b21c53285790c4df486e3ce7c0dfe744d83c710b6a6e094749731"}]}
+{
+  "name": "一起作业去广告 · 007over汉化",
+  "description": "去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.17zuoye.homework）",
+  "packages": [
+    {
+      "id": "com.mingzi.jinsb.yiqizuoye",
+      "name": "一起作业去广告",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.17zuoye.homework）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.mingzi.jinsb.yiqizuoye-1.0.json",
+      "sha256": "17a37f57453ddb910110d766f9ec6d1f0999bb8553ab19f368b1d825b05024e1"
+    }
+  ]
+}

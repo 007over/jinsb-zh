@@ -1,1 +1,16 @@
-{"name":"No Home Bar 隐藏小白条 · 007over汉化","description":"隐藏屏幕底部的小白条，锁屏也包括在内。上滑手势仍可正常使用。","packages":[{"id":"com.johndie.nohomebar","name":"No Home Bar 隐藏小白条","version":"1.1.0-zh1","author":"Jond_ie · 007over汉化","description":"隐藏屏幕底部的小白条，锁屏也包括在内。上滑手势仍可正常使用。","section":"Jond_ie","file":"../packages/com.johndie.nohomebar-1.1.0-zh1.json","sha256":"3f7154cfa88ea2e27c26000bc77f00b67a56fd06cb3c77398430b55bb9f87597"}]}
+{
+  "name": "隐藏小白条 · No Home Bar · 007over汉化",
+  "description": "隐藏屏幕底部的小白条，锁屏也包括在内。上滑手势仍可正常使用。（同类「小白条/手势条」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.johndie.nohomebar",
+      "name": "隐藏小白条 · No Home Bar",
+      "version": "1.1.0-zh1",
+      "author": "Jond_ie · 007over汉化",
+      "description": "隐藏屏幕底部的小白条，锁屏也包括在内。上滑手势仍可正常使用。（同类「小白条/手势条」7 选 1，勿同时启用）",
+      "section": "09 系统工具",
+      "file": "../packages/com.johndie.nohomebar-1.1.0-zh1.json",
+      "sha256": "3910f7c9ce22548017093b1ed108446c6b072b2c8b43521d576ed913b21c0827"
+    }
+  ]
+}

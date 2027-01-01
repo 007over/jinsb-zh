@@ -1,1 +1,16 @@
-{"name":"Velvet 液态玻璃通知 · 007over汉化","description":"实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。","packages":[{"id":"com.houdini27.velvet","name":"Velvet 液态玻璃通知","version":"0.1-zh1","author":"Houdini27 · 007over汉化","description":"实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。","section":"Houdini27","file":"../packages/com.houdini27.velvet-0.1-zh1.json","sha256":"cc81289f39f558e4abef7ff4bd49f45483cc4e725221584b7e83bfa871409d09"}]}
+{
+  "name": "液态玻璃通知 · Velvet · 007over汉化",
+  "description": "⚠️实验性 · 实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。（同类「通知样式」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.velvet",
+      "name": "液态玻璃通知 · Velvet",
+      "version": "0.1-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。（同类「通知样式」5 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.houdini27.velvet-0.1-zh1.json",
+      "sha256": "1b5d3af723700a5998bee7c9da27930915825b105b55f002a069a576f973d270"
+    }
+  ]
+}

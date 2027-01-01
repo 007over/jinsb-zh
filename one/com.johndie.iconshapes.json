@@ -1,1 +1,16 @@
-{"name":"Icon Shapes 图标形状 · 007over汉化","description":"把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。","packages":[{"id":"com.johndie.iconshapes","name":"Icon Shapes 图标形状","version":"1.0.3-zh1","author":"Jond_ie · 007over汉化","description":"把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。","section":"Jond_ie","file":"../packages/com.johndie.iconshapes-1.0.3-zh1.json","sha256":"b311527bbe99c032f97dd13ed57f51e6953436c8bf32107535f57fb0c4b2c7ef"}]}
+{
+  "name": "图标形状 · Icon Shapes · 007over汉化",
+  "description": "把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.johndie.iconshapes",
+      "name": "图标形状 · Icon Shapes",
+      "version": "1.0.3-zh1",
+      "author": "Jond_ie · 007over汉化",
+      "description": "把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.johndie.iconshapes-1.0.3-zh1.json",
+      "sha256": "7a2410ee4feb2a06d0a3f6e7cb07efc3a18062f660918d4cee1e64a769c3780b"
+    }
+  ]
+}

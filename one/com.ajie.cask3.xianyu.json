@@ -1,1 +1,16 @@
-{"name":"Cask 3（闲鱼） · 007over汉化","description":"闲鱼列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.xianyu","name":"Cask 3（闲鱼）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"闲鱼列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.xianyu-1.0.6.json","sha256":"01b56640846ecb3a7d4317e946b7744dc2a4fc47ea12052b7470d430c1caa369"}]}
+{
+  "name": "闲鱼 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 闲鱼列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.xianyu",
+      "name": "闲鱼 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 闲鱼列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.xianyu-1.0.6.json",
+      "sha256": "91b6861658cbdcb47bb3cef59a930e39be2a09a0d26240f39c9fa05476b6e46e"
+    }
+  ]
+}

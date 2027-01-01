@@ -1,1 +1,16 @@
-{"name":"FolderFlow 文件夹样式调节 · 007over汉化","description":"自定义文件夹面板形状、不透明度与图标网格缩放。","packages":[{"id":"com.houdini27.folderflow","name":"FolderFlow 文件夹样式调节","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"自定义文件夹面板形状、不透明度与图标网格缩放。","section":"Houdini27","file":"../packages/com.houdini27.folderflow-1.0-zh1.json","sha256":"d0bb94835397dad8def618cf0fbe83cc11b386314376efba14ffcd70b3ad979d"}]}
+{
+  "name": "文件夹样式调节 · FolderFlow · 007over汉化",
+  "description": "⚠️实验性 · 自定义文件夹面板形状、不透明度与图标网格缩放。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.folderflow",
+      "name": "文件夹样式调节 · FolderFlow",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 自定义文件夹面板形状、不透明度与图标网格缩放。（同类「文件夹样式」10 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.houdini27.folderflow-1.0-zh1.json",
+      "sha256": "aa68c7d62376760be67b68a8550858aaa3c93ca5b6e345ab0b18d72c1e54d7c5"
+    }
+  ]
+}

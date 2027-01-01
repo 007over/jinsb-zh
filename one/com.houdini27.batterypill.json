@@ -1,1 +1,16 @@
-{"name":"BatteryPill 悬浮电池胶囊 · 007over汉化","description":"在主屏幕上方悬浮显示电量百分比胶囊，充电时带闪电标记。","packages":[{"id":"com.houdini27.batterypill","name":"BatteryPill 悬浮电池胶囊","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"在主屏幕上方悬浮显示电量百分比胶囊，充电时带闪电标记。","section":"Houdini27","file":"../packages/com.houdini27.batterypill-1.0-zh1.json","sha256":"9cd3192c41c9cb1d3cbcc4068151e398c9a794ad3121f2ba1b12070f6b58b6d0"}]}
+{
+  "name": "悬浮电池胶囊 · BatteryPill · 007over汉化",
+  "description": "⚠️实验性 · 在主屏幕上方悬浮显示电量百分比胶囊，充电时带闪电标记。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.batterypill",
+      "name": "悬浮电池胶囊 · BatteryPill",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 在主屏幕上方悬浮显示电量百分比胶囊，充电时带闪电标记。（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.houdini27.batterypill-1.0-zh1.json",
+      "sha256": "2fc341f5205db9d6bdfa3a551bcf1b4dccd8e4ce4d5875e56881ed1159f82a62"
+    }
+  ]
+}

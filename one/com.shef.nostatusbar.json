@@ -1,1 +1,16 @@
-{"name":"NoStatusBar 隐藏状态栏 · 007over汉化","description":"在主屏幕和应用中完全隐藏状态栏。","packages":[{"id":"com.shef.nostatusbar","name":"NoStatusBar 隐藏状态栏","version":"1.0-zh1","author":"Shef · 007over汉化","description":"在主屏幕和应用中完全隐藏状态栏。","section":"Shef","file":"../packages/com.shef.nostatusbar-1.0-zh1.json","sha256":"613c13878e6588389cbe290d9eccc8f0f3417c11139e96d14829b97bb9c478fb"}]}
+{
+  "name": "隐藏状态栏 · NoStatusBar · 007over汉化",
+  "description": "在主屏幕和应用中完全隐藏状态栏。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.shef.nostatusbar",
+      "name": "隐藏状态栏 · NoStatusBar",
+      "version": "1.0-zh1",
+      "author": "Shef · 007over汉化",
+      "description": "在主屏幕和应用中完全隐藏状态栏。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.shef.nostatusbar-1.0-zh1.json",
+      "sha256": "4adac766de68073b3eb9920c881ff5c5a4bfc84441b09616e567cca5a0994460"
+    }
+  ]
+}

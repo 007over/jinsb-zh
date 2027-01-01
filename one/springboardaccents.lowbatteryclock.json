@@ -1,1 +1,16 @@
-{"name":"低电量时钟 · Low Battery Clock · 007over汉化","description":"低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。","packages":[{"id":"springboardaccents.lowbatteryclock","name":"低电量时钟 · Low Battery Clock","version":"0.1.1-zh1","author":"xnucade · 007over汉化","description":"低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。","section":"xnucade","file":"../packages/springboardaccents.lowbatteryclock-0.1.1-zh1.json","sha256":"2303df7c338cdf35a7f9f6690922a2572a8c62f65a15d202536a924b7be0be57"}]}
+{
+  "name": "低电量时钟 · Low Battery Clock · 007over汉化",
+  "description": "低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。",
+  "packages": [
+    {
+      "id": "springboardaccents.lowbatteryclock",
+      "name": "低电量时钟 · Low Battery Clock",
+      "version": "0.1.1-zh1",
+      "author": "xnucade · 007over汉化",
+      "description": "低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/springboardaccents.lowbatteryclock-0.1.1-zh1.json",
+      "sha256": "1da1eaeea747daa9de810636c2d02c07585b3ffa5d0524973657bdc1885c4527"
+    }
+  ]
+}

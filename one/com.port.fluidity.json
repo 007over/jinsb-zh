@@ -1,1 +1,16 @@
-{"name":"动画速度调节 · Fluidity · 007over汉化","description":"实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。","packages":[{"id":"com.port.fluidity","name":"动画速度调节 · Fluidity","version":"1.4-zh1","author":"ported from RomashkaTea · 007over汉化","description":"实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。","section":"port","file":"../packages/com.port.fluidity-1.4-zh1.json","sha256":"e43be23fcebd14361b97ac07da3b7088b8cc5366baaf4df58ea582e10480c98e"}]}
+{
+  "name": "动画速度调节 · Fluidity · 007over汉化",
+  "description": "实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。（同类「动画速度」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.port.fluidity",
+      "name": "动画速度调节 · Fluidity",
+      "version": "1.4-zh1",
+      "author": "ported from RomashkaTea · 007over汉化",
+      "description": "实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。（同类「动画速度」5 选 1，勿同时启用）",
+      "section": "10 外观动画",
+      "file": "../packages/com.port.fluidity-1.4-zh1.json",
+      "sha256": "5ec7d3cac8eede71fbc71b0f8590a37c7a1d83e140f7d8e6bda8c033fb8dfde1"
+    }
+  ]
+}

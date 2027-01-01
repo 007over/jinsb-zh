@@ -1,1 +1,16 @@
-{"name":"AppData 应用数据 · 007over汉化","description":"Fouad Raheb 的 AppData 的 iOS 27 液态玻璃版——长按任意应用图标弹出浮动液态玻璃面板（无模糊效果），含管理操作（清除角标、清除应用数据、重置权限、卸载应用）、更多信息（版本、URL Scheme、权限声明）、容器与 App 群组。","packages":[{"id":"com.nightvibes33.appdata","name":"AppData 应用数据","version":"1.2.7-zh1","author":"ZYN · 007over汉化","description":"Fouad Raheb 的 AppData 的 iOS 27 液态玻璃版——长按任意应用图标弹出浮动液态玻璃面板（无模糊效果），含管理操作（清除角标、清除应用数据、重置权限、卸载应用）、更多信息（版本、URL Scheme、权限声明）、容器与 App 群组。","section":"ZYN","file":"../packages/com.nightvibes33.appdata-1.2.7-zh1.json","sha256":"1344c9f703babfcaa0cb163af16b5b53f74c12b583e1764ffb2bcbc0ef4e0815"}]}
+{
+  "name": "应用数据 · AppData · 007over汉化",
+  "description": "Fouad Raheb 的 AppData 的 iOS 27 液态玻璃版——长按任意应用图标弹出浮动液态玻璃面板（无模糊效果），含管理操作（清除角标、清除应用数据、重置权限、卸载应用）、更多信息（版本、URL Scheme、权限声明）、容器与 App 群组。（与 ting 版「应用数据管理（中文版）」功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.nightvibes33.appdata",
+      "name": "应用数据 · AppData",
+      "version": "1.2.7-zh1",
+      "author": "ZYN · 007over汉化",
+      "description": "Fouad Raheb 的 AppData 的 iOS 27 液态玻璃版——长按任意应用图标弹出浮动液态玻璃面板（无模糊效果），含管理操作（清除角标、清除应用数据、重置权限、卸载应用）、更多信息（版本、URL Scheme、权限声明）、容器与 App 群组。（与 ting 版「应用数据管理（中文版）」功能相同，二选一）",
+      "section": "09 系统工具",
+      "file": "../packages/com.nightvibes33.appdata-1.2.7-zh1.json",
+      "sha256": "31521ae88d24d9ebf22380bc309d41d7e1641b19592b0d19a074202f86285a13"
+    }
+  ]
+}

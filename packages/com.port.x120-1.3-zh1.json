@@ -3,8 +3,8 @@
   "name": "X 强制 120Hz · X 120Hz",
   "version": "1.3-zh1",
   "author": "port · 007over汉化",
-  "description": "在 X（Twitter）内强制 ProMotion 120Hz，运行于 App 内而非 SpringBoard。",
-  "section": "port",
+  "description": "⚠️实验性 · 在 X（Twitter）内强制 ProMotion 120Hz，运行于 App 内而非 SpringBoard。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.atebits.Tweetie2",
   "prefs": [
     {

@@ -1,1 +1,16 @@
-{"name":"经典文件夹 · ClassicFolders 3 (script port) · 007over汉化","description":"在文件夹图标后显示浅色圆角面板，并隐藏原生文件夹背景。","packages":[{"id":"com.jbjfnb666.classicfolders3","name":"经典文件夹 · ClassicFolders 3 (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"在文件夹图标后显示浅色圆角面板，并隐藏原生文件夹背景。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.classicfolders3-1.0-zh1.json","sha256":"6c9d938f6c336419698a2a8a4dff32bad0daab66e164c2c8d23bd23a9939e925"}]}
+{
+  "name": "经典文件夹 · ClassicFolders 3 (script port) · 007over汉化",
+  "description": "在文件夹图标后显示浅色圆角面板，并隐藏原生文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.classicfolders3",
+      "name": "经典文件夹 · ClassicFolders 3 (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "在文件夹图标后显示浅色圆角面板，并隐藏原生文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.jbjfnb666.classicfolders3-1.0-zh1.json",
+      "sha256": "dafc1a8138ef35af8a77a18730132b25ab0579708c992b3cebcd79f296b4f147"
+    }
+  ]
+}

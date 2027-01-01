@@ -1,10 +1,10 @@
 {
   "id": "fr.perso.heuredate",
-  "name": "Heure et Date 状态栏日期",
+  "name": "状态栏日期 · Heure et Date",
   "version": "1.0.1-zh1",
   "author": "YV5B0 · 007over汉化",
-  "description": "在状态栏时间下方显示中文日期，各 App 中大小保持一致，可替代 2nd 与 2nd Clock Fix。",
-  "section": "YV5B0",
+  "description": "在状态栏时间下方显示中文日期，各 App 中大小保持一致，可替代 2nd 与 2nd Clock Fix。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "key": "format",

@@ -1,1 +1,16 @@
-{"name":"小写标签 · Lower (script port) · 007over汉化","description":"将主屏幕标签与按钮标题的文字显示为小写。","packages":[{"id":"com.jbjfnb666.lower","name":"小写标签 · Lower (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"将主屏幕标签与按钮标题的文字显示为小写。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.lower-1.0-zh1.json","sha256":"a88d7572a8292652fc8a88badc4407654aaa57a6def694826eadc7b35ca50b03"}]}
+{
+  "name": "小写标签 · Lower (script port) · 007over汉化",
+  "description": "将主屏幕标签与按钮标题的文字显示为小写。（同类「图标名称显隐」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.lower",
+      "name": "小写标签 · Lower (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "将主屏幕标签与按钮标题的文字显示为小写。（同类「图标名称显隐」5 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.jbjfnb666.lower-1.0-zh1.json",
+      "sha256": "77582f4584ee320634f2a73ccb8e3ccdfa659992a0a7fd8addf64d7693c713ae"
+    }
+  ]
+}

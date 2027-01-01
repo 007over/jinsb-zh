@@ -1,1 +1,16 @@
-{"name":"弹窗补取消键 · YourDismissedTY (script port) · 007over汉化","description":"给没有取消按钮的弹窗（可选包括操作表）补上取消操作。","packages":[{"id":"com.jbjfnb666.yourdismissed","name":"弹窗补取消键 · YourDismissedTY (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"给没有取消按钮的弹窗（可选包括操作表）补上取消操作。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.yourdismissed-1.0-zh1.json","sha256":"1df5222dcc9243bd04a76bc8b8f19f6058bf94a312bc5f1d3404376013ef5ad2"}]}
+{
+  "name": "弹窗补取消键 · YourDismissedTY (script port) · 007over汉化",
+  "description": "给没有取消按钮的弹窗（可选包括操作表）补上取消操作。",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.yourdismissed",
+      "name": "弹窗补取消键 · YourDismissedTY (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "给没有取消按钮的弹窗（可选包括操作表）补上取消操作。",
+      "section": "09 系统工具",
+      "file": "../packages/com.jbjfnb666.yourdismissed-1.0-zh1.json",
+      "sha256": "7ce7fcabd4372d27c7c9f6b128875cc06c687622b106644de2b25f3bd5f9dea5"
+    }
+  ]
+}

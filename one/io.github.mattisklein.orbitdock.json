@@ -1,1 +1,16 @@
-{"name":"OrbitDock 轮盘程序坞 · 007over汉化","description":"滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。","packages":[{"id":"io.github.mattisklein.orbitdock","name":"OrbitDock 轮盘程序坞","version":"0.1.1-zh1","author":"mattisklein · 007over汉化","description":"滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。","section":"mattisklein","file":"../packages/io.github.mattisklein.orbitdock-0.1.1-zh1.json","sha256":"e9f4fbd8032a13d2e574ec24819fe3677021e789fcb5ff3ee9bbe81b76c9bad3"}]}
+{
+  "name": "轮盘程序坞 · OrbitDock · 007over汉化",
+  "description": "⚠️实验性 · 滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "io.github.mattisklein.orbitdock",
+      "name": "轮盘程序坞 · OrbitDock",
+      "version": "0.1.1-zh1",
+      "author": "mattisklein · 007over汉化",
+      "description": "⚠️实验性 · 滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/io.github.mattisklein.orbitdock-0.1.1-zh1.json",
+      "sha256": "bfa20b5b35e6f75a003f694e7de2a752fff6b48c1756124c6ba70be71a8844c6"
+    }
+  ]
+}

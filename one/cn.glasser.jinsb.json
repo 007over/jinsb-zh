@@ -1,1 +1,16 @@
-{"name":"Liquid Glass 调节（Glasser） · 007over汉化","description":"调节 iOS 26/27 的 Liquid Glass 材质：Dock、控制中心、文件夹、App 资源库、搜索框的模糊/透明度/调暗，以及隐藏 Dock 背景。移植自 Mr-P0tat00/Glasser 的材质调节部分。","packages":[{"id":"cn.glasser.jinsb","name":"Liquid Glass 调节（Glasser）","version":"1.0","author":"Mr-P0tat00","description":"调节 iOS 26/27 的 Liquid Glass 材质：Dock、控制中心、文件夹、App 资源库、搜索框的模糊/透明度/调暗，以及隐藏 Dock 背景。移植自 Mr-P0tat00/Glasser 的材质调节部分。","section":"Mr-P0tat00","file":"../packages/cn.glasser.jinsb-1.0.json","sha256":"0e5164ae9d7d429089645f7fa73ccca13438512024f1ee52ba354273218e7fb3"}]}
+{
+  "name": "调节（Glasser · Liquid Glass · 007over汉化",
+  "description": "⚠️实验性 · 调节 iOS 26/27 的 Liquid Glass 材质：Dock、控制中心、文件夹、App 资源库、搜索框的模糊/透明度/调暗，以及隐藏 Dock 背景。移植自 Mr-P0tat00/Glasser 的材质调节部分。",
+  "packages": [
+    {
+      "id": "cn.glasser.jinsb",
+      "name": "调节（Glasser · Liquid Glass",
+      "version": "1.0",
+      "author": "Mr-P0tat00",
+      "description": "⚠️实验性 · 调节 iOS 26/27 的 Liquid Glass 材质：Dock、控制中心、文件夹、App 资源库、搜索框的模糊/透明度/调暗，以及隐藏 Dock 背景。移植自 Mr-P0tat00/Glasser 的材质调节部分。",
+      "section": "10 外观动画",
+      "file": "../packages/cn.glasser.jinsb-1.0.json",
+      "sha256": "e75943df592519413ee97510d1f41e585d944373302ecc88ad5e362d52e4f129"
+    }
+  ]
+}

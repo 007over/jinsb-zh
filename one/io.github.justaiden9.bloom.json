@@ -1,1 +1,16 @@
-{"name":"通知光晕花开 · Bloom · 007over汉化","description":"每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。","packages":[{"id":"io.github.justaiden9.bloom","name":"通知光晕花开 · Bloom","version":"2.1.1-zh1","author":"Aiden · 007over汉化","description":"每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。","section":"Aiden","file":"../packages/io.github.justaiden9.bloom-2.1.1-zh1.json","sha256":"1a69a1fcebd42a4240c698e76ab3a376026de25014318fab81b511f25eb939cd"}]}
+{
+  "name": "通知光晕花开 · Bloom · 007over汉化",
+  "description": "每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。",
+  "packages": [
+    {
+      "id": "io.github.justaiden9.bloom",
+      "name": "通知光晕花开 · Bloom",
+      "version": "2.1.1-zh1",
+      "author": "Aiden · 007over汉化",
+      "description": "每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/io.github.justaiden9.bloom-2.1.1-zh1.json",
+      "sha256": "baa4a83c3557d46296bc2adbd9cf6b65785edb511886e18ff4c3cc71db552b65"
+    }
+  ]
+}

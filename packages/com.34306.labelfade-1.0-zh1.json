@@ -3,8 +3,8 @@
   "name": "图标名称淡化 · LabelFade",
   "version": "1.0-zh1",
   "author": "34306 · 007over汉化",
-  "description": "淡化或隐藏主屏幕图标下方的名称。",
-  "section": "34306",
+  "description": "淡化或隐藏主屏幕图标下方的名称。（同类「图标名称显隐」5 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "opacity",

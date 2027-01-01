@@ -1,1 +1,16 @@
-{"name":"应用数据查看 · AppData · 007over汉化","description":"长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。","packages":[{"id":"com.blueskycrb.appdata","name":"应用数据查看 · AppData","version":"1.1-zh2","author":"blueskycrb (port of Fouad Raheb's AppData) · 007over汉化","description":"长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。","section":"blueskycrb","file":"../packages/com.blueskycrb.appdata-1.1-zh2.json","sha256":"d83dd30a5a6f64d4de134469ba2c924bc7ab74d3e65ce07b8f515b9395759682"}]}
+{
+  "name": "应用数据查看 · AppData · 007over汉化",
+  "description": "⚠️注意 · 长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.blueskycrb.appdata",
+      "name": "应用数据查看 · AppData",
+      "version": "1.1-zh2",
+      "author": "blueskycrb (port of Fouad Raheb's AppData) · 007over汉化",
+      "description": "⚠️注意 · 长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+      "section": "09 系统工具",
+      "file": "../packages/com.blueskycrb.appdata-1.1-zh2.json",
+      "sha256": "432fc2c628d3dc909fe0c70b0d93b103c95048d87cafd6d8e3eb06feaaee4200"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"一键关闭全部应用 · Cerrar todo · 007over汉化","description":"在多任务界面向下拖动任意卡片即可关闭全部应用。","packages":[{"id":"com.bs.cerrartodo","name":"一键关闭全部应用 · Cerrar todo","version":"1.0.1-zh1","author":"BS · 007over汉化","description":"在多任务界面向下拖动任意卡片即可关闭全部应用。","section":"BS","file":"../packages/com.bs.cerrartodo-1.0.1-zh1.json","sha256":"606197d4774325ea1665b6d4391b3fa31dd300ca1caa8d46d2e66ff087940b0c"}]}
+{
+  "name": "一键关闭全部应用 · Cerrar todo · 007over汉化",
+  "description": "在多任务界面向下拖动任意卡片即可关闭全部应用。（同类「一键关闭全部」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.bs.cerrartodo",
+      "name": "一键关闭全部应用 · Cerrar todo",
+      "version": "1.0.1-zh1",
+      "author": "BS · 007over汉化",
+      "description": "在多任务界面向下拖动任意卡片即可关闭全部应用。（同类「一键关闭全部」4 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.bs.cerrartodo-1.0.1-zh1.json",
+      "sha256": "f120e23e83024f191a7bce6478bff812e0e94dd1e9317603f8de62238fda2f0d"
+    }
+  ]
+}

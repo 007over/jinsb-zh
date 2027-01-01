@@ -1,1 +1,16 @@
-{"name":"SettingsPlus 隐藏设置行 · 007over汉化","description":"隐藏选定的「设置」列表行（Apple 账户/通知/通用/隐私与安全性）。","packages":[{"id":"com.houdini27.settingsplus","name":"SettingsPlus 隐藏设置行","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"隐藏选定的「设置」列表行（Apple 账户/通知/通用/隐私与安全性）。","section":"Houdini27","file":"../packages/com.houdini27.settingsplus-1.0-zh1.json","sha256":"dbbe41029791e9d44b5a0a1e4fe64ea5cd1f0ade6327c2099d808df139cd2b73"}]}
+{
+  "name": "隐藏设置行 · SettingsPlus · 007over汉化",
+  "description": "⚠️实验性 · 隐藏选定的「设置」列表行（Apple 账户/通知/通用/隐私与安全性）。",
+  "packages": [
+    {
+      "id": "com.houdini27.settingsplus",
+      "name": "隐藏设置行 · SettingsPlus",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 隐藏选定的「设置」列表行（Apple 账户/通知/通用/隐私与安全性）。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.houdini27.settingsplus-1.0-zh1.json",
+      "sha256": "e873d3e415fe7373e5461113746c85fe2120ddf88d36e4fcd55260af78657526"
+    }
+  ]
+}

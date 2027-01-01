@@ -1,1 +1,16 @@
-{"name":"NoGlassBorder 去液态玻璃黑边 · 007over汉化","description":"在 iOS 27.0–27.2.1 上去除主屏幕液态玻璃悬浮控件的深色黑边（未聚焦边框）。","packages":[{"id":"com.hann.noglassborder","name":"NoGlassBorder 去液态玻璃黑边","version":"1.0-zh1","author":"Hann · 007over汉化","description":"在 iOS 27.0–27.2.1 上去除主屏幕液态玻璃悬浮控件的深色黑边（未聚焦边框）。","section":"Hann","file":"../packages/com.hann.noglassborder-1.0-zh1.json","sha256":"d37f5ebb3c02a8f67fc065d73cece928e619ee4b614052e5fb54fb8e846190b8"}]}
+{
+  "name": "去液态玻璃黑边 · NoGlassBorder · 007over汉化",
+  "description": "在 iOS 27.0–27.2.1 上去除主屏幕液态玻璃悬浮控件的深色黑边（未聚焦边框）。",
+  "packages": [
+    {
+      "id": "com.hann.noglassborder",
+      "name": "去液态玻璃黑边 · NoGlassBorder",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "在 iOS 27.0–27.2.1 上去除主屏幕液态玻璃悬浮控件的深色黑边（未聚焦边框）。",
+      "section": "03 主屏幕",
+      "file": "../packages/com.hann.noglassborder-1.0-zh1.json",
+      "sha256": "12c8b88f2d0284f74c3088c9b42acaa486bc31b5e940e27125c50b58d3d15475"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"Clockline 锁屏时钟字体 · 007over汉化","description":"八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。","packages":[{"id":"local.clockline.time","name":"Clockline 锁屏时钟字体","version":"0.3.1-zh1","author":"skoobertsigma · 007over汉化","description":"八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。","section":"skoobertsigma","file":"../packages/local.clockline.time-0.3.1-zh1.json","sha256":"8ac57aa56d3a2269449b34860ce85d257dd1cb2b49ed079adba61ada9a901db6"}]}
+{
+  "name": "锁屏时钟字体 · Clockline · 007over汉化",
+  "description": "八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "local.clockline.time",
+      "name": "锁屏时钟字体 · Clockline",
+      "version": "0.3.1-zh1",
+      "author": "skoobertsigma · 007over汉化",
+      "description": "八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。（同类「锁屏时钟」16 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/local.clockline.time-0.3.1-zh1.json",
+      "sha256": "d7fecf84a8c8a0cbb325743514134f670839b7206249ec4f1e1f9a6de1fe34e0"
+    }
+  ]
+}

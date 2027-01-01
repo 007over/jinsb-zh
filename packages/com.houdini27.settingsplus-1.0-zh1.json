@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.settingsplus",
-  "name": "SettingsPlus 隐藏设置行",
+  "name": "隐藏设置行 · SettingsPlus",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "隐藏选定的「设置」列表行（Apple 账户/通知/通用/隐私与安全性）。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 隐藏选定的「设置」列表行（Apple 账户/通知/通用/隐私与安全性）。",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.apple.Preferences",
   "prefs": [
     {

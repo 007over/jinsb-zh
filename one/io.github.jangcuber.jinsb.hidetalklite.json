@@ -1,1 +1,16 @@
-{"name":"KakaoTalk 隐藏设置精简版 · HideTalk Lite · 007over汉化","description":"专用于 KakaoTalk 26.11.2，基于 HideTalk v2 提供 17 项界面与链接设置（未经真机验证）。","packages":[{"id":"io.github.jangcuber.jinsb.hidetalklite","name":"KakaoTalk 隐藏设置精简版 · HideTalk Lite","version":"0.2.0-zh2","author":"jangcuber · 007over汉化","description":"专用于 KakaoTalk 26.11.2，基于 HideTalk v2 提供 17 项界面与链接设置（未经真机验证）。","section":"jangcuber","file":"../packages/io.github.jangcuber.jinsb.hidetalklite-0.2.0-zh2.json","sha256":"9348005bc3aabc8934a78869f29e03febbed703f62ef0e265a81e875a7076ce5"}]}
+{
+  "name": "KakaoTalk 隐藏设置精简版 · HideTalk Lite · 007over汉化",
+  "description": "⚠️实验性 · 专用于 KakaoTalk 26.11.2，基于 HideTalk v2 提供 17 项界面与链接设置（未经真机验证）。",
+  "packages": [
+    {
+      "id": "io.github.jangcuber.jinsb.hidetalklite",
+      "name": "KakaoTalk 隐藏设置精简版 · HideTalk Lite",
+      "version": "0.2.0-zh2",
+      "author": "jangcuber · 007over汉化",
+      "description": "⚠️实验性 · 专用于 KakaoTalk 26.11.2，基于 HideTalk v2 提供 17 项界面与链接设置（未经真机验证）。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/io.github.jangcuber.jinsb.hidetalklite-0.2.0-zh2.json",
+      "sha256": "668e626de1f160b6c02f1efd1e44b06ee36a8e4a93618818534e7265a9247acb"
+    }
+  ]
+}

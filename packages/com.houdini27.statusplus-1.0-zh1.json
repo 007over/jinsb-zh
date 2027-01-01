@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.statusplus",
-  "name": "StatusPlus 状态栏元素控制",
+  "name": "状态栏元素控制 · StatusPlus",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "key": "hideTime",

@@ -1,1 +1,16 @@
-{"name":"App Library Frosted Blur 资源库毛玻璃 · 007over汉化","description":"关闭 Solarium 后，App 资源库搜索栏和分类卡片恢复深色磨砂半透明，不再是纯白，图标不变。","packages":[{"id":"com.adnan120hz.applibraryfrosted","name":"App Library Frosted Blur 资源库毛玻璃","version":"1.0.5-zh1","author":"Adnan · 007over汉化","description":"关闭 Solarium 后，App 资源库搜索栏和分类卡片恢复深色磨砂半透明，不再是纯白，图标不变。","section":"Adnan","file":"../packages/com.adnan120hz.applibraryfrosted-1.0.5-zh1.json","sha256":"2b6ce50a01ea18cd5ec51bd4669eb476fceaa675d8ef262c0d99af57570bff81"}]}
+{
+  "name": "资源库毛玻璃 · App Library Frosted Blur · 007over汉化",
+  "description": "关闭 Solarium 后，App 资源库搜索栏和分类卡片恢复深色磨砂半透明，不再是纯白，图标不变。（同类「App 资源库」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.adnan120hz.applibraryfrosted",
+      "name": "资源库毛玻璃 · App Library Frosted Blur",
+      "version": "1.0.5-zh1",
+      "author": "Adnan · 007over汉化",
+      "description": "关闭 Solarium 后，App 资源库搜索栏和分类卡片恢复深色磨砂半透明，不再是纯白，图标不变。（同类「App 资源库」4 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.adnan120hz.applibraryfrosted-1.0.5-zh1.json",
+      "sha256": "f73ad7ef60ec18f65a96c2f292fae9e0b33a54e0611bfc22040800bb04d57e07"
+    }
+  ]
+}

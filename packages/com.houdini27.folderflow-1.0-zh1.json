@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.folderflow",
-  "name": "FolderFlow 文件夹样式调节",
+  "name": "文件夹样式调节 · FolderFlow",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "自定义文件夹面板形状、不透明度与图标网格缩放。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 自定义文件夹面板形状、不透明度与图标网格缩放。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "radius",

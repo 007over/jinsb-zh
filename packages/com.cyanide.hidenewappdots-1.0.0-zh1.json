@@ -3,8 +3,8 @@
   "name": "隐藏新应用蓝点 · Hide New App Dots",
   "version": "1.0.0-zh1",
   "author": "Cyanide · 007over汉化",
-  "description": "隐藏新安装或刚更新应用旁边的蓝色圆点。",
-  "section": "Cyanide",
+  "description": "⚠️注意 · 隐藏新安装或刚更新应用旁边的蓝色圆点。",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "clearExisting",

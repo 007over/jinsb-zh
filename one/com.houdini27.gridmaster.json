@@ -1,1 +1,16 @@
-{"name":"GridMaster 主屏幕图标缩放 · 007over汉化","description":"缩放主屏幕图标列表（间距控制因无已验证的 iOS 27 接口已移除）。","packages":[{"id":"com.houdini27.gridmaster","name":"GridMaster 主屏幕图标缩放","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"缩放主屏幕图标列表（间距控制因无已验证的 iOS 27 接口已移除）。","section":"Houdini27","file":"../packages/com.houdini27.gridmaster-1.0-zh1.json","sha256":"76918ac9465e1f9af70eb4c43bbd1bc408c638f0cf91a5a43bc96ed55111b2ed"}]}
+{
+  "name": "主屏幕图标缩放 · GridMaster · 007over汉化",
+  "description": "⚠️实验性 · 缩放主屏幕图标列表（间距控制因无已验证的 iOS 27 接口已移除）。",
+  "packages": [
+    {
+      "id": "com.houdini27.gridmaster",
+      "name": "主屏幕图标缩放 · GridMaster",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 缩放主屏幕图标列表（间距控制因无已验证的 iOS 27 接口已移除）。",
+      "section": "03 主屏幕",
+      "file": "../packages/com.houdini27.gridmaster-1.0-zh1.json",
+      "sha256": "ead4dbf8db78008fd374aaeb658a118c322b7ed5cf4e435c3fc4d7c8a5931412"
+    }
+  ]
+}

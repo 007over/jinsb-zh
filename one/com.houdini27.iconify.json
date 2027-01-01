@@ -1,1 +1,16 @@
-{"name":"Iconify 图标圆角缩放 · 007over汉化","description":"自定义主屏幕图标圆角与缩放，保留原始图标。","packages":[{"id":"com.houdini27.iconify","name":"Iconify 图标圆角缩放","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"自定义主屏幕图标圆角与缩放，保留原始图标。","section":"Houdini27","file":"../packages/com.houdini27.iconify-1.0-zh1.json","sha256":"51e9a5bf35d864efef223c7783de2c6d0c884301873ad0a9d1fedce8ca1533b4"}]}
+{
+  "name": "图标圆角缩放 · Iconify · 007over汉化",
+  "description": "⚠️实验性 · 自定义主屏幕图标圆角与缩放，保留原始图标。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.iconify",
+      "name": "图标圆角缩放 · Iconify",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 自定义主屏幕图标圆角与缩放，保留原始图标。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.houdini27.iconify-1.0-zh1.json",
+      "sha256": "099692f7276c20d32d93dec6c71e3f1fde6f709240c21131baeaed4e5e4332b7"
+    }
+  ]
+}

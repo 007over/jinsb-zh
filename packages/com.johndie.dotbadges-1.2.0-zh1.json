@@ -1,10 +1,10 @@
 {
   "id": "com.johndie.dotbadges",
-  "name": "dotto+ 圆点角标",
+  "name": "圆点角标 · dotto+",
   "version": "1.2.0-zh1",
   "author": "Jond_ie · 007over汉化",
   "description": "用圆点代替角标数字，颜色可随每个应用图标匹配。原作 ConorTheDev 与 Mirac。",
-  "section": "Jond_ie",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "colour",

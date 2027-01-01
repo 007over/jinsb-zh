@@ -1,1 +1,16 @@
-{"name":"滚动动画 · Cask 3（YouTube） · 007over汉化","description":"YouTube列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.youtube","name":"滚动动画 · Cask 3（YouTube）","version":"1.0.6-zh1","author":"Ryan Nair、kyuuriq197 · 007over汉化","description":"YouTube列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.youtube-1.0.6-zh1.json","sha256":"fe8ac671fa6115bcbd99fdad68d3d05c25aff5f58bca262cea84e5b3c3db69f6"}]}
+{
+  "name": "滚动动画 · Cask 3（YouTube） · 007over汉化",
+  "description": "⚠️实验性 · YouTube列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.youtube",
+      "name": "滚动动画 · Cask 3（YouTube）",
+      "version": "1.0.6-zh1",
+      "author": "Ryan Nair、kyuuriq197 · 007over汉化",
+      "description": "⚠️实验性 · YouTube列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.youtube-1.0.6-zh1.json",
+      "sha256": "003513dd2b054a5c09295cec6e2f5bceb0a0d280b63a66a58bc88c132fc1c2ea"
+    }
+  ]
+}

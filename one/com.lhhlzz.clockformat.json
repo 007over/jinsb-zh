@@ -1,1 +1,16 @@
-{"name":"自定义时钟格式 · 007over汉化","description":"自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。","packages":[{"id":"com.lhhlzz.clockformat","name":"自定义时钟格式","version":"1.0.1","author":"lhhlzz","description":"自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。","section":"lhhlzz","file":"../packages/com.lhhlzz.clockformat-1.0.1.json","sha256":"2243d2fd3fa3c613a0ce94c62d80e58287ffcac967d70065db9d22eb3b3ef7dc"}]}
+{
+  "name": "自定义时钟格式 · 007over汉化",
+  "description": "⚠️注意 · 自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.lhhlzz.clockformat",
+      "name": "自定义时钟格式",
+      "version": "1.0.1",
+      "author": "lhhlzz",
+      "description": "⚠️注意 · 自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.lhhlzz.clockformat-1.0.1.json",
+      "sha256": "2b71b300e96bc1eee9a0134bded8d99caa69fb7b554475464d81e0c39ea066ad"
+    }
+  ]
+}

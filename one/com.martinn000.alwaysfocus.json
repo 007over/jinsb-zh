@@ -1,1 +1,16 @@
-{"name":"AlwaysFocus 锁屏专注常驻 · 007over汉化","description":"让 iPhone Duo 锁屏的专注模式（勿扰）快捷按钮常驻显示，即使没有开启专注模式。","packages":[{"id":"com.martinn000.alwaysfocus","name":"AlwaysFocus 锁屏专注常驻","version":"1.2.0-zh1","author":"martinn000 · 007over汉化","description":"让 iPhone Duo 锁屏的专注模式（勿扰）快捷按钮常驻显示，即使没有开启专注模式。","section":"martinn000","file":"../packages/com.martinn000.alwaysfocus-1.2.0-zh1.json","sha256":"d5983325eb2b7e3243cb6875c34efc4f117e785068996bbf0886e8c30a69343a"}]}
+{
+  "name": "锁屏专注常驻 · AlwaysFocus · 007over汉化",
+  "description": "⚠️Duo 专属 · 让 iPhone Duo 锁屏的专注模式（勿扰）快捷按钮常驻显示，即使没有开启专注模式。",
+  "packages": [
+    {
+      "id": "com.martinn000.alwaysfocus",
+      "name": "锁屏专注常驻 · AlwaysFocus",
+      "version": "1.2.0-zh1",
+      "author": "martinn000 · 007over汉化",
+      "description": "⚠️Duo 专属 · 让 iPhone Duo 锁屏的专注模式（勿扰）快捷按钮常驻显示，即使没有开启专注模式。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.martinn000.alwaysfocus-1.2.0-zh1.json",
+      "sha256": "e7f51831c4284d76d7e9743a4aaf1d0700d39b0205a9b8f8b4b44f41fa260627"
+    }
+  ]
+}

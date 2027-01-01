@@ -1,10 +1,10 @@
 {
   "id": "com.hann.battery26",
-  "name": "Battery26 iOS 26 电池样式",
+  "name": "电池样式 · Battery26 iOS 26",
   "version": "2.1-zh1",
   "author": "Hann · 007over汉化",
-  "description": "把状态栏电池换成 iOS 26 样式：描边圆角胶囊、按比例填充、内部无数字；充电绿色、低电量模式黄色、低电红色。",
-  "section": "Hann",
+  "description": "把状态栏电池换成 iOS 26 样式：描边圆角胶囊、按比例填充、内部无数字；充电绿色、低电量模式黄色、低电红色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "default": false,

@@ -1,1 +1,16 @@
-{"name":"重力图标精简版 · Gravity Lite · 007over汉化","description":"倾斜手机时，桌面图标会下落、弹跳、滑动。移植自 Julio Verne 的 Gravity。","packages":[{"id":"com.mrp0tat00.gravitylite","name":"重力图标精简版 · Gravity Lite","version":"1.1-zh1","author":"Mr-P0tat00 · 007over汉化","description":"倾斜手机时，桌面图标会下落、弹跳、滑动。移植自 Julio Verne 的 Gravity。","section":"Mr-P0tat00","file":"../packages/com.mrp0tat00.gravitylite-1.1-zh1.json","sha256":"0ef814f361212415aba6b7f9191c02cffee86e2c535fc91241b50e8f7b5821dc"}]}
+{
+  "name": "重力图标精简版 · Gravity Lite · 007over汉化",
+  "description": "倾斜手机时，桌面图标会下落、弹跳、滑动。移植自 Julio Verne 的 Gravity。",
+  "packages": [
+    {
+      "id": "com.mrp0tat00.gravitylite",
+      "name": "重力图标精简版 · Gravity Lite",
+      "version": "1.1-zh1",
+      "author": "Mr-P0tat00 · 007over汉化",
+      "description": "倾斜手机时，桌面图标会下落、弹跳、滑动。移植自 Julio Verne 的 Gravity。",
+      "section": "11 趣味娱乐",
+      "file": "../packages/com.mrp0tat00.gravitylite-1.1-zh1.json",
+      "sha256": "ecbbc0edc4ecfd5aa5576fcef33865e24200ab49dd77f7988a66387560c7f6d7"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"隐藏角标 · NoBadges · 007over汉化","description":"隐藏 App 图标、文件夹和 Dock 的角标，通知本身不受影响。","packages":[{"id":"com.mingzi.nobadges","name":"隐藏角标 · NoBadges","version":"1.0-zh1","author":"mingzi、mingzi88066 · 007over汉化","description":"隐藏 App 图标、文件夹和 Dock 的角标，通知本身不受影响。","section":"mingzi88066","file":"../packages/com.mingzi.nobadges-1.0-zh1.json","sha256":"477f4b31358faff007c59d9a0623124b4ea2fb13783d4e05cf9ad1e770c978d0"}]}
+{
+  "name": "隐藏角标 · NoBadges · 007over汉化",
+  "description": "隐藏 App 图标、文件夹和 Dock 的角标，通知本身不受影响。（同类「隐藏角标」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.mingzi.nobadges",
+      "name": "隐藏角标 · NoBadges",
+      "version": "1.0-zh1",
+      "author": "mingzi、mingzi88066 · 007over汉化",
+      "description": "隐藏 App 图标、文件夹和 Dock 的角标，通知本身不受影响。（同类「隐藏角标」4 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.mingzi.nobadges-1.0-zh1.json",
+      "sha256": "cca8d29af508b72b73a10cfa9a99c8ea0d8266fb6498b2d127d341268300123e"
+    }
+  ]
+}

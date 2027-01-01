@@ -1,1 +1,16 @@
-{"name":"Cask 3（抖音） · 007over汉化","description":"抖音列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.douyin","name":"Cask 3（抖音）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"抖音列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.douyin-1.0.6.json","sha256":"8d1c45b210825f77120c5800e4fa71a4cec0e3c1497773e639f15f124514d781"}]}
+{
+  "name": "抖音 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 抖音列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.douyin",
+      "name": "抖音 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 抖音列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.douyin-1.0.6.json",
+      "sha256": "889c2b3ed334f5c2880265cea76eadc4e9c008969b513dc227cef0e5470cd98d"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "version": "1.0.0-zh1",
   "author": "BS · 007over汉化",
   "description": "快捷指令自动化触发时隐藏「正在运行…」提示，自动化照常执行。",
-  "section": "BS",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "key": "what",

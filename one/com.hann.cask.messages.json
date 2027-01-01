@@ -1,1 +1,16 @@
-{"name":"Cask 列表动画（Messages 信息） · 007over汉化","description":"为 Messages 信息 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","packages":[{"id":"com.hann.cask.messages","name":"Cask 列表动画（Messages 信息）","version":"1.0-zh1","author":"Hann · 007over汉化","description":"为 Messages 信息 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","section":"Hann","file":"../packages/com.hann.cask.messages-1.0-zh1.json","sha256":"d86857aa948219e700bd4ff819d9f52f9c84f63672729d334c9a7aab0bd2195c"}]}
+{
+  "name": "列表动画（Messages 信息 · Cask · 007over汉化",
+  "description": "为 Messages 信息 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.hann.cask.messages",
+      "name": "列表动画（Messages 信息 · Cask",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "为 Messages 信息 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.hann.cask.messages-1.0-zh1.json",
+      "sha256": "ca84ec7deb5cc4d0a7cc20a2a6c6375873f200f96f80db1b4aefe9a64347f140"
+    }
+  ]
+}

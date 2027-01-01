@@ -1,1 +1,16 @@
-{"name":"AppLibraryPlus App 资源库增强 · 007over汉化","description":"调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。","packages":[{"id":"com.houdini27.applibraryplus","name":"AppLibraryPlus App 资源库增强","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。","section":"Houdini27","file":"../packages/com.houdini27.applibraryplus-1.0-zh1.json","sha256":"f0948bc588f76f8dce54fcb03e359a12e088c7d36216365b60363a70985d7782"}]}
+{
+  "name": "资源库增强 · AppLibraryPlus App · 007over汉化",
+  "description": "⚠️实验性 · 调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。（同类「App 资源库」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.applibraryplus",
+      "name": "资源库增强 · AppLibraryPlus App",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。（同类「App 资源库」4 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.houdini27.applibraryplus-1.0-zh1.json",
+      "sha256": "b6444738557f4d7f7ef715e3ecd54eaf8b879e00863474f0dfe8356d9122fe60"
+    }
+  ]
+}

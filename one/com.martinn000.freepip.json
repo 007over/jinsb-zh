@@ -1,1 +1,16 @@
-{"name":"自由画中画 · FreePIP · 007over汉化","description":"解除画中画窗口吸附限制，可任意拖动、双指缩放并长按锁定或解锁。","packages":[{"id":"com.martinn000.freepip","name":"自由画中画 · FreePIP","version":"1.1.0-zh1","author":"Soh Satoh、martinn000 · 007over汉化","description":"解除画中画窗口吸附限制，可任意拖动、双指缩放并长按锁定或解锁。","section":"martinn000","file":"../packages/com.martinn000.freepip-1.1.0-zh1.json","sha256":"639d329d21f4473cb82b609d34aaa2a26b3a1cd14aa2d0912f95775df4b9cb37"}]}
+{
+  "name": "自由画中画 · FreePIP · 007over汉化",
+  "description": "解除画中画窗口吸附限制，可任意拖动、双指缩放并长按锁定或解锁。",
+  "packages": [
+    {
+      "id": "com.martinn000.freepip",
+      "name": "自由画中画 · FreePIP",
+      "version": "1.1.0-zh1",
+      "author": "Soh Satoh、martinn000 · 007over汉化",
+      "description": "解除画中画窗口吸附限制，可任意拖动、双指缩放并长按锁定或解锁。",
+      "section": "08 效率与手势",
+      "file": "../packages/com.martinn000.freepip-1.1.0-zh1.json",
+      "sha256": "0fb9496015c7d4a09010c7c194f9c4296e788733b5d657d22648467a6117611b"
+    }
+  ]
+}

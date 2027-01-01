@@ -1,1 +1,16 @@
-{"name":"Duo 展开动画 · Duo Unfold · 007over汉化","description":"解锁时播放类似 iPhone Duo 的展开动画。","packages":[{"id":"com.myname.duounfold","name":"Duo 展开动画 · Duo Unfold","version":"1.0.0-zh1","author":"baban-bomzh · 007over汉化","description":"解锁时播放类似 iPhone Duo 的展开动画。","section":"baban-bomzh","file":"../packages/com.myname.duounfold-1.0.0-zh1.json","sha256":"eafe0e752c3f819491e0a654bda352351e8aa066a1289423a6d588ddd01073f5"}]}
+{
+  "name": "Duo 展开动画 · Duo Unfold · 007over汉化",
+  "description": "解锁时播放类似 iPhone Duo 的展开动画。",
+  "packages": [
+    {
+      "id": "com.myname.duounfold",
+      "name": "Duo 展开动画 · Duo Unfold",
+      "version": "1.0.0-zh1",
+      "author": "baban-bomzh · 007over汉化",
+      "description": "解锁时播放类似 iPhone Duo 的展开动画。",
+      "section": "10 外观动画",
+      "file": "../packages/com.myname.duounfold-1.0.0-zh1.json",
+      "sha256": "7252e4611e3d2380d84a6c77204dbc79098e9a52b415dcacfb956dc8eb76ae2e"
+    }
+  ]
+}

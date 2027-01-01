@@ -3,8 +3,8 @@
   "name": "图标名称显隐 · Home Labels",
   "version": "1.0.0-zh1",
   "author": "Cyanide · 007over汉化",
-  "description": "分别控制主屏幕、文件夹和 Dock 里应用名称的显示或隐藏。",
-  "section": "Cyanide",
+  "description": "分别控制主屏幕、文件夹和 Dock 里应用名称的显示或隐藏。（同类「图标名称显隐」5 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "hideHome",

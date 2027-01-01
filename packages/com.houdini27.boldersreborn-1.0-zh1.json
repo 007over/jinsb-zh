@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.boldersreborn",
-  "name": "Bolders Reborn 文件夹网格增强",
+  "name": "文件夹网格增强 · Bolders Reborn",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "Bolders 风格：调节文件夹行列数、图标缩放与标题位置。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · Bolders 风格：调节文件夹行列数、图标缩放与标题位置。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "rows",

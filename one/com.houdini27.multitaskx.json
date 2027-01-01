@@ -1,1 +1,16 @@
-{"name":"MultiTaskX 多任务卡片美化 · 007over汉化","description":"调节多任务切换器卡片不透明度与圆角。","packages":[{"id":"com.houdini27.multitaskx","name":"MultiTaskX 多任务卡片美化","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"调节多任务切换器卡片不透明度与圆角。","section":"Houdini27","file":"../packages/com.houdini27.multitaskx-1.0-zh1.json","sha256":"2e38a11ed668bee67421b1b95c598824f2573a032f672749138f418f57746918"}]}
+{
+  "name": "多任务卡片美化 · MultiTaskX · 007over汉化",
+  "description": "⚠️实验性 · 调节多任务切换器卡片不透明度与圆角。（同类「多任务卡片」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.multitaskx",
+      "name": "多任务卡片美化 · MultiTaskX",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 调节多任务切换器卡片不透明度与圆角。（同类「多任务卡片」7 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.houdini27.multitaskx-1.0-zh1.json",
+      "sha256": "5786bd7c1a9f7f2d783b48b1e06671d9c198537306b70b6570d8dee10fde9125"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "version": "1.0.0-zh1",
   "author": "Cyanide · 007over汉化",
   "description": "设置 Dock 中最多可放的图标数量（竖屏和横屏）。",
-  "section": "Cyanide",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "count",

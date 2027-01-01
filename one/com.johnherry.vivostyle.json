@@ -1,1 +1,16 @@
-{"name":"vivo风格锁屏壁纸 · VivoStyle · 007over汉化","description":"vivo OriginOS 风格锁屏壁纸：倾斜手机翻卡切换图片（带转场效果），或循环视频背景。","packages":[{"id":"com.johnherry.vivostyle","name":"vivo风格锁屏壁纸 · VivoStyle","version":"1.2-zh1","author":"John Herry · 007over汉化","description":"vivo OriginOS 风格锁屏壁纸：倾斜手机翻卡切换图片（带转场效果），或循环视频背景。","section":"John Herry","file":"../packages/com.johnherry.vivostyle-1.2-zh1.json","sha256":"263dd4c461b232376f1948ce2532291ef0f3a12d778ab5607329ec999546477a"}]}
+{
+  "name": "vivo风格锁屏壁纸 · VivoStyle · 007over汉化",
+  "description": "vivo OriginOS 风格锁屏壁纸：倾斜手机翻卡切换图片（带转场效果），或循环视频背景。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.johnherry.vivostyle",
+      "name": "vivo风格锁屏壁纸 · VivoStyle",
+      "version": "1.2-zh1",
+      "author": "John Herry · 007over汉化",
+      "description": "vivo OriginOS 风格锁屏壁纸：倾斜手机翻卡切换图片（带转场效果），或循环视频背景。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.johnherry.vivostyle-1.2-zh1.json",
+      "sha256": "990303ed37e24d6a128288a268a87967e9b1c25b8258ddce2de4425bc329ad21"
+    }
+  ]
+}

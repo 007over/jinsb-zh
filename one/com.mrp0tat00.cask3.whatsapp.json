@@ -1,1 +1,16 @@
-{"name":"滚动动画 · Cask 3 (WhatsApp) · 007over汉化","description":"在 WhatsApp 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。","packages":[{"id":"com.mrp0tat00.cask3.whatsapp","name":"滚动动画 · Cask 3 (WhatsApp)","version":"1.3-zh1","author":"Mr-P0tat00 · 007over汉化","description":"在 WhatsApp 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。","section":"Mr-P0tat00","file":"../packages/com.mrp0tat00.cask3.whatsapp-1.3-zh1.json","sha256":"b86093486f769d1b9fb3c252466d4871b0b3a7d71d64f412b6ac1b687eedfb0c"}]}
+{
+  "name": "滚动动画 · Cask 3 (WhatsApp) · 007over汉化",
+  "description": "在 WhatsApp 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.mrp0tat00.cask3.whatsapp",
+      "name": "滚动动画 · Cask 3 (WhatsApp)",
+      "version": "1.3-zh1",
+      "author": "Mr-P0tat00 · 007over汉化",
+      "description": "在 WhatsApp 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.mrp0tat00.cask3.whatsapp-1.3-zh1.json",
+      "sha256": "62315733b4cc30259bf2694143e4b0eabdcd40b06f545c9f1e58a00c9d75fbfb"
+    }
+  ]
+}

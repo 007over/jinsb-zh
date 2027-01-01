@@ -1,10 +1,10 @@
 {
   "id": "com.johndie.cleanlock",
-  "name": "CleanLock 净化锁屏",
+  "name": "净化锁屏 · CleanLock",
   "version": "1.1.1-zh1",
   "author": "Jond_ie · 007over汉化",
   "description": "分别隐藏锁屏的手电筒与相机按钮、时间、日期或状态栏，每个都有独立开关。",
-  "section": "Jond_ie",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "buttons",

@@ -1,1 +1,16 @@
-{"name":"音量 HUD 自定义 · SmartVolumeControl3 for jinsb · 007over汉化","description":"自定义硬件音量 HUD，提供胶囊、仪表、轨道三种样式，可调玻璃效果、不透明度和消失时间。","packages":[{"id":"eu.midkin.smartvolumecontrol3.jinsb","name":"音量 HUD 自定义 · SmartVolumeControl3 for jinsb","version":"0.1.0-zh1","author":"midkin、Nnnnnnn274 · 007over汉化","description":"自定义硬件音量 HUD，提供胶囊、仪表、轨道三种样式，可调玻璃效果、不透明度和消失时间。","section":"Nnnnnnn274","file":"../packages/eu.midkin.smartvolumecontrol3.jinsb-0.1.0-zh1.json","sha256":"35d0a3c40796e9bcf39b767911010e3cf8471a1097aded4dc0dacc2249a74dae"}]}
+{
+  "name": "音量 HUD 自定义 · SmartVolumeControl3 for jinsb · 007over汉化",
+  "description": "自定义硬件音量 HUD，提供胶囊、仪表、轨道三种样式，可调玻璃效果、不透明度和消失时间。",
+  "packages": [
+    {
+      "id": "eu.midkin.smartvolumecontrol3.jinsb",
+      "name": "音量 HUD 自定义 · SmartVolumeControl3 for jinsb",
+      "version": "0.1.0-zh1",
+      "author": "midkin、Nnnnnnn274 · 007over汉化",
+      "description": "自定义硬件音量 HUD，提供胶囊、仪表、轨道三种样式，可调玻璃效果、不透明度和消失时间。",
+      "section": "09 系统工具",
+      "file": "../packages/eu.midkin.smartvolumecontrol3.jinsb-0.1.0-zh1.json",
+      "sha256": "804152e29cb799192e3861f12d40453d1d3021874c530518a453d5810a21570d"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"NetHUD Adaptive 网速颜色自适应 · 007over汉化","description":"让 jinsb 内置 NetHUD 顶部一行的文字颜色跟随当前可见的状态栏（浅色页面自动变深色），也可手动选白色或黑色。内置 NetHUD 需保持开启并使用一条线在顶部的布局。","packages":[{"id":"com.charlesqin7.nethudadaptive","name":"NetHUD Adaptive 网速颜色自适应","version":"1.0.3-zh1","author":"charlesqin7 · 007over汉化","description":"让 jinsb 内置 NetHUD 顶部一行的文字颜色跟随当前可见的状态栏（浅色页面自动变深色），也可手动选白色或黑色。内置 NetHUD 需保持开启并使用一条线在顶部的布局。","section":"charlesqin7","file":"../packages/com.charlesqin7.nethudadaptive-1.0.3-zh1.json","sha256":"6d127b7d4a01084405277e4ac51fb023720bc106bc7f280803112c400f9d5f4e"}]}
+{
+  "name": "网速颜色自适应 · NetHUD Adaptive · 007over汉化",
+  "description": "让 jinsb 内置 NetHUD 顶部一行的文字颜色跟随当前可见的状态栏（浅色页面自动变深色），也可手动选白色或黑色。内置 NetHUD 需保持开启并使用一条线在顶部的布局。（同类「网速 NetHUD」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.charlesqin7.nethudadaptive",
+      "name": "网速颜色自适应 · NetHUD Adaptive",
+      "version": "1.0.3-zh1",
+      "author": "charlesqin7 · 007over汉化",
+      "description": "让 jinsb 内置 NetHUD 顶部一行的文字颜色跟随当前可见的状态栏（浅色页面自动变深色），也可手动选白色或黑色。内置 NetHUD 需保持开启并使用一条线在顶部的布局。（同类「网速 NetHUD」4 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.charlesqin7.nethudadaptive-1.0.3-zh1.json",
+      "sha256": "2fceb4133b39f878aca643176d84824ad4b78e8afcdbc56a0636ffe055894bde"
+    }
+  ]
+}

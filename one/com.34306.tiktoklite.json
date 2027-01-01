@@ -1,1 +1,16 @@
-{"name":"推荐页去广告 · TikTok Lite · 007over汉化","description":"去除 TikTok 推荐信息流中的广告。","packages":[{"id":"com.34306.tiktoklite","name":"推荐页去广告 · TikTok Lite","version":"1.0-zh1","author":"34306 · 007over汉化","description":"去除 TikTok 推荐信息流中的广告。","section":"34306","file":"../packages/com.34306.tiktoklite-1.0-zh1.json","sha256":"307fbc1f31fc96b0561323065728f7dde7b494a79becd2a6b2de8cb611786ac8"}]}
+{
+  "name": "推荐页去广告 · TikTok Lite · 007over汉化",
+  "description": "去除 TikTok 推荐信息流中的广告。（目标应用：抖音）",
+  "packages": [
+    {
+      "id": "com.34306.tiktoklite",
+      "name": "推荐页去广告 · TikTok Lite",
+      "version": "1.0-zh1",
+      "author": "34306 · 007over汉化",
+      "description": "去除 TikTok 推荐信息流中的广告。（目标应用：抖音）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.34306.tiktoklite-1.0-zh1.json",
+      "sha256": "8fa96c585b92ee91c32e7a52a7c57632a741ecf14842e04f5af9d9be4ce201ad"
+    }
+  ]
+}

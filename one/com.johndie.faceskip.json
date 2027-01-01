@@ -1,1 +1,16 @@
-{"name":"FaceSkip 面容直达 · 007over汉化","description":"Face ID 解锁后无需上滑直接进入，还可加快解锁动画。","packages":[{"id":"com.johndie.faceskip","name":"FaceSkip 面容直达","version":"1.0.0-zh1","author":"Jond_ie · 007over汉化","description":"Face ID 解锁后无需上滑直接进入，还可加快解锁动画。","section":"Jond_ie","file":"../packages/com.johndie.faceskip-1.0.0-zh1.json","sha256":"44a59d613792f28e97252cba7491c749070d7f2b820a9bbaa7e56709f3a4e1d3"}]}
+{
+  "name": "面容直达 · FaceSkip · 007over汉化",
+  "description": "Face ID 解锁后无需上滑直接进入，还可加快解锁动画。",
+  "packages": [
+    {
+      "id": "com.johndie.faceskip",
+      "name": "面容直达 · FaceSkip",
+      "version": "1.0.0-zh1",
+      "author": "Jond_ie · 007over汉化",
+      "description": "Face ID 解锁后无需上滑直接进入，还可加快解锁动画。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.johndie.faceskip-1.0.0-zh1.json",
+      "sha256": "1d85de31e533f93be48d8b95d830d496ec15b386387d5ca9496eb99d057388cc"
+    }
+  ]
+}

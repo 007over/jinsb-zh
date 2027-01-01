@@ -1,1 +1,16 @@
-{"name":"Cask 列表动画（SpringBoard 主屏幕） · 007over汉化","description":"为 SpringBoard 主屏幕 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","packages":[{"id":"com.hann.cask.springboard","name":"Cask 列表动画（SpringBoard 主屏幕）","version":"1.0-zh1","author":"Hann · 007over汉化","description":"为 SpringBoard 主屏幕 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","section":"Hann","file":"../packages/com.hann.cask.springboard-1.0-zh1.json","sha256":"f864368a794ef5f7fc97968966be940e5c0ee53d3d02b0900dfd06e954289a56"}]}
+{
+  "name": "列表动画（SpringBoard 主屏幕 · Cask · 007over汉化",
+  "description": "为 SpringBoard 主屏幕 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.hann.cask.springboard",
+      "name": "列表动画（SpringBoard 主屏幕 · Cask",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "为 SpringBoard 主屏幕 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.hann.cask.springboard-1.0-zh1.json",
+      "sha256": "7b754c34c6ad5d1757eab17c11768d1523bcf0327f66ccdb1f790a1a62efdad9"
+    }
+  ]
+}

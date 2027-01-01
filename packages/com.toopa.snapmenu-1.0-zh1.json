@@ -3,8 +3,8 @@
   "name": "Snapchat 悬浮菜单 · Snap Menu",
   "version": "1.0-zh1",
   "author": "Toopa · 007over汉化",
-  "description": "Snapchat 悬浮菜单，可阻止截屏与录屏通知。",
-  "section": "Toopa",
+  "description": "Snapchat 悬浮菜单，可阻止截屏与录屏通知。（目标应用：com.toyopagroup.picaboo）",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.toyopagroup.picaboo",
   "prefs": [
     {

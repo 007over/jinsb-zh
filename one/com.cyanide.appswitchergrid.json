@@ -1,1 +1,16 @@
-{"name":"应用切换器网格布局 · App Switcher Grid · 007over汉化","description":"把应用切换器改成 iPad 风格的网格布局，下次打开切换器时生效。","packages":[{"id":"com.cyanide.appswitchergrid","name":"应用切换器网格布局 · App Switcher Grid","version":"1.0.0-zh1","author":"Cyanide · 007over汉化","description":"把应用切换器改成 iPad 风格的网格布局，下次打开切换器时生效。","section":"Cyanide","file":"../packages/com.cyanide.appswitchergrid-1.0.0-zh1.json","sha256":"140b81f4848d78609ca5ab0ff7c781dbe882e508d4995da33acc07becc32a065"}]}
+{
+  "name": "应用切换器网格布局 · App Switcher Grid · 007over汉化",
+  "description": "把应用切换器改成 iPad 风格的网格布局，下次打开切换器时生效。（同类「多任务卡片」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.cyanide.appswitchergrid",
+      "name": "应用切换器网格布局 · App Switcher Grid",
+      "version": "1.0.0-zh1",
+      "author": "Cyanide · 007over汉化",
+      "description": "把应用切换器改成 iPad 风格的网格布局，下次打开切换器时生效。（同类「多任务卡片」7 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.cyanide.appswitchergrid-1.0.0-zh1.json",
+      "sha256": "4ed661720d535493dfa69c10068ba907567b4418ab7e345f05c4e8f61e8a6cc9"
+    }
+  ]
+}

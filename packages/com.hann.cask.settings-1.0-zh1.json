@@ -1,10 +1,10 @@
 {
   "id": "com.hann.cask.settings",
-  "name": "Cask 列表动画（Settings 设置）",
+  "name": "列表动画（Settings 设置 · Cask",
   "version": "1.0-zh1",
   "author": "Hann · 007over汉化",
-  "description": "为 Settings 设置 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。",
-  "section": "Hann",
+  "description": "为 Settings 设置 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "section": "06 应用增强 · Cask 滚动动画",
   "app": "com.apple.Preferences",
   "prefs": [
     {

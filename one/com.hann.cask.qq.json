@@ -1,1 +1,16 @@
-{"name":"Cask 列表动画（QQ） · 007over汉化","description":"为 QQ 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","packages":[{"id":"com.hann.cask.qq","name":"Cask 列表动画（QQ）","version":"1.0-zh1","author":"Hann · 007over汉化","description":"为 QQ 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","section":"Hann","file":"../packages/com.hann.cask.qq-1.0-zh1.json","sha256":"a5e6861635a95553ee3d30f6a197b0d4823183f0da0b5a5ffd1c18ea3e7258a0"}]}
+{
+  "name": "列表动画（QQ · Cask · 007over汉化",
+  "description": "为 QQ 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.hann.cask.qq",
+      "name": "列表动画（QQ · Cask",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "为 QQ 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.hann.cask.qq-1.0-zh1.json",
+      "sha256": "a75e0d6a32c8747e68939af1ed6d0f82d6264d1423704ddb13460e247b97ef9f"
+    }
+  ]
+}

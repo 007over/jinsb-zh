@@ -3,8 +3,8 @@
   "name": "图标圆角自定义 · IconRound",
   "version": "1.2-zh1",
   "author": "port · 007over汉化",
-  "description": "自定义主屏幕图标圆角半径，0 为直角方形。",
-  "section": "port",
+  "description": "自定义主屏幕图标圆角半径，0 为直角方形。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "enabled",

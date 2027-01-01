@@ -1,1 +1,16 @@
-{"name":"锁屏今日胶囊 · Events (script port) · 007over汉化","description":"在锁屏日期下方显示今日信息胶囊。","packages":[{"id":"com.jbjfnb666.events","name":"锁屏今日胶囊 · Events (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"在锁屏日期下方显示今日信息胶囊。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.events-1.0-zh1.json","sha256":"1268bfaf6530930055a5c62420058b9baad858ce96eb08ad3a079c8987076973"}]}
+{
+  "name": "锁屏今日胶囊 · Events (script port) · 007over汉化",
+  "description": "在锁屏日期下方显示今日信息胶囊。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.events",
+      "name": "锁屏今日胶囊 · Events (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "在锁屏日期下方显示今日信息胶囊。（同类「锁屏时钟」16 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.jbjfnb666.events-1.0-zh1.json",
+      "sha256": "41cecb8840560d203be6eee3210d4a36dd1eaece845cf8a705fef067de0d7eb7"
+    }
+  ]
+}

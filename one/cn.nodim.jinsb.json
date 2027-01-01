@@ -1,1 +1,16 @@
-{"name":"取消锁屏压暗 · 007over汉化","description":"去掉或调弱 iOS 26 起锁屏出现通知时壁纸自动压暗变黑的效果，可拖动滑块调整压暗程度。","packages":[{"id":"cn.nodim.jinsb","name":"取消锁屏压暗","version":"1.4","author":"alexis","description":"去掉或调弱 iOS 26 起锁屏出现通知时壁纸自动压暗变黑的效果，可拖动滑块调整压暗程度。","section":"alexis","file":"../packages/cn.nodim.jinsb-1.4.json","sha256":"3110c027d526e53fdb53c849bc5ee8f415b065d52ba99724c27a15c95c560181"}]}
+{
+  "name": "取消锁屏压暗 · 007over汉化",
+  "description": "去掉或调弱 iOS 26 起锁屏出现通知时壁纸自动压暗变黑的效果，可拖动滑块调整压暗程度。",
+  "packages": [
+    {
+      "id": "cn.nodim.jinsb",
+      "name": "取消锁屏压暗",
+      "version": "1.4",
+      "author": "alexis",
+      "description": "去掉或调弱 iOS 26 起锁屏出现通知时壁纸自动压暗变黑的效果，可拖动滑块调整压暗程度。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/cn.nodim.jinsb-1.4.json",
+      "sha256": "963a309fba96149db2e04adee01de8bfaf651ab58d2e18b289305c5db8dd8dd4"
+    }
+  ]
+}

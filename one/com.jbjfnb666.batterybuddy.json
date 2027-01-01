@@ -1,1 +1,16 @@
-{"name":"电池变色 · BatteryBuddy (script port) · 007over汉化","description":"让状态栏电池变色：充电时绿色、低电量时红色、其余白色。","packages":[{"id":"com.jbjfnb666.batterybuddy","name":"电池变色 · BatteryBuddy (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"让状态栏电池变色：充电时绿色、低电量时红色、其余白色。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.batterybuddy-1.0-zh1.json","sha256":"205d01da82d3e9bf5d879cc1072bde2346626517a22d47b10e1cc31b0ef515db"}]}
+{
+  "name": "电池变色 · BatteryBuddy (script port) · 007over汉化",
+  "description": "让状态栏电池变色：充电时绿色、低电量时红色、其余白色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.batterybuddy",
+      "name": "电池变色 · BatteryBuddy (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "让状态栏电池变色：充电时绿色、低电量时红色、其余白色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.jbjfnb666.batterybuddy-1.0-zh1.json",
+      "sha256": "09901ed8fb8348d09df497744d9b8150af8cd9ff1217f08d3df85f826cc46894"
+    }
+  ]
+}

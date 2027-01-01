@@ -1,1 +1,16 @@
-{"name":"Motion 图标律动 · 007over汉化","description":"让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。","packages":[{"id":"com.darksword.motion","name":"Motion 图标律动","version":"1.0.1-zh1","author":"Johnny Corbett、Joel Einbinder、Ashwin Narayanan（jinsb 移植）· 007over汉化","description":"让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。","section":"Johnny Corbett、Joel Einbinder","file":"../packages/com.darksword.motion-1.0.1-zh1.json","sha256":"62796ff63bb9d3e3a3ffffd39463e65c32b3bdd2a75b5901596ffd80c0aa1daf"}]}
+{
+  "name": "图标律动 · Motion · 007over汉化",
+  "description": "让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。",
+  "packages": [
+    {
+      "id": "com.darksword.motion",
+      "name": "图标律动 · Motion",
+      "version": "1.0.1-zh1",
+      "author": "Johnny Corbett、Joel Einbinder、Ashwin Narayanan（jinsb 移植）· 007over汉化",
+      "description": "让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。",
+      "section": "03 主屏幕",
+      "file": "../packages/com.darksword.motion-1.0.1-zh1.json",
+      "sha256": "0dae750f2acd882154dc5c49d187f4a98e1b615405a073de50eed67f8c2fdf29"
+    }
+  ]
+}

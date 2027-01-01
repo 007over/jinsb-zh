@@ -1,1 +1,16 @@
-{"name":"Cask 列表动画（Files 文件） · 007over汉化","description":"为 Files 文件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","packages":[{"id":"com.hann.cask.files","name":"Cask 列表动画（Files 文件）","version":"1.0-zh1","author":"Hann · 007over汉化","description":"为 Files 文件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","section":"Hann","file":"../packages/com.hann.cask.files-1.0-zh1.json","sha256":"2899ab485460522847e7242f8f8b495284415cda8f45868a0635a930937d7c48"}]}
+{
+  "name": "列表动画（Files 文件 · Cask · 007over汉化",
+  "description": "为 Files 文件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.hann.cask.files",
+      "name": "列表动画（Files 文件 · Cask",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "为 Files 文件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.hann.cask.files-1.0-zh1.json",
+      "sha256": "904f97c55af30592708f3280ac1d1eda86f11407c6bef2ce06dbae35c2d95df0"
+    }
+  ]
+}

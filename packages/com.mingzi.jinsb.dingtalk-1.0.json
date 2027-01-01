@@ -4,7 +4,7 @@
   "version": "1.0",
   "author": "mingzi88066",
   "description": "合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。",
-  "section": "mingzi88066",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.laiwang.DingTalk",
   "prefs": [
     {

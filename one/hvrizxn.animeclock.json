@@ -1,1 +1,16 @@
-{"name":"动漫锁屏时钟 · Anime Clock · 007over汉化","description":"锁屏动漫时钟，使用独立计时器每秒更新。","packages":[{"id":"hvrizxn.animeclock","name":"动漫锁屏时钟 · Anime Clock","version":"4.3.0-zh1","author":"rAze-ux · 007over汉化","description":"锁屏动漫时钟，使用独立计时器每秒更新。","section":"rAze-ux","file":"../packages/hvrizxn.animeclock-4.3.0-zh1.json","sha256":"0291788727524f6ece889a57203abca8fe67088eeab5d6d6aa3e371ab452df05"}]}
+{
+  "name": "动漫锁屏时钟 · Anime Clock · 007over汉化",
+  "description": "⚠️注意 · 锁屏动漫时钟，使用独立计时器每秒更新。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "hvrizxn.animeclock",
+      "name": "动漫锁屏时钟 · Anime Clock",
+      "version": "4.3.0-zh1",
+      "author": "rAze-ux · 007over汉化",
+      "description": "⚠️注意 · 锁屏动漫时钟，使用独立计时器每秒更新。（同类「锁屏时钟」16 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/hvrizxn.animeclock-4.3.0-zh1.json",
+      "sha256": "a61ed7596124c0f3b3b9c0d0f6e1a4498829af53319f798ef72b596dc85e7981"
+    }
+  ]
+}

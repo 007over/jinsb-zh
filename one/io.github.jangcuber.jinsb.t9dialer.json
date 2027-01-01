@@ -1,1 +1,16 @@
-{"name":"T9 拨号搜索 · T9Dialer · 007over汉化","description":"电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。","packages":[{"id":"io.github.jangcuber.jinsb.t9dialer","name":"T9 拨号搜索 · T9Dialer","version":"0.1.0-zh2","author":"jangcuber · 007over汉化","description":"电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。","section":"jangcuber","file":"../packages/io.github.jangcuber.jinsb.t9dialer-0.1.0-zh2.json","sha256":"d4887f914acace961186c0799482a8a94aea547b553164c87c17812352aabb42"}]}
+{
+  "name": "T9 拨号搜索 · T9Dialer · 007over汉化",
+  "description": "电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。",
+  "packages": [
+    {
+      "id": "io.github.jangcuber.jinsb.t9dialer",
+      "name": "T9 拨号搜索 · T9Dialer",
+      "version": "0.1.0-zh2",
+      "author": "jangcuber · 007over汉化",
+      "description": "电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/io.github.jangcuber.jinsb.t9dialer-0.1.0-zh2.json",
+      "sha256": "996fd15116ee97fbe0ae9421520ef6f3baa05b5936de1429b81af55179d9ad2e"
+    }
+  ]
+}

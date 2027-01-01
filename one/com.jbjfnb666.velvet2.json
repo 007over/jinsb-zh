@@ -1,1 +1,16 @@
-{"name":"通知美化 · Velvet 2 (script port) · 007over汉化","description":"美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。","packages":[{"id":"com.jbjfnb666.velvet2","name":"通知美化 · Velvet 2 (script port)","version":"1.0-zh1","author":"jbjfnb666 (script port of the Velvet 2 lite native tweak) · 007over汉化","description":"美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.velvet2-1.0-zh1.json","sha256":"f30e1735494bbed3a9d82c95a80ba28706ebf51b78a27a8fade27c734bce3747"}]}
+{
+  "name": "通知美化 · Velvet 2 (script port) · 007over汉化",
+  "description": "美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。（同类「通知样式」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.velvet2",
+      "name": "通知美化 · Velvet 2 (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 (script port of the Velvet 2 lite native tweak) · 007over汉化",
+      "description": "美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。（同类「通知样式」5 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.jbjfnb666.velvet2-1.0-zh1.json",
+      "sha256": "cddd9a2ac58fe6f1ffd286f3166ace1b40cd1c28e1f882fb5a300971c63ac035"
+    }
+  ]
+}

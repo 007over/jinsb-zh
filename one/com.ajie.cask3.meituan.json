@@ -1,1 +1,16 @@
-{"name":"Cask 3（美团） · 007over汉化","description":"美团列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.meituan","name":"Cask 3（美团）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"美团列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.meituan-1.0.6.json","sha256":"0871ea921e47498934c99b432c94a727612ed32802d32fa470a535c783554c10"}]}
+{
+  "name": "美团 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 美团列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.meituan",
+      "name": "美团 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 美团列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.meituan-1.0.6.json",
+      "sha256": "8e1c0d904d14841762e02fa6bd4794ee7c039a23fa97d194b9549cde5aea32e1"
+    }
+  ]
+}

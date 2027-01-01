@@ -1,1 +1,16 @@
-{"name":"番茄净化 · 007over汉化","description":"番茄去广告","packages":[{"id":"com.jq.fanqielite","name":"番茄净化","version":"1.5-zh1","author":"JQ · 007over汉化","description":"番茄去广告","section":"JQ","file":"../packages/com.jq.fanqielite-1.5-zh1.json","sha256":"bd96782c81bd663bb757466fff78e4491764fc0ea0c58cb2a327219c8683f336"}]}
+{
+  "name": "番茄净化 · 007over汉化",
+  "description": "⚠️注意 · 番茄去广告（目标应用：番茄小说）",
+  "packages": [
+    {
+      "id": "com.jq.fanqielite",
+      "name": "番茄净化",
+      "version": "1.5-zh1",
+      "author": "JQ · 007over汉化",
+      "description": "⚠️注意 · 番茄去广告（目标应用：番茄小说）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.jq.fanqielite-1.5-zh1.json",
+      "sha256": "7596254cdc594b77888b9df6b1e96caf55f4634f393efbae536a329ff4f0cff3"
+    }
+  ]
+}

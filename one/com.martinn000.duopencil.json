@@ -1,1 +1,16 @@
-{"name":"DuoPencil Pencil 配对 · 007over汉化","description":"仅 iPhone Duo。让 Apple Pencil（USB-C）在 iOS 27.1 上配对（苹果只在 iOS 27.2 启用）。在隐藏的 PencilPairing 应用内运行。","packages":[{"id":"com.martinn000.duopencil","name":"DuoPencil Pencil 配对","version":"1.0.2-zh1","author":"martinn000 · 007over汉化","description":"仅 iPhone Duo。让 Apple Pencil（USB-C）在 iOS 27.1 上配对（苹果只在 iOS 27.2 启用）。在隐藏的 PencilPairing 应用内运行。","section":"martinn000","file":"../packages/com.martinn000.duopencil-1.0.2-zh1.json","sha256":"b51bd234d2bbd9cb2865105a81538fa833174448dc119eb0f3a86996823f506c"}]}
+{
+  "name": "配对 · DuoPencil Pencil · 007over汉化",
+  "description": "⚠️Duo 专属 · 仅 iPhone Duo。让 Apple Pencil（USB-C）在 iOS 27.1 上配对（苹果只在 iOS 27.2 启用）。在隐藏的 PencilPairing 应用内运行。",
+  "packages": [
+    {
+      "id": "com.martinn000.duopencil",
+      "name": "配对 · DuoPencil Pencil",
+      "version": "1.0.2-zh1",
+      "author": "martinn000 · 007over汉化",
+      "description": "⚠️Duo 专属 · 仅 iPhone Duo。让 Apple Pencil（USB-C）在 iOS 27.1 上配对（苹果只在 iOS 27.2 启用）。在隐藏的 PencilPairing 应用内运行。",
+      "section": "09 系统工具",
+      "file": "../packages/com.martinn000.duopencil-1.0.2-zh1.json",
+      "sha256": "e35260ed6770f26de8c67dd7082d008c4c14479dfd0295062ba47d180ad1211c"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"单手手势 · OneHandiOS · 007over汉化","description":"从主屏幕右边缘向左滑动触发震动反馈，未经真机验证。","packages":[{"id":"io.github.jangcuber.jinsb.onehandios","name":"单手手势 · OneHandiOS","version":"0.1.0-zh2","author":"jangcuber · 007over汉化","description":"从主屏幕右边缘向左滑动触发震动反馈，未经真机验证。","section":"jangcuber","file":"../packages/io.github.jangcuber.jinsb.onehandios-0.1.0-zh2.json","sha256":"f5cb653e80c67a40510925ea12ce94851fd9c4af537b30ea474d4a874456aef9"}]}
+{
+  "name": "单手手势 · OneHandiOS · 007over汉化",
+  "description": "从主屏幕右边缘向左滑动触发震动反馈，未经真机验证。",
+  "packages": [
+    {
+      "id": "io.github.jangcuber.jinsb.onehandios",
+      "name": "单手手势 · OneHandiOS",
+      "version": "0.1.0-zh2",
+      "author": "jangcuber · 007over汉化",
+      "description": "从主屏幕右边缘向左滑动触发震动反馈，未经真机验证。",
+      "section": "08 效率与手势",
+      "file": "../packages/io.github.jangcuber.jinsb.onehandios-0.1.0-zh2.json",
+      "sha256": "308fa0ef7f2348aef2401272c21bd3a1294b148fb6ef7114e45a415f289a769c"
+    }
+  ]
+}

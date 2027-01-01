@@ -1,1 +1,16 @@
-{"name":"YouTube 强制120Hz · YouTube 120Hz · 007over汉化","description":"在 YouTube 应用内强制开启 ProMotion 120Hz。","packages":[{"id":"com.port.yt120","name":"YouTube 强制120Hz · YouTube 120Hz","version":"1.0-zh1","author":"port · 007over汉化","description":"在 YouTube 应用内强制开启 ProMotion 120Hz。","section":"port","file":"../packages/com.port.yt120-1.0-zh1.json","sha256":"ec47a3da16db8fb7d1e6aa6668d8ffe0d55a6ec4d64837bc7292af1a44ce0d29"}]}
+{
+  "name": "YouTube 强制120Hz · YouTube 120Hz · 007over汉化",
+  "description": "⚠️实验性 · 在 YouTube 应用内强制开启 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.port.yt120",
+      "name": "YouTube 强制120Hz · YouTube 120Hz",
+      "version": "1.0-zh1",
+      "author": "port · 007over汉化",
+      "description": "⚠️实验性 · 在 YouTube 应用内强制开启 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.port.yt120-1.0-zh1.json",
+      "sha256": "586c4b301f4b3f9ead0535f872da627d03075c88289a2466ddcb692a9921c5c3"
+    }
+  ]
+}

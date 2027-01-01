@@ -1,1 +1,16 @@
-{"name":"Cask 3（邮件） · 007over汉化","description":"邮件列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.mail","name":"Cask 3（邮件）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"邮件列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.mail-1.0.6.json","sha256":"14cdaa2949f94f06adac79f75fc52e9802ea0d51b035353214696ed71feca5cc"}]}
+{
+  "name": "邮件 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 邮件列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.mail",
+      "name": "邮件 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 邮件列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.mail-1.0.6.json",
+      "sha256": "18ab93687fc230bc97a6ed10b13f2728cb8e291cae6a2a9710deb5c28fbb297d"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"HideBar 隐藏横条 · 007over汉化","description":"隐藏锁屏底部的横条，可选同时隐藏主屏幕和 App 内的横条，上滑手势照常可用。","packages":[{"id":"fr.yv5b0.hidebar","name":"HideBar 隐藏横条","version":"1.0-zh1","author":"Alaaaya · 007over汉化","description":"隐藏锁屏底部的横条，可选同时隐藏主屏幕和 App 内的横条，上滑手势照常可用。","section":"Alaaaya","file":"../packages/fr.yv5b0.hidebar-1.0-zh1.json","sha256":"759448777c5d31d1578c3ccccc5cb862b9dead1868a85a3308b6094c79219996"}]}
+{
+  "name": "隐藏横条 · HideBar · 007over汉化",
+  "description": "隐藏锁屏底部的横条，可选同时隐藏主屏幕和 App 内的横条，上滑手势照常可用。（与「隐藏底部横条 · HideBar」功能相同，二选一）",
+  "packages": [
+    {
+      "id": "fr.yv5b0.hidebar",
+      "name": "隐藏横条 · HideBar",
+      "version": "1.0-zh1",
+      "author": "Alaaaya · 007over汉化",
+      "description": "隐藏锁屏底部的横条，可选同时隐藏主屏幕和 App 内的横条，上滑手势照常可用。（与「隐藏底部横条 · HideBar」功能相同，二选一）",
+      "section": "09 系统工具",
+      "file": "../packages/fr.yv5b0.hidebar-1.0-zh1.json",
+      "sha256": "b67d5a48d9a9b824165cb384dd8e264aac772c3283d6e1f9dd15502702182547"
+    }
+  ]
+}

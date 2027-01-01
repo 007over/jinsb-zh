@@ -3,8 +3,8 @@
   "name": "强制120Hz · Force120",
   "version": "1.0-zh1",
   "author": "port · 007over汉化",
-  "description": "将被限制的动画帧率请求提升至 ProMotion 120Hz。",
-  "section": "port",
+  "description": "将被限制的动画帧率请求提升至 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用）",
+  "section": "09 系统工具",
   "only": "bar",
   "prefs": [
     {

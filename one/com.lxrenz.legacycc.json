@@ -1,1 +1,16 @@
-{"name":"旧版控制中心 · LegacyCC · 007over汉化","description":"关闭 Solarium 时呈现 iOS 18 风格的深色半透明控制中心。","packages":[{"id":"com.lxrenz.legacycc","name":"旧版控制中心 · LegacyCC","version":"1.7-zh1","author":"lxrenz、lxreeeeeeeeenz · 007over汉化","description":"关闭 Solarium 时呈现 iOS 18 风格的深色半透明控制中心。","section":"lxreeeeeeeeenz","file":"../packages/com.lxrenz.legacycc-1.7-zh1.json","sha256":"8e920412ef308ddc83cddb172e94ebaff91a2af4b57a52dc2e2d9badcba8a627"}]}
+{
+  "name": "旧版控制中心 · LegacyCC · 007over汉化",
+  "description": "关闭 Solarium 时呈现 iOS 18 风格的深色半透明控制中心。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.lxrenz.legacycc",
+      "name": "旧版控制中心 · LegacyCC",
+      "version": "1.7-zh1",
+      "author": "lxrenz、lxreeeeeeeeenz · 007over汉化",
+      "description": "关闭 Solarium 时呈现 iOS 18 风格的深色半透明控制中心。（同类「控制中心样式」9 选 1，勿同时启用）",
+      "section": "05 控制中心",
+      "file": "../packages/com.lxrenz.legacycc-1.7-zh1.json",
+      "sha256": "2e92a5f490e184897288ee924e9fdc480311cfb027e7335b1c5f81efc47e2852"
+    }
+  ]
+}

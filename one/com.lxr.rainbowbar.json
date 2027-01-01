@@ -1,1 +1,16 @@
-{"name":"彩虹状态栏 · Rainbow Bar · 007over汉化","description":"状态栏所有元素以平滑的 HSB 色相循环变色。","packages":[{"id":"com.lxr.rainbowbar","name":"彩虹状态栏 · Rainbow Bar","version":"1.0-zh1","author":"lxreeeeeeeeenz · 007over汉化","description":"状态栏所有元素以平滑的 HSB 色相循环变色。","section":"lxreeeeeeeeenz","file":"../packages/com.lxr.rainbowbar-1.0-zh1.json","sha256":"32f35b1ac2dae5fc374806357cf1264316b8e97a7c0db83c5479eab6845d793c"}]}
+{
+  "name": "彩虹状态栏 · Rainbow Bar · 007over汉化",
+  "description": "状态栏所有元素以平滑的 HSB 色相循环变色。",
+  "packages": [
+    {
+      "id": "com.lxr.rainbowbar",
+      "name": "彩虹状态栏 · Rainbow Bar",
+      "version": "1.0-zh1",
+      "author": "lxreeeeeeeeenz · 007over汉化",
+      "description": "状态栏所有元素以平滑的 HSB 色相循环变色。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.lxr.rainbowbar-1.0-zh1.json",
+      "sha256": "18d73fc34f6e49c1a90c0f0a564926964fd96dd6761e9e871501731aa03d1302"
+    }
+  ]
+}

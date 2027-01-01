@@ -1,1 +1,16 @@
-{"name":"锁屏时钟下移 · Dodo · 007over汉化","description":"将锁屏时钟与日期移至左下角并自定义格式，隐藏原生锁屏元素，通知上移至时钟上方。","packages":[{"id":"com.ginsu.dodo","name":"锁屏时钟下移 · Dodo","version":"1.0-zh1","author":"Ginsu、jbjfnb666 · 007over汉化","description":"将锁屏时钟与日期移至左下角并自定义格式，隐藏原生锁屏元素，通知上移至时钟上方。","section":"jbjfnb666","file":"../packages/com.ginsu.dodo-1.0-zh1.json","sha256":"9286892ec585c005d67429d98d100c999d30db9632fea5743da0a4e757794460"}]}
+{
+  "name": "锁屏时钟下移 · Dodo · 007over汉化",
+  "description": "将锁屏时钟与日期移至左下角并自定义格式，隐藏原生锁屏元素，通知上移至时钟上方。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.ginsu.dodo",
+      "name": "锁屏时钟下移 · Dodo",
+      "version": "1.0-zh1",
+      "author": "Ginsu、jbjfnb666 · 007over汉化",
+      "description": "将锁屏时钟与日期移至左下角并自定义格式，隐藏原生锁屏元素，通知上移至时钟上方。（同类「锁屏时钟」16 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.ginsu.dodo-1.0-zh1.json",
+      "sha256": "cd11a038684b2074ad8b1bdfd885cb59b83bb52f18a0d7f7a55df2ff3378c2db"
+    }
+  ]
+}

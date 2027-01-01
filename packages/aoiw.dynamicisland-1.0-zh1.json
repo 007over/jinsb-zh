@@ -1,10 +1,10 @@
 {
   "id": "aoiw.dynamicisland",
-  "name": "Dynamic Island 灵动岛",
+  "name": "灵动岛 · Dynamic Island",
   "version": "1.0-zh1",
   "author": "Aoiw · 007over汉化",
   "description": "在刘海处显示灵动岛风格状态胶囊：时间、信号、Wi-Fi 与电池。",
-  "section": "Aoiw",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "default": true,

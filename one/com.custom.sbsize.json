@@ -1,1 +1,16 @@
-{"name":"SBSize 状态栏尺寸 · 007over汉化","description":"调整时钟、4G/5G/LTE 字号与全部 iOS 27 状态栏图标（Wi-Fi、信号、电量、专注、定位、VPN 等），支持整体缩放与横向偏移，快速路径 0ms，打开 App 流畅且不影响控制中心。","packages":[{"id":"com.custom.sbsize","name":"SBSize 状态栏尺寸","version":"2.2-zh1","author":"H250604 · 007over汉化","description":"调整时钟、4G/5G/LTE 字号与全部 iOS 27 状态栏图标（Wi-Fi、信号、电量、专注、定位、VPN 等），支持整体缩放与横向偏移，快速路径 0ms，打开 App 流畅且不影响控制中心。","section":"H250604","file":"../packages/com.custom.sbsize-2.2-zh1.json","sha256":"373a05396606d5ca6ba2dde82ad2be8c60311456c8a60b6b16a049dc33fd5fa9"}]}
+{
+  "name": "状态栏尺寸 · SBSize · 007over汉化",
+  "description": "调整时钟、4G/5G/LTE 字号与全部 iOS 27 状态栏图标（Wi-Fi、信号、电量、专注、定位、VPN 等），支持整体缩放与横向偏移，快速路径 0ms，打开 App 流畅且不影响控制中心。",
+  "packages": [
+    {
+      "id": "com.custom.sbsize",
+      "name": "状态栏尺寸 · SBSize",
+      "version": "2.2-zh1",
+      "author": "H250604 · 007over汉化",
+      "description": "调整时钟、4G/5G/LTE 字号与全部 iOS 27 状态栏图标（Wi-Fi、信号、电量、专注、定位、VPN 等），支持整体缩放与横向偏移，快速路径 0ms，打开 App 流畅且不影响控制中心。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.custom.sbsize-2.2-zh1.json",
+      "sha256": "63497fde2919b333eaed74de74e0755a544bdc98f86d76f7a6384dcc8ab7bc5f"
+    }
+  ]
+}

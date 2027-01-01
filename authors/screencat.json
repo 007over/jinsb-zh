@@ -5,12 +5,12 @@
     {
       "id": "screen-cat",
       "name": "屏幕像素猫 · ScreenCat",
-      "version": "1.1.2-zh1",
+      "version": "1.5.0-zh1",
       "author": "ScreenCat · 007over汉化",
-      "description": "在主屏幕显示五只像素猫，需手动启用其中一只。",
+      "description": "在主屏幕显示五只像素猫，需手动启用其中一只；支持预设、玩耍模式与恶作剧模式。",
       "section": "ScreenCat",
-      "file": "../packages/screen-cat-1.1.2-zh1.json",
-      "sha256": "a17b752b79779e50f07d379891b33ee0890e6021dfdc0bba84af58273796fda1",
+      "file": "../packages/screen-cat-1.5.0-zh1.json",
+      "sha256": "92f708fb9e35e9e3919279e826b454f163ef7d036f929b16ed741fbb645b3d05",
       "iconData": "iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAACyklEQVR4nO3dLW5UURiA4SlBIupAVHQBiOIrKhANiiWwgIqKLqSCBXQJKFKBqEAgR7CAijG4CiRJkTSoexouc+ft8+g7JyeTN58592dvtYOODvbvp157fX44ed1XF+u9x+xn2/wffzzb9gbgXxI0KYImRdCkCJoUQZMiaFIETYqgSRE0Kc+3vYElGTlCXpKR4+zTy9vZ9rEEJjQpgiZF0KQImhRBkyJoUgRNiqBJETQpgiZF0KQs5jH1uR7F5/FG7vtYb+4W0ZIJTYqgSRE0KYImRdCkCJoUQZMiaFIETYqgSfEagwdGH/Gf6wh+KfvYRSY0KYImRdCkCJoUQZMiaFIETYqgSRE0KYImxdH3A3e/lvF3LGUfu8iEJkXQpAiaFEGTImhSBE2KoEkRNCmCJkXQpDhjfeDbxcHYD76fzLSPm1nWfQpMaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETcrQ0ffXDweTv8e9Wq1Wx1ebRXz/eTavb7a9A/5iQpMiaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETcrQvRb3n06G7uXYe38zef2jg/2htVmW9eZuEfftmNCkCJoUQZMiaFIETYqgSRE0KYImRdCkCJqUWY8rR47K35ytJ697fX44+dqX784nX/sU/Ph8Ofna08vbydc6+oYZCJoUQZMiaFIETYqgSRE0KYImRdCkCJqUWT9e76lv/jcTmhRBkyJoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJETQps77GYAlG3ljP7jOhSRE0KYImRdCkCJoUQZMiaFIETYqgSRE0KYv44Piokbf9f3z7YvK6Z19+Du1jrrVH1p1z7eOrzc71YUKTImhSBE2KoEkRNCmCJkXQpAiaFEGTImgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICc38JrTllljtcZAAAAAElFTkSuQmCC"
     }
   ],

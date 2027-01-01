@@ -1,1 +1,16 @@
-{"name":"Cask 列表动画（Safari） · 007over汉化","description":"为 Safari 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","packages":[{"id":"com.hann.cask.safari","name":"Cask 列表动画（Safari）","version":"1.0-zh1","author":"Hann · 007over汉化","description":"为 Safari 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","section":"Hann","file":"../packages/com.hann.cask.safari-1.0-zh1.json","sha256":"5a13f27a9e7aaa7387b3afc7a49dd759a76fa74bb3dd36e7e794ff52690742f5"}]}
+{
+  "name": "列表动画（Safari · Cask · 007over汉化",
+  "description": "为 Safari 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.hann.cask.safari",
+      "name": "列表动画（Safari · Cask",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "为 Safari 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.hann.cask.safari-1.0-zh1.json",
+      "sha256": "664503afcc3e210dc6019aae4df8ce3fb82f29c23dfd5d449ccdd51c0460805a"
+    }
+  ]
+}

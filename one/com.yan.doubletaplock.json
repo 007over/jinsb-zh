@@ -1,1 +1,16 @@
-{"name":"双击锁屏（DoubleTapLock） · 007over汉化","description":"双击锁屏：主屏幕空白处双击锁屏，锁屏界面空白处双击息屏。双击图标、Dock、小组件、通知、按钮和密码键盘不会触发。适配 iOS 27.0.1。","packages":[{"id":"com.yan.doubletaplock","name":"双击锁屏（DoubleTapLock）","version":"1.0.0-zh1","author":"Yan · 007over汉化","description":"双击锁屏：主屏幕空白处双击锁屏，锁屏界面空白处双击息屏。双击图标、Dock、小组件、通知、按钮和密码键盘不会触发。适配 iOS 27.0.1。","section":"Yan","file":"../packages/com.yan.doubletaplock-1.0.0-zh1.json","sha256":"7cbbd9a2f09ca341b69576c971dd8ac4573109336bd2cb527ca8ceaba762ce23"}]}
+{
+  "name": "双击锁屏（DoubleTapLock） · 007over汉化",
+  "description": "⚠️注意 · 双击锁屏：主屏幕空白处双击锁屏，锁屏界面空白处双击息屏。双击图标、Dock、小组件、通知、按钮和密码键盘不会触发。适配 iOS 27.0.1。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.yan.doubletaplock",
+      "name": "双击锁屏（DoubleTapLock）",
+      "version": "1.0.0-zh1",
+      "author": "Yan · 007over汉化",
+      "description": "⚠️注意 · 双击锁屏：主屏幕空白处双击锁屏，锁屏界面空白处双击息屏。双击图标、Dock、小组件、通知、按钮和密码键盘不会触发。适配 iOS 27.0.1。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+      "section": "08 效率与手势",
+      "file": "../packages/com.yan.doubletaplock-1.0.0-zh1.json",
+      "sha256": "6421544872a944f6e89f4bca0c03dfcb91b67c1844e7f9ea8dfc304a226ee835"
+    }
+  ]
+}

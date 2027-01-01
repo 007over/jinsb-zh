@@ -1,1 +1,16 @@
-{"name":"安静状态栏（QuietStatus） · 007over汉化","description":"关闭状态栏返回上个 App 的胶囊，并关闭 20%/10% 低电量提醒弹窗。无设置，启用就生效，关闭即恢复。","packages":[{"id":"com.yan.quietstatus","name":"安静状态栏（QuietStatus）","version":"1.0.0-zh1","author":"Yan · 007over汉化","description":"关闭状态栏返回上个 App 的胶囊，并关闭 20%/10% 低电量提醒弹窗。无设置，启用就生效，关闭即恢复。","section":"Yan","file":"../packages/com.yan.quietstatus-1.0.0-zh1.json","sha256":"39b55f72d757a6abae79ef37c7d8665e650a3ae8c3a867817c4b5f49ef2a191f"}]}
+{
+  "name": "安静状态栏（QuietStatus） · 007over汉化",
+  "description": "⚠️注意 · 关闭状态栏返回上个 App 的胶囊，并关闭 20%/10% 低电量提醒弹窗。无设置，启用就生效，关闭即恢复。",
+  "packages": [
+    {
+      "id": "com.yan.quietstatus",
+      "name": "安静状态栏（QuietStatus）",
+      "version": "1.0.0-zh1",
+      "author": "Yan · 007over汉化",
+      "description": "⚠️注意 · 关闭状态栏返回上个 App 的胶囊，并关闭 20%/10% 低电量提醒弹窗。无设置，启用就生效，关闭即恢复。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.yan.quietstatus-1.0.0-zh1.json",
+      "sha256": "ad451137347f1218202c4e8c11fcaf23b06b88b6d63a8e730b75c0c8232f359a"
+    }
+  ]
+}

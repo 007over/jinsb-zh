@@ -1,1 +1,16 @@
-{"name":"动画加速 · Speedster (script port) · 007over汉化","description":"缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。","packages":[{"id":"com.jbjfnb666.speedster","name":"动画加速 · Speedster (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.speedster-1.0-zh1.json","sha256":"ac0a0327c0a5d1c83474e842ce073a92e93c286ccd3652451a013b40ada64f15"}]}
+{
+  "name": "动画加速 · Speedster (script port) · 007over汉化",
+  "description": "缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。（同类「动画速度」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.speedster",
+      "name": "动画加速 · Speedster (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。（同类「动画速度」5 选 1，勿同时启用）",
+      "section": "10 外观动画",
+      "file": "../packages/com.jbjfnb666.speedster-1.0-zh1.json",
+      "sha256": "5aca91ba8fba06cac3d88c9facea646c38d9da141b8eadb4945f79f214525ec5"
+    }
+  ]
+}

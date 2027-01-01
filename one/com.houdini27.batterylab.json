@@ -1,1 +1,16 @@
-{"name":"BatteryLab 电池百分比开关 · 007over汉化","description":"显示或隐藏状态栏电池百分比。","packages":[{"id":"com.houdini27.batterylab","name":"BatteryLab 电池百分比开关","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"显示或隐藏状态栏电池百分比。","section":"Houdini27","file":"../packages/com.houdini27.batterylab-1.0-zh1.json","sha256":"5018fff8db683e52623d4c4a5378b9fc82cdb9d27b4ee2d01e5e6ef78970a53d"}]}
+{
+  "name": "电池百分比开关 · BatteryLab · 007over汉化",
+  "description": "⚠️实验性 · 显示或隐藏状态栏电池百分比。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.batterylab",
+      "name": "电池百分比开关 · BatteryLab",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 显示或隐藏状态栏电池百分比。（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.houdini27.batterylab-1.0-zh1.json",
+      "sha256": "92f126920e2b4ab319610b7ee346f6e0832196c2fda2b1e484021e4be1bb0fed"
+    }
+  ]
+}

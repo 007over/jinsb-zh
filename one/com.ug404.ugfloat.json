@@ -1,1 +1,16 @@
-{"name":"UG 漂浮标志 · UG Float · 007over汉化","description":"真实 UG 标志在屏幕上左右漂浮移动。","packages":[{"id":"com.ug404.ugfloat","name":"UG 漂浮标志 · UG Float","version":"0.5.0-zh1","author":"UG 404 · 007over汉化","description":"真实 UG 标志在屏幕上左右漂浮移动。","section":"UG 404","file":"../packages/com.ug404.ugfloat-0.5.0-zh1.json","sha256":"e64834acd563a4bcdd6fbff91c1a4cbd0dd94b1822a93e419cee72179668aef4"}]}
+{
+  "name": "UG 漂浮标志 · UG Float · 007over汉化",
+  "description": "⚠️实验性 · 真实 UG 标志在屏幕上左右漂浮移动。",
+  "packages": [
+    {
+      "id": "com.ug404.ugfloat",
+      "name": "UG 漂浮标志 · UG Float",
+      "version": "0.5.0-zh1",
+      "author": "UG 404 · 007over汉化",
+      "description": "⚠️实验性 · 真实 UG 标志在屏幕上左右漂浮移动。",
+      "section": "11 趣味娱乐",
+      "file": "../packages/com.ug404.ugfloat-0.5.0-zh1.json",
+      "sha256": "3c05a17367362111f40d31a83d6711b0bfd2d432a6d0e6d82b17ee060bfa83e5"
+    }
+  ]
+}

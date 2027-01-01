@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.iconify",
-  "name": "Iconify 图标圆角缩放",
+  "name": "图标圆角缩放 · Iconify",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "自定义主屏幕图标圆角与缩放，保留原始图标。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 自定义主屏幕图标圆角与缩放，保留原始图标。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "radius",

@@ -1,1 +1,16 @@
-{"name":"京东秒送骑士去广告 · 007over汉化","description":"去除京东秒送骑士的开屏广告与 iMax 推送弹窗广告。移植自 roothide 版 com.apelin.dadastaffnoads。","packages":[{"id":"com.mingzi.jinsb.dada","name":"京东秒送骑士去广告","version":"1.0","author":"mingzi88066","description":"去除京东秒送骑士的开屏广告与 iMax 推送弹窗广告。移植自 roothide 版 com.apelin.dadastaffnoads。","section":"mingzi88066","file":"../packages/com.mingzi.jinsb.dada-1.0.json","sha256":"f6754d83f7764015df74a75835d003f09f0dfbab402f852c48735e9cee18450b"}]}
+{
+  "name": "京东秒送骑士去广告 · 007over汉化",
+  "description": "去除京东秒送骑士的开屏广告与 iMax 推送弹窗广告。移植自 roothide 版 com.apelin.dadastaffnoads。（目标应用：com.dada.staff）",
+  "packages": [
+    {
+      "id": "com.mingzi.jinsb.dada",
+      "name": "京东秒送骑士去广告",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "去除京东秒送骑士的开屏广告与 iMax 推送弹窗广告。移植自 roothide 版 com.apelin.dadastaffnoads。（目标应用：com.dada.staff）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.mingzi.jinsb.dada-1.0.json",
+      "sha256": "9523b44040cd855e33bf83f0ff4ce65e532ff9a4d6af15f177d4b4cd8fcaa5bc"
+    }
+  ]
+}

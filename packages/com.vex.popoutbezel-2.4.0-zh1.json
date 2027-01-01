@@ -4,7 +4,7 @@
   "version": "2.4.0-zh1",
   "author": "vex · 007over汉化",
   "description": "为实体按键添加 iOS 18 风格的边框弹出动画。",
-  "section": "vex",
+  "section": "10 外观动画",
   "prefs": [
     {
       "key": "enabled",

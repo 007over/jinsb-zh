@@ -1,1 +1,16 @@
-{"name":"细状态栏图标 · ThinBar · 007over汉化","description":"让信号和 Wi-Fi 图标更细。","packages":[{"id":"com.local.thinbar","name":"细状态栏图标 · ThinBar","version":"0.2.0-zh1","author":"Vastrilliant · 007over汉化","description":"让信号和 Wi-Fi 图标更细。","section":"Vastrilliant","file":"../packages/com.local.thinbar-0.2.0-zh1.json","sha256":"c7010fb1ed1ae7c5de58bf258fe6e1b9519def59d282fea7b622970306bd0806"}]}
+{
+  "name": "细状态栏图标 · ThinBar · 007over汉化",
+  "description": "让信号和 Wi-Fi 图标更细。",
+  "packages": [
+    {
+      "id": "com.local.thinbar",
+      "name": "细状态栏图标 · ThinBar",
+      "version": "0.2.0-zh1",
+      "author": "Vastrilliant · 007over汉化",
+      "description": "让信号和 Wi-Fi 图标更细。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.local.thinbar-0.2.0-zh1.json",
+      "sha256": "8f47a9ac22604672d3b4191fee64073a68ba130f6c3e831d3278670082bafd19"
+    }
+  ]
+}

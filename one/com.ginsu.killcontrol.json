@@ -1,1 +1,16 @@
-{"name":"一键杀后台 · KillControl · 007over汉化","description":"在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。","packages":[{"id":"com.ginsu.killcontrol","name":"一键杀后台 · KillControl","version":"1.0-zh1","author":"Ginsu、jbjfnb666 · 007over汉化","description":"在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。","section":"jbjfnb666","file":"../packages/com.ginsu.killcontrol-1.0-zh1.json","sha256":"cf52c1241ff2c7331fe9092e3444afe97df0233bb1d2959bbd233194c05e81cc"}]}
+{
+  "name": "一键杀后台 · KillControl · 007over汉化",
+  "description": "在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。（同类「一键关闭全部」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.ginsu.killcontrol",
+      "name": "一键杀后台 · KillControl",
+      "version": "1.0-zh1",
+      "author": "Ginsu、jbjfnb666 · 007over汉化",
+      "description": "在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。（同类「一键关闭全部」4 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.ginsu.killcontrol-1.0-zh1.json",
+      "sha256": "98bc22aec524296a3a0ed74b1c9a4ea7fce0a561658f0e2cd47de09919c488f5"
+    }
+  ]
+}

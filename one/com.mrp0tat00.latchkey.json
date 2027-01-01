@@ -1,1 +1,16 @@
-{"name":"LatchKey 锁屏锁图标调节 · 007over汉化","description":"自定义锁屏 Face ID 锁图标：移动位置、缩放、改颜色、隐藏锁图标，或隐藏运营商文字。原作 MDausch。","packages":[{"id":"com.mrp0tat00.latchkey","name":"LatchKey 锁屏锁图标调节","version":"1.0-zh1","author":"Mr-P0tat00 · 007over汉化","description":"自定义锁屏 Face ID 锁图标：移动位置、缩放、改颜色、隐藏锁图标，或隐藏运营商文字。原作 MDausch。","section":"Mr-P0tat00","file":"../packages/com.mrp0tat00.latchkey-1.0-zh1.json","sha256":"7d9b2eb3c870b0d3b7fe5d5f56c1db3ce719dfa0c0090d46efdd581f83ce9d8d"}]}
+{
+  "name": "锁屏锁图标调节 · LatchKey · 007over汉化",
+  "description": "自定义锁屏 Face ID 锁图标：移动位置、缩放、改颜色、隐藏锁图标，或隐藏运营商文字。原作 MDausch。",
+  "packages": [
+    {
+      "id": "com.mrp0tat00.latchkey",
+      "name": "锁屏锁图标调节 · LatchKey",
+      "version": "1.0-zh1",
+      "author": "Mr-P0tat00 · 007over汉化",
+      "description": "自定义锁屏 Face ID 锁图标：移动位置、缩放、改颜色、隐藏锁图标，或隐藏运营商文字。原作 MDausch。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.mrp0tat00.latchkey-1.0-zh1.json",
+      "sha256": "adb7e3671c2704299e2a5f1ba60589d7feda4241eeb3fac8b2dbae421099710b"
+    }
+  ]
+}

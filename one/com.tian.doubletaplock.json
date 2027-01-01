@@ -1,1 +1,16 @@
-{"name":"DoubleTapLock 双击锁屏 · 007over汉化","description":"双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。","packages":[{"id":"com.tian.doubletaplock","name":"DoubleTapLock 双击锁屏","version":"1.0.3","author":"田","description":"双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。","section":"田","file":"../packages/com.tian.doubletaplock-1.0.3.json","sha256":"9c8df568d696f7eed876c7282c3e8fd8156c589e07e963a12d90ff2e8edd228c"}]}
+{
+  "name": "双击锁屏 · DoubleTapLock · 007over汉化",
+  "description": "双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.tian.doubletaplock",
+      "name": "双击锁屏 · DoubleTapLock",
+      "version": "1.0.3",
+      "author": "田",
+      "description": "双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+      "section": "08 效率与手势",
+      "file": "../packages/com.tian.doubletaplock-1.0.3.json",
+      "sha256": "dcb41dae7c3faee8766b20bafd70e1f57b1bded8ee68935f8fef59e247cc6aa0"
+    }
+  ]
+}

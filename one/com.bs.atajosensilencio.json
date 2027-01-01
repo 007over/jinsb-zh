@@ -1,1 +1,16 @@
-{"name":"快捷指令静默 · Atajos en silencio · 007over汉化","description":"快捷指令自动化触发时隐藏「正在运行…」提示，自动化照常执行。","packages":[{"id":"com.bs.atajosensilencio","name":"快捷指令静默 · Atajos en silencio","version":"1.0.0-zh1","author":"BS · 007over汉化","description":"快捷指令自动化触发时隐藏「正在运行…」提示，自动化照常执行。","section":"BS","file":"../packages/com.bs.atajosensilencio-1.0.0-zh1.json","sha256":"4b8b353c3d3df7e45fba5db2825306e194bf416e26a672c7fd05c967c73c7832"}]}
+{
+  "name": "快捷指令静默 · Atajos en silencio · 007over汉化",
+  "description": "快捷指令自动化触发时隐藏「正在运行…」提示，自动化照常执行。",
+  "packages": [
+    {
+      "id": "com.bs.atajosensilencio",
+      "name": "快捷指令静默 · Atajos en silencio",
+      "version": "1.0.0-zh1",
+      "author": "BS · 007over汉化",
+      "description": "快捷指令自动化触发时隐藏「正在运行…」提示，自动化照常执行。",
+      "section": "08 效率与手势",
+      "file": "../packages/com.bs.atajosensilencio-1.0.0-zh1.json",
+      "sha256": "20964c11e141ee58859212e2fac71b3c998bbbeb320348909a0b11aa57ac65a9"
+    }
+  ]
+}

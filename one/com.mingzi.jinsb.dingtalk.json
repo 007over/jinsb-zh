@@ -1,1 +1,16 @@
-{"name":"钉钉助手（去开屏 + 平板伪装） · 007over汉化","description":"合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。","packages":[{"id":"com.mingzi.jinsb.dingtalk","name":"钉钉助手（去开屏 + 平板伪装）","version":"1.0","author":"mingzi88066","description":"合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。","section":"mingzi88066","file":"../packages/com.mingzi.jinsb.dingtalk-1.0.json","sha256":"e0363d63bba112c0ce1261e30cd1ac6f37e19713d1d665c7b145ad218c15b3b2"}]}
+{
+  "name": "钉钉助手（去开屏 + 平板伪装） · 007over汉化",
+  "description": "合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。",
+  "packages": [
+    {
+      "id": "com.mingzi.jinsb.dingtalk",
+      "name": "钉钉助手（去开屏 + 平板伪装）",
+      "version": "1.0",
+      "author": "mingzi88066",
+      "description": "合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.mingzi.jinsb.dingtalk-1.0.json",
+      "sha256": "51f7c5da121b0c9dc0719377f74fec9945db8f2c4a8278c05d826db3dd34e0b9"
+    }
+  ]
+}

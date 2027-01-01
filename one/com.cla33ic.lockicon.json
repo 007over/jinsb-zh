@@ -1,1 +1,16 @@
-{"name":"LockIcon 锁屏锁图标 · 007over汉化","description":"移动、缩放、变色或隐藏锁屏上的 Face ID 锁图标，或在灵动岛内换样式，附带 LatchKey 的十一种动画设计。","packages":[{"id":"com.cla33ic.lockicon","name":"LockIcon 锁屏锁图标","version":"1.3-zh1","author":"cla33ic · 007over汉化","description":"移动、缩放、变色或隐藏锁屏上的 Face ID 锁图标，或在灵动岛内换样式，附带 LatchKey 的十一种动画设计。","section":"cla33ic","file":"../packages/com.cla33ic.lockicon-1.3-zh1.json","sha256":"56956ca0da5d157527746cb0496352c03e29756dcaede1a710c42dbc4a0c0392"}]}
+{
+  "name": "锁屏锁图标 · LockIcon · 007over汉化",
+  "description": "移动、缩放、变色或隐藏锁屏上的 Face ID 锁图标，或在灵动岛内换样式，附带 LatchKey 的十一种动画设计。",
+  "packages": [
+    {
+      "id": "com.cla33ic.lockicon",
+      "name": "锁屏锁图标 · LockIcon",
+      "version": "1.3-zh1",
+      "author": "cla33ic · 007over汉化",
+      "description": "移动、缩放、变色或隐藏锁屏上的 Face ID 锁图标，或在灵动岛内换样式，附带 LatchKey 的十一种动画设计。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.cla33ic.lockicon-1.3-zh1.json",
+      "sha256": "494aa359a0f330046b330d742e66930fa6a8aebf89820ef6ff3b376c45253924"
+    }
+  ]
+}

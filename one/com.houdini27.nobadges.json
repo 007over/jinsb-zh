@@ -1,1 +1,16 @@
-{"name":"NoBadges 隐藏角标 · 007over汉化","description":"隐藏主屏幕与 Dock 图标上的红色通知角标。","packages":[{"id":"com.houdini27.nobadges","name":"NoBadges 隐藏角标","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"隐藏主屏幕与 Dock 图标上的红色通知角标。","section":"Houdini27","file":"../packages/com.houdini27.nobadges-1.0-zh1.json","sha256":"946dff1831a8c9e8680c405c7d46a5bcd6511268b46552b0b3c0166801f58b99"}]}
+{
+  "name": "隐藏角标 · NoBadges · 007over汉化",
+  "description": "⚠️实验性 · 隐藏主屏幕与 Dock 图标上的红色通知角标。（同类「隐藏角标」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.nobadges",
+      "name": "隐藏角标 · NoBadges",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 隐藏主屏幕与 Dock 图标上的红色通知角标。（同类「隐藏角标」4 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.houdini27.nobadges-1.0-zh1.json",
+      "sha256": "ce5bb0747a0996b0aec0cbeca7dd83889f8387494ef3e6570c3a5d7314e7c39b"
+    }
+  ]
+}

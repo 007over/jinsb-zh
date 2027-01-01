@@ -1,1 +1,16 @@
-{"name":"iPad 程序坞 · 007over汉化","description":"在 iPhone 上开启 iPad 风格悬浮程序坞（含资源库、位置和左右图标数量控制）","packages":[{"id":"com.xiemu.ipaddock","name":"iPad 程序坞","version":"3.1","author":"F1Z","description":"在 iPhone 上开启 iPad 风格悬浮程序坞（含资源库、位置和左右图标数量控制）","section":"F1Z","file":"../packages/com.xiemu.ipaddock-3.1.json","sha256":"17d929fb46d20c294851ead9fc6cbeabcb96ba034085caefca36b0e5672b82da"}]}
+{
+  "name": "程序坞 · iPad · 007over汉化",
+  "description": "在 iPhone 上开启 iPad 风格悬浮程序坞（含资源库、位置和左右图标数量控制）",
+  "packages": [
+    {
+      "id": "com.xiemu.ipaddock",
+      "name": "程序坞 · iPad",
+      "version": "3.1",
+      "author": "F1Z",
+      "description": "在 iPhone 上开启 iPad 风格悬浮程序坞（含资源库、位置和左右图标数量控制）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.xiemu.ipaddock-3.1.json",
+      "sha256": "c57b089d13c1494fe6bff90f143e8cedb4cf0cd5eac33aa40905499c8b352754"
+    }
+  ]
+}

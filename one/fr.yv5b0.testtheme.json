@@ -1,1 +1,16 @@
-{"name":"Bold 图标主题 · 007over汉化","description":"YV5B0 的 Bold 图标包，覆盖 66 个 App。","packages":[{"id":"fr.yv5b0.testtheme","name":"Bold 图标主题","version":"1.1-zh1","author":"YV5B0 · 007over汉化","description":"YV5B0 的 Bold 图标包，覆盖 66 个 App。","section":"YV5B0","file":"../packages/fr.yv5b0.testtheme-1.1-zh1.json","sha256":"bc54ca74aba82273735f82e9fa651a2ca208fb45eb87c784f08d4148a2c6f4ff"}]}
+{
+  "name": "图标主题 · Bold · 007over汉化",
+  "description": "YV5B0 的 Bold 图标包，覆盖 66 个 App。",
+  "packages": [
+    {
+      "id": "fr.yv5b0.testtheme",
+      "name": "图标主题 · Bold",
+      "version": "1.1-zh1",
+      "author": "YV5B0 · 007over汉化",
+      "description": "YV5B0 的 Bold 图标包，覆盖 66 个 App。",
+      "section": "03 主屏幕",
+      "file": "../packages/fr.yv5b0.testtheme-1.1-zh1.json",
+      "sha256": "ceabf3f91b3482b66513ef94a877b1027dbf25a734b967a9ea44dcc779feb552"
+    }
+  ]
+}

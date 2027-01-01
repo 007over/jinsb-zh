@@ -1,1 +1,16 @@
-{"name":"图标重力 · Gravity · 007over汉化","description":"致敬经典 Gravitation：在主屏幕两指点两下，让图标松脱掉落、互相碰撞堆叠，并随手机倾斜滚动，再点两下或到时间限制就会飞回原位。","packages":[{"id":"dev.0ruka.gravity","name":"图标重力 · Gravity","version":"0.1.0-zh1","author":"Jamie · 007over汉化","description":"致敬经典 Gravitation：在主屏幕两指点两下，让图标松脱掉落、互相碰撞堆叠，并随手机倾斜滚动，再点两下或到时间限制就会飞回原位。","section":"Jamie","file":"../packages/dev.0ruka.gravity-0.1.0-zh1.json","sha256":"7c733aa1632ac6589cc9465e76289f13ec7f25220589c3c9ce675343d0a4fc8d"}]}
+{
+  "name": "图标重力 · Gravity · 007over汉化",
+  "description": "致敬经典 Gravitation：在主屏幕两指点两下，让图标松脱掉落、互相碰撞堆叠，并随手机倾斜滚动，再点两下或到时间限制就会飞回原位。",
+  "packages": [
+    {
+      "id": "dev.0ruka.gravity",
+      "name": "图标重力 · Gravity",
+      "version": "0.1.0-zh1",
+      "author": "Jamie · 007over汉化",
+      "description": "致敬经典 Gravitation：在主屏幕两指点两下，让图标松脱掉落、互相碰撞堆叠，并随手机倾斜滚动，再点两下或到时间限制就会飞回原位。",
+      "section": "11 趣味娱乐",
+      "file": "../packages/dev.0ruka.gravity-0.1.0-zh1.json",
+      "sha256": "e5750fcb396eef5f48593bcf7b1169ee60e716f2a9472247466b29bb22b1e5ba"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"NoNewAppDots 隐藏新应用蓝点 · 007over汉化","description":"隐藏应用名称旁「新安装/最近更新」的蓝色圆点。","packages":[{"id":"com.houdini27.nonewdots","name":"NoNewAppDots 隐藏新应用蓝点","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"隐藏应用名称旁「新安装/最近更新」的蓝色圆点。","section":"Houdini27","file":"../packages/com.houdini27.nonewdots-1.0-zh1.json","sha256":"1489e73dbe31010ba0c2eced9d134c4d533759c3e68777b00a37ed67eba70d9c"}]}
+{
+  "name": "隐藏新应用蓝点 · NoNewAppDots · 007over汉化",
+  "description": "⚠️实验性 · 隐藏应用名称旁「新安装/最近更新」的蓝色圆点。",
+  "packages": [
+    {
+      "id": "com.houdini27.nonewdots",
+      "name": "隐藏新应用蓝点 · NoNewAppDots",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 隐藏应用名称旁「新安装/最近更新」的蓝色圆点。",
+      "section": "03 主屏幕",
+      "file": "../packages/com.houdini27.nonewdots-1.0-zh1.json",
+      "sha256": "41956af1c59dcef8ec13ed29f2f903752a71733dfedb48fe71a3628b120cd97d"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "id": "com.shef.extdisplay",
-  "name": "ExtDisplay 外接显示",
+  "name": "外接显示 · ExtDisplay",
   "version": "0.7-zh1",
   "author": "Shef · 007over汉化",
   "description": "外接屏幕：在外接显示场景中创建自己的 1920×1080 窗口，覆盖镜像画面。",
-  "section": "Shef",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "orient",

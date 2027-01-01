@@ -1,1 +1,16 @@
-{"name":"AboutCustomizer 关于页面美化 · 007over汉化","description":"把「设置-通用-关于本机」改成深色圆角卡片配强调色，点按序列号可隐藏，方便截图。","packages":[{"id":"com.houdini27.aboutcustomizer","name":"AboutCustomizer 关于页面美化","version":"1.2-zh1","author":"Houdini27 · 007over汉化","description":"把「设置-通用-关于本机」改成深色圆角卡片配强调色，点按序列号可隐藏，方便截图。","section":"Houdini27","file":"../packages/com.houdini27.aboutcustomizer-1.2-zh1.json","sha256":"e7f3d7e26ea4da062a7ea667178ee5231de320b91c173d020ef6642a6653b999"}]}
+{
+  "name": "关于页面美化 · AboutCustomizer · 007over汉化",
+  "description": "⚠️实验性 · 把「设置-通用-关于本机」改成深色圆角卡片配强调色，点按序列号可隐藏，方便截图。",
+  "packages": [
+    {
+      "id": "com.houdini27.aboutcustomizer",
+      "name": "关于页面美化 · AboutCustomizer",
+      "version": "1.2-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 把「设置-通用-关于本机」改成深色圆角卡片配强调色，点按序列号可隐藏，方便截图。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.houdini27.aboutcustomizer-1.2-zh1.json",
+      "sha256": "1c93ba6467d544b7f0a434933255f9f1398c77e156bb4e46500aefcc7fcc71ce"
+    }
+  ]
+}

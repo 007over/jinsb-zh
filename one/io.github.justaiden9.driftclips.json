@@ -1,1 +1,16 @@
-{"name":"Drift 锁屏过渡视频 · Drift Clips · 007over汉化","description":"为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。","packages":[{"id":"io.github.justaiden9.driftclips","name":"Drift 锁屏过渡视频 · Drift Clips","version":"1.0.1-zh1","author":"Aiden · 007over汉化","description":"为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。","section":"Aiden","file":"../packages/io.github.justaiden9.driftclips-1.0.1-zh1.json","sha256":"8568eb2504b32f478a384d95fa7b041b216eabc20233c185316cb9c7076bfa6c"}]}
+{
+  "name": "Drift 锁屏过渡视频 · Drift Clips · 007over汉化",
+  "description": "⚠️注意 · 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "io.github.justaiden9.driftclips",
+      "name": "Drift 锁屏过渡视频 · Drift Clips",
+      "version": "1.0.1-zh1",
+      "author": "Aiden · 007over汉化",
+      "description": "⚠️注意 · 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/io.github.justaiden9.driftclips-1.0.1-zh1.json",
+      "sha256": "6f8b48b5f7b08772b1bfa638ec1590aebb233c7af6a4ccb1b5afcae9ad983a09"
+    }
+  ]
+}

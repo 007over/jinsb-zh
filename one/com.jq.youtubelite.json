@@ -1,1 +1,16 @@
-{"name":"YouTube净化 · 007over汉化","description":"YouTube去广告","packages":[{"id":"com.jq.youtubelite","name":"YouTube净化","version":"1.8-zh1","author":"JQ · 007over汉化","description":"YouTube去广告","section":"JQ","file":"../packages/com.jq.youtubelite-1.8-zh1.json","sha256":"de948f714ff26c88bc20c138cda096c0ebe1697d3426ab9133069e2c6055cc3d"}]}
+{
+  "name": "净化 · YouTube · 007over汉化",
+  "description": "⚠️注意 · YouTube去广告",
+  "packages": [
+    {
+      "id": "com.jq.youtubelite",
+      "name": "净化 · YouTube",
+      "version": "1.8-zh1",
+      "author": "JQ · 007over汉化",
+      "description": "⚠️注意 · YouTube去广告",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.jq.youtubelite-1.8-zh1.json",
+      "sha256": "0384a155ffc08fb2ba5f3a01c984a433a4660a90441b63e09ecc97425b96b474"
+    }
+  ]
+}

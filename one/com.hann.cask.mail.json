@@ -1,1 +1,16 @@
-{"name":"Cask 列表动画（Mail 邮件） · 007over汉化","description":"为 Mail 邮件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","packages":[{"id":"com.hann.cask.mail","name":"Cask 列表动画（Mail 邮件）","version":"1.0-zh1","author":"Hann · 007over汉化","description":"为 Mail 邮件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","section":"Hann","file":"../packages/com.hann.cask.mail-1.0-zh1.json","sha256":"88f0871efcf72f7545a3307f9491efdbab7fca3a57d5f63b00e6857a797c4e08"}]}
+{
+  "name": "列表动画（Mail 邮件 · Cask · 007over汉化",
+  "description": "为 Mail 邮件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.hann.cask.mail",
+      "name": "列表动画（Mail 邮件 · Cask",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "为 Mail 邮件 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.hann.cask.mail-1.0-zh1.json",
+      "sha256": "5a2f5daff90b5e8f06fa678ab5bc888e47da5230c27a4eef4cf35f535cc488a3"
+    }
+  ]
+}

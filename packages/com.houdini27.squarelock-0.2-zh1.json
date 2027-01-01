@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.squarelock",
-  "name": "SquareLock 锁屏方角",
+  "name": "锁屏方角 · SquareLock",
   "version": "0.2-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "去除锁屏呈现/消失动画时锁屏面板的圆角。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 去除锁屏呈现/消失动画时锁屏面板的圆角。",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "cornerRadius",

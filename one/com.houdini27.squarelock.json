@@ -1,1 +1,16 @@
-{"name":"SquareLock 锁屏方角 · 007over汉化","description":"去除锁屏呈现/消失动画时锁屏面板的圆角。","packages":[{"id":"com.houdini27.squarelock","name":"SquareLock 锁屏方角","version":"0.2-zh1","author":"Houdini27 · 007over汉化","description":"去除锁屏呈现/消失动画时锁屏面板的圆角。","section":"Houdini27","file":"../packages/com.houdini27.squarelock-0.2-zh1.json","sha256":"36fc021512c12c83fc161d4078fe05f5c8422c9e72dbb416da470898653cd956"}]}
+{
+  "name": "锁屏方角 · SquareLock · 007over汉化",
+  "description": "⚠️实验性 · 去除锁屏呈现/消失动画时锁屏面板的圆角。",
+  "packages": [
+    {
+      "id": "com.houdini27.squarelock",
+      "name": "锁屏方角 · SquareLock",
+      "version": "0.2-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 去除锁屏呈现/消失动画时锁屏面板的圆角。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.houdini27.squarelock-0.2-zh1.json",
+      "sha256": "8775990f128e4e908e3e53e3d21129b04d6e3d1d3e725ddc853e888d575cdc4d"
+    }
+  ]
+}

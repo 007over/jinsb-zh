@@ -1,1 +1,16 @@
-{"name":"YouTube 精简版 · YouTube Lite · 007over汉化","description":"去除视频前与视频内、动态流和搜索中的广告，并支持后台播放。","packages":[{"id":"com.34306.youtubelite","name":"YouTube 精简版 · YouTube Lite","version":"1.0-zh1","author":"34306、YouTube-X by PoomSmart and YouMod by Tonwalter888 · 007over汉化","description":"去除视频前与视频内、动态流和搜索中的广告，并支持后台播放。","section":"34306","file":"../packages/com.34306.youtubelite-1.0-zh1.json","sha256":"7c953a5cb06671af6e879a29578d121a4bdb9697d10843a91906a513a495ae42"}]}
+{
+  "name": "YouTube 精简版 · YouTube Lite · 007over汉化",
+  "description": "去除视频前与视频内、动态流和搜索中的广告，并支持后台播放。",
+  "packages": [
+    {
+      "id": "com.34306.youtubelite",
+      "name": "YouTube 精简版 · YouTube Lite",
+      "version": "1.0-zh1",
+      "author": "34306、YouTube-X by PoomSmart and YouMod by Tonwalter888 · 007over汉化",
+      "description": "去除视频前与视频内、动态流和搜索中的广告，并支持后台播放。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.34306.youtubelite-1.0-zh1.json",
+      "sha256": "d0412deebbce6f98040ec4a059b598389b35cc09f81d4a0f202329197cd5d3f5"
+    }
+  ]
+}

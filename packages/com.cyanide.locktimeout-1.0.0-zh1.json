@@ -4,7 +4,7 @@
   "version": "1.0.0-zh1",
   "author": "Cyanide · 007over汉化",
   "description": "延长锁屏闲置时间，屏幕更晚变暗或熄灭；需注销（respring）生效。",
-  "section": "Cyanide",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "seconds",

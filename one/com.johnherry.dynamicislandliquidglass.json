@@ -1,1 +1,16 @@
-{"name":"灵动岛去黑底 · Dynamic Island Liquid Glass · 007over汉化","description":"去掉灵动岛的黑底、玻璃层、阴影和所有覆盖层（录屏时也生效），可选完全隐藏灵动岛。","packages":[{"id":"com.johnherry.dynamicislandliquidglass","name":"灵动岛去黑底 · Dynamic Island Liquid Glass","version":"1.4-zh1","author":"John Herry · 007over汉化","description":"去掉灵动岛的黑底、玻璃层、阴影和所有覆盖层（录屏时也生效），可选完全隐藏灵动岛。","section":"John Herry","file":"../packages/com.johnherry.dynamicislandliquidglass-1.4-zh1.json","sha256":"5b943be58f81722a5b1fd79227684abb53ed4a1524d5279a8301dbf28e80e4af"}]}
+{
+  "name": "灵动岛去黑底 · Dynamic Island Liquid Glass · 007over汉化",
+  "description": "去掉灵动岛的黑底、玻璃层、阴影和所有覆盖层（录屏时也生效），可选完全隐藏灵动岛。",
+  "packages": [
+    {
+      "id": "com.johnherry.dynamicislandliquidglass",
+      "name": "灵动岛去黑底 · Dynamic Island Liquid Glass",
+      "version": "1.4-zh1",
+      "author": "John Herry · 007over汉化",
+      "description": "去掉灵动岛的黑底、玻璃层、阴影和所有覆盖层（录屏时也生效），可选完全隐藏灵动岛。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.johnherry.dynamicislandliquidglass-1.4-zh1.json",
+      "sha256": "995b89745b0f516650b3f7e730a18f29d0b79615f0c2cff55398a12c52042274"
+    }
+  ]
+}

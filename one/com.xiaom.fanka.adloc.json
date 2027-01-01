@@ -1,1 +1,16 @@
-{"name":"翻咔去广告+虚拟定位 · 007over汉化","description":"翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。","packages":[{"id":"com.xiaom.fanka.adloc","name":"翻咔去广告+虚拟定位","version":"2.13","author":"小m","description":"翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。","section":"小m","file":"../packages/com.xiaom.fanka.adloc-2.13.json","sha256":"a806f03037103a7e531788472e96b4494563a8cb497da1bdbb285c4306165610"}]}
+{
+  "name": "翻咔去广告+虚拟定位 · 007over汉化",
+  "description": "翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.wealoha.aloha）",
+  "packages": [
+    {
+      "id": "com.xiaom.fanka.adloc",
+      "name": "翻咔去广告+虚拟定位",
+      "version": "2.13",
+      "author": "小m",
+      "description": "翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.wealoha.aloha）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.xiaom.fanka.adloc-2.13.json",
+      "sha256": "bc8191e7b286b3dca551b11715fb05f0372653bb4a39fc195a4bc4e1a668e7e0"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"ExtDisplay 外接显示 · 007over汉化","description":"外接屏幕：在外接显示场景中创建自己的 1920×1080 窗口，覆盖镜像画面。","packages":[{"id":"com.shef.extdisplay","name":"ExtDisplay 外接显示","version":"0.7-zh1","author":"Shef · 007over汉化","description":"外接屏幕：在外接显示场景中创建自己的 1920×1080 窗口，覆盖镜像画面。","section":"Shef","file":"../packages/com.shef.extdisplay-0.7-zh1.json","sha256":"e0494029da61588a6cd963ec1dbbdbe65e6c0be4196e18e921d7681952fc001a"}]}
+{
+  "name": "外接显示 · ExtDisplay · 007over汉化",
+  "description": "外接屏幕：在外接显示场景中创建自己的 1920×1080 窗口，覆盖镜像画面。",
+  "packages": [
+    {
+      "id": "com.shef.extdisplay",
+      "name": "外接显示 · ExtDisplay",
+      "version": "0.7-zh1",
+      "author": "Shef · 007over汉化",
+      "description": "外接屏幕：在外接显示场景中创建自己的 1920×1080 窗口，覆盖镜像画面。",
+      "section": "09 系统工具",
+      "file": "../packages/com.shef.extdisplay-0.7-zh1.json",
+      "sha256": "ec710bad3dd76e92d4bdb6ad5c5c9f086d8f74e85fe0d3b70d265d13a4acba93"
+    }
+  ]
+}

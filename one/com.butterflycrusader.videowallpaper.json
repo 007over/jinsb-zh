@@ -1,1 +1,16 @@
-{"name":"视频壁纸 · Video Wallpaper · 007over汉化","description":"将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。","packages":[{"id":"com.butterflycrusader.videowallpaper","name":"视频壁纸 · Video Wallpaper","version":"1.4-zh1","author":"butterflycrusader · 007over汉化","description":"将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。","section":"butterflycrusader","file":"../packages/com.butterflycrusader.videowallpaper-1.4-zh1.json","sha256":"457e6b2feb98e170a3f27e7fd0f1371bea16aab17271260daca75d5deefe6a05"}]}
+{
+  "name": "视频壁纸 · Video Wallpaper · 007over汉化",
+  "description": "将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.butterflycrusader.videowallpaper",
+      "name": "视频壁纸 · Video Wallpaper",
+      "version": "1.4-zh1",
+      "author": "butterflycrusader · 007over汉化",
+      "description": "将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.butterflycrusader.videowallpaper-1.4-zh1.json",
+      "sha256": "f2debb6aa952c541782ff80dc7e82cf491e542152494d4b145591cac68ac9939"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"Bolders Reborn 文件夹网格增强 · 007over汉化","description":"Bolders 风格：调节文件夹行列数、图标缩放与标题位置。","packages":[{"id":"com.houdini27.boldersreborn","name":"Bolders Reborn 文件夹网格增强","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"Bolders 风格：调节文件夹行列数、图标缩放与标题位置。","section":"Houdini27","file":"../packages/com.houdini27.boldersreborn-1.0-zh1.json","sha256":"9665ae66d6fba38e39f683f6c95cdd217d1a96234fa9889f0939127e6422ffb7"}]}
+{
+  "name": "文件夹网格增强 · Bolders Reborn · 007over汉化",
+  "description": "⚠️实验性 · Bolders 风格：调节文件夹行列数、图标缩放与标题位置。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.boldersreborn",
+      "name": "文件夹网格增强 · Bolders Reborn",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · Bolders 风格：调节文件夹行列数、图标缩放与标题位置。（同类「文件夹样式」10 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.houdini27.boldersreborn-1.0-zh1.json",
+      "sha256": "bafc885cb428f22cef34eb2ce71828e675d354a65c504f0641e88a3a3a6359a2"
+    }
+  ]
+}

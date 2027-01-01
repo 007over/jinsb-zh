@@ -1,1 +1,16 @@
-{"name":"禁用今日视图 📅 · 007over汉化","description":"强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。","packages":[{"id":"com.nightvibes33.notodayview","name":"禁用今日视图 📅","version":"1.0.5-zh1","author":"ZYN · 007over汉化","description":"强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。","section":"ZYN","file":"../packages/com.nightvibes33.notodayview-1.0.5-zh1.json","sha256":"4b48f809a474631ed5f5f9d1a0e76f1a813b4caa2659d4d468f3c36a96b50731"}]}
+{
+  "name": "禁用今日视图 📅 · 007over汉化",
+  "description": "强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。",
+  "packages": [
+    {
+      "id": "com.nightvibes33.notodayview",
+      "name": "禁用今日视图 📅",
+      "version": "1.0.5-zh1",
+      "author": "ZYN · 007over汉化",
+      "description": "强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。",
+      "section": "03 主屏幕",
+      "file": "../packages/com.nightvibes33.notodayview-1.0.5-zh1.json",
+      "sha256": "a0b0e6217c77f9ba3c380fb6bbce137202a5fc672f2cc569a0420fa2cae5d559"
+    }
+  ]
+}

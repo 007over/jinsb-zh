@@ -1,1 +1,16 @@
-{"name":"Reddit 去广告 · NoAds for Reddit · 007over汉化","description":"折叠 Reddit 信息流中的广告（实验性、非官方）。","packages":[{"id":"noads-for-reddit","name":"Reddit 去广告 · NoAds for Reddit","version":"0.3-zh1","author":"NoAds for Reddit、yedhu-afk · 007over汉化","description":"折叠 Reddit 信息流中的广告（实验性、非官方）。","section":"yedhu-afk","file":"../packages/noads-for-reddit-0.3-zh1.json","sha256":"24cb294fc96ed0710acedeae6092f0f0c899b50a1bf4aec3bec2b375fc53cf14"}]}
+{
+  "name": "Reddit 去广告 · NoAds for Reddit · 007over汉化",
+  "description": "⚠️实验性 · 折叠 Reddit 信息流中的广告（实验性、非官方）。",
+  "packages": [
+    {
+      "id": "noads-for-reddit",
+      "name": "Reddit 去广告 · NoAds for Reddit",
+      "version": "0.3-zh1",
+      "author": "NoAds for Reddit、yedhu-afk · 007over汉化",
+      "description": "⚠️实验性 · 折叠 Reddit 信息流中的广告（实验性、非官方）。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/noads-for-reddit-0.3-zh1.json",
+      "sha256": "c305d62ec2fe789901075297db0641d72b0605ee5d8f41b6657484afaeff64f9"
+    }
+  ]
+}

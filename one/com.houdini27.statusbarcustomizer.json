@@ -1,1 +1,16 @@
-{"name":"StatusBarCustomizer 状态栏项目隐藏 · 007over汉化","description":"隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。","packages":[{"id":"com.houdini27.statusbarcustomizer","name":"StatusBarCustomizer 状态栏项目隐藏","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。","section":"Houdini27","file":"../packages/com.houdini27.statusbarcustomizer-1.0-zh1.json","sha256":"7abcf927becea68313be7f1e25296cf6a3364f2e57efd583f00913a0d0c4450e"}]}
+{
+  "name": "状态栏项目隐藏 · StatusBarCustomizer · 007over汉化",
+  "description": "⚠️实验性 · 隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.statusbarcustomizer",
+      "name": "状态栏项目隐藏 · StatusBarCustomizer",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.houdini27.statusbarcustomizer-1.0-zh1.json",
+      "sha256": "1b863d886bae2eef18021016d27d141be29a93d694835b2dd5ad88b0b89393ee"
+    }
+  ]
+}

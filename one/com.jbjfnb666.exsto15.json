@@ -1,1 +1,16 @@
-{"name":"大文件夹 · Exsto15 (script port) · 007over汉化","description":"更宽敞的圆角文件夹，容纳 5×4 个应用图标。","packages":[{"id":"com.jbjfnb666.exsto15","name":"大文件夹 · Exsto15 (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"更宽敞的圆角文件夹，容纳 5×4 个应用图标。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.exsto15-1.0-zh1.json","sha256":"8d59f4d59a16806cb899fce63bf9f2616c03e9419a912e4338d4068f0938daa8"}]}
+{
+  "name": "大文件夹 · Exsto15 (script port) · 007over汉化",
+  "description": "更宽敞的圆角文件夹，容纳 5×4 个应用图标。（同类「文件夹样式」10 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.exsto15",
+      "name": "大文件夹 · Exsto15 (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "更宽敞的圆角文件夹，容纳 5×4 个应用图标。（同类「文件夹样式」10 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.jbjfnb666.exsto15-1.0-zh1.json",
+      "sha256": "40b7fc8463508fbdac2487cad4a2229599e61b8d48196ba4d16bfe99b52e7ddd"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"锁屏时钟位置 · TimeMover · 007over汉化","description":"自由移动、缩放并调整锁屏时钟。","packages":[{"id":"com.mrp0tat00.timemover","name":"锁屏时钟位置 · TimeMover","version":"1.0-zh1","author":"Mr-P0tat00 · 007over汉化","description":"自由移动、缩放并调整锁屏时钟。","section":"Mr-P0tat00","file":"../packages/com.mrp0tat00.timemover-1.0-zh1.json","sha256":"a4f957cc86b40e8783ef9cb13e6b0df0cbd189dde3e841d9ee4b6d84fa83814c"}]}
+{
+  "name": "锁屏时钟位置 · TimeMover · 007over汉化",
+  "description": "自由移动、缩放并调整锁屏时钟。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.mrp0tat00.timemover",
+      "name": "锁屏时钟位置 · TimeMover",
+      "version": "1.0-zh1",
+      "author": "Mr-P0tat00 · 007over汉化",
+      "description": "自由移动、缩放并调整锁屏时钟。（同类「锁屏时钟」16 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.mrp0tat00.timemover-1.0-zh1.json",
+      "sha256": "a1728d530aac74f570c9ac8f7ae06426e3aa991335b7835d05925d1b8db29a94"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"Cask 3（拼多多） · 007over汉化","description":"拼多多列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.pinduoduo","name":"Cask 3（拼多多）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"拼多多列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.pinduoduo-1.0.6.json","sha256":"c716da99b2b32b4069cf8c1dcb3462402daa27d73ffbc1866336d9267d4afa1f"}]}
+{
+  "name": "拼多多 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 拼多多列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.pinduoduo",
+      "name": "拼多多 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 拼多多列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.pinduoduo-1.0.6.json",
+      "sha256": "0e53c6202328fb7a90c18802a46d055061e95322cc1b190563e3fa98b4dbe533"
+    }
+  ]
+}

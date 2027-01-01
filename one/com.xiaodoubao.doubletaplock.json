@@ -1,1 +1,16 @@
-{"name":"DoubleTapLock 双击锁屏 · 007over汉化","description":"双击主屏幕空白处锁屏，不用按侧边键。","packages":[{"id":"com.xiaodoubao.doubletaplock","name":"DoubleTapLock 双击锁屏","version":"1.0.3","author":"小豆包","description":"双击主屏幕空白处锁屏，不用按侧边键。","section":"小豆包","file":"../packages/com.xiaodoubao.doubletaplock-1.0.3.json","sha256":"c590db262d0dcc74c222e07de41f337dd42def6e52b5f6e9054a588d7897a487"}]}
+{
+  "name": "双击锁屏 · DoubleTapLock · 007over汉化",
+  "description": "双击主屏幕空白处锁屏，不用按侧边键。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.xiaodoubao.doubletaplock",
+      "name": "双击锁屏 · DoubleTapLock",
+      "version": "1.0.3",
+      "author": "小豆包",
+      "description": "双击主屏幕空白处锁屏，不用按侧边键。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+      "section": "08 效率与手势",
+      "file": "../packages/com.xiaodoubao.doubletaplock-1.0.3.json",
+      "sha256": "2d707e98db7e408e9f0f70f78b2e2a66ae93045726797d8251fb62d3cf52b78c"
+    }
+  ]
+}

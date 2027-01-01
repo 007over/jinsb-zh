@@ -1,1 +1,16 @@
-{"name": "Spotify 歌词增强 · 007over汉化", "description": "从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。", "packages": [{"id": "com.bytevalley.spotify.lyrics", "name": "Spotify 歌词增强", "version": "0.0.6", "author": "ByteValley", "description": "从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。", "section": "ByteValley", "file": "../packages/com.bytevalley.spotify.lyrics-0.0.6.json", "sha256": "59ba031c6087db2fe3b16e1bd22fc04942ae6060cf86848d2269d8d868a4ffb0"}]}
+{
+  "name": "歌词增强 · Spotify · 007over汉化",
+  "description": "从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。",
+  "packages": [
+    {
+      "id": "com.bytevalley.spotify.lyrics",
+      "name": "歌词增强 · Spotify",
+      "version": "0.0.6",
+      "author": "ByteValley",
+      "description": "从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.bytevalley.spotify.lyrics-0.0.6.json",
+      "sha256": "c323de1cf2a05484c893f3e5cbf5529456359ed65ba0f6559c2d3231755fc5a1"
+    }
+  ]
+}

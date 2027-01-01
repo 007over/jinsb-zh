@@ -1,1 +1,16 @@
-{"name":"Cask 列表动画（Notes 备忘录） · 007over汉化","description":"为 Notes 备忘录 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","packages":[{"id":"com.hann.cask.notes","name":"Cask 列表动画（Notes 备忘录）","version":"1.0-zh1","author":"Hann · 007over汉化","description":"为 Notes 备忘录 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。","section":"Hann","file":"../packages/com.hann.cask.notes-1.0-zh1.json","sha256":"95bf8ff83049f271352986fcbca74316629ffabd13610cae2c7c03da29959718"}]}
+{
+  "name": "列表动画（Notes 备忘录 · Cask · 007over汉化",
+  "description": "为 Notes 备忘录 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.hann.cask.notes",
+      "name": "列表动画（Notes 备忘录 · Cask",
+      "version": "1.0-zh1",
+      "author": "Hann · 007over汉化",
+      "description": "为 Notes 备忘录 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.hann.cask.notes-1.0-zh1.json",
+      "sha256": "f63d34de94ba2ef219c543679a9da9d41a41927bfeb00900a33021b696a1a776"
+    }
+  ]
+}

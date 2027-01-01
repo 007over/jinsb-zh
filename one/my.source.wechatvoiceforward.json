@@ -1,1 +1,17 @@
-{"name":"语音转发 · 007over汉化","description":"独立插件：微信聊天里长按语音消息出现“转发”，选好友/群后调用微信自己的语音接口真正发出一条可播放的语音。","packages":[{"id":"my.source.wechatvoiceforward","name":"语音转发","version":"1.7","author":"QQ127","description":"独立插件：微信聊天里长按语音消息出现“转发”，选好友/群后调用微信自己的语音接口真正发出一条可播放的语音。","section":"QQ127","file":"../packages/my.source.wechatvoiceforward-1.7.json","sha256":"d17c9eb1f4beb9ef850ab14d70c59bcffa95a1cc6ac8d357505659a1889e9660"}]}
+{
+  "name": "语音转发 · 007over汉化",
+  "description": "独立插件：长按语音消息出现“转发”，发给好友/群后对方收到可播放的语音。jinsb 2.4 的驻留脚本模式下会自动退回 jinsb 引擎运行（因此需要 jinsb 保持打开）。",
+  "packages": [
+    {
+      "id": "my.source.wechatvoiceforward",
+      "name": "语音转发",
+      "version": "2.0",
+      "author": "QQ127",
+      "description": "独立插件：长按语音消息出现“转发”，发给好友/群后对方收到可播放的语音。jinsb 2.4 的驻留脚本模式下会自动退回 jinsb 引擎运行（因此需要 jinsb 保持打开）。",
+      "section": "06 应用增强 · 微信",
+      "file": "../packages/my.source.wechatvoiceforward-2.0.json",
+      "sha256": "14f31b7dd76f5ec2c3dcbe027d4d8a4334af75ecd60347117b9f45500ea45354",
+      "app": "com.tencent.xin"
+    }
+  ]
+}

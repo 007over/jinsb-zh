@@ -1,10 +1,10 @@
 {
   "id": "com.houdini27.springmotion",
-  "name": "SpringMotion 主屏幕动画速度",
+  "name": "主屏幕动画速度 · SpringMotion",
   "version": "1.0-zh1",
   "author": "Houdini27 · 007over汉化",
-  "description": "调节主屏幕图标与文件夹动画速度，可减少图标弹跳。",
-  "section": "Houdini27",
+  "description": "⚠️实验性 · 调节主屏幕图标与文件夹动画速度，可减少图标弹跳。（同类「动画速度」5 选 1，勿同时启用）",
+  "section": "10 外观动画",
   "prefs": [
     {
       "key": "speed",

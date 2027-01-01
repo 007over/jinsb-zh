@@ -1,1 +1,16 @@
-{"name":"动画锁屏时钟 · AniTime · 007over汉化","description":"通过动画字符显示锁屏的时、分、秒。可调大小、位置及动画速度，需保持 jinsb 后台运行才能更新时间。","packages":[{"id":"com.lober26.anitime","name":"动画锁屏时钟 · AniTime","version":"0.1.3-zh1","author":"Lober26 · 007over汉化","description":"通过动画字符显示锁屏的时、分、秒。可调大小、位置及动画速度，需保持 jinsb 后台运行才能更新时间。","section":"Lober26","file":"../packages/com.lober26.anitime-0.1.3-zh1.json","sha256":"b4266baa6b3c67db4357aa322ceafce47cdac00f114e507ed23b2e7d5a85c2bc"}]}
+{
+  "name": "动画锁屏时钟 · AniTime · 007over汉化",
+  "description": "通过动画字符显示锁屏的时、分、秒。可调大小、位置及动画速度，需保持 jinsb 后台运行才能更新时间。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.lober26.anitime",
+      "name": "动画锁屏时钟 · AniTime",
+      "version": "0.1.3-zh1",
+      "author": "Lober26 · 007over汉化",
+      "description": "通过动画字符显示锁屏的时、分、秒。可调大小、位置及动画速度，需保持 jinsb 后台运行才能更新时间。（同类「锁屏时钟」16 选 1，勿同时启用）",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.lober26.anitime-0.1.3-zh1.json",
+      "sha256": "c32f19c3de63dcc3f2225e724fc5d72dd2ba339c9d276cf26ff871cf092fda0e"
+    }
+  ]
+}

@@ -1,1 +1,16 @@
-{"name":"抖音界面净化 · 007over汉化","description":"按 DYYY 的类名复刻的界面净化 + 底部液态玻璃胶囊底栏。","packages":[{"id":"com.lebang.douyinclean","name":"抖音界面净化","version":"2.3.2","author":"聪明的乐邦","description":"按 DYYY 的类名复刻的界面净化 + 底部液态玻璃胶囊底栏。","section":"聪明的乐邦","file":"../packages/com.lebang.douyinclean-2.3.2.json","sha256":"06be2f8fde698af786ea9933c1238de7517bb6de965af42c401679293f15062a"}]}
+{
+  "name": "抖音界面净化 · 007over汉化",
+  "description": "按 DYYY 的类名复刻的界面净化 + 底部液态玻璃胶囊底栏。",
+  "packages": [
+    {
+      "id": "com.lebang.douyinclean",
+      "name": "抖音界面净化",
+      "version": "2.3.2",
+      "author": "聪明的乐邦",
+      "description": "按 DYYY 的类名复刻的界面净化 + 底部液态玻璃胶囊底栏。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.lebang.douyinclean-2.3.2.json",
+      "sha256": "368aa837db5aa8c64a021fd636a6b78bdf213f2f504348eb3858295febaa4933"
+    }
+  ]
+}

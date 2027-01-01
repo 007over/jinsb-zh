@@ -1,1 +1,16 @@
-{"name":"电池染色 · Vivy 2 (script port) · 007over汉化","description":"将状态栏电池图标染成自选颜色。","packages":[{"id":"com.jbjfnb666.vivy2","name":"电池染色 · Vivy 2 (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"将状态栏电池图标染成自选颜色。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.vivy2-1.0-zh1.json","sha256":"d1fd777e20777c3dad0340de232346a768e96139b634e999b8e966f53a668430"}]}
+{
+  "name": "电池染色 · Vivy 2 (script port) · 007over汉化",
+  "description": "将状态栏电池图标染成自选颜色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.vivy2",
+      "name": "电池染色 · Vivy 2 (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "将状态栏电池图标染成自选颜色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.jbjfnb666.vivy2-1.0-zh1.json",
+      "sha256": "04f55b76be588000310fc084367d9aaeb282c970d82447dac4c8135263deaa37"
+    }
+  ]
+}

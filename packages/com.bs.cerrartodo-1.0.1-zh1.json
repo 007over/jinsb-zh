@@ -3,8 +3,8 @@
   "name": "一键关闭全部应用 · Cerrar todo",
   "version": "1.0.1-zh1",
   "author": "BS · 007over汉化",
-  "description": "在多任务界面向下拖动任意卡片即可关闭全部应用。",
-  "section": "BS",
+  "description": "在多任务界面向下拖动任意卡片即可关闭全部应用。（同类「一键关闭全部」4 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "distance",

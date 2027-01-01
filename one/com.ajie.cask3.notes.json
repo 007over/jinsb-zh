@@ -1,1 +1,16 @@
-{"name":"Cask 3（备忘录） · 007over汉化","description":"备忘录列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.notes","name":"Cask 3（备忘录）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"备忘录列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.notes-1.0.6.json","sha256":"abd3f8a1259b5b3787004e74dee72289e325abe7d937c13bdbc002d1bdc2fea3"}]}
+{
+  "name": "备忘录 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 备忘录列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.notes",
+      "name": "备忘录 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 备忘录列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.notes-1.0.6.json",
+      "sha256": "a75b8113ca08e31c4bfbfd68f08ebe78f80e3e09294c94f9a9aacc678bb96387"
+    }
+  ]
+}

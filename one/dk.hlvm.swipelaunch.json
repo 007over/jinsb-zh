@@ -1,1 +1,16 @@
-{"name":"上滑启动第二应用 · SwipeLaunch · 007over汉化","description":"在主屏幕图标上上滑打开第二个应用，编辑模式下点按图标进行选择。","packages":[{"id":"dk.hlvm.swipelaunch","name":"上滑启动第二应用 · SwipeLaunch","version":"0.8.2-zh1","author":"HLVM · 007over汉化","description":"在主屏幕图标上上滑打开第二个应用，编辑模式下点按图标进行选择。","section":"HLVM","file":"../packages/dk.hlvm.swipelaunch-0.8.2-zh1.json","sha256":"7757fa13e53c04bde5cdb8667c41cf6691f2d14840598c20dbae2c7c7bbd59fa"}]}
+{
+  "name": "上滑启动第二应用 · SwipeLaunch · 007over汉化",
+  "description": "在主屏幕图标上上滑打开第二个应用，编辑模式下点按图标进行选择。",
+  "packages": [
+    {
+      "id": "dk.hlvm.swipelaunch",
+      "name": "上滑启动第二应用 · SwipeLaunch",
+      "version": "0.8.2-zh1",
+      "author": "HLVM · 007over汉化",
+      "description": "在主屏幕图标上上滑打开第二个应用，编辑模式下点按图标进行选择。",
+      "section": "08 效率与手势",
+      "file": "../packages/dk.hlvm.swipelaunch-0.8.2-zh1.json",
+      "sha256": "121d218f80aa9bdb3690b48667111b4def4a0d1715a08082d4f9bc393b604e22"
+    }
+  ]
+}

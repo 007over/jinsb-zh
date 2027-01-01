@@ -1,1 +1,16 @@
-{"name":"应用数据面板 · AppData Panel · 007over汉化","description":"在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。","packages":[{"id":"com.bs.appdatapanel","name":"应用数据面板 · AppData Panel","version":"1.0.0-zh2","author":"BS, Jond_ie · 007over汉化","description":"在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。","section":"BS","file":"../packages/com.bs.appdatapanel-1.0.0-zh2.json","sha256":"48b96d620ca3a8c610766686d7458b6e4ae1dda4180af72c00cd17adec9ad68b"}]}
+{
+  "name": "应用数据面板 · AppData Panel · 007over汉化",
+  "description": "★推荐 · 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.bs.appdatapanel",
+      "name": "应用数据面板 · AppData Panel",
+      "version": "1.0.0-zh2",
+      "author": "BS, Jond_ie · 007over汉化",
+      "description": "★推荐 · 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+      "section": "09 系统工具",
+      "file": "../packages/com.bs.appdatapanel-1.0.0-zh2.json",
+      "sha256": "dcf40767157ef6eff73829679f9725f40e8b5cca921991fcc0861b8a40bc27ac"
+    }
+  ]
+}

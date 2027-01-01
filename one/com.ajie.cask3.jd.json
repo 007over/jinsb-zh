@@ -1,1 +1,16 @@
-{"name":"Cask 3（京东） · 007over汉化","description":"京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.jd","name":"Cask 3（京东）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.jd-1.0.6.json","sha256":"87bfb263f90708dd748d953200805048824eb1a6c21ceb438e25878fae9f9276"}]}
+{
+  "name": "京东 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.jd",
+      "name": "京东 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 京东列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.jd-1.0.6.json",
+      "sha256": "69a3b86e2a740c781454e80b85c044833c4add08b3b1d50af2e81679521d32f9"
+    }
+  ]
+}

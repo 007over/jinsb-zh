@@ -3,8 +3,8 @@
   "name": "隐藏Dock背景 · Hide Dock Background",
   "version": "1.0.0-zh1",
   "author": "Cyanide · 007over汉化",
-  "description": "移除 Dock 背后的模糊/玻璃背景，不隐藏图标；普通与悬浮 Dock 都适用。",
-  "section": "Cyanide",
+  "description": "移除 Dock 背后的模糊/玻璃背景，不隐藏图标；普通与悬浮 Dock 都适用。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "shadow",

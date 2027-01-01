@@ -1,1 +1,16 @@
-{"name":"美图秀秀去广告+虚拟定位 · 007over汉化","description":"美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。","packages":[{"id":"com.xiaom.meitu.adloc","name":"美图秀秀去广告+虚拟定位","version":"1.13","author":"小m","description":"美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。","section":"小m","file":"../packages/com.xiaom.meitu.adloc-1.13.json","sha256":"9a1670aa530483cedd1c27a2020e459ada14f195290fafc15c7e51dd11a6071c"}]}
+{
+  "name": "美图秀秀去广告+虚拟定位 · 007over汉化",
+  "description": "美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.meitu.mtxx）",
+  "packages": [
+    {
+      "id": "com.xiaom.meitu.adloc",
+      "name": "美图秀秀去广告+虚拟定位",
+      "version": "1.13",
+      "author": "小m",
+      "description": "美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.meitu.mtxx）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.xiaom.meitu.adloc-1.13.json",
+      "sha256": "06635d4892f0afad9cb4e475f5054f991813a1d27abfd5d1b947f188a13b7b23"
+    }
+  ]
+}

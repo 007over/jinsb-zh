@@ -1,1 +1,16 @@
-{"name":"DockCustomizer Dock 背景调节 · 007over汉化","description":"调节主屏幕 Dock 背景不透明度与圆角。","packages":[{"id":"com.houdini27.dockcustomizer","name":"DockCustomizer Dock 背景调节","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"调节主屏幕 Dock 背景不透明度与圆角。","section":"Houdini27","file":"../packages/com.houdini27.dockcustomizer-1.0-zh1.json","sha256":"e1e944c6b2d0eb3749b1532a9c227466b205ab63f85417ff8361b7bf4bf8f0e7"}]}
+{
+  "name": "背景调节 · DockCustomizer Dock · 007over汉化",
+  "description": "⚠️实验性 · 调节主屏幕 Dock 背景不透明度与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.dockcustomizer",
+      "name": "背景调节 · DockCustomizer Dock",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 调节主屏幕 Dock 背景不透明度与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.houdini27.dockcustomizer-1.0-zh1.json",
+      "sha256": "be19144f38307ac4e9367125a77114c8d9c147b32c80b47e76e60d14ed288ea3"
+    }
+  ]
+}

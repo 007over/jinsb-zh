@@ -1,1 +1,16 @@
-{"name":"NoBadges 隐藏角标 · 007over汉化","description":"隐藏主屏幕图标上的红色数字角标。","packages":[{"id":"com.shef.nobadges","name":"NoBadges 隐藏角标","version":"1.0-zh1","author":"Shef · 007over汉化","description":"隐藏主屏幕图标上的红色数字角标。","section":"Shef","file":"../packages/com.shef.nobadges-1.0-zh1.json","sha256":"28f51523ae3172e73f414b7521929e412812f179fb78db19de7c6fd03bb4e94e"}]}
+{
+  "name": "隐藏角标 · NoBadges · 007over汉化",
+  "description": "⚠️实验性 · 隐藏主屏幕图标上的红色数字角标。（同类「隐藏角标」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.shef.nobadges",
+      "name": "隐藏角标 · NoBadges",
+      "version": "1.0-zh1",
+      "author": "Shef · 007over汉化",
+      "description": "⚠️实验性 · 隐藏主屏幕图标上的红色数字角标。（同类「隐藏角标」4 选 1，勿同时启用）",
+      "section": "03 主屏幕",
+      "file": "../packages/com.shef.nobadges-1.0-zh1.json",
+      "sha256": "a356acdca403bffa84f7fae00e73ffb3309d4a059372874ad3dd80dad6ff8ea1"
+    }
+  ]
+}

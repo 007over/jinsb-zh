@@ -1,1 +1,16 @@
-{"name":"Cask 3（信息） · 007over汉化","description":"信息列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","packages":[{"id":"com.ajie.cask3.messages","name":"Cask 3（信息）","version":"1.0.6","author":"Ryan Nair、kyuuriq197","description":"信息列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。","section":"kyuuriq197","file":"../packages/com.ajie.cask3.messages-1.0.6.json","sha256":"ad117720d951966487e9c51ce2ae4c539f5aaca4304b03a474cb35bf7b23e78a"}]}
+{
+  "name": "信息 · Cask 3（ · 007over汉化",
+  "description": "⚠️实验性 · 信息列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+  "packages": [
+    {
+      "id": "com.ajie.cask3.messages",
+      "name": "信息 · Cask 3（",
+      "version": "1.0.6",
+      "author": "Ryan Nair、kyuuriq197",
+      "description": "⚠️实验性 · 信息列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
+      "section": "06 应用增强 · Cask 滚动动画",
+      "file": "../packages/com.ajie.cask3.messages-1.0.6.json",
+      "sha256": "ca000266fc16a4f1477519b4c4163212aab5dc832cf8b5049fdd73077cdf9679"
+    }
+  ]
+}

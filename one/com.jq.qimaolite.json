@@ -1,1 +1,16 @@
-{"name":"七猫净化 · 007over汉化","description":"七猫去广告","packages":[{"id":"com.jq.qimaolite","name":"七猫净化","version":"1.2-zh1","author":"JQ · 007over汉化","description":"七猫去广告","section":"JQ","file":"../packages/com.jq.qimaolite-1.2-zh1.json","sha256":"98138ce6b02f699c32bf789db9e746c861312f3622c8556f28e700081d9299f4"}]}
+{
+  "name": "七猫净化 · 007over汉化",
+  "description": "⚠️注意 · 七猫去广告（目标应用：阅读）",
+  "packages": [
+    {
+      "id": "com.jq.qimaolite",
+      "name": "七猫净化",
+      "version": "1.2-zh1",
+      "author": "JQ · 007over汉化",
+      "description": "⚠️注意 · 七猫去广告（目标应用：阅读）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.jq.qimaolite-1.2-zh1.json",
+      "sha256": "94b2c9b20552be5df5199868fd32f679d112df7f877afb2270148f99becc834d"
+    }
+  ]
+}

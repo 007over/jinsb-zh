@@ -1,1 +1,16 @@
-{"name":"状态栏染色 · StatusTint · 007over汉化","description":"把 SpringBoard 状态栏染成你选的颜色。","packages":[{"id":"com.you.statustint","name":"状态栏染色 · StatusTint","version":"1.0-zh1","author":"R71il · 007over汉化","description":"把 SpringBoard 状态栏染成你选的颜色。","section":"R71il","file":"../packages/com.you.statustint-1.0-zh1.json","sha256":"6279739b859a281f53179e72e04f1badc846269f2b228264c6bef882f2c8417d"}]}
+{
+  "name": "状态栏染色 · StatusTint · 007over汉化",
+  "description": "把 SpringBoard 状态栏染成你选的颜色。",
+  "packages": [
+    {
+      "id": "com.you.statustint",
+      "name": "状态栏染色 · StatusTint",
+      "version": "1.0-zh1",
+      "author": "R71il · 007over汉化",
+      "description": "把 SpringBoard 状态栏染成你选的颜色。",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.you.statustint-1.0-zh1.json",
+      "sha256": "269f31fe134afc5cf06fa05fe1c29f959539e10d5ed1e6eee688997f8a1d4fd3"
+    }
+  ]
+}

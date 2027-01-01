@@ -1,1 +1,16 @@
-{"name":"IslandOffset 灵动岛偏移 · 007over汉化","description":"把灵动岛（系统光圈）下移到摄像头开孔下方，也可左右移动。","packages":[{"id":"com.amania.islandoffset","name":"IslandOffset 灵动岛偏移","version":"1.0-zh1","author":"amania · 007over汉化","description":"把灵动岛（系统光圈）下移到摄像头开孔下方，也可左右移动。","section":"amania","file":"../packages/com.amania.islandoffset-1.0-zh1.json","sha256":"67d267da973ff69c87de0988e72a653b0baf04f8390c00b712ba8f347b72ee33"}]}
+{
+  "name": "灵动岛偏移 · IslandOffset · 007over汉化",
+  "description": "把灵动岛（系统光圈）下移到摄像头开孔下方，也可左右移动。（同类「灵动岛偏移」3 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.amania.islandoffset",
+      "name": "灵动岛偏移 · IslandOffset",
+      "version": "1.0-zh1",
+      "author": "amania · 007over汉化",
+      "description": "把灵动岛（系统光圈）下移到摄像头开孔下方，也可左右移动。（同类「灵动岛偏移」3 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.amania.islandoffset-1.0-zh1.json",
+      "sha256": "a0195c4337c260cf6f3a47f1637604007f90b63828dbe910e56b7a4fa7889aaf"
+    }
+  ]
+}

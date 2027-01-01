@@ -1,1 +1,16 @@
-{"name":"一键关闭全部 · CloseAll · 007over汉化","description":"在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。","packages":[{"id":"com.nahtedetihw.closeall","name":"一键关闭全部 · CloseAll","version":"1.1.6-zh1","author":"ETHN (nahtedetihw) · port for jinsb、urzex-cool · 007over汉化","description":"在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。","section":"urzex-cool","file":"../packages/com.nahtedetihw.closeall-1.1.6-zh1.json","sha256":"d46a9d3b9777dd913a3f3faca2d6d9e311ad53561242840913802916cca0c244"}]}
+{
+  "name": "一键关闭全部 · CloseAll · 007over汉化",
+  "description": "在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。（同类「一键关闭全部」4 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.nahtedetihw.closeall",
+      "name": "一键关闭全部 · CloseAll",
+      "version": "1.1.6-zh1",
+      "author": "ETHN (nahtedetihw) · port for jinsb、urzex-cool · 007over汉化",
+      "description": "在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。（同类「一键关闭全部」4 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.nahtedetihw.closeall-1.1.6-zh1.json",
+      "sha256": "188e86605da7590f417aca0b015f9976d99e61f1082ff9b2829299bd4cbe6e0a"
+    }
+  ]
+}

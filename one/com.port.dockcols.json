@@ -1,1 +1,16 @@
-{"name":"Dock 定制 · Dock · 007over汉化","description":"全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。","packages":[{"id":"com.port.dockcols","name":"Dock 定制 · Dock","version":"1.2-zh1","author":"port, glass part based on ClearDock by 34306 · 007over汉化","description":"全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。","section":"port","file":"../packages/com.port.dockcols-1.2-zh1.json","sha256":"a51af8c23d8d923fa085249bfee353797e1f94ad0d8a20749f5d0f6dadd58473"}]}
+{
+  "name": "Dock 定制 · Dock · 007over汉化",
+  "description": "全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.port.dockcols",
+      "name": "Dock 定制 · Dock",
+      "version": "1.2-zh1",
+      "author": "port, glass part based on ClearDock by 34306 · 007over汉化",
+      "description": "全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.port.dockcols-1.2-zh1.json",
+      "sha256": "05a6a24cc005e7b86e7a93b36421fdfe2107a2d4b8a013e705e3945abc519a00"
+    }
+  ]
+}

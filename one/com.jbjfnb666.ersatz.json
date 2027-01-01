@@ -1,1 +1,16 @@
-{"name":"文字替换 · Ersatz (script port) · 007over汉化","description":"按“旧文字=>新文字”规则替换 SpringBoard 标签和按钮标题中的文字。","packages":[{"id":"com.jbjfnb666.ersatz","name":"文字替换 · Ersatz (script port)","version":"1.0-zh1","author":"jbjfnb666 · 007over汉化","description":"按“旧文字=>新文字”规则替换 SpringBoard 标签和按钮标题中的文字。","section":"jbjfnb666","file":"../packages/com.jbjfnb666.ersatz-1.0-zh1.json","sha256":"2a748731a24832e1b44164866c204bf7b50a8c3b699a5fd16dd3a68c215b5958"}]}
+{
+  "name": "文字替换 · Ersatz (script port) · 007over汉化",
+  "description": "按“旧文字=>新文字”规则替换 SpringBoard 标签和按钮标题中的文字。",
+  "packages": [
+    {
+      "id": "com.jbjfnb666.ersatz",
+      "name": "文字替换 · Ersatz (script port)",
+      "version": "1.0-zh1",
+      "author": "jbjfnb666 · 007over汉化",
+      "description": "按“旧文字=>新文字”规则替换 SpringBoard 标签和按钮标题中的文字。",
+      "section": "09 系统工具",
+      "file": "../packages/com.jbjfnb666.ersatz-1.0-zh1.json",
+      "sha256": "676f025e3c35591d19c288c1ce78b7b4c33f6041885b6522936fa3092fa6e6f2"
+    }
+  ]
+}

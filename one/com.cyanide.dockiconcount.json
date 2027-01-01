@@ -1,1 +1,16 @@
-{"name":"Dock图标数量 · Dock Icon Count · 007over汉化","description":"设置 Dock 中最多可放的图标数量（竖屏和横屏）。","packages":[{"id":"com.cyanide.dockiconcount","name":"Dock图标数量 · Dock Icon Count","version":"1.0.0-zh1","author":"Cyanide · 007over汉化","description":"设置 Dock 中最多可放的图标数量（竖屏和横屏）。","section":"Cyanide","file":"../packages/com.cyanide.dockiconcount-1.0.0-zh1.json","sha256":"955e38a1bac66486a69bc18c6606ee34a7bdb622f7e3baf87f7cc2e2a93febe7"}]}
+{
+  "name": "Dock图标数量 · Dock Icon Count · 007over汉化",
+  "description": "设置 Dock 中最多可放的图标数量（竖屏和横屏）。",
+  "packages": [
+    {
+      "id": "com.cyanide.dockiconcount",
+      "name": "Dock图标数量 · Dock Icon Count",
+      "version": "1.0.0-zh1",
+      "author": "Cyanide · 007over汉化",
+      "description": "设置 Dock 中最多可放的图标数量（竖屏和横屏）。",
+      "section": "03 主屏幕",
+      "file": "../packages/com.cyanide.dockiconcount-1.0.0-zh1.json",
+      "sha256": "0c12b6f68a13814b35a8a8c8ec3a5dedb355f06eafd0d735bb1be1d56b9f98a8"
+    }
+  ]
+}

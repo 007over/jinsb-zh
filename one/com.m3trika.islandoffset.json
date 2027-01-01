@@ -1,1 +1,16 @@
-{"name":"灵动岛下移 · Island Offset · 007over汉化","description":"竖屏时将已有的灵动岛移到刘海下方（实验性，需灵动岛处于活动状态）。","packages":[{"id":"com.m3trika.islandoffset","name":"灵动岛下移 · Island Offset","version":"0.5.2-zh1","author":"m3trika · 007over汉化","description":"竖屏时将已有的灵动岛移到刘海下方（实验性，需灵动岛处于活动状态）。","section":"m3trika","file":"../packages/com.m3trika.islandoffset-0.5.2-zh1.json","sha256":"d49cbb5d84b06ed5e13dc99400a04c910f98f58e4753e8ac652b69546e3a28d7"}]}
+{
+  "name": "灵动岛下移 · Island Offset · 007over汉化",
+  "description": "⚠️实验性 · 竖屏时将已有的灵动岛移到刘海下方（实验性，需灵动岛处于活动状态）。（同类「灵动岛偏移」3 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.m3trika.islandoffset",
+      "name": "灵动岛下移 · Island Offset",
+      "version": "0.5.2-zh1",
+      "author": "m3trika · 007over汉化",
+      "description": "⚠️实验性 · 竖屏时将已有的灵动岛移到刘海下方（实验性，需灵动岛处于活动状态）。（同类「灵动岛偏移」3 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.m3trika.islandoffset-0.5.2-zh1.json",
+      "sha256": "c33d851a91d7fa19f12fa41dd8d2c2f33a692d6a6f021f7943a3155a7d5f8395"
+    }
+  ]
+}

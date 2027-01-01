@@ -1,1 +1,16 @@
-{"name":"RetroOS 复古系统风格 · 007over汉化","description":"经典 iOS 风格的面板圆角与图标阴影。","packages":[{"id":"com.houdini27.retroos","name":"RetroOS 复古系统风格","version":"1.0-zh1","author":"Houdini27 · 007over汉化","description":"经典 iOS 风格的面板圆角与图标阴影。","section":"Houdini27","file":"../packages/com.houdini27.retroos-1.0-zh1.json","sha256":"78343a5e3174966e7c1f7027d8d4e3280468c2bb81a6ac4eea6e9b066a6e6ff9"}]}
+{
+  "name": "复古系统风格 · RetroOS · 007over汉化",
+  "description": "⚠️实验性 · 经典 iOS 风格的面板圆角与图标阴影。",
+  "packages": [
+    {
+      "id": "com.houdini27.retroos",
+      "name": "复古系统风格 · RetroOS",
+      "version": "1.0-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 经典 iOS 风格的面板圆角与图标阴影。",
+      "section": "10 外观动画",
+      "file": "../packages/com.houdini27.retroos-1.0-zh1.json",
+      "sha256": "312fbccf8f522ed080599abe162f7fda5aa5bb347271b09b8908b43f6cb2fee0"
+    }
+  ]
+}

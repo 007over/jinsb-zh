@@ -1,1 +1,16 @@
-{"name":"LeyTV 无限试看 · LeyTV Infinite Playback · 007over汉化","description":"保持 LeyTV 播放试用状态常新，播放永不超时。","packages":[{"id":"com.smash.leytv.infinite","name":"LeyTV 无限试看 · LeyTV Infinite Playback","version":"1.0-zh1","author":"smashz · 007over汉化","description":"保持 LeyTV 播放试用状态常新，播放永不超时。","section":"smashz","file":"../packages/com.smash.leytv.infinite-1.0-zh1.json","sha256":"ba0c8814c7b73245246517495794ebc8a2411aa9765731fd3277612b405f9256"}]}
+{
+  "name": "LeyTV 无限试看 · LeyTV Infinite Playback · 007over汉化",
+  "description": "⚠️注意 · 保持 LeyTV 播放试用状态常新，播放永不超时。（目标应用：com.keremdemirkol.LeyTV）",
+  "packages": [
+    {
+      "id": "com.smash.leytv.infinite",
+      "name": "LeyTV 无限试看 · LeyTV Infinite Playback",
+      "version": "1.0-zh1",
+      "author": "smashz · 007over汉化",
+      "description": "⚠️注意 · 保持 LeyTV 播放试用状态常新，播放永不超时。（目标应用：com.keremdemirkol.LeyTV）",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.smash.leytv.infinite-1.0-zh1.json",
+      "sha256": "64f7621a90f691b0ff74c64aef236cb095c84fad04f76bbf5d701d77fc0f3cad"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "id": "com.johndie.faceskip",
-  "name": "FaceSkip 面容直达",
+  "name": "面容直达 · FaceSkip",
   "version": "1.0.0-zh1",
   "author": "Jond_ie · 007over汉化",
   "description": "Face ID 解锁后无需上滑直接进入，还可加快解锁动画。",
-  "section": "Jond_ie",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "speed",

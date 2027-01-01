@@ -1,1 +1,16 @@
-{"name":"Instagram 去广告 · NoAds for Instagram · 007over汉化","description":"从 Instagram 信息流中移除赞助帖子，保留推荐帖子（测试版、非官方）。","packages":[{"id":"noads-for-instagram","name":"Instagram 去广告 · NoAds for Instagram","version":"0.1-zh1","author":"NoAds、yedhu-afk · 007over汉化","description":"从 Instagram 信息流中移除赞助帖子，保留推荐帖子（测试版、非官方）。","section":"yedhu-afk","file":"../packages/noads-for-instagram-0.1-zh1.json","sha256":"7b67ff7f4321847ea846242c12abf22d5ce33ec90bbd1a52d85c17f5ee474330"}]}
+{
+  "name": "Instagram 去广告 · NoAds for Instagram · 007over汉化",
+  "description": "⚠️实验性 · 从 Instagram 信息流中移除赞助帖子，保留推荐帖子（测试版、非官方）。",
+  "packages": [
+    {
+      "id": "noads-for-instagram",
+      "name": "Instagram 去广告 · NoAds for Instagram",
+      "version": "0.1-zh1",
+      "author": "NoAds、yedhu-afk · 007over汉化",
+      "description": "⚠️实验性 · 从 Instagram 信息流中移除赞助帖子，保留推荐帖子（测试版、非官方）。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/noads-for-instagram-0.1-zh1.json",
+      "sha256": "6d5ced18b81916230c2af04ddda37471c9a8c51be8146750e6578ebdf17a60bf"
+    }
+  ]
+}

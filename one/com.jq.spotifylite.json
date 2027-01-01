@@ -1,1 +1,16 @@
-{"name":"Spotify净化 · 007over汉化","description":"藏推广，广告静音","packages":[{"id":"com.jq.spotifylite","name":"Spotify净化","version":"1.1-zh1","author":"JQ · 007over汉化","description":"藏推广，广告静音","section":"JQ","file":"../packages/com.jq.spotifylite-1.1-zh1.json","sha256":"083fa6c86ac9ff78bcf20e05ac08b100268b1118c95aa2ae78fd379c1173f916"}]}
+{
+  "name": "净化 · Spotify · 007over汉化",
+  "description": "⚠️注意 · 藏推广，广告静音",
+  "packages": [
+    {
+      "id": "com.jq.spotifylite",
+      "name": "净化 · Spotify",
+      "version": "1.1-zh1",
+      "author": "JQ · 007over汉化",
+      "description": "⚠️注意 · 藏推广，广告静音",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/com.jq.spotifylite-1.1-zh1.json",
+      "sha256": "cbe17d579b7b25647efa6bfbfe08323cb057a4dbdf72cfcebff5da1cf4e1a7d2"
+    }
+  ]
+}
