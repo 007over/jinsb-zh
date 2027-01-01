@@ -1,6 +1,6 @@
 # 上游源清单
 
-同步日期：2027-01-01。收录数为去重后实际进入合集的插件数。
+同步日期：2027-01-02。收录数为去重后实际进入合集的插件数。
 
 | 源 | 入口 URL | 仓库 | 许可证 | 收录 |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@
 | Hann Tweaks | https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json | https://github.com/hmk849/jinsb-tweaks | 无许可证 | 15 |
 | Shef Source | https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json | https://github.com/Vladekbrov/shef-source | 无许可证 | 8 |
 | Aoiw | https://raw.githubusercontent.com/AoiwWSG/aoiw-jinsb-source/main/repo.json | https://github.com/AoiwWSG/aoiw-jinsb-source | AGPL-3.0 | 5 |
-| YV5B0 Repo | https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json | https://github.com/DamiienL/YV5B0Repo | GPL-3.0 | 12 |
+| YV5B0 Repo | https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json | https://github.com/DamiienL/YV5B0Repo | GPL-3.0 | 13 |
 | mattisklein · JinSB | https://raw.githubusercontent.com/mattisklein/jinsb-source/main/repo.json | https://github.com/mattisklein/jinsb-source | 无许可证 | 4 |
 | charlesqin7's jinsb Source | https://raw.githubusercontent.com/charlesqin7/jinsb-vpnindicator/main/docs/repo.json | https://github.com/charlesqin7/jinsb-vpnindicator | MIT | 3 |
 | Adnan.120hz CC Fix | https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json | https://github.com/adnan120hz/jinsb-cc-fix | 专有（All Rights Reserved） | 18 |
@@ -47,7 +47,7 @@
 | dijia-ios/jinsb-source | https://raw.githubusercontent.com/dijia-ios/jinsb-source/main/repo.json | https://github.com/dijia-ios/jinsb-source | 见上游 | 2 |
 | jayed5/jinsb-tweaks-repo | https://raw.githubusercontent.com/jayed5/jinsb-tweaks-repo/main/repo.json | https://github.com/jayed5/jinsb-tweaks-repo | 见上游 | 5 |
 | m3trika/tweaks-jinsb | https://raw.githubusercontent.com/m3trika/tweaks-jinsb/main/repo.json | https://github.com/m3trika/tweaks-jinsb | 见上游 | 3 |
-| linfu7427-hue/jinsb-source | https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json | https://github.com/linfu7427-hue/jinsb-source | 见上游 | 29 |
+| linfu7427-hue/jinsb-source | https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json | https://github.com/linfu7427-hue/jinsb-source | 见上游 | 30 |
 | urzex-cool/AniTime-Source | https://urzex-cool.github.io/AniTime-Source/repo.json | https://github.com/urzex-cool/AniTime-Source | 见上游 | 7 |
 | Nnnnnnn274/velvet3-jinsb | https://raw.githubusercontent.com/Nnnnnnn274/velvet3-jinsb/main/repo.json | https://github.com/Nnnnnnn274/velvet3-jinsb | 见上游 | 6 |
 | blueskycrb/jinsb-source-appdata | https://raw.githubusercontent.com/blueskycrb/jinsb-source-appdata/main/repo.json | https://github.com/blueskycrb/jinsb-source-appdata | 见上游 | 2 |
@@ -97,6 +97,6 @@
 | stackrainbow/sunbird-lite | https://raw.githubusercontent.com/stackrainbow/sunbird-lite/main/source.json | https://github.com/stackrainbow/sunbird-lite | 见上游 | 1 |
 | rmorozovs15/alpine-jinsb-source | https://raw.githubusercontent.com/rmorozovs15/alpine-jinsb-source/main/repo.json | https://github.com/rmorozovs15/alpine-jinsb-source | 见上游 | 4 |
 | yvettekitchin6-afk/jinsb-source | https://raw.githubusercontent.com/yvettekitchin6-afk/jinsb-source/main/repo.json | https://github.com/yvettekitchin6-afk/jinsb-source | 见上游 | 1 |
-| QQ127/jinsb-my-source | https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json | https://github.com/QQ127/jinsb-my-source | 见上游 | 8 |
+| QQ127/jinsb-my-source | https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json | https://github.com/QQ127/jinsb-my-source | 见上游 | 9 |
 | hmoodqisii/ScreenCat | https://raw.githubusercontent.com/hmoodqisii/ScreenCat/main/repo.json | https://github.com/hmoodqisii/ScreenCat | 见上游 | 1 |
 | ezvxxx/jinsb_source | https://ezvxxx.github.io/jinsb_source/repo.json | https://github.com/ezvxxx/jinsb_source | 见上游 | 2 |

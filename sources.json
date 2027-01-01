@@ -274,10 +274,10 @@
   {
     "id": "com.adnan120hz.dockfrosted",
     "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
-    "upstream_version": "1.0.16",
-    "our_version": "1.0.16-zh1",
+    "upstream_version": "1.0.17",
+    "our_version": "1.0.17-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "380c598408a66f7cef87baf852dbe7522b590718ac942e70f3fd07940b7e2d0e"
+    "upstream_sha256": "38c8269963f2617774d37ea95eb59e7fcd6a74393b5d7dadcba5edf9cc9389d4"
   },
   {
     "id": "com.adnan120hz.dynamicislandcredits",
@@ -905,8 +905,8 @@
   {
     "id": "com.custom.sidedock",
     "upstream_source": "https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json",
-    "upstream_version": "2.3",
-    "our_version": "2.3-zh1",
+    "upstream_version": "2.4",
+    "our_version": "2.4-zh1",
     "author": "H250604",
     "upstream_sha256": null
   },
@@ -3146,10 +3146,10 @@
   {
     "id": "com.xiemu.islandlyrics",
     "upstream_source": "https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json",
-    "upstream_version": "0.6.2",
-    "our_version": "0.6.2",
+    "upstream_version": "0.6.7",
+    "our_version": "0.6.7",
     "author": "F1Z",
-    "upstream_sha256": "4392be619db47713a72f9d817776da9e1b065993bfd851ba31ddaa83fc8a4108"
+    "upstream_sha256": "9f56da8c8eb3e77557344697cb362ae6ab2661bc8267bd9c762167a811bbd099"
   },
   {
     "id": "com.xiemu.notisland",
@@ -3274,8 +3274,8 @@
   {
     "id": "com.yv5b0.labelbadge",
     "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "upstream_version": "1.0",
-    "our_version": "1.0-zh1",
+    "upstream_version": "1.1",
+    "our_version": "1.1-zh1",
     "author": "YV5B0",
     "upstream_sha256": null
   },
@@ -3725,10 +3725,10 @@
   {
     "id": "my.source.islandlyrics",
     "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-    "upstream_version": "0.38.0",
-    "our_version": "0.38.0",
+    "upstream_version": "0.42.0",
+    "our_version": "0.42.0",
     "author": "QQ127",
-    "upstream_sha256": "122057bfcb5c595b628b74301a1eb17229c9108b816b95baa7416d8fc1025695"
+    "upstream_sha256": "455440cdbbc130bd93388d03022e786552268729cc973d5eda6ccaae52d19061"
   },
   {
     "id": "my.source.momentsoriginal",
@@ -4023,12 +4023,10 @@
   {
     "id": "my.source.qqmusiclyrics",
     "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-    "upstream_version": "0.2.0",
-    "our_version": null,
+    "upstream_version": "0.5.0",
+    "our_version": "0.5.0",
     "author": "QQ127",
-    "upstream_sha256": "4e12bdd4262e49e48cb620ee18be48fee2012dc087865da31293b470c067cbca",
-    "excluded": true,
-    "exclude_reason": "歌词读取探测版（只写日志），不收录"
+    "upstream_sha256": "e2bd788c69cceee2bd51f3a49818a2f20d0e362f389037ef361f6c70e2a4620e"
   },
   {
     "id": "softedge-probe-drive",
@@ -4063,9 +4061,25 @@
   {
     "id": "com.abs571.fanhuadate",
     "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
-    "upstream_version": "1.0.0",
-    "our_version": "1.0.0-zh1",
+    "upstream_version": "2.0.0",
+    "our_version": "2.0.0-zh1",
     "author": "Muse",
-    "upstream_sha256": "7f7c9cf392c4d2a0358ca6d156e48bbddc981ed25b712e6f5e6b65759cc2253b"
+    "upstream_sha256": "6e97e22c0f382045ce4fe0152774a86afaaf1f53aa9f1d7cddbe738d0155f759"
+  },
+  {
+    "id": "com.ajie.nojump",
+    "upstream_source": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json",
+    "upstream_version": "1.0.1",
+    "our_version": "1.0.1",
+    "author": "Muse 为阿杰制作",
+    "upstream_sha256": "2ad4b798aa5287d897eea21c08e1c4c626405965e508647719f143821a6afdd0"
+  },
+  {
+    "id": "com.yv5b0.weatherlock",
+    "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "YV5B0",
+    "upstream_sha256": null
   }
 ]
