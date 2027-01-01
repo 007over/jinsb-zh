@@ -106,7 +106,7 @@
   {
     "id": "com.34306.cleardock",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
-    "upstream_version": "1.2",
+    "upstream_version": "1.2.1",
     "our_version": "1.2-zh1",
     "author": "34306",
     "upstream_sha256": "295c72562a3efd13aa6d316c0696ce6591096e36192ad3e01495dbb4ab82a964"
@@ -928,10 +928,10 @@
   {
     "id": "com.jq.wechatstep",
     "upstream_source": "https://jqjunqi.github.io/jinsb-source/repo.json",
-    "upstream_version": "3.4.22",
-    "our_version": "3.4.22-zh1",
+    "upstream_version": "3.4.26",
+    "our_version": "3.4.26-zh1",
     "author": "JQ",
-    "upstream_sha256": "858a23d8a51ef3701e035d0c32e1a5dd91cc97ce65991d0d119ebc25b0e593e7"
+    "upstream_sha256": "daf9796e223eca3e80467d863b2c56354adb3a6831de0720b3869f54b730562a"
   },
   {
     "id": "com.jq.youtubelite",
@@ -1001,7 +1001,7 @@
   {
     "id": "com.local.islandbreath",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/dynamic.json",
-    "upstream_version": "4.3",
+    "upstream_version": "4.3.1",
     "our_version": "4.3-zh1",
     "author": "me",
     "upstream_sha256": "f7ad7f6bd442b8781551a9811b6601e58205655af605d75dd05668ca506ddd9a"
@@ -1201,7 +1201,7 @@
   {
     "id": "com.skylo.atrialite",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
-    "upstream_version": "0.4",
+    "upstream_version": "0.4.1",
     "our_version": "0.4-zh1",
     "author": "Skylo",
     "upstream_sha256": "cd370e2fbc9de12b4f3c93fd72419f3143e4b2450a37c17c14ff3643ea4382af"
@@ -1209,7 +1209,7 @@
   {
     "id": "com.skylo.batterybuddy",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
-    "upstream_version": "0.2",
+    "upstream_version": "0.2.1",
     "our_version": "0.2-zh1",
     "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo",
     "upstream_sha256": "08583950db6f4e2876b51fbfb5d17f370f1535e9d44067f4a385e2d6e1fb9e77"
@@ -1217,7 +1217,7 @@
   {
     "id": "com.skylo.gridsize",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
-    "upstream_version": "0.3",
+    "upstream_version": "0.3.1",
     "our_version": "0.3-zh1",
     "author": "Skylo",
     "upstream_sha256": "3e5e0b7e74808f62a3b2b3ccf8bbee96ce245c14f611100b63dacc43cbbee84a"
@@ -1225,7 +1225,7 @@
   {
     "id": "com.skylo.lunajin",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
-    "upstream_version": "0.2",
+    "upstream_version": "0.2.1",
     "our_version": "0.2-zh1",
     "author": "Skylo",
     "upstream_sha256": "d0f5ba40cf462310fcfdfe6add338b79d0cf529fcc4aaaf31dc5d0deb77b4536"
@@ -1233,7 +1233,7 @@
   {
     "id": "com.skylo.nowplaying",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/skylo.json",
-    "upstream_version": "0.3",
+    "upstream_version": "0.3.1",
     "our_version": "0.3-zh1",
     "author": "Skylo",
     "upstream_sha256": "d3b9864af9705c048627081045ee459af45dcdc4acfdc318fdf987017a81954a"
@@ -1331,7 +1331,7 @@
   {
     "id": "hvrizxn.animeclock",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/hvrizxn.json",
-    "upstream_version": "4.3.0",
+    "upstream_version": "4.3.0.1",
     "our_version": "4.3.0-zh1",
     "author": "rAze-ux",
     "upstream_sha256": "eeea3a3172019dec15811419ecb2cf15029ec70eaa56ffde4375c0333d764ef5"
@@ -1400,7 +1400,7 @@
   {
     "id": "pink.rin.batterygif",
     "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/rin.json",
-    "upstream_version": "1.0.0",
+    "upstream_version": "1.0.0.1",
     "our_version": "1.0.0-zh1",
     "author": "SimplyRin",
     "upstream_sha256": "8d4d3a04bbd7df5bc6d57deacc39c2478bc1d0b64a9eb9639b7cf8f6d093befc"
