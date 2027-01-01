@@ -22,3 +22,7 @@ https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
 - 本合集只翻译显示文字与做必要的选项值兼容，不改变插件功能逻辑（个别为中文系统做的匹配补丁已在 CATALOG 备注）。
 - 插件未经逐个真机测试；Houdini27 一批为作者自述的实验性插件。安装前请看 CATALOG 里的 ⚠️ 风险与冲突备注，自行判断。插件注入需要 jinsb 保持后台，注销主屏幕（Respring）后需重新注入。
 - 无图标插件的图标由合集补制：深空发光风格，图形取自开源图标库 Lucide（ISC 许可），按插件功能与分类配色。
+
+## 问题反馈
+
+插件装不上、汉化错误、功能异常，或想收录新的插件源，请到 [Issues](https://github.com/007over/jinsb-zh/issues) 提交。反馈时请写清：插件名称和版本、你的设备型号与 iOS 版本、具体现象（有截图更好）。维护者会定期查看并处理。
