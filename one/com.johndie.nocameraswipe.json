@@ -1,1 +1,16 @@
-{"name":"No Camera Swipe 禁锁屏左滑相机 · 007over汉化","description":"锁屏左滑不再打开相机，相机按钮仍可正常使用。","packages":[{"id":"com.johndie.nocameraswipe","name":"No Camera Swipe 禁锁屏左滑相机","version":"1.0.0-zh1","author":"Jond_ie · 007over汉化","description":"锁屏左滑不再打开相机，相机按钮仍可正常使用。","section":"Jond_ie","file":"../packages/com.johndie.nocameraswipe-1.0.0-zh1.json","sha256":"f08bed4eb92f752f17ee53edb37cc777c1add73f7cfd03a3383dfb59dfcd960c"}]}
+{
+  "name": "禁锁屏左滑相机 · No Camera Swipe · 007over汉化",
+  "description": "锁屏左滑不再打开相机，相机按钮仍可正常使用。",
+  "packages": [
+    {
+      "id": "com.johndie.nocameraswipe",
+      "name": "禁锁屏左滑相机 · No Camera Swipe",
+      "version": "1.0.0-zh1",
+      "author": "Jond_ie · 007over汉化",
+      "description": "锁屏左滑不再打开相机，相机按钮仍可正常使用。",
+      "section": "02 锁屏与通知",
+      "file": "../packages/com.johndie.nocameraswipe-1.0.0-zh1.json",
+      "sha256": "2599b70ad2e8d63b0f894ffb0c6d1c5d723e30f15a2b73a51cf3d8c51dd7f5de"
+    }
+  ]
+}

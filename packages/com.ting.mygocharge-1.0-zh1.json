@@ -1,9 +1,9 @@
 {
   "id": "com.ting.mygocharge",
-  "name": "MyGO!!!!! 充电动画",
+  "name": "充电动画 · MyGO!!!!!",
   "version": "1.0-zh1",
   "author": "ting · 007over汉化",
-  "section": "ting",
+  "section": "10 外观动画",
   "description": "接上电源时播放一次透明的 MyGO!!!!! 手寫标誌，拔掉电源即停止。原速 2.8 秒，可独立启用。让 jinsb 留在背景，熄屏时可能延至亮屏才显示。",
   "prefs": [
     {
