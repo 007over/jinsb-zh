@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Houdini27",
   "description": "隐藏选定的「设置」列表行（Apple 账户/通知/通用/隐私与安全性）。",
-  "section": "外观与界面",
+  "section": "系统工具",
   "app": "com.apple.Preferences",
   "prefs": [
     {

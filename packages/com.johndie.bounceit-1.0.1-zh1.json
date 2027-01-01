@@ -4,7 +4,7 @@
   "version": "1.0.1-zh1",
   "author": "Jake James, Jond_ie",
   "description": "打开和关闭应用时图标会弹跳，弹跳程度可调。原作 Jake James。",
-  "section": "主屏幕",
+  "section": "动画与手势",
   "prefs": [
     {
       "key": "damping",

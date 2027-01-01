@@ -4,7 +4,7 @@
   "version": "1.0.5-zh1",
   "author": "ZYN",
   "description": "强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。",
-  "section": "主屏幕",
+  "section": "动画与手势",
   "prefs": [
     {
       "key": "blockHomeScreen",

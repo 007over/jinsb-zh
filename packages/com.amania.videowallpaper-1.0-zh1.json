@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "amania",
   "description": "锁屏和主屏幕背后循环播放网络地址的视频；在 App 内、息屏显示和熄屏时暂停。",
-  "section": "锁屏",
+  "section": "外观与界面",
   "prefs": [
     {
       "key": "enabled",

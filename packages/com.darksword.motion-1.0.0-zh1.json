@@ -4,7 +4,7 @@
   "version": "1.0.0-zh1",
   "author": "Johnny Corbett & Joel Einbinder (2012); jinsb port",
   "description": "让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。",
-  "section": "主屏幕",
+  "section": "动画与手势",
   "prefs": [
     {
       "key": "rotation",

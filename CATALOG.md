@@ -2,14 +2,13 @@
 
 共 181 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
 
-## 主屏幕（36）
+## 主屏幕（32）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
 | App Library Frosted Blur 资源库毛玻璃 | App 资源库磨砂效果 | 1.0.5-zh1 | Adnan (adnan120hz) / Adnan.120hz CC Fix | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | Badges Couleur 彩色角标 | 通知角标按 App 品牌色着色 | 1.2-zh1 | YV5B0 / YV5B0 Repo | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | Bold 图标主题 | 66 个 App 的 Bold 图标主题 | 1.1-zh1 | YV5B0 / YV5B0 Repo | 审计：未发现网络请求/删文件/剪贴板访问；脚本中 contacts 为 App 名称匹配，非通讯录访问。图标与商标归各自权利人。 |
-| Bounce It! 图标弹跳 | 打开/关闭应用时图标弹跳 | 1.0.1-zh1 | Jake James, Jond_ie / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。；lhhlzz JinSource 亦有中文版（1.0.1），已去重 |
 | CleanLabels 隐藏图标名称 | 隐藏图标名称标签 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。hook SBIconView _shouldShowLabel 并每 2 秒轮询；与 GhostIcons 隐藏标签功能重叠。 |
 | ClearFolders 文件夹透明 | 隐藏文件夹背景并调整大小 | 0.2.1-zh1 | Kobe / ClearFolders | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | Duo Home 主屏幕 | Duo 风格主屏幕（竖排 Dock+飘雪+大时钟） | 1.1-zh1 | Aoiw / Aoiw | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。脚本内大时钟日期已译中文（星期/月份）。 |
@@ -18,15 +17,11 @@
 | IconShapes 图标形状 | 切换图标形状（超椭圆/圆/圆角/方） | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.5 秒轮询应用；与 Iconify 同改图标圆角，请只启用一个。 |
 | Iconify 图标圆角缩放 | 调节图标圆角与缩放 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 IconShapes 同改图标圆角，请只启用一个。 |
 | LabelAlpha 图标标签透明度 | 调节图标标签透明度 | 1.1-zh1 | Aoiw / Aoiw | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
-| Motion 图标律动 | 主屏幕图标持续动画 | 1.0.0-zh1 | Johnny Corbett & Joel Einbinder (2012); jinsb port / Motion | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | No App Library 隐藏资源库 | 隐藏主屏幕末尾的 App 资源库 | 1.0.0-zh1 | Jond_ie / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。 |
-| No Home Bar 隐藏小白条 | 隐藏底部小白条（含锁屏） | 1.1.0-zh1 | Jond_ie / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。 |
 | NoBadges 隐藏角标 | 隐藏图标通知角标 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.5 秒轮询隐藏角标视图。 |
 | NoBadges 隐藏角标 | 隐藏图标红色数字角标 | 1.0-zh1 | Shef / Shef Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | NoNewAppDots 隐藏新应用蓝点 | 隐藏新应用蓝点标记 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。⚠️ 调用私有 _setNewlyInstalled:/_setRecentlyUpdated: 清除标记并 hook 其 getter 恒为 false。 |
-| Snowfall 主屏幕飘雪 | 主屏幕飘雪效果 | 1.1-zh1 | Aoiw / Aoiw | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | dotto+ 圆点角标 | 圆点代替角标数字，颜色随图标 | 1.2.0-zh1 | Jond_ie / jond-ie | 颜色选项汉化，脚本 COLOURS 增加中文别名键，旧英文值仍可识别（双值兼容）；自适应/Adaptive 均走图标取色。无网络请求。 |
-| 禁用今日视图 📅 | 阻止主屏幕第一页左滑进入今日视图 | 1.0.5-zh1 | ZYN / ZYN（NightVibes33）汉化 |  |
 | 隐藏小组件名称（HideWidgetLabels） | 隐藏主屏幕小组件底部的名称。 | 1.0.3-zh1 | Yan / 959612 Yan | 名称与分类已译中文。静态扫描未见风险调用。 |
 | 隐藏新应用蓝点（HideNewAppDots） | 隐藏新安装与最近更新应用旁的蓝点。 | 1.0.0-zh1 | Yan / 959612 Yan | 名称与分类已译中文。静态扫描未见风险调用。 |
 | AppLibraryPlus App 资源库增强 | 调节 App 资源库背景与搜索框 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.5 秒轮询应用样式。 |
@@ -41,7 +36,8 @@
 | 桌面网格大小 · GridSize | 设置桌面图标列数行数与大小 | 0.3-zh1 | Skylo / Tieyingcai1汉化合集/skylo | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 正在播放 · Now Playing | 桌面底部正在播放卡片 | 0.3-zh1 | Skylo / Tieyingcai1汉化合集/skylo | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 通知角标改色 · Badge Tint | 更改桌面通知角标背景颜色 | 0.2.1-zh1 | 未标注 / Tieyingcai1汉化合集/accents | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位；上游未标注 author |
-| 重力图标精简版 · Gravity Lite | 倾斜手机时桌面图标下落弹跳的重力效果 | 1.1-zh1 | Mr-P0tat00 / Tieyingcai1汉化合集/duobar | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
+| FloatingClock 悬浮时钟 | 悬浮显示时钟 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。创建高层级悬浮窗口（不拦截触摸），每 1 秒刷新。 |
+| 灵动岛桌面宠物 · IslandPets | 灵动岛桌面宠物动画 | 1.1-zh1 | Alaaaya / Tieyingcai1汉化合集/alaa | ⚠️ 网络+文件写入：自定义图片包时按用户填写的 packURL 用 NSData dataWithContentsOfURL 下载 shime*.png/actions.xml，并 writeToFile 写入缓存目录 img/、conf/；未见外传/剪贴板/通讯录/定位/删文件 |
 
 ## 程序坞（17）
 
@@ -69,7 +65,6 @@
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
-| VideoWallpaper 视频壁纸 | 锁屏与主屏幕视频壁纸 | 1.0-zh1 | amania / amania's tweaks | ⚠️ 审计：默认从 GitHub raw 地址加载远程视频（可在设置中改地址）；未发现删文件/剪贴板/通讯录访问。 |
 | 动漫锁屏时钟 · Anime Clock | 动漫锁屏动画时钟 | 4.3.0-zh1 | rAze-ux / Tieyingcai1汉化合集/hvrizxn | ⚠️ 网络：从 cdn.jsdelivr.net / raw.githubusercontent.com（tr3tol/FlexClock）下载 Anime 时钟素材图片；未见外传/剪贴板/通讯录/定位/删文件 |
 | 取消锁屏压暗 | 取消或调弱锁屏通知出现时壁纸自动压暗。 | 1.4 | jinsb 移植 / a2058668308-oss alexis 源 | 静态扫描未见网络请求、删文件、剪贴板/通讯录/定位读取。 |
 | Clockline 锁屏时钟字体 | 锁屏时钟液态玻璃字体 | 0.3.1-zh1 | skoobertsigma / Clockline | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。原包无 author 字段，按源作者补为 skoobertsigma。字体选项保留原名。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
@@ -88,8 +83,9 @@
 | 动画锁屏时钟 · AniTime | 动画字符锁屏时钟 | 0.1.3-zh1 | Lober26 · AniTime by yan / Tieyingcai1汉化合集/lober | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 锁屏时钟位置 · TimeMover | 移动缩放锁屏时钟位置 | 1.0-zh1 | Mr-P0tat00 / Tieyingcai1汉化合集/duobar | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 隐藏底部横条 · HideBar | 隐藏锁屏/桌面/应用底部手势横条 | 1.0-zh1 | Alaaaya / Tieyingcai1汉化合集/alaa | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位（eval 命中为注释 re-evaluate 误报） |
+| CleanLock 净化锁屏 | 隐藏锁屏按钮/时间/日期/状态栏 | 1.1.1-zh1 | Jond_ie / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。 |
 
-## 状态栏（32）
+## 状态栏（30）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
@@ -100,7 +96,6 @@
 | BatteryTint 电池染色 | 给状态栏电池染色 | 1.0-zh1 | Shef / Shef Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | CarrierText 自定义运营商 | 状态栏运营商改自定义文字 | 1.2-zh1 | Shef / Shef Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | DuoBar 双卡胶囊 | 状态栏胶囊显示电量、双卡信号与网络类型。 | 1.2.4-zh1 | Lober26（原作） / 非官方修改版 / x-dr 合集 | 分类已译中文。读取电量/信号状态显示，未见网络请求或隐私数据读取。 |
-| FloatingClock 悬浮时钟 | 悬浮显示时钟 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。创建高层级悬浮窗口（不拦截触摸），每 1 秒刷新。 |
 | Heure et Date 状态栏日期 | 状态栏时钟下显示中文日期 | 1.0.1-zh1 | YV5B0 / YV5B0 Repo | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | NetHUD Adaptive 网速颜色自适应 | NetHUD 网速文字颜色自适应 | 1.0.3-zh1 | charlesqin7 / charlesqin7's jinsb Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | NetHUD 网速对比度 | 为状态栏网速文字搭配半透明底色以提高对比度。 | 1.3.2-zh1 | x-dr / x-dr 合集 | 分类已译中文。读取网速显示，未见网络请求或隐私数据读取。 |
@@ -118,7 +113,6 @@
 | 低电量时钟 · Low Battery Clock | 低电量时状态栏时钟变琥珀色 | 0.1.1-zh1 | 未标注 / Tieyingcai1汉化合集/accents | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位；上游未标注 author |
 | 双行时钟修复 · 2nd Clock Fix | 双行时钟切换应用时大小一致修复 | 1.0.0-zh1 | Lober26 / Tieyingcai1汉化合集/lober | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 可爱电池表情 · BatteryBuddy | 电池图标内可爱表情 | 0.2-zh1 | Alexandra (Traurige), Neil Sardesai; port: Skylo / Tieyingcai1汉化合集/skylo | script 中 github.com 链接仅为注释署名；静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
-| 安静状态栏（QuietStatus） | 关闭状态栏返回胶囊与低电量提醒弹窗。 | 1.0.0-zh1 | Yan / 959612 Yan | 名称与分类已译中文。静态扫描未见风险调用。 |
 | 状态栏信号淡化 · Quiet Bar | 降低状态栏信号指示器不透明度 | 0.1.1-zh1 | 未标注 / Tieyingcai1汉化合集/accents | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位；上游未标注 author |
 | 环形状态栏 · DuoBar Ring | 环形状态栏电量与信号整合 | 1.1.0-zh1 | Lober26 / Tieyingcai1汉化合集/lober | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位；lhhlzz JinSource 亦有中文版（1.1.0.1），已去重 |
 | 电池 GIF 动画 · BatteryGIF | 电池图标 GIF 动画 | 1.0.0-zh1 | SimplyRin / Tieyingcai1汉化合集/rin | ⚠️ 网络：内置 GIF 从 repo.rin.pink 下载，也可按用户填写网址/自选文件加载 GIF（dataWithContentsOfURL）；描述标注 AGPL-3.0/Terminus GPL-3.0；未见外传/剪贴板/通讯录/定位/删文件 |
@@ -126,13 +120,12 @@
 | DuoBar Ring 双卡版 | 状态栏圆环显示电量与双卡信号（双卡版）。 | 1.1.2 | lhhlzz / lhhlzz JinSource | 作者注明尚未真机验证、旧双卡版曾有注入后重启反馈；script 内 URL 仅为上游仓库注释。读取电量/信号状态，未见网络请求。 |
 | 自定义时钟格式 | 自定义状态栏单行时钟格式，可含日期与星期。 | 1.0.1 | lhhlzz / lhhlzz JinSource | 作者注明尚未真机验证。静态扫描未见风险调用。 |
 
-## 灵动岛（7）
+## 灵动岛（6）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
 | GlassIsland 灵动岛液态玻璃 | 灵动岛变半透明液态玻璃 | 1.0-zh1 | Hann / Hann Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。choice 选项已译中文，脚本双值兼容（Clear/Regular 与清透/常规都认）。 |
 | 灵动岛地形纹理 · Island Topo | 灵动岛地形线条/玻璃/流光主题 | 4.3-zh1 | me / Tieyingcai1汉化合集/dynamic | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
-| 灵动岛桌面宠物 · IslandPets | 灵动岛桌面宠物动画 | 1.1-zh1 | Alaaaya / Tieyingcai1汉化合集/alaa | ⚠️ 网络+文件写入：自定义图片包时按用户填写的 packURL 用 NSData dataWithContentsOfURL 下载 shime*.png/actions.xml，并 writeToFile 写入缓存目录 img/、conf/；未见外传/剪贴板/通讯录/定位/删文件 |
 | Dynamic Island 灵动岛 | 刘海处灵动岛风格状态胶囊 | 1.0-zh1 | Aoiw / Aoiw | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | 灵动岛偏移 | 调节灵动岛的偏移位置与大小。 | 1.2 | 来了老弟 / a2058668308-oss alexis 源 | 静态扫描未见网络请求、删文件、剪贴板/通讯录/定位读取。 |
 | IslandOffset 灵动岛偏移 | 下移/横移灵动岛 | 1.0-zh1 | amania / amania's tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
@@ -164,10 +157,14 @@
 | 多任务卡片风格 · SwitcherStyle | 多任务切换器卡片样式与布局 | 1.3-zh1 | Alaaaya / Tieyingcai1汉化合集/alaa | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 悬浮窗口美化专业版 · MilkyWay Pro | MilkyWay 悬浮窗口多主题美化 | 1.2-zh1 | Alaaaya / Tieyingcai1汉化合集/alaa | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 
-## 动画与手势（28）
+## 动画与手势（31）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
+| Bounce It! 图标弹跳 | 打开/关闭应用时图标弹跳 | 1.0.1-zh1 | Jake James, Jond_ie / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。；lhhlzz JinSource 亦有中文版（1.0.1），已去重 |
+| Motion 图标律动 | 主屏幕图标持续动画 | 1.0.0-zh1 | Johnny Corbett & Joel Einbinder (2012); jinsb port / Motion | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
+| 禁用今日视图 📅 | 阻止主屏幕第一页左滑进入今日视图 | 1.0.5-zh1 | ZYN / ZYN（NightVibes33）汉化 |  |
+| 重力图标精简版 · Gravity Lite | 倾斜手机时桌面图标下落弹跳的重力效果 | 1.1-zh1 | Mr-P0tat00 / Tieyingcai1汉化合集/duobar | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 滚动动画 · Cask 3 (Discord) | Discord 120Hz 滚动过渡动画 | 1.3-zh1 | Mr-P0tat00 / Tieyingcai1汉化合集/duobar | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 滚动动画 · Cask 3 (Facebook) | Facebook 120Hz 滚动过渡动画 | 1.3-zh1 | Mr-P0tat00 / Tieyingcai1汉化合集/duobar | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
 | 滚动动画 · Cask 3 (Instagram) | Instagram 120Hz 滚动过渡动画 | 1.3-zh1 | Mr-P0tat00 / Tieyingcai1汉化合集/duobar | 静态扫描未发现网络请求/删文件/剪贴板/通讯录/定位 |
@@ -194,7 +191,6 @@
 | Fluidity 动画调节 | 独立调整应用开关、回弹、文件夹、锁屏与多任务动画。 | 1.3-zh1 | RomashkaTea / langshiyunyi 大飞 | 名称与分类已译中文。script 内 URL 仅为上游署名注释，未见网络请求。GPL-3.0。 |
 | SpringMotion 主屏幕动画速度 | 调节主屏幕动画速度 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 2 秒轮询应用。 |
 | 双击锁屏（DoubleTapLock） | 主屏幕或锁屏空白处双击锁屏/息屏。 | 1.0.0-zh1 | Yan / 959612 Yan | 名称与分类已译中文。静态扫描未见风险调用。 |
-| CameraClick 相机控制按键 | 相机控制按键多击自定义动作 | 1.0-zh1 | elixss / elixss | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | 动画速率调整 | 调整 SpringBoard 界面动画播放速度（50%–300%）。 | 1.1 | jinsb 移植 / a2058668308-oss alexis 源 | 静态扫描未见网络请求、删文件、剪贴板/通讯录/定位读取。 |
 
 ## 应用增强（5）
@@ -207,7 +203,7 @@
 | 微信消息防撤回 | 拦截微信撤回，保留对方已撤回的消息。 | 1.0-zh1 | jinsb 移植（原作 cpdd18 / 纯情の助手） / a2058668308-oss alexis 源 | 读取微信消息数据以拦截撤回（防撤回功能预期）；未见网络外传。分类已译中文。 |
 | 微信防撤回 | 保留微信被撤回消息并插入灰色系统提示。 | 1.1.0 | Jaxson / JaxsonWang | 读取微信消息数据以保留撤回消息（防撤回功能预期）；未见网络外传。 |
 
-## 净化去广告（6）
+## 净化去广告（5）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
@@ -216,25 +212,30 @@
 | 七猫净化 | 去除七猫小说广告并净化阅读界面。 | 1.2-zh1 | JQ / jqjunqi JQ源 | ⚠️ script 为混淆代码，静态扫描未见明文网络 URL、剪贴板读取、通讯录或定位调用，但混淆使实际行为无法完全核实。 分类已译中文。 |
 | 抖音净化 | 抖音去广告并净化界面，含倍速、后台播放、复制直链与防撤回等开关。 | 3.3-zh1 | JQ / jqjunqi JQ源 | ⚠️ script 为混淆代码，静态扫描未见明文网络 URL、剪贴板读取、通讯录或定位调用，但混淆使实际行为无法完全核实。 含复制直链/评论复制功能（按功能预期写入剪贴板）。分类已译中文。 |
 | 番茄净化 | 去除番茄小说开屏、阅读页、弹窗等广告并隐藏赚钱入口。 | 1.5-zh1 | JQ / jqjunqi JQ源 | ⚠️ script 为混淆代码，静态扫描未见明文网络 URL、剪贴板读取、通讯录或定位调用，但混淆使实际行为无法完全核实。 分类已译中文。 |
-| CleanLock 净化锁屏 | 隐藏锁屏按钮/时间/日期/状态栏 | 1.1.1-zh1 | Jond_ie / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。 |
 
-## 外观与界面（8）
+## 外观与界面（10）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
+| No Home Bar 隐藏小白条 | 隐藏底部小白条（含锁屏） | 1.1.0-zh1 | Jond_ie / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。 |
+| Snowfall 主屏幕飘雪 | 主屏幕飘雪效果 | 1.1-zh1 | Aoiw / Aoiw | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
+| VideoWallpaper 视频壁纸 | 锁屏与主屏幕视频壁纸 | 1.0-zh1 | amania / amania's tweaks | ⚠️ 审计：默认从 GitHub raw 地址加载远程视频（可在设置中改地址）；未发现删文件/剪贴板/通讯录访问。 |
 | RetroOS 复古系统风格 | 复古风格圆角与图标阴影 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 2 秒轮询应用；「图标光泽」设置脚本可能未完全实现，以真机为准。 |
 | NoGlassBorder 去液态玻璃黑边 | 去除液态玻璃控件黑边 | 1.0-zh1 | Hann / Hann Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | Liquid Glass 调节（Glasser） | 调节 Liquid Glass 材质的模糊、透明度与调暗，并可隐藏程序坞背景。 | 1.0 | jinsb 移植（原作 Mr-P0tat00 / Glasser） / a2058668308-oss alexis 源 | ⚠️ script 会写入材质覆盖文件并删除其自有覆盖目录（removeItemAtPath/writeToFile），属功能预期；未见网络请求或隐私数据读取。 |
-| AboutCustomizer 关于页面美化 | 美化关于本机页面并可点按隐藏序列号 | 1.2-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。⚠️ 在「设置」App 内 hook UIWindow sendEvent: 监听点按，并每 0.4 秒轮询查找表格；序列号仅视觉隐藏。需在 jinsb 的 Apps 标签注入「设置」。 |
-| SettingsPlus 隐藏设置行 | 隐藏指定设置行 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。在「设置」内运行，需在 jinsb 的 Apps 标签注入「设置」。汉化版已补中文标题匹配（原版仅匹配英文标题，中文系统不生效）。 |
 | SettingsX 设置列表美化 | 调节设置列表圆角与分隔线 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。在「设置」内运行，需在 jinsb 的 Apps 标签注入「设置」。 |
 | KeyFlow 键盘外观 | 调节键盘按键透明度与圆角 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。⚠️ 键盘视图在 SpringBoard 注入下可能不可见，未验证前请勿依赖。 |
 | VolumeX 音量 HUD 美化 | 调节音量 HUD 大小与透明度 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。依赖系统音量 HUD 私有视图类。 |
+| Ersatz 全局文本替换 | 按规则全局替换界面文本 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。⚠️ 全局 hook UILabel/UITextField/UITextView 的 setText:/setPlaceholder:，规则过宽会误替换并影响性能，请写具体规则。默认规则 Apple => Pear 为示例，可自行修改。 |
 
-## 系统工具（12）
+## 系统工具（15）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
+| 安静状态栏（QuietStatus） | 关闭状态栏返回胶囊与低电量提醒弹窗。 | 1.0.0-zh1 | Yan / 959612 Yan | 名称与分类已译中文。静态扫描未见风险调用。 |
+| CameraClick 相机控制按键 | 相机控制按键多击自定义动作 | 1.0-zh1 | elixss / elixss | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
+| AboutCustomizer 关于页面美化 | 美化关于本机页面并可点按隐藏序列号 | 1.2-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。⚠️ 在「设置」App 内 hook UIWindow sendEvent: 监听点按，并每 0.4 秒轮询查找表格；序列号仅视觉隐藏。需在 jinsb 的 Apps 标签注入「设置」。 |
+| SettingsPlus 隐藏设置行 | 隐藏指定设置行 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。在「设置」内运行，需在 jinsb 的 Apps 标签注入「设置」。汉化版已补中文标题匹配（原版仅匹配英文标题，中文系统不生效）。 |
 | App-Infos 应用信息 | 上滑图标查看 App 信息卡片 | 0.2.1-zh1 | mattisklein / mattisklein · JinSB | ⚠️ 审计：用户点按复制时写入剪贴板（UIPasteboard，功能本身）；可打开 App Store 链接（openURL）；未发现网络请求/删文件/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | AppData 应用数据 | 长按或上滑图标查看应用信息、清缓存、改角标 | 1.1.1-zh1 | Jond_ie / jond-ie | ⚠️ 用户确认后删除目标应用 Library/Caches 与 tmp 下文件（清缓存）；点复制时写入剪贴板。无网络请求。菜单/弹窗已汉化。 |
 | Edge Launcher 边缘启动器 | 边缘快捷启动器 | 2.0-zh1 | You / EdgeLauncher Source | ⚠️ 审计：可打开其他 App 与快捷指令 URL（shortcuts://，功能本身）；边缘滑动模式需全屏监听触摸，作者提示更耗电；未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
@@ -242,7 +243,6 @@
 | Edge Launcher 边缘启动器 | 屏幕边缘把手快速启动应用 | 1.1.1-zh1 | Jond_ie / jond-ie | side 选项汉化为左侧/右侧，脚本 right() 双值兼容旧 Right。分组标题程序坞/最近使用已汉化。无网络请求。 |
 | 隐藏序列号（关于本机） | 在关于本机中隐藏序列号及 Wi-Fi、蓝牙、IMEI 等标识。 | 1.0-zh1 | jinsb 移植（原作 ichitaso / HideSerialNumber） / a2058668308-oss alexis 源 | 读取并隐藏设备标识显示（序列号、IMEI 等），未见网络外传。分类已译中文。 |
 | Metal HUD 显示 | 为 Metal 渲染的应用自动开启系统性能 HUD。 | 1.0 | jinsb 移植 / a2058668308-oss alexis 源 | 静态扫描未见网络请求、删文件、剪贴板/通讯录/定位读取。 |
-| Ersatz 全局文本替换 | 按规则全局替换界面文本 | 1.0-zh1 | Houdini27 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。⚠️ 全局 hook UILabel/UITextField/UITextView 的 setText:/setPlaceholder:，规则过宽会误替换并影响性能，请写具体规则。默认规则 Apple => Pear 为示例，可自行修改。 |
 | ExtDisplay 外接显示 | 外接屏幕显示自定义窗口 | 0.7-zh1 | Shef / Shef Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。外接窗口大字标签已译为「ExtDisplay 外接显示」；开启后会锁定横屏方向（原功能）。 |
 | 示例插件（Hello） | 示例插件，加载时在日志中记录一行。 | 1.0.1-zh1 | Yan / 959612 Yan | 名称、分类与设置项已译中文。示例插件，仅写日志。 |
 | PullOver Pro 侧拉悬浮 | 侧拉第二个应用悬浮在当前应用上方 | 1.1.2-zh1 | c1d3r, Jond_ie / jond-ie | only:"bar" 已保留（非 Duo 专用）。style 选项汉化为最近应用/收藏应用，脚本双值兼容旧 Favorites；收藏默认值 Messages, Safari 为应用名匹配，未改。悬浮提示已汉化。无网络请求。；x-dr 合集 亦有中文版（1.0.8.1），已去重 |
