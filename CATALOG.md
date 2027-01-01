@@ -24,12 +24,12 @@
 | NoBadges 隐藏角标 | 隐藏图标红色数字角标 | 1.0-zh1 | Shef · 007over汉化 / Shef Source | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | NoNewAppDots 隐藏新应用蓝点 | 隐藏新应用蓝点标记 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。⚠️ 调用私有 _setNewlyInstalled:/_setRecentlyUpdated: 清除标记并 hook 其 getter 恒为 false。 |
 | dotto+ 圆点角标 | 圆点代替角标数字，颜色随图标 | 1.2.0-zh1 | Jond_ie · 007over汉化 / jond-ie | 颜色选项汉化，脚本 COLOURS 增加中文别名键，旧英文值仍可识别（双值兼容）；自适应/Adaptive 均走图标取色。无网络请求。 |
-| 隐藏小组件名称（HideWidgetLabels） | 隐藏主屏幕小组件底部的名称。 | 1.0.3-zh1 | Yan · 007over汉化 / 959612 Yan | 名称与分类已译中文。静态扫描未见风险调用。 |
+| 隐藏小组件名称（HideWidgetLabels） | 只去掉主屏幕小组件底部的名称，不影响控制中心和 App 图标。无设置，启用就生效，关闭即恢复。 | 1.0.4-zh1 | Yan · 007over汉化 / 959612 Yan | 名称与分类已译中文。静态扫描未见风险调用。 |
 | 隐藏新应用蓝点（HideNewAppDots） | 隐藏新安装与最近更新应用旁的蓝点。 | 1.0.0-zh1 | Yan · 007over汉化 / 959612 Yan | 名称与分类已译中文。静态扫描未见风险调用。 |
 | AppLibraryPlus App 资源库增强 | 调节 App 资源库背景与搜索框 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.5 秒轮询应用样式。 |
 | GhostIcons 图标幽灵化 | 半透明图标并可隐藏标签/阴影 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 CleanLabels 隐藏标签功能重叠。 |
 | GridMaster 主屏幕图标缩放 | 缩放主屏幕图标 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。仅缩放，无间距调节。 |
-| Badge Hider 隐藏角标 | 隐藏主屏幕图标角标 | 0.2-zh1 | Afnas · 007over汉化 / Afnas Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
+| Badge Hider 隐藏角标 | 隐藏主屏幕图标角标 | 0.3-zh1 | Afnas · 007over汉化 / Afnas Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | Bolders Reborn 文件夹网格增强 | 调节文件夹网格与图标大小 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 ClassicFolders 2、FolderFlow 同改文件夹视图，请只启用一个。JS 适配，非原版二进制移植。 |
 | ClassicFolders 2 经典文件夹 | 经典风格文件夹外观 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 Bolders Reborn、FolderFlow 同改文件夹视图，请只启用一个。仅样式适配，不替换系统文件夹控制器。 |
 | FolderFlow 文件夹样式调节 | 调节文件夹形状与图标缩放 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 Bolders Reborn、ClassicFolders 2 同改文件夹视图，请只启用一个。 |
@@ -138,7 +138,7 @@
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
-| iOS 18 控制中心 · iOS 18 Control Center | 关闭液态玻璃后恢复深色半透明控制中心磁贴（原 CC Blur Restore，上游 1.5.3 改名） | 1.5.3-zh1 | Adnan · 007over汉化 / Adnan.120hz CC Fix | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。注：仓库 LICENSE 为专有，脚本头注释自称 GPL-3.0，两者不一致。 |
+| iOS 18 控制中心 · iOS 18 Control Center | 关闭液态玻璃后恢复深色半透明控制中心磁贴，可调磁贴圆角（原 CC Blur Restore） | 1.6.4-zh1 | Adnan · 007over汉化 / Adnan.120hz CC Fix | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。注：仓库 LICENSE 为专有，脚本头注释自称 GPL-3.0，两者不一致。 |
 | CCEnhancer 控制中心模块美化 | 调节控制中心模块透明度与圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 ControlX 功能基本相同，请只启用一个。 |
 | CCSquircle 控制中心方圆角 | 减小控制中心模块圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.2 秒轮询应用。 |
 | ControlX 控制中心模块调节 | 调节控制中心模块透明度与圆角 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 CCEnhancer 功能基本相同，请只启用一个。 |
@@ -201,7 +201,7 @@
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
 | SafariPlus Safari 工具栏 | 隐藏/紧凑 Safari 工具栏 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。在 Safari 内运行，需在 jinsb 的 Apps 标签注入 Safari。 |
-| 微信增强 | 微信步数修改、朋友圈转发与语音转发。 | 3.4.26-zh1 | JQ · 007over汉化 / jqjunqi JQ源 | ⚠️ script 为混淆代码，静态扫描未见明文网络 URL、剪贴板读取、通讯录或定位调用，但混淆使实际行为无法完全核实。 读取并修改微信数据（步数、朋友圈与语音转发）。分类已译中文。 |
+| 微信增强 | 微信步数修改、朋友圈转发与语音转发。 | 3.4.27-zh1 | JQ · 007over汉化 / jqjunqi JQ源 | ⚠️ script 为混淆代码，静态扫描未见明文网络 URL、剪贴板读取、通讯录或定位调用，但混淆使实际行为无法完全核实。 读取并修改微信数据（步数、朋友圈与语音转发）。分类已译中文。 |
 | 微信增强 Lite | 微信防撤回、广告净化、头像/全局圆角与发送文字红色。 | 0.3-zh1 | boshao1996 · 007over汉化 / boshao1996 微信增强Lite | 读取微信界面/消息数据实现防撤回与净化（功能预期）；未见网络外传。分类已译中文。作者注明类名多为候选、防撤回待核。 |
 | 微信消息防撤回 | 拦截微信撤回，保留对方已撤回的消息。 | 1.0-zh1 | cpdd18 · 007over汉化 / 纯情の助手） / a2058668308-oss alexis 源 | 读取微信消息数据以拦截撤回（防撤回功能预期）；未见网络外传。分类已译中文。 |
 | 微信防撤回 | 保留微信被撤回消息并插入灰色系统提示。 | 1.1.0 | Jaxson / JaxsonWang | 读取微信消息数据以保留撤回消息（防撤回功能预期）；未见网络外传。 |
@@ -254,7 +254,7 @@
 | DYYY Lite (抖音) | 抖音去广告、屏蔽更新与青少年模式弹窗、自动播放等。 | 3.0.2-lite.1 | huami1314 | DYYY 精简移植（MIT）；未见网络请求。 |
 | 微信去广告 (WeChat Ad Blocker) | 微信公众号、朋友圈、视频号与开屏广告拦截。 | 1.1.8 | abox.plus | FuckWeChatAdBlocker 移植；含绕过越狱/Hook 检测选项，未见数据外传。 |
 | 微信 iPad 登录+Duo120帧 | 微信 iPad 模式扫码登录伪装。 | 3.1 | YY | ⚠️ 设备伪装有封号风险，作者已注明；需未登录状态注入。 |
-| 微信消息防撤回（带提示） | 微信消息防撤回，保留原文并插入本地提示；2.7 加强自己撤回识别（isSender/数值ID/文案，识别不到只保留不提示）。 | 2.7 | YY | 原作 cpdd18/纯情の助手，基础版 alexis；作者称 2.3 已真机验证提示成功。读取微信消息数据（防撤回功能预期）；未见网络外传。 |
+| 微信消息防撤回（带提示） | 微信消息防撤回，保留原文并插入本地提示；2.9 修自己撤回后重新编辑需退聊天问题（基于 2.7）。 | 2.9 | YY | 原作 cpdd18/纯情の助手，基础版 alexis；作者称 2.3 已真机验证提示成功。读取微信消息数据（防撤回功能预期）；未见网络外传。 |
 | 灵动岛通知 · Notisland | 通知显示在灵动岛上，展开看标题内容，点按打开。 | 1.0-zh1 | YangJiiii · 007over汉化 | 读取通知内容显示（功能预期），未见网络请求。 |
 | 图标名称淡化 · LabelFade | 淡化或隐藏主屏幕图标下方的名称。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
 | 隐藏页面圆点 · NoPageDots | 隐藏主屏幕底部的页面指示圆点。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
@@ -417,7 +417,7 @@
 | 主题引擎 · SnowBoard | SnowBoard 2.0.6 主题引擎移植版，从网页地址或主题 deb 读取图标、遮罩、程序坞等素材并应用到主屏幕。 | 2.0.6-zh1 | SparkDev · port for jinsb、urzex-cool · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | DoubleTapLock 双击锁屏 | 双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。 | 1.0.3 | 田 / GZTY959/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | NetFont 网速字体 | 给内置 NetHUD 网速换字体：大小、粗细可调。需先打开内置 NetHUD。 | 1.1.1 | 田 / GZTY959/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| Live2D 透明桌寵 | 將 anon.zip、soyo.zip 放在 jinsb/live2d。選擇主角並預載另一位角色，點按時就有機會觸發雙人語音對話。 | 0.3.1 | ting / siesta9650/jinsb-source | ⚠️ 有网络请求（见简介功能）。 |
+| Live2D 透明桌宠 | 将 anon.zip、soyo.zip 放在 jinsb/live2d。常驻模式请点主屏幕的选档按钮。预载另一位后，可选官方剧本或 41 篇自订 AI 语音短剧。 | 0.4.2-zh1 | ting · 007over汉化 / siesta9650/jinsb-source | ⚠️ 有网络请求（见简介功能）。 |
 | MyGO!!!!! 充電動畫 | 接上電源時播放一次透明的 MyGO!!!!! 手寫標誌，拔掉電源即停止。原速 2.8 秒，可獨立啟用。讓 jinsb 留在背景，熄屏時可能延至亮屏才顯示。 | 1.0 | ting / siesta9650/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | MyGO!!!!! × Ave Mujica 像素時鐘 | 十位成員舉起像素數字牌。MyGO!!!!! 藍牌，Ave Mujica 紅牌。1 燈、2 愛音、3 樂奈、4 爽世、5 祥子、6 立希、7 睦、8 初華、9 海鈴、0 若麥。jinsb 需留在背景，時間才會更新。 | 1.1 | ting / siesta9650/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Snapchat 悬浮菜单 · Snap Menu | Snapchat 悬浮菜单，可阻止截屏与录屏通知。 | 1.0-zh1 | Toopa · 007over汉化 / AGENT-02/jinsb-toopa-source | 审计：未发现网络请求/删文件/剪贴板外传。 |

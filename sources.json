@@ -146,10 +146,10 @@
   {
     "id": "com.adnan120hz.ccblurrestore",
     "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
-    "upstream_version": "1.5.3",
-    "our_version": "1.5.3-zh1",
+    "upstream_version": "1.6.4",
+    "our_version": "1.6.4-zh1",
     "author": "Adnan (adnan120hz)",
-    "upstream_sha256": "1b1ccdcbb68393a4eb6f98a06739837f6cdc16a7bbf305e21bac57eb070acd9d"
+    "upstream_sha256": "94ce6e63b2181d29c62a4da6210ba8301b022fa4411c24d6a2ceb9c5383427a8"
   },
   {
     "id": "com.adnan120hz.dockfrosted",
@@ -162,10 +162,10 @@
   {
     "id": "com.afnas.badgehider",
     "upstream_source": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",
-    "upstream_version": "0.2",
-    "our_version": "0.2-zh1",
+    "upstream_version": "0.3",
+    "our_version": "0.3-zh1",
     "author": "Afnas",
-    "upstream_sha256": "4bf4024a25162efcb5c2504cb3acda91db37b85457584efcbde75100add86f4e"
+    "upstream_sha256": "6e4769138a4f9e5eb64c04a9aed90553f32e1949dc2f5e09b6a7ca89d79cd031"
   },
   {
     "id": "com.alaaya.arcdock",
@@ -928,10 +928,10 @@
   {
     "id": "com.jq.wechatstep",
     "upstream_source": "https://jqjunqi.github.io/jinsb-source/repo.json",
-    "upstream_version": "3.4.26",
-    "our_version": "3.4.26-zh1",
+    "upstream_version": "3.4.27",
+    "our_version": "3.4.27-zh1",
     "author": "JQ",
-    "upstream_sha256": "daf9796e223eca3e80467d863b2c56354adb3a6831de0720b3869f54b730562a"
+    "upstream_sha256": "f5f4eb56f74729cba0530aaa9513a59208ca5a5cc3de2a11635f4b7278f4cd99"
   },
   {
     "id": "com.jq.youtubelite",
@@ -1280,10 +1280,10 @@
   {
     "id": "com.yan.hidewidgetlabels",
     "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
-    "upstream_version": "1.0.3",
-    "our_version": "1.0.3-zh1",
+    "upstream_version": "1.0.4",
+    "our_version": "1.0.4-zh1",
     "author": "Yan",
-    "upstream_sha256": "00883c8c7e236a1af7f0b8bb77ae3098f412a948ff79e4760b2a9c810a05d3f4"
+    "upstream_sha256": "337b3ad3d967fdd8dea7ca99e1c70e8d599f65c8c203176eec015d2cdb8a6ceb"
   },
   {
     "id": "com.yan.quietstatus",
@@ -1480,8 +1480,8 @@
   {
     "id": "cn.yy.antirevoke",
     "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/repo.json",
-    "upstream_version": "2.7",
-    "our_version": "2.7",
+    "upstream_version": "2.9",
+    "our_version": "2.9",
     "author": "YY",
     "upstream_sha256": null
   },
@@ -2744,8 +2744,8 @@
   {
     "id": "com.ting.live2dpet",
     "upstream_source": "https://raw.githubusercontent.com/siesta9650/jinsb-source/main/source.json",
-    "upstream_version": "0.3.1",
-    "our_version": "0.3.1-zh1",
+    "upstream_version": "0.4.2",
+    "our_version": "0.4.2-zh1",
     "author": "ting",
     "upstream_sha256": null
   },
