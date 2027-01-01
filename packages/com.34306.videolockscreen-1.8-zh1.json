@@ -2,7 +2,7 @@
   "id": "com.34306.videolockscreen",
   "name": "VideoLockscreen 锁屏视频",
   "version": "1.8-zh1",
-  "author": "jxyytf",
+  "author": "jxyytf · 007over汉化",
   "description": "锁屏背后循环播放视频。把片段以 lockscreen.mov 或 lockscreen.mp4 存入「文件」中的 jinsb 文件夹。",
   "section": "锁屏",
   "prefs": [
