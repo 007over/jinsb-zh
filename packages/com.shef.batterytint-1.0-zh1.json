@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Shef · 007over汉化",
   "description": "给状态栏电池指示器染色（仿 Vivy 2）。",
-  "section": "状态栏",
+  "section": "Shef",
   "prefs": [
     {
       "key": "color",

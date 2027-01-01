@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Shef · 007over汉化",
   "description": "隐藏主屏幕图标上的红色数字角标。",
-  "section": "主屏幕",
+  "section": "Shef",
   "prefs": [
     {
       "key": "opacity",

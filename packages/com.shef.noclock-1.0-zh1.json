@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Shef · 007over汉化",
   "description": "去除状态栏的时间显示。",
-  "section": "状态栏",
+  "section": "Shef",
   "prefs": [
     {
       "kind": "note",

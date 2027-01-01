@@ -4,7 +4,7 @@
   "version": "1.0.1-zh1",
   "author": "YV5B0 · 007over汉化",
   "description": "在状态栏时间下方显示中文日期，各 App 中大小保持一致，可替代 2nd 与 2nd Clock Fix。",
-  "section": "状态栏",
+  "section": "YV5B0",
   "prefs": [
     {
       "key": "format",

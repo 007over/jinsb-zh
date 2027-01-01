@@ -4,7 +4,7 @@
   "version": "1.1.1-zh1",
   "author": "YV5B0 · 007over汉化",
   "description": "锁屏显示中文日期、时间和电量，灵感来自 Lunajin（Skylo）。",
-  "section": "锁屏",
+  "section": "YV5B0",
   "prefs": [
     {
       "key": "position",

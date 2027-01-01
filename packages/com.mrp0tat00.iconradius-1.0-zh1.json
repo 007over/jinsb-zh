@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Mr-P0tat00 · 007over汉化",
   "description": "自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。",
-  "section": "主屏幕",
+  "section": "Mr-P0tat00",
   "prefs": [
     {
       "key": "radiusPct",

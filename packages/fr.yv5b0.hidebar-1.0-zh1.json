@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Alaaaya · 007over汉化",
   "description": "隐藏锁屏底部的横条，可选同时隐藏主屏幕和 App 内的横条，上滑手势照常可用。",
-  "section": "锁屏",
+  "section": "Alaaaya",
   "prefs": [
     {
       "key": "enabled",
