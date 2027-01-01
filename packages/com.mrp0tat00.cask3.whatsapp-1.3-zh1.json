@@ -2,7 +2,7 @@
   "id": "com.mrp0tat00.cask3.whatsapp",
   "name": "滚动动画 · Cask 3 (WhatsApp)",
   "version": "1.3-zh1",
-  "author": "Mr-P0tat00",
+  "author": "Mr-P0tat00 · 007over汉化",
   "description": "在 WhatsApp 中应用 120Hz Core Animation 滚动过渡动画，提供 9 种样式。",
   "section": "动画与手势",
   "app": "net.whatsapp.WhatsApp",

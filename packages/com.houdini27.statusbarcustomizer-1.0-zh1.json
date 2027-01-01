@@ -2,7 +2,7 @@
   "id": "com.houdini27.statusbarcustomizer",
   "name": "StatusBarCustomizer 状态栏项目隐藏",
   "version": "1.0-zh1",
-  "author": "Houdini27",
+  "author": "Houdini27 · 007over汉化",
   "description": "隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。",
   "section": "状态栏",
   "prefs": [

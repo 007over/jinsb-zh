@@ -2,7 +2,7 @@
   "id": "com.charlesqin7.nethudadaptive",
   "name": "NetHUD Adaptive 网速颜色自适应",
   "version": "1.0.3-zh1",
-  "author": "charlesqin7",
+  "author": "charlesqin7 · 007over汉化",
   "description": "让 jinsb 内置 NetHUD 顶部一行的文字颜色跟随当前可见的状态栏（浅色页面自动变深色），也可手动选白色或黑色。内置 NetHUD 需保持开启并使用一条线在顶部的布局。",
   "section": "状态栏",
   "prefs": [

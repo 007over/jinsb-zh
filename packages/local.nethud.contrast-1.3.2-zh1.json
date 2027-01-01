@@ -2,7 +2,7 @@
   "id": "local.nethud.contrast",
   "name": "NetHUD 网速对比度",
   "version": "1.3.2-zh1",
-  "author": "x-dr",
+  "author": "x-dr · 007over汉化",
   "description": "按网速文字颜色搭配半透明底色，低开销 1s 节拍，支持最低 20% 不透明度、动态深浅色自适应与稳定态低频扫描。只使用内置 NetHUD 的顶部单行布局，无需安装 DuoBar。",
   "section": "状态栏",
   "prefs": [

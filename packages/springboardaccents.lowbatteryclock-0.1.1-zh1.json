@@ -2,7 +2,7 @@
   "id": "springboardaccents.lowbatteryclock",
   "name": "低电量时钟 · Low Battery Clock",
   "version": "0.1.1-zh1",
-  "author": "",
+  "author": "xnucade · 007over汉化",
   "description": "低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。",
   "section": "状态栏",
   "prefs": [

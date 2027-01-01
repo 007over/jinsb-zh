@@ -2,7 +2,7 @@
   "id": "com.adnan120hz.ccblurrestore",
   "name": "CC Blur Restore 控制中心模糊恢复",
   "version": "1.3.2-zh1",
-  "author": "Adnan (adnan120hz)",
+  "author": "Adnan · 007over汉化",
   "description": "关闭 Solarium（液态玻璃）后恢复深色半透明控制中心磁贴：淡化圆形按钮、模块容器和滑杆内的纯色背景，让真实模糊底衬透出，图标不变。",
   "section": "控制中心",
   "prefs": [

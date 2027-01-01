@@ -2,7 +2,7 @@
   "id": "com.shef.carriertext",
   "name": "CarrierText 自定义运营商",
   "version": "1.2-zh1",
-  "author": "Shef",
+  "author": "Shef · 007over汉化",
   "description": "在状态栏用自定义文字替代运营商名称（仿 Zeppelin）。",
   "section": "状态栏",
   "prefs": [

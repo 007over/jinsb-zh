@@ -2,7 +2,7 @@
   "id": "com.lober26.clockfix",
   "name": "双行时钟修复 · 2nd Clock Fix",
   "version": "1.0.0-zh1",
-  "author": "Lober26",
+  "author": "Lober26 · 007over汉化",
   "description": "切换应用时保持时间和日期大小一致。启用第二个双行时钟，并在两个插件中设定一致的大小。",
   "section": "状态栏",
   "prefs": [

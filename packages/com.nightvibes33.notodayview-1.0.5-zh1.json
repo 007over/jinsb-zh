@@ -2,7 +2,7 @@
   "id": "com.nightvibes33.notodayview",
   "name": "禁用今日视图 📅",
   "version": "1.0.5-zh1",
-  "author": "ZYN",
+  "author": "ZYN · 007over汉化",
   "description": "强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。",
   "section": "动画与手势",
   "prefs": [

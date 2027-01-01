@@ -2,7 +2,7 @@
   "id": "pink.rin.batterygif",
   "name": "电池 GIF 动画 · BatteryGIF",
   "version": "1.0.0-zh1",
-  "author": "SimplyRin",
+  "author": "SimplyRin · 007over汉化",
   "description": "在电池图标显示 GIF 动画，随图标在灵动岛旁移动。支持内置列表、网址或自选文件。AGPL-3.0，基于 Terminus（GPL-3.0）。源代码：https://github.com/SimplyRin/BatteryGIF",
   "section": "状态栏",
   "only": "bar",

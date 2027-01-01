@@ -2,7 +2,7 @@
   "id": "com.hann.cask.qq",
   "name": "Cask 列表动画（QQ）",
   "version": "1.0-zh1",
-  "author": "Hann, after Ryan Nair",
+  "author": "Hann · 007over汉化",
   "description": "为 QQ 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。",
   "section": "动画与手势",
   "app": "com.tencent.mqq",
