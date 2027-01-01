@@ -1,6 +1,6 @@
 # 按作者拆分的子源
 
-共 46 个作者子源，与合集源内容一致，只含该作者的插件。合集源（按作者分类）：https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
+共 45 个作者子源，与合集源内容一致，只含该作者的插件。合集源（按作者分类）：https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
 
 - 34306（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/34306.json
 - Adnan（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/adnan.json
@@ -27,15 +27,14 @@
 - YY（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/yy.json
 - Yan（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/yan.json
 - ZYN（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/zyn.json
-- abox.plus（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/abox-plus.json
 - alexis（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/alexis.json
 - amania（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/amania.json
 - boshao1996（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/boshao1996.json
 - charlesqin7（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/charlesqin7.json
 - cla33ic（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cla33ic.json
 - cpdd18（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cpdd18.json
+- cz2028（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cz2028.json
 - elixss（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/elixss.json
-- huami1314（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/huami1314.json
 - ichitaso（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/ichitaso.json
 - jxyytf（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jxyytf.json
 - lhhlzz（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lhhlzz.json
