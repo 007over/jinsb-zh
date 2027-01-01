@@ -162,10 +162,10 @@
   {
     "id": "com.afnas.badgehider",
     "upstream_source": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",
-    "upstream_version": "1.1",
-    "our_version": "1.1-zh1",
+    "upstream_version": "1.2",
+    "our_version": "1.2-zh1",
     "author": "Afnas",
-    "upstream_sha256": "dc3fac32fda39c0faf3996d05af5414c01275cca0e3cb09439a71695eb04344a"
+    "upstream_sha256": "fe557138a060fd148e1ca3b5987e4d9443561985de0937785b2f6da0c12f56ac"
   },
   {
     "id": "com.alaaya.arcdock",
@@ -928,10 +928,10 @@
   {
     "id": "com.jq.wechatstep",
     "upstream_source": "https://jqjunqi.github.io/jinsb-source/repo.json",
-    "upstream_version": "3.4.27",
-    "our_version": "3.4.27-zh1",
+    "upstream_version": "3.4.31",
+    "our_version": "3.4.31-zh1",
     "author": "JQ",
-    "upstream_sha256": "f5f4eb56f74729cba0530aaa9513a59208ca5a5cc3de2a11635f4b7278f4cd99"
+    "upstream_sha256": "d129128aa13301d517ba8d547e5a5c9099f11cfbef791a7a7e67b40271a8407a"
   },
   {
     "id": "com.jq.youtubelite",
@@ -1237,13 +1237,6 @@
     "our_version": "0.3-zh1",
     "author": "Skylo",
     "upstream_sha256": "d3b9864af9705c048627081045ee459af45dcdc4acfdc318fdf987017a81954a"
-  },
-  {
-    "id": "com.user.edgelauncher",
-    "upstream_source": "https://raw.githubusercontent.com/Echtar/Launcher/main/repo.json",
-    "upstream_version": "2.0",
-    "our_version": "2.0-zh1",
-    "author": "You"
   },
   {
     "id": "com.yan.doubletaplock",
@@ -2702,14 +2695,6 @@
     "upstream_sha256": "6da4d6ac8153821a8009d4b0074d42bfbd2599f1e382b58c0c5a9cc7866d4ae6"
   },
   {
-    "id": "com.smash.sh-reversed",
-    "upstream_source": "https://smashz.github.io/tweaks/repo.json",
-    "upstream_version": "0.8.9.5",
-    "our_version": "0.8.9.5-zh1",
-    "author": "smashz",
-    "upstream_sha256": "d5b10128b0556c0724999f202d415e661e44f0726a3c4d25628c9e4d444046f6"
-  },
-  {
     "id": "com.snowtweak.jinsb.snow",
     "upstream_source": "https://raw.githubusercontent.com/asuka1-1/snowtweak-jinsb-source/main/repo.json",
     "upstream_version": "0.1.0-alpha.11",
@@ -2808,8 +2793,8 @@
   {
     "id": "com.urzex.splitscreen",
     "upstream_source": "https://urzex-cool.github.io/AniTime-Source/repo.json",
-    "upstream_version": "1.0.0",
-    "our_version": "1.0.0-zh1",
+    "upstream_version": "2.0.0",
+    "our_version": "2.0.0-zh1",
     "author": "JinsbSplitScreen",
     "upstream_sha256": null
   },
@@ -3296,10 +3281,10 @@
   {
     "id": "my.source.wechatvoiceforward",
     "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-    "upstream_version": "1.7",
-    "our_version": "1.7",
+    "upstream_version": "2.0",
+    "our_version": "2.0",
     "author": "QQ127",
-    "upstream_sha256": "5bb282adb428345586c7ce280928a60fe25af1de5c021c09c00fd79aaa523833"
+    "upstream_sha256": "31cecccc075282401a8dad4622bfe101c56f970f1654a97358d6f9913f3377bc"
   },
   {
     "id": "com.skylo.sproutling",

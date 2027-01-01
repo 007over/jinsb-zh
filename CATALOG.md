@@ -2,7 +2,7 @@
 
 > 2027-01-01 补汉化：50 个插件补齐中文名/简介/设置项（Cyanide 13、jangcuber 9、Jamie 7、John Herry 3、Cask 3 系列 5、ting 3、Aiden 3 等），汉化修订版号递增（-zh1/-zh2）。
 
-共 420 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
+共 414 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
 
 ## 主屏幕（32）
 
@@ -29,7 +29,7 @@
 | AppLibraryPlus App 资源库增强 | 调节 App 资源库背景与搜索框 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。每 1.5 秒轮询应用样式。 |
 | GhostIcons 图标幽灵化 | 半透明图标并可隐藏标签/阴影 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 CleanLabels 隐藏标签功能重叠。 |
 | GridMaster 主屏幕图标缩放 | 缩放主屏幕图标 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。仅缩放，无间距调节。 |
-| Badge Hider 隐藏/玻璃角标 | 隐藏主屏幕图标角标，或改成玻璃/紫色/蓝色/黑色角标样式（默认开玻璃角标；样式全关则隐藏） | 0.5-zh1 | Afnas · 007over汉化 / Afnas Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
+| Badge Hider 隐藏/玻璃角标 | 隐藏主屏幕图标角标，或改成玻璃/紫色/蓝色/黑色角标样式（默认开玻璃角标；样式全关则隐藏） | 1.2-zh1 | Afnas · 007over汉化 / Afnas Tweaks | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | Bolders Reborn 文件夹网格增强 | 调节文件夹网格与图标大小 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 ClassicFolders 2、FolderFlow 同改文件夹视图，请只启用一个。JS 适配，非原版二进制移植。 |
 | ClassicFolders 2 经典文件夹 | 经典风格文件夹外观 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 Bolders Reborn、FolderFlow 同改文件夹视图，请只启用一个。仅样式适配，不替换系统文件夹控制器。 |
 | FolderFlow 文件夹样式调节 | 调节文件夹形状与图标缩放 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。与 Bolders Reborn、ClassicFolders 2 同改文件夹视图，请只启用一个。 |
@@ -201,7 +201,7 @@
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
 | SafariPlus Safari 工具栏 | 隐藏/紧凑 Safari 工具栏 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。在 Safari 内运行，需在 jinsb 的 Apps 标签注入 Safari。 |
-| 微信增强 | 微信步数修改、朋友圈转发与语音转发。 | 3.4.27-zh1 | JQ · 007over汉化 / jqjunqi JQ源 | ⚠️ script 为混淆代码，静态扫描未见明文网络 URL、剪贴板读取、通讯录或定位调用，但混淆使实际行为无法完全核实。 读取并修改微信数据（步数、朋友圈与语音转发）。分类已译中文。 |
+| 微信增强 | 微信步数修改、朋友圈转发与语音转发。 | 3.4.31-zh1 | JQ · 007over汉化 / jqjunqi JQ源 | ⚠️ script 为混淆代码，静态扫描未见明文网络 URL、剪贴板读取、通讯录或定位调用，但混淆使实际行为无法完全核实。 读取并修改微信数据（步数、朋友圈与语音转发）。分类已译中文。 |
 | 微信增强 Lite | 微信防撤回、广告净化、头像/全局圆角与发送文字红色。 | 0.3-zh1 | boshao1996 · 007over汉化 / boshao1996 微信增强Lite | 读取微信界面/消息数据实现防撤回与净化（功能预期）；未见网络外传。分类已译中文。作者注明类名多为候选、防撤回待核。 |
 | 微信消息防撤回 | 拦截微信撤回，保留对方已撤回的消息。 | 1.0-zh1 | cpdd18 · 007over汉化 / 纯情の助手） / a2058668308-oss alexis 源 | 读取微信消息数据以拦截撤回（防撤回功能预期）；未见网络外传。分类已译中文。 |
 | 微信防撤回 | 保留微信被撤回消息并插入灰色系统提示。 | 1.1.0 | Jaxson / JaxsonWang | 读取微信消息数据以保留撤回消息（防撤回功能预期）；未见网络外传。 |
@@ -231,7 +231,7 @@
 | VolumeX 音量 HUD 美化 | 调节音量 HUD 大小与透明度 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。依赖系统音量 HUD 私有视图类。 |
 | Ersatz 全局文本替换 | 按规则全局替换界面文本 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。⚠️ 全局 hook UILabel/UITextField/UITextView 的 setText:/setPlaceholder:，规则过宽会误替换并影响性能，请写具体规则。默认规则 Apple => Pear 为示例，可自行修改。 |
 
-## 系统工具（15）
+## 系统工具（14）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
@@ -241,7 +241,6 @@
 | SettingsPlus 隐藏设置行 | 隐藏指定设置行 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。在「设置」内运行，需在 jinsb 的 Apps 标签注入「设置」。汉化版已补中文标题匹配（原版仅匹配英文标题，中文系统不生效）。 |
 | App-Infos 应用信息 | 上滑图标查看 App 信息卡片 | 0.2.1-zh1 | mattisklein · 007over汉化 / mattisklein · JinSB | ⚠️ 审计：用户点按复制时写入剪贴板（UIPasteboard，功能本身）；可打开 App Store 链接（openURL）；未发现网络请求/删文件/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | AppData 应用数据 | 长按或上滑图标查看应用信息、清缓存、改角标 | 1.1.1-zh1 | Jond_ie · 007over汉化 / jond-ie | ⚠️ 用户确认后删除目标应用 Library/Caches 与 tmp 下文件（清缓存）；点复制时写入剪贴板。无网络请求。菜单/弹窗已汉化。 |
-| Edge Launcher 边缘启动器 | 边缘快捷启动器 | 2.0-zh1 | Echtar · 007over汉化 / EdgeLauncher Source | ⚠️ 审计：可打开其他 App 与快捷指令 URL（shortcuts://，功能本身）；边缘滑动模式需全屏监听触摸，作者提示更耗电；未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | AppData 应用数据 | 长按应用图标弹出面板，管理角标/数据/权限/卸载与容器 | 1.2.7-zh1 | ZYN · 007over汉化 / ZYN（NightVibes33）汉化 | AppData 可清除应用数据，属其正常功能 |
 | Edge Launcher 边缘启动器 | 屏幕边缘把手快速启动应用 | 1.1.1-zh1 | Jond_ie · 007over汉化 / jond-ie | side 选项汉化为左侧/右侧，脚本 right() 双值兼容旧 Right。分组标题程序坞/最近使用已汉化。无网络请求。 |
 | 隐藏序列号（关于本机） | 在关于本机中隐藏序列号及 Wi-Fi、蓝牙、IMEI 等标识。 | 1.0-zh1 | ichitaso · 007over汉化 / HideSerialNumber） / a2058668308-oss alexis 源 | 读取并隐藏设备标识显示（序列号、IMEI 等），未见网络外传。分类已译中文。 |
@@ -259,7 +258,7 @@
 | 图标名称淡化 · LabelFade | 淡化或隐藏主屏幕图标下方的名称。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
 | 隐藏页面圆点 · NoPageDots | 隐藏主屏幕底部的页面指示圆点。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
 
-## 2027-01-01 扩源新增（213）
+## 2027-01-01 扩源新增（212）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
@@ -412,7 +411,6 @@
 | X 强制 120Hz · X 120Hz | 在 X（Twitter）内强制 ProMotion 120Hz，运行于 App 内而非 SpringBoard。 | 1.3-zh1 | port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | YouTube 强制120Hz · YouTube 120Hz | 在 YouTube 应用内强制开启 ProMotion 120Hz。 | 1.0-zh1 | port · 007over汉化 / stephendaddario/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | LeyTV 无限试看 · LeyTV Infinite Playback | 保持 LeyTV 播放试用状态常新，播放永不超时。 | 1.0-zh1 | smashz · 007over汉化 / smashz | ⚠️ 含删文件/清缓存功能。 |
-| Smash 应用插件 · Smash Tweaks | 将 SmasH / SHVision 的应用级插件注入到目标标签页所选应用中。 | 0.8.9.5-zh1 | smashz · 007over汉化 / smashz | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 桌面飘雪 · SnowTweak | 实验性 SpringBoard 飘雪效果，仅主屏幕，Alpha.11 修正了向右漂移的发射角度。 | 0.1.0-alpha.11-zh1 | SnowTweak Reborn · 007over汉化 / asuka1-1/snowtweak-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 主题引擎 · SnowBoard | SnowBoard 2.0.6 主题引擎移植版，从网页地址或主题 deb 读取图标、遮罩、程序坞等素材并应用到主屏幕。 | 2.0.6-zh1 | SparkDev · port for jinsb、urzex-cool · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | DoubleTapLock 双击锁屏 | 双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。 | 1.0.3 | 田 / GZTY959/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
@@ -425,7 +423,7 @@
 | 图片数字时钟 · FlexClock for jinsb | 用动态图片数字替换锁屏时钟，支持自定义 PNG 素材包，实验性移植，面向 iOS 27.0.1。 | 0.1.0-zh1 | tr3tol、Nnnnnnn274 · 007over汉化 / Nnnnnnn274/velvet3-jinsb | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | UG 漂浮标志 · UG Float | 真实 UG 标志在屏幕上左右漂浮移动。 | 0.5.0-zh1 | UG 404 · 007over汉化 / UG404x/ug-jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | iOS 18 风格控制中心 · ControlCenter18 | 在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。 | 2.0.0-zh1 | urzex-cool · iOS 18 Control Center for jinsb · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| 上下分屏 · SplitScreen | 基于 MilkyWay 将两个悬浮窗应用吸附为上下分屏，支持比例预设与拖动分隔线调整大小或交换位置。 | 1.0.0-zh1 | JinsbSplitScreen · port for jinsb、urzex-cool · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 上下分屏 · SplitScreen Duo | 按 bundle id 承载两个 App 上下分屏（不依赖 MilkyWay），拖动分隔条调大小、双击 50/50、长按菜单交换/替换/收起窗口。 | 2.0.0-zh1 | JinsbSplitScreen · port for jinsb、urzex-cool · 007over汉化 / urzex-cool/AniTime-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 按键边框动画 · Bezel Pop-Out Animation | 为实体按键添加 iOS 18 风格的边框弹出动画。 | 2.4.0-zh1 | vex · 007over汉化 / jayed5/jinsb-tweaks-repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 相机键重映射 · Camera Remap | 重映射 iPhone 16/17 的相机控制键，按下执行自选动作而非打开相机。 | 1.1-zh1 | xandergreer · 007over汉化 / xandergreer/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | DoubleTapLock 双击锁屏 | 双击主屏幕空白处锁屏，不用按侧边键。 | 1.0.3 | 小豆包 / q4583136-source/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
@@ -477,21 +475,17 @@
 | 屏幕像素猫 · ScreenCat | 在主屏幕显示五只像素猫，需手动启用其中一只；支持预设、玩耍模式与恶作剧模式。 | 1.5.0-zh1 | ScreenCat · 007over汉化 / hmoodqisii/ScreenCat | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 全系统文字替换 · Ersatz | 全系统替换任意文字，标签、文本以及应用和文件夹名称都会显示为替换后的内容。 | 1.0-zh1 | Skitty, ported for jinsb、ezvxxx · 007over汉化 / ezvxxx/jinsb_source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 
-## 2027-01-01 同步新增（11）
+## 2027-01-01 同步新增（7）
 
 | 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
 |---|---|---|---|---|
-| DuoLeft 左手模式 | 左手使用闭合的 iPhone Duo：Dock、时钟、状态图标、灵动岛和 App 控件移到左侧，双击边缘切换 | 1.4-zh1 | elixss · 007over汉化 / elixss | 审计：未发现网络请求/删文件/剪贴板外传。勿与 martinn000 版同时启用。 |
-| DuoLeft 左手模式（martinn000 版） | 同上，另含锁屏快捷按钮左移、通知右移、App 内隐藏状态区 | 0.7.0-zh1 | elixss、martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。勿与 elixss 版同时启用。 |
-| AlwaysFocus 锁屏专注常驻 | iPhone Duo 锁屏专注模式按钮常驻显示 | 1.2.0-zh1 | martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| DuoPencil Pencil 配对 | iPhone Duo 在 iOS 27.1 配对 Apple Pencil（USB-C） | 1.0.2-zh1 | martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。需能注入系统应用的 jinsb。 |
 | 真灵动岛 · 禁止事件 | 隐藏灵动岛系统状态胶囊（录屏/定位/热点/蓝牙/面容/麦克风/充电/AirPods） | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Charge 充电动画 | 插充电器时全屏电量动画（Liquid/Ring/Pulse），自动淡出 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
 | Chroma 彩色边缘 | 屏幕边缘与底部指示条流彩色渐层，可自订配色/宽度/柔光 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
 | Edgy 通知流光 | 通知时沿屏幕圆角跑出 App 主题色流光 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
 | Goose 大鹅 | 几只大鹅在主屏幕与 App 上闲晃、叫 HONK、留泥脚印，不挡触控 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
 | Gravity 图标重力 | 主屏幕两指双击图标掉落堆叠、随倾斜滚动，再双击飞回 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
-| 微信语音转发 | 微信长按语音消息转发给好友/群，对方收到可播放语音 | 1.7 | QQ127 / QQ127/jinsb-my-source | 读取微信语音消息数据（转发功能预期）；未见网络外传。 |
+| 微信语音转发 | 微信长按语音消息转发给好友/群，对方收到可播放语音；2.0 起 jinsb 2.4 驻留模式下自动退回旧引擎，需 jinsb 保持打开 | 2.0 | QQ127 / QQ127/jinsb-my-source | 读取微信语音消息数据（转发功能预期）；未见网络外传。 |
 | 嫩芽小石头 · Sproutling | 主屏幕上长着嫩芽的小石头宠物：会走、会爬、会小睡，可抓起扔出；可加载自己的 Shimeji 包 | 0.2-zh1 | Skylo · 007over汉化 / minhdepzai11200-hash/John-Herry-Repo | ⚠️ 自定义宠物地址填了才会向该 https 地址请求文件；未见剪贴板/通讯录/定位/删文件。灵感来自 pixelomer 的 Shijima，未使用其代码与角色。 |
 
 ## 2027-01-01 同步新增
@@ -504,3 +498,7 @@
 | 灵动岛通知（F1Z 版） · Notisland | 通知显示在灵动岛，展开看标题内容，点按打开 | 1.0.3-zh1 | F1Z · 007over汉化 / Xiemu129 | 与 YangJiiii 版同功能，请只启用一个。无网络请求。 |
 | Badge Hider 隐藏/玻璃角标 | 更新至 1.1：隐藏或玻璃/紫/蓝/黑角标 | 1.1-zh1 | Afnas · 007over汉化 | 无网络请求。 |
 | Spotify 歌词增强 | 更新至 0.0.6：多源同步歌词/翻译/发音 | 0.0.6 | ByteValley | ⚠️ 联网查歌词 API（QQ/网易云/酷狗/LRCLIB）与 Google 翻译。 |
+| Badge Hider 隐藏/玻璃角标 | 更新至 1.2（上游改名 GlassBadge）：带数字玻璃角标或隐藏角标 | 1.2-zh1 | Afnas · 007over汉化 | 无网络请求。 |
+| 微信增强 | 更新至 3.4.31，新增设置页入口开关 | 3.4.31-zh1 | JQ · 007over汉化 | ⚠️ 混淆代码，静态扫描未见明文网络 URL/剪贴板/通讯录/定位。 |
+| 上下分屏 · SplitScreen Duo | 更新至 2.0.0：不再依赖 MilkyWay，按 bundle id 直接承载双 App，含 App 选择器与收起恢复 | 2.0.0-zh1 | JinsbSplitScreen、urzex-cool · 007over汉化 | 无网络请求。 |
+| 微信语音转发 | 更新至 2.0（中文原包） | 2.0 | QQ127 | 读取微信语音数据（功能预期）；未见网络外传。 |

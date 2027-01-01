@@ -1,6 +1,6 @@
 # 按作者拆分的子源
 
-共 101 个作者子源，与合集源内容一致，只含该作者的插件。合集源（007over汉化合集）：https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
+共 100 个作者子源，与合集源内容一致，只含该作者的插件。合集源（007over汉化合集）：https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
 
 - 34306（9 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/34306.json
 - Adnan（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/adnan.json
@@ -16,7 +16,6 @@
 - Cue（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cue.json
 - Cyanide（13 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cyanide.json
 - EPHS（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/ephs.json
-- Echtar（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/echtar.json
 - F1Z（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/f1z.json
 - H250604（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/h250604.json
 - HLVM（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/hlvm.json
@@ -40,7 +39,7 @@
 - ScreenCat（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/screencat.json
 - Shef（8 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/shef.json
 - SimplyRin（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/simplyrin.json
-- Skylo（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/skylo.json
+- Skylo（5 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/skylo.json
 - SnowTweak（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/snowtweak.json
 - Tirzuu（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/tirzuu.json
 - Toopa（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/toopa.json
@@ -64,7 +63,7 @@
 - cpdd18（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cpdd18.json
 - cz2028（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cz2028.json
 - dijia-ios（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/dijia-ios.json
-- elixss（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/elixss.json
+- elixss（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/elixss.json
 - ezvxxx（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/ezvxxx.json
 - gohu（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/gohu.json
 - ichitaso（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/ichitaso.json
@@ -77,14 +76,14 @@
 - lhhlzz（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lhhlzz.json
 - lxreeeeeeeeenz（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lxreeeeeeeeenz.json
 - m3trika（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/m3trika.json
-- martinn000（8 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/martinn000.json
+- martinn000（5 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/martinn000.json
 - mattisklein（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mattisklein.json
 - mingzi88066（12 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mingzi88066.json
 - port（9 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/port.json
 - rAze-ux（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/raze-ux.json
 - rmorozovs15（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/rmorozovs15.json
 - skoobertsigma（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/skoobertsigma.json
-- smashz（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/smashz.json
+- smashz（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/smashz.json
 - stackrainbow（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/stackrainbow.json
 - ting（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/ting.json
 - urzex-cool（5 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/urzex-cool.json
