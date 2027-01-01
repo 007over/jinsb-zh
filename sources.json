@@ -1484,5 +1484,13 @@
     "our_version": "2.4",
     "author": "YY",
     "upstream_sha256": null
+  },
+  {
+    "id": "com.yangjiii.island",
+    "upstream_source": "https://dangdi.dev/jinsb/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "YangJiiii",
+    "upstream_sha256": "73dd97b0125d63c11ca6b82195f0b6dd1fe410151ef3269c1a11629459662620"
   }
 ]
