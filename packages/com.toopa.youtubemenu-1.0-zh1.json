@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Toopa · 007over汉化",
   "description": "为 YouTube 添加应用内悬浮菜单，含去广告开关和 Telegram 链接。",
-  "section": "Toopa",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.google.ios.youtube",
   "prefs": [
     {

@@ -2,8 +2,8 @@
   "id": "com.34306.snow",
   "name": "飘雪壁纸 · Snow",
   "version": "1.0-zh1",
-  "description": "在主屏幕图标后方的壁纸上飘落雪花。",
-  "section": "34306",
+  "description": "在主屏幕图标后方的壁纸上飘落雪花。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "density",

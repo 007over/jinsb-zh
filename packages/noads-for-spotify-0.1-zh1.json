@@ -3,8 +3,8 @@
   "name": "Spotify 去广告 · NoAds for Spotify",
   "version": "0.1-zh1",
   "author": "jinsbTweaks、yedhu-afk · 007over汉化",
-  "description": "实验性：过滤 Spotify 部分广告域名，可选前台静音已识别广告，部分广告仍会播放。",
-  "section": "yedhu-afk",
+  "description": "⚠️实验性 · 实验性：过滤 Spotify 部分广告域名，可选前台静音已识别广告，部分广告仍会播放。",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.spotify.client",
   "prefs": [
     {

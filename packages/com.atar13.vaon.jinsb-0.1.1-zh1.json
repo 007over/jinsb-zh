@@ -3,8 +3,8 @@
   "name": "后台电量显示 · Vaon for jinsb",
   "version": "0.1.1-zh1",
   "author": "atar13, SingleKeycap、Nnnnnnn274 · 007over汉化",
-  "description": "在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。",
-  "section": "Nnnnnnn274",
+  "description": "⚠️实验性 · 在 App 切换器中显示 iPhone 和配件电量，带充电环和上次电量记录，实验性移植，面向 iOS 27.0.1。",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "phone",

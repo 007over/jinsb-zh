@@ -3,8 +3,8 @@
   "name": "时钟光晕 · Glow (script port)",
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
-  "description": "为锁屏时钟添加柔和的彩色光晕。",
-  "section": "jbjfnb666",
+  "description": "为锁屏时钟添加柔和的彩色光晕。（同类「锁屏时钟」16 选 1，勿同时启用）",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "enabled",

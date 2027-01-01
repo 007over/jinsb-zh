@@ -3,8 +3,8 @@
   "name": "桌面飘雪 · SnowTweak",
   "version": "0.1.0-alpha.11-zh1",
   "author": "SnowTweak Reborn · 007over汉化",
-  "description": "实验性 SpringBoard 飘雪效果，仅主屏幕，Alpha.11 修正了向右漂移的发射角度。",
-  "section": "SnowTweak",
+  "description": "⚠️实验性 · 实验性 SpringBoard 飘雪效果，仅主屏幕，Alpha.11 修正了向右漂移的发射角度。（同类「飘雪」3 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "density",

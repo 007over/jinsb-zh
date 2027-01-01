@@ -3,7 +3,7 @@
   "name": "密码点动画 · PinAnim",
   "version": "0.1.0-zh2",
   "description": "为密码输入圆点添加动画效果（未经真机验证）。",
-  "section": "jangcuber",
+  "section": "10 外观动画",
   "prefs": [
     {
       "kind": "switch",

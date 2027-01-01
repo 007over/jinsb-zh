@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
   "description": "给没有取消按钮的弹窗（可选包括操作表）补上取消操作。",
-  "section": "jbjfnb666",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "enabled",

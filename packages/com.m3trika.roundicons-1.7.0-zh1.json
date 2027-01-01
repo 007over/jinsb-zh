@@ -3,8 +3,8 @@
   "name": "全圆形图标 · Round Icons",
   "version": "1.7.0-zh1",
   "author": "m3trika · 007over汉化",
-  "description": "让主屏幕、文件夹内和 Dock 中的 App 图标与文件夹变圆。",
-  "section": "m3trika",
+  "description": "让主屏幕、文件夹内和 Dock 中的 App 图标与文件夹变圆。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "key": "roundness",

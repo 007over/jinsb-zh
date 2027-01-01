@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
   "description": "在可调延时后自动关闭 SpringBoard 弹窗。",
-  "section": "jbjfnb666",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "enabled",

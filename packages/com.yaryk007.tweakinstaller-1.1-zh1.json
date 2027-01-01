@@ -3,7 +3,7 @@
   "name": "插件管理面板 · Tweak Installer",
   "version": "1.1-zh1",
   "author": "Yaryk007 · 007over汉化",
-  "section": "Yaryk007",
+  "section": "09 系统工具",
   "description": "三击状态栏打开越狱风格插件设置面板，在主屏幕直接查看和管理已装插件开关。",
   "prefs": [
     {

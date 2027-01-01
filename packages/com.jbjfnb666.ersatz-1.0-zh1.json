@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
   "description": "按“旧文字=>新文字”规则替换 SpringBoard 标签和按钮标题中的文字。",
-  "section": "jbjfnb666",
+  "section": "09 系统工具",
   "prefs": [
     {
       "key": "enabled",

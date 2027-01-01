@@ -3,8 +3,8 @@
   "name": "UG 漂浮标志 · UG Float",
   "version": "0.5.0-zh1",
   "author": "UG 404 · 007over汉化",
-  "description": "真实 UG 标志在屏幕上左右漂浮移动。",
-  "section": "UG 404",
+  "description": "⚠️实验性 · 真实 UG 标志在屏幕上左右漂浮移动。",
+  "section": "11 趣味娱乐",
   "prefs": [
     {
       "key": "size",

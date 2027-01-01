@@ -3,8 +3,8 @@
   "name": "应用数据查看（应用内） · AppData (in-app)",
   "version": "1.1-zh2",
   "author": "blueskycrb (AppData by Fouad Raheb) · 007over汉化",
-  "description": "在目标应用右侧边缘添加 AD 按钮，点击查看 Bundle ID、版本及容器路径，并可复制 ID 或清理缓存与临时文件夹。",
-  "section": "blueskycrb",
+  "description": "⚠️注意 · 在目标应用右侧边缘添加 AD 按钮，点击查看 Bundle ID、版本及容器路径，并可复制 ID 或清理缓存与临时文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+  "section": "09 系统工具",
   "app": "*",
   "prefs": [
     {

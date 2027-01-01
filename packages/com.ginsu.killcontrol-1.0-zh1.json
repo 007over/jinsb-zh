@@ -3,8 +3,8 @@
   "name": "一键杀后台 · KillControl",
   "version": "1.0-zh1",
   "author": "Ginsu、jbjfnb666 · 007over汉化",
-  "description": "在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。",
-  "section": "jbjfnb666",
+  "description": "在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。（同类「一键关闭全部」4 选 1，勿同时启用）",
+  "section": "04 程序坞与多任务",
   "prefs": [
     {
       "key": "swipeDown",

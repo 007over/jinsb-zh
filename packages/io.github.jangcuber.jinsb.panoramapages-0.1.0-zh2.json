@@ -2,8 +2,8 @@
   "id": "io.github.jangcuber.jinsb.panoramapages",
   "name": "全景壁纸翻页 · PanoramaPages",
   "version": "0.1.0-zh2",
-  "description": "主屏幕背景随页面切换移动，形成全景效果（未经真机验证）。",
-  "section": "jangcuber",
+  "description": "主屏幕背景随页面切换移动，形成全景效果（未经真机验证）。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
+  "section": "03 主屏幕",
   "prefs": [
     {
       "kind": "slider",

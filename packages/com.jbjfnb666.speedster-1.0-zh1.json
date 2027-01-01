@@ -3,8 +3,8 @@
   "name": "动画加速 · Speedster (script port)",
   "version": "1.0-zh1",
   "author": "jbjfnb666 · 007over汉化",
-  "description": "缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。",
-  "section": "jbjfnb666",
+  "description": "缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。（同类「动画速度」5 选 1，勿同时启用）",
+  "section": "10 外观动画",
   "prefs": [
     {
       "key": "enabled",

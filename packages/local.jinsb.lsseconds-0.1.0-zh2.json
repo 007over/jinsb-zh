@@ -2,8 +2,8 @@
   "id": "local.jinsb.lsseconds",
   "name": "锁屏秒数 · LSSeconds",
   "version": "0.1.0-zh2",
-  "description": "在锁屏与状态栏显示秒数，未经真机验证。",
-  "section": "jangcuber",
+  "description": "⚠️实验性 · 在锁屏与状态栏显示秒数，未经真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+  "section": "01 状态栏与灵动岛",
   "prefs": [
     {
       "kind": "switch",
