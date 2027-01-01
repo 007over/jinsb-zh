@@ -3,8 +3,8 @@
   "name": "微信净化精简版 · WCRefine Lite",
   "version": "0.2.3-zh1",
   "author": "君临 · 007over汉化",
-  "description": "WCRefine 轻量版（jinsb 适配）：自动注册进 WCPluginsMgr 插件收纳，同时提供微信「设置」页入口与原生开关/滑块 UI，支持防撤回、朋友圈/小程序/视频号去广告、头像圆角。",
-  "section": "君临",
+  "description": "WCRefine 轻量版：微信防撤回、朋友圈/小程序/视频号去广告、头像圆角。",
+  "section": "06 应用增强 · 微信",
   "app": "com.tencent.xin",
   "prefs": [
     {

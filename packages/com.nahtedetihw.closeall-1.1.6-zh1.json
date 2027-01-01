@@ -3,8 +3,8 @@
   "name": "一键关闭全部 · CloseAll",
   "version": "1.1.6-zh1",
   "author": "ETHN (nahtedetihw) · port for jinsb、urzex-cool · 007over汉化",
-  "section": "urzex-cool",
-  "description": "在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。",
+  "section": "04 程序坞与多任务",
+  "description": "在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。（同类「一键关闭全部」4 选 1，勿同时启用）",
   "prefs": [
     {
       "key": "buttonTitle",

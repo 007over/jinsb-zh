@@ -4,7 +4,7 @@
   "version": "0.1.0-zh1",
   "author": "Jamie · 007over汉化",
   "description": "让屏幕边缘与底部小白条流动彩色渐变，支持自定义配色、宽度、内缩、柔光与独立速度。",
-  "section": "Jamie",
+  "section": "10 外观动画",
   "prefs": [
     {
       "kind": "note",

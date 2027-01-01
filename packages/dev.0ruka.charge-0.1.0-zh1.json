@@ -4,7 +4,7 @@
   "version": "0.1.0-zh1",
   "author": "Jamie · 007over汉化",
   "description": "插上充电器时播放全屏电量动画（液体、圆环、脉冲三种风格），结束后自动淡出。",
-  "section": "Jamie",
+  "section": "10 外观动画",
   "prefs": [
     {
       "kind": "note",

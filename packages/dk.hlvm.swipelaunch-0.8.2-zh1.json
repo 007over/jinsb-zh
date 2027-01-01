@@ -4,7 +4,7 @@
   "version": "0.8.2-zh1",
   "author": "HLVM · 007over汉化",
   "description": "在主屏幕图标上上滑打开第二个应用，编辑模式下点按图标进行选择。",
-  "section": "HLVM",
+  "section": "08 效率与手势",
   "prefs": [
     {
       "kind": "note",

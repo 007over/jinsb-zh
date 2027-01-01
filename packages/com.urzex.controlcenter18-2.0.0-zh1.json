@@ -3,8 +3,8 @@
   "name": "iOS 18 风格控制中心 · ControlCenter18",
   "version": "2.0.0-zh1",
   "author": "urzex-cool · iOS 18 Control Center for jinsb · 007over汉化",
-  "section": "urzex-cool",
-  "description": "在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。",
+  "section": "05 控制中心",
+  "description": "在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。（同类「控制中心样式」9 选 1，勿同时启用）",
   "prefs": [
     {
       "key": "style",

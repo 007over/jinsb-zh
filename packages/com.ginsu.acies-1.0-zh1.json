@@ -4,7 +4,7 @@
   "version": "1.0-zh1",
   "author": "Ginsu、jbjfnb666 · 007over汉化",
   "description": "全新锁屏媒体播放器，在独立卡片上显示封面、标题、艺人、进度与播放控制。",
-  "section": "jbjfnb666",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "key": "showArtwork",

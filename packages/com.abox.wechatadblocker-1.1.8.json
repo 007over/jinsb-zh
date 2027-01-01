@@ -3,8 +3,8 @@
   "name": "微信去广告 (WeChat Ad Blocker)",
   "version": "1.1.8",
   "author": "abox.plus、cz2028",
-  "description": "由 FuckWeChatAdBlocker.dylib 移植的 jinsb 脚本：公众号与 WebView 广告事件/JS 桥接、朋友圈品牌时刻 (BrandTL / MagicAd)、广告数据缓存与统计、视频号广告、开屏广告，并绕过越狱/调试/Hook 检测。",
-  "section": "cz2028",
+  "description": "微信公众号、朋友圈、视频号与开屏广告拦截。",
+  "section": "06 应用增强 · 微信",
   "app": "com.tencent.xin",
   "prefs": [
     {

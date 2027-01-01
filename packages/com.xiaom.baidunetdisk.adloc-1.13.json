@@ -3,8 +3,8 @@
   "name": "百度网盘去广告+虚拟定位",
   "version": "1.13",
   "author": "小m",
-  "description": "百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
-  "section": "小m",
+  "description": "百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.baidu.netdisk）",
+  "section": "06 应用增强 · 其他应用",
   "app": "com.baidu.netdisk",
   "prefs": [
     {

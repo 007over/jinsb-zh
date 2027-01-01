@@ -3,8 +3,8 @@
   "name": "主题引擎 · SnowBoard",
   "version": "2.0.6-zh1",
   "author": "SparkDev · port for jinsb、urzex-cool · 007over汉化",
-  "section": "urzex-cool",
-  "description": "SnowBoard 2.0.6 主题引擎移植版，从网页地址或主题 deb 读取图标、遮罩、程序坞等素材并应用到主屏幕。",
+  "section": "10 外观动画",
+  "description": "SnowBoard 2.0.6 主题引擎移植版，从网页地址或主题 deb 读取图标、遮罩、程序坞等素材并应用到主屏幕。（同类「飘雪」3 选 1，勿同时启用）",
   "prefs": [
     {
       "key": "themeURL",

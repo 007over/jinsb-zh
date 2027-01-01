@@ -4,7 +4,7 @@
   "version": "0.1.0-zh1",
   "author": "Jamie · 007over汉化",
   "description": "收到通知横幅或锁屏通知时，沿屏幕圆角边缘跑出该 App 图标主题色的流光特效（致敬 3Edgy5Me）。",
-  "section": "Jamie",
+  "section": "02 锁屏与通知",
   "prefs": [
     {
       "kind": "note",
