@@ -1,16 +1,16 @@
 {
   "name": "控制中心方圆角 · CCSquircle · 007over汉化",
-  "description": "⚠️实验性 · 让控制中心模块更方正但保留圆角，接近 iOS 18 观感。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "description": "⚠️实验性 · 让控制中心模块更方正但保留圆角，接近 iOS 18 观感。（同类「控制中心样式」11 选 1，勿同时启用）",
   "packages": [
     {
       "id": "com.houdini27.ccsquircle",
       "name": "控制中心方圆角 · CCSquircle",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
-      "description": "⚠️实验性 · 让控制中心模块更方正但保留圆角，接近 iOS 18 观感。（同类「控制中心样式」9 选 1，勿同时启用）",
+      "description": "⚠️实验性 · 让控制中心模块更方正但保留圆角，接近 iOS 18 观感。（同类「控制中心样式」11 选 1，勿同时启用）",
       "section": "05 控制中心",
-      "file": "../packages/com.houdini27.ccsquircle-1.0-zh1.json",
-      "sha256": "8c8469b9e9e7f85afde44066abd5dfc288ae28baa07001035345adc029122fe5"
+      "file": "../packages/com.houdini27.ccsquircle-1.0-zh1.json?v=4c70aa2c",
+      "sha256": "4c70aa2ce90a80917284c2f907faca6ddb35d833f7e20640115dfcbb65d6d8e7"
     }
   ]
 }

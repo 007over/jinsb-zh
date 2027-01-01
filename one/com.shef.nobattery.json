@@ -9,7 +9,7 @@
       "author": "Shef · 007over汉化",
       "description": "隐藏状态栏电池图标，百分比保留。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.shef.nobattery-1.0-zh1.json",
+      "file": "../packages/com.shef.nobattery-1.0-zh1.json?v=a6b93f9d",
       "sha256": "a6b93f9d4abf2f0ed0f6fbb4107d6276eeb8cd64be5010bb33fcf19c4b8668be"
     }
   ]

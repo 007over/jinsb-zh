@@ -9,7 +9,7 @@
       "author": "rmorozovs15 · 007over汉化",
       "description": "⚠️实验性 · 调整 App 切换器卡片圆角的实验性视觉适配。（同类「多任务卡片」7 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/local.aion.native-1.1-zh1.json",
+      "file": "../packages/local.aion.native-1.1-zh1.json?v=677b817d",
       "sha256": "677b817d23512dcc430a9b9ed805c909925e40d137004792b81367b132d162f3"
     }
   ]

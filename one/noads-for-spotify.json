@@ -9,7 +9,7 @@
       "author": "jinsbTweaks、yedhu-afk · 007over汉化",
       "description": "⚠️实验性 · 实验性：过滤 Spotify 部分广告域名，可选前台静音已识别广告，部分广告仍会播放。",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/noads-for-spotify-0.1-zh1.json",
+      "file": "../packages/noads-for-spotify-0.1-zh1.json?v=1c9ab057",
       "sha256": "1c9ab05790fcd4d92529bf6f7dc11b2f5294deb575d4306cb258e6e885a1d8b8"
     }
   ]

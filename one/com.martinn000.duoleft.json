@@ -9,7 +9,7 @@
       "author": "elixss、martinn000 · 007over汉化",
       "description": "⚠️Duo 专属 · 仅 iPhone Duo。把闭合手机的 Dock、状态区、主屏幕布局、锁屏快捷按钮和 App 控件移到左侧（通知移到右侧）；灵动岛保持原位，App 内和锁屏隐藏状态区。双击另一侧边缘切换左右。",
       "section": "08 效率与手势",
-      "file": "../packages/com.martinn000.duoleft-0.7.0-zh1.json",
+      "file": "../packages/com.martinn000.duoleft-0.7.0-zh1.json?v=6b0199f5",
       "sha256": "6b0199f554acc3dbb77956dbfc463c3c73024db88cdbe901d44c08f569f61651"
     }
   ]

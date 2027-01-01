@@ -9,7 +9,7 @@
       "author": "Ryan Nair、kyuuriq197",
       "description": "⚠️实验性 · 知乎列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.ajie.cask3.zhihu-1.0.6.json",
+      "file": "../packages/com.ajie.cask3.zhihu-1.0.6.json?v=8b7e2c0f",
       "sha256": "8b7e2c0f956e56b3e3d138d61b4c3ec714c16dea68c1391ea3c96138ca97acda"
     }
   ]

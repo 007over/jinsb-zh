@@ -9,7 +9,7 @@
       "author": "Cyanide · 007over汉化",
       "description": "缩放主屏幕与 Dock 图标，并增加纵向间距（使用 SpringBoard 布局配置）。",
       "section": "03 主屏幕",
-      "file": "../packages/com.cyanide.homelayout-1.0.0-zh1.json",
+      "file": "../packages/com.cyanide.homelayout-1.0.0-zh1.json?v=b0d0df79",
       "sha256": "b0d0df794a3d6408a41f45d5b5581178aec792f0ce93ac3ef0efed2623682387"
     }
   ]

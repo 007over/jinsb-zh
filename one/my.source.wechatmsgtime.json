@@ -1,0 +1,16 @@
+{
+  "name": "消息时间",
+  "description": "在微信聊天中每条消息的头像下方或上方显示发送时间，格式为 HH:MM:SS（时:分:秒）。",
+  "packages": [
+    {
+      "id": "my.source.wechatmsgtime",
+      "name": "消息时间",
+      "version": "1.2.2",
+      "author": "QQ127",
+      "description": "在微信聊天中每条消息的头像下方或上方显示发送时间，格式为 HH:MM:SS（时:分:秒）。",
+      "section": "06 应用增强 · 微信",
+      "file": "../packages/my.source.wechatmsgtime-1.2.2.json?v=6dc09db1",
+      "sha256": "6dc09db1e77905d4d9e9ac4c204b9a75eec9f6fc5a71f5b6b3f93373268cf74b"
+    }
+  ]
+}

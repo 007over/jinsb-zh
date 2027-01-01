@@ -9,7 +9,7 @@
       "author": "EPHS",
       "description": "屏蔽小红书开屏广告、首页/发现信息流广告、视频流与中插广告、搜索结果广告及评论区广告，各项支持独立开关。",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.ephs.xhsnoads-1.0.2.json",
+      "file": "../packages/com.ephs.xhsnoads-1.0.2.json?v=fb082fff",
       "sha256": "fb082fffd6c2e20536141a1e6c720a03d8f61778636fa916ddb4db4a17a7ab5c"
     }
   ]

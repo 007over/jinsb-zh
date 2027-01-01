@@ -9,7 +9,7 @@
       "author": "Jond_ie · 007over汉化",
       "description": "程序坞最多放六个应用，旁边带最近使用与 App 资源库，像 iPad 一样。仅主屏幕。源自 nahtedetihw 的 FloatingDockXVI 创意。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.johndie.floatingdock-1.1.0-zh1.json",
+      "file": "../packages/com.johndie.floatingdock-1.1.0-zh1.json?v=0441870e",
       "sha256": "0441870ee9b0a14a476fbff8e2253a9c9b7f79345c68766deec5e998a7b9d646"
     }
   ]

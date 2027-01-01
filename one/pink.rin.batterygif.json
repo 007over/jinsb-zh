@@ -1,16 +1,16 @@
 {
   "name": "电池 GIF 动画 · BatteryGIF · 007over汉化",
-  "description": "⚠️注意 · 在电池图标显示 GIF 动画，随图标在灵动岛旁移动。支持内置列表、网址或自选文件。AGPL-3.0，基于 Terminus（GPL-3.0）。源代码：https://github.com/SimplyRin/BatteryGIF（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "description": "⚠️注意 · 在电池图标显示 GIF 动画，随图标在灵动岛旁移动。支持内置列表、网址或自选文件。AGPL-3.0，基于 Terminus（GPL-3.0）。源代码：https://github.com/SimplyRin/BatteryGIF（同类「电池变色/样式」12 选 1，勿同时启用）",
   "packages": [
     {
       "id": "pink.rin.batterygif",
       "name": "电池 GIF 动画 · BatteryGIF",
       "version": "1.0.0-zh1",
       "author": "SimplyRin · 007over汉化",
-      "description": "⚠️注意 · 在电池图标显示 GIF 动画，随图标在灵动岛旁移动。支持内置列表、网址或自选文件。AGPL-3.0，基于 Terminus（GPL-3.0）。源代码：https://github.com/SimplyRin/BatteryGIF（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "description": "⚠️注意 · 在电池图标显示 GIF 动画，随图标在灵动岛旁移动。支持内置列表、网址或自选文件。AGPL-3.0，基于 Terminus（GPL-3.0）。源代码：https://github.com/SimplyRin/BatteryGIF（同类「电池变色/样式」12 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/pink.rin.batterygif-1.0.0-zh1.json",
-      "sha256": "958cc58baf196ea4bf563f41b092ec7e848c641a7ae421f654ec045136b8a77f"
+      "file": "../packages/pink.rin.batterygif-1.0.0-zh1.json?v=0710557a",
+      "sha256": "0710557a3097accf24643ec3299cf8077bb25d2e1f951b9803e104719229b276"
     }
   ]
 }

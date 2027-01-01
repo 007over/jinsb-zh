@@ -9,7 +9,7 @@
       "author": "Lober26 · 007over汉化",
       "description": "将电量、Wi-Fi 和蜂窝信号整合到状态栏右侧。可调整与灵动岛间距或锁定位置。受 34306 的 DuoBar 启发；一次仅启用一种样式。（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.lober26.duobar.capsule-1.1.0-zh1.json",
+      "file": "../packages/com.lober26.duobar.capsule-1.1.0-zh1.json?v=23940274",
       "sha256": "2394027422171106ccf33c10a8ed80b6cce90bec49a06939b1b2a845c95c5287"
     }
   ]

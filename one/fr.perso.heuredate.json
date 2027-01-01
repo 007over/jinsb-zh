@@ -9,7 +9,7 @@
       "author": "YV5B0 · 007over汉化",
       "description": "在状态栏时间下方显示中文日期，各 App 中大小保持一致，可替代 2nd 与 2nd Clock Fix。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/fr.perso.heuredate-1.0.1-zh1.json",
+      "file": "../packages/fr.perso.heuredate-1.0.1-zh1.json?v=1130ed46",
       "sha256": "1130ed46d3da1d5d8f3569b2a9f91f84b04da4ff07577b4e29e6e5d78d2d496d"
     }
   ]

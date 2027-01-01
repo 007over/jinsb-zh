@@ -9,7 +9,7 @@
       "author": "mingzi88066",
       "description": "去除驾校一点通的开屏广告（含启动期、热启动与回前台）。合并了 DriveADBlock 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.jiaxiao.driveAPP）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.mingzi.jinsb.drive-1.0.json",
+      "file": "../packages/com.mingzi.jinsb.drive-1.0.json?v=a963f41f",
       "sha256": "a963f41f13a18a15fade449f05076647fff50d3bf79d96da0db78b4e44706ad9"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 隐藏主屏幕与 Dock 图标上的红色通知角标。（同类「隐藏角标」4 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.houdini27.nobadges-1.0-zh1.json",
+      "file": "../packages/com.houdini27.nobadges-1.0-zh1.json?v=ce5bb074",
       "sha256": "ce5bb0747a0996b0aec0cbeca7dd83889f8387494ef3e6570c3a5d7314e7c39b"
     }
   ]

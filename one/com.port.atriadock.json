@@ -9,7 +9,7 @@
       "author": "port · 007over汉化",
       "description": "在此设置 Atria 程序坞的列数、图标大小、间距与边距，替代其易崩溃的编辑器。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.port.atriadock-1.2-zh1.json",
+      "file": "../packages/com.port.atriadock-1.2-zh1.json?v=d18f684f",
       "sha256": "d18f684fdf3e58daf441a76ce7b88796a650001fed155001738e803594ce4d26"
     }
   ]

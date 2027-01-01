@@ -9,7 +9,7 @@
       "author": "ported from RomashkaTea · 007over汉化",
       "description": "实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。（同类「动画速度」5 选 1，勿同时启用）",
       "section": "10 外观动画",
-      "file": "../packages/com.port.fluidity-1.4-zh1.json",
+      "file": "../packages/com.port.fluidity-1.4-zh1.json?v=5ec7d3ca",
       "sha256": "5ec7d3cac8eede71fbc71b0f8590a37c7a1d83e140f7d8e6bda8c033fb8dfde1"
     }
   ]

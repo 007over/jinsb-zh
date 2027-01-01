@@ -1,16 +1,16 @@
 {
   "name": "微信防撤回 · 007over汉化",
-  "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示（同类「微信防撤回」4 选 1，勿同时启用）",
+  "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示（同类「微信防撤回」5 选 1，勿同时启用）",
   "packages": [
     {
       "id": "com.jaxson.wx.antirecall",
       "name": "微信防撤回",
       "version": "1.1.0",
       "author": "Jaxson",
-      "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示（同类「微信防撤回」4 选 1，勿同时启用）",
+      "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示（同类「微信防撤回」5 选 1，勿同时启用）",
       "section": "06 应用增强 · 微信",
-      "file": "../packages/com.jaxson.wx.antirecall-1.1.0.json",
-      "sha256": "61fc4b80e7516ccc115ab6329a84e0ecc0a37dd1fa26bc6e3beaec7a5584eb2b"
+      "file": "../packages/com.jaxson.wx.antirecall-1.1.0.json?v=c1bb2d71",
+      "sha256": "c1bb2d71e4c08b072d8bbe89d652113351d315c82b16c645d5ed38cb3a65b38f"
     }
   ]
 }

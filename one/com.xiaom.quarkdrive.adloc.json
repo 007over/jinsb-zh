@@ -9,7 +9,7 @@
       "author": "小m",
       "description": "夸克网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.quark.clouddrive）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.xiaom.quarkdrive.adloc-1.13.json",
+      "file": "../packages/com.xiaom.quarkdrive.adloc-1.13.json?v=f28d47b3",
       "sha256": "f28d47b3f6880e1297c887389ab067bcb353d396dba47b6b373870de354788ea"
     }
   ]

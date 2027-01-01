@@ -1,0 +1,16 @@
+{
+  "name": "Dock 漂移动效 · Drift · 007over汉化",
+  "description": "⚠️实验性 · 受 Drift 启发的 Dock 运动与边缘效果，不增加 Dock 图标容量。",
+  "packages": [
+    {
+      "id": "com.houdini27.drift",
+      "name": "Dock 漂移动效 · Drift",
+      "version": "0.1-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · 受 Drift 启发的 Dock 运动与边缘效果，不增加 Dock 图标容量。",
+      "section": "04 程序坞与多任务",
+      "file": "../packages/com.houdini27.drift-0.1-zh1.json?v=a58032c0",
+      "sha256": "a58032c0075b24213234e66a7da1768d6acc7a5687c6b182fbf24cdb2e423b10"
+    }
+  ]
+}

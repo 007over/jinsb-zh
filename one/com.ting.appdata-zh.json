@@ -9,7 +9,7 @@
       "author": "ZYN、ting · 007over汉化",
       "description": "⚠️注意 · AppData 中文版（原作 ZYN）：长按应用图标弹出管理面板，可更新角标、清除数据、重置权限、卸载，查看版本、容器与 App 群组。（与 ZYN 版「AppData 应用数据」功能相同，二选一）",
       "section": "09 系统工具",
-      "file": "../packages/com.ting.appdata-zh-1.2.7-zh1.json",
+      "file": "../packages/com.ting.appdata-zh-1.2.7-zh1.json?v=4c234958",
       "sha256": "4c2349583648791129f0defc3e3b20b72a882d432f6d9d8a4b069de599cbbb1f"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "小m",
       "description": "百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.baidu.netdisk）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.xiaom.baidunetdisk.adloc-1.13.json",
+      "file": "../packages/com.xiaom.baidunetdisk.adloc-1.13.json?v=e4b3a509",
       "sha256": "e4b3a509327d93a2a55fd979c9fc4e381363045a2ef85245de794390e0b28069"
     }
   ]

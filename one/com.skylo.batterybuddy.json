@@ -1,16 +1,16 @@
 {
   "name": "可爱电池表情 · BatteryBuddy · 007over汉化",
-  "description": "在电池图标内显示开心、平静或难过的表情，充电时显示插头。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "description": "在电池图标内显示开心、平静或难过的表情，充电时显示插头。（同类「电池变色/样式」12 选 1，勿同时启用）",
   "packages": [
     {
       "id": "com.skylo.batterybuddy",
       "name": "可爱电池表情 · BatteryBuddy",
       "version": "0.2-zh1",
       "author": "Alexandra、Neil Sardesai · 007over汉化",
-      "description": "在电池图标内显示开心、平静或难过的表情，充电时显示插头。（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "description": "在电池图标内显示开心、平静或难过的表情，充电时显示插头。（同类「电池变色/样式」12 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.skylo.batterybuddy-0.2-zh1.json",
-      "sha256": "64c53bfbef89688e10ed50266b7c115a96bbcd7534b27417ecf58e0cc1dece94"
+      "file": "../packages/com.skylo.batterybuddy-0.2-zh1.json?v=a35c5582",
+      "sha256": "a35c5582eee82a33827c170a6b1cef8af68e08f45f558de2d2a1a50b0bb72a85"
     }
   ]
 }

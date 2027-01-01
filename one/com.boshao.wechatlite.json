@@ -9,7 +9,7 @@
       "author": "boshao1996 · 007over汉化",
       "description": "5 个功能：防撤回（默认关，待核）、广告净化、头像圆角、全局圆角、发送文字红色。类名多为候选，注入后看 jinsb 日志核对哪项生效。",
       "section": "06 应用增强 · 微信",
-      "file": "../packages/com.boshao.wechatlite-0.3-zh1.json",
+      "file": "../packages/com.boshao.wechatlite-0.3-zh1.json?v=df1d7cf5",
       "sha256": "df1d7cf500147761f45031e891684f40da9a94b53e29b7adb61bd863804caf71"
     }
   ]

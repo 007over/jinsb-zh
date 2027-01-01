@@ -9,7 +9,7 @@
       "author": "elixss · 007over汉化",
       "description": "相机控制按键的单击、双击、三击可分别设为操作按钮动作（如快捷指令）、手电筒、相机或静音模式，锁屏和熄屏时也可用。（同类「相机键动作」5 选 1，勿同时启用）",
       "section": "08 效率与手势",
-      "file": "../packages/io.github.elixss.cameraclick-1.0-zh1.json",
+      "file": "../packages/io.github.elixss.cameraclick-1.0-zh1.json?v=720eb7fa",
       "sha256": "720eb7fac4b4a457fdbb5d5e9b798716226ffb17e53f53a33cd649524af9823a"
     }
   ]

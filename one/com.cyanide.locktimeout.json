@@ -9,7 +9,7 @@
       "author": "Cyanide · 007over汉化",
       "description": "延长锁屏闲置时间，屏幕更晚变暗或熄灭；需注销（respring）生效。",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.cyanide.locktimeout-1.0.0-zh1.json",
+      "file": "../packages/com.cyanide.locktimeout-1.0.0-zh1.json?v=75a15b1a",
       "sha256": "75a15b1a50fe0c17f298ff117501c43121ff135184fc7cbc1a6c8a69e01d1abc"
     }
   ]

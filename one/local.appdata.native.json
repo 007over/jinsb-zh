@@ -9,7 +9,7 @@
       "author": "rmorozovs15 · 007over汉化",
       "description": "⚠️实验性 · 在主屏幕添加快捷方式，用于复制应用数据容器路径（实验性）。（同类「AppData 应用数据」8 选 1，勿同时启用）",
       "section": "09 系统工具",
-      "file": "../packages/local.appdata.native-1.1-zh2.json",
+      "file": "../packages/local.appdata.native-1.1-zh2.json?v=7133ab71",
       "sha256": "7133ab714efa0495afdca98bb65e9ec7ba61156bcfc2077acf09fb759a632c19"
     }
   ]

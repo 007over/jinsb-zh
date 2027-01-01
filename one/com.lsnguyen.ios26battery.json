@@ -1,0 +1,16 @@
+{
+  "name": "iOS 26 电池图标 · iOS 26 Battery · 007over汉化",
+  "description": "iOS 27 上显示 iOS 26 样式电池图标：带电池帽的描边、填充比例、内部百分比，充电/低电量模式/低电量有不同颜色。经作者许可移植。（同类「电池变色/样式」12 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.lsnguyen.ios26battery",
+      "name": "iOS 26 电池图标 · iOS 26 Battery",
+      "version": "1.0.1-zh1",
+      "author": "LSNguyen · 007over汉化",
+      "description": "iOS 27 上显示 iOS 26 样式电池图标：带电池帽的描边、填充比例、内部百分比，充电/低电量模式/低电量有不同颜色。经作者许可移植。（同类「电池变色/样式」12 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.lsnguyen.ios26battery-1.0.1-zh1.json?v=1fb9de95",
+      "sha256": "1fb9de95a3781b6accd5bb654022ac57f0db35702f8da1c831a9051f19c283b6"
+    }
+  ]
+}

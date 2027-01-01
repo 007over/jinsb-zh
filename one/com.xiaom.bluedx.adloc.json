@@ -9,7 +9,7 @@
       "author": "小m",
       "description": "Blued X 去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.danlan.xiaolan）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.xiaom.bluedx.adloc-3.10.json",
+      "file": "../packages/com.xiaom.bluedx.adloc-3.10.json?v=56a3866c",
       "sha256": "56a3866c1e0e9e12c258dc8ce34b3bb04d19c587e28ee42587aedb33e7a56466"
     }
   ]

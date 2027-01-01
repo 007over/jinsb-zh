@@ -9,7 +9,7 @@
       "author": "Yan · 007over汉化",
       "description": "⚠️注意 · 只去掉主屏幕小组件底部的名称，不影响控制中心和 App 图标。无设置，启用就生效，关闭即恢复。",
       "section": "03 主屏幕",
-      "file": "../packages/com.yan.hidewidgetlabels-1.0.4-zh1.json",
+      "file": "../packages/com.yan.hidewidgetlabels-1.0.4-zh1.json?v=820b6da7",
       "sha256": "820b6da7d562d02d9128cbabf9c790c5d87a970dc174b62871a4f729871f0d53"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "HLVM · 007over汉化",
       "description": "在主屏幕图标上上滑打开第二个应用，编辑模式下点按图标进行选择。",
       "section": "08 效率与手势",
-      "file": "../packages/dk.hlvm.swipelaunch-0.8.2-zh1.json",
+      "file": "../packages/dk.hlvm.swipelaunch-0.8.2-zh1.json?v=121d218f",
       "sha256": "121d218f80aa9bdb3690b48667111b4def4a0d1715a08082d4f9bc393b604e22"
     }
   ]

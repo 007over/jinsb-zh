@@ -9,7 +9,7 @@
       "author": "Jamie · 007over汉化",
       "description": "插上充电器时播放全屏电量动画（液体、圆环、脉冲三种风格），结束后自动淡出。",
       "section": "10 外观动画",
-      "file": "../packages/dev.0ruka.charge-0.1.0-zh1.json",
+      "file": "../packages/dev.0ruka.charge-0.1.0-zh1.json?v=ad47238b",
       "sha256": "ad47238b43f7f23f7c1a23ed142795d4789c4134ed1197b32dc9fe14074850ec"
     }
   ]

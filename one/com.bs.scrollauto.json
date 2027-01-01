@@ -9,7 +9,7 @@
       "author": "BS · 007over汉化",
       "description": "⚠️实验性 · 全系统悬浮小按钮，点一下页面自动向下滚动，再点停止，设置里也能用，实验性，GPL-3.0。",
       "section": "08 效率与手势",
-      "file": "../packages/com.bs.scrollauto-2.3.0-zh1.json",
+      "file": "../packages/com.bs.scrollauto-2.3.0-zh1.json?v=3b880391",
       "sha256": "3b8803917a7e3b1971794602ec246bf1b1a07d119ed6d858883d1328275c01de"
     }
   ]

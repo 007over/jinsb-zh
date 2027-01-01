@@ -9,7 +9,7 @@
       "author": "Jond_ie · 007over汉化",
       "description": "去掉程序坞图标背后的玻璃底板。可与 Floating Dock 悬浮程序坞配合使用。（同类「Dock 背景透明」8 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.johndie.nodockbackground-1.0.0-zh1.json",
+      "file": "../packages/com.johndie.nodockbackground-1.0.0-zh1.json?v=b2764dd4",
       "sha256": "b2764dd43daa43a9ad84b897d2d2d24ac654db9e5e00b0266b83a94f369c1f80"
     }
   ]

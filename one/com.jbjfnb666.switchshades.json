@@ -9,7 +9,7 @@
       "author": "jbjfnb666 · 007over汉化",
       "description": "为多任务切换器卡片添加半透明彩色覆层，色调由卡片哈希决定。（同类「多任务卡片」7 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.jbjfnb666.switchshades-1.0-zh1.json",
+      "file": "../packages/com.jbjfnb666.switchshades-1.0-zh1.json?v=27e07519",
       "sha256": "27e075191a1f34c0a121d4d7d8c47c25ebc7962268624417519288775cd512b4"
     }
   ]

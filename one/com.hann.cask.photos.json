@@ -9,7 +9,7 @@
       "author": "Hann · 007over汉化",
       "description": "为 Photos 照片 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.hann.cask.photos-1.0-zh1.json",
+      "file": "../packages/com.hann.cask.photos-1.0-zh1.json?v=a30baeac",
       "sha256": "a30baeaceebe4a7129378583f70ae6ed59b9be6646dc6cc304feb8cad1bb3e24"
     }
   ]

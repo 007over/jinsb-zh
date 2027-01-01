@@ -9,7 +9,7 @@
       "author": "F1Z · 007over汉化",
       "description": "在状态栏中用圆弧显示电量，中央显示 Wi-Fi 信号或蜂窝网络类型。单卡显示一排信号点，双卡显示两排。请一次只启用一种样式。设计灵感来自 34306 的 DuoBar。（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.xiemu.duobar-1.1.20-zh1.json",
+      "file": "../packages/com.xiemu.duobar-1.1.20-zh1.json?v=359c1591",
       "sha256": "359c1591f8c46a6154b62557576007fcb8bec8c2cbc15573f49177a9005a2388"
     }
   ]

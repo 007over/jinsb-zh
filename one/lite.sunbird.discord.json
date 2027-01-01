@@ -9,7 +9,7 @@
       "author": "Unofficial、Sunbird (EUPL-1.2)、stackrainbow · 007over汉化",
       "description": "⚠️实验性 · 集成 Sunbird 的链接清理、嵌入修复和去触觉反馈，关闭原生客户端遥测，并带实验性静默输入。",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/lite.sunbird.discord-1.2-zh1.json",
+      "file": "../packages/lite.sunbird.discord-1.2-zh1.json?v=9fdca70c",
       "sha256": "9fdca70c85b1de3f9b3883fe450c6b5b970c19288ca1789ba9c86c5945ebef49"
     }
   ]

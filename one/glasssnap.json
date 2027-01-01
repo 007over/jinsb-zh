@@ -9,7 +9,7 @@
       "author": "Cue · 007over汉化",
       "description": "MilkyWay 窗口吸附与 Liquid Glass 标题栏；等待类加载并验证方法后安装 hooks。",
       "section": "08 效率与手势",
-      "file": "../packages/glasssnap-0.1.1-zh1.json",
+      "file": "../packages/glasssnap-0.1.1-zh1.json?v=c17a4876",
       "sha256": "c17a48764032bacbb234fbb4a86e755b8f5cf9a9e7c6c36d1dd5ac8740d5defe"
     }
   ]

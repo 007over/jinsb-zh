@@ -9,7 +9,7 @@
       "author": "m3trika · 007over汉化",
       "description": "让主屏幕、文件夹内和 Dock 中的 App 图标与文件夹变圆。（同类「图标形状/圆角」7 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.m3trika.roundicons-1.7.0-zh1.json",
+      "file": "../packages/com.m3trika.roundicons-1.7.0-zh1.json?v=aee8b2fb",
       "sha256": "aee8b2fbc5d2feb26ae66f06c973d5a0b010970e3e6eabfe43ed37331347ec59"
     }
   ]

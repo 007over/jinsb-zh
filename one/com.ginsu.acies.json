@@ -9,7 +9,7 @@
       "author": "Ginsu、jbjfnb666 · 007over汉化",
       "description": "全新锁屏媒体播放器，在独立卡片上显示封面、标题、艺人、进度与播放控制。",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.ginsu.acies-1.0-zh1.json",
+      "file": "../packages/com.ginsu.acies-1.0-zh1.json?v=3e4647d9",
       "sha256": "3e4647d98e178323a5343ca63f3008714f43bf523882bec359b43e7db79ca878"
     }
   ]

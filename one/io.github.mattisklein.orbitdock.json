@@ -9,7 +9,7 @@
       "author": "mattisklein · 007over汉化",
       "description": "⚠️实验性 · 滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/io.github.mattisklein.orbitdock-0.1.1-zh1.json",
+      "file": "../packages/io.github.mattisklein.orbitdock-0.1.1-zh1.json?v=bfa20b5b",
       "sha256": "bfa20b5b35e6f75a003f694e7de2a752fff6b48c1756124c6ba70be71a8844c6"
     }
   ]

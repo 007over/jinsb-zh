@@ -9,7 +9,7 @@
       "author": "Alaaaya · 007over汉化",
       "description": "为应用切换器卡片提供十种样式，可改变圆角、面板颜色、描边、阴影及扇形、堆叠、展开或环形布局。（同类「多任务卡片」7 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.alaaya.switcherstyle-1.3-zh1.json",
+      "file": "../packages/com.alaaya.switcherstyle-1.3-zh1.json?v=f43f90dc",
       "sha256": "f43f90dc1a79d2c7e2f2ea98062cb329fbf1a9ab5a395010fd3cfb4d2e38530e"
     }
   ]

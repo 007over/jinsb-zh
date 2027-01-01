@@ -9,7 +9,7 @@
       "author": "mattisklein · 007over汉化",
       "description": "在「样式」中选用 Dawn 设计，或自行定制时钟、日期与电量，可选通知时间。适用于竖屏 iPhone。（同类「锁屏时钟」16 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/io.github.mattisklein.dawn.display-0.2.3-zh1.json",
+      "file": "../packages/io.github.mattisklein.dawn.display-0.2.3-zh1.json?v=62d86065",
       "sha256": "62d86065982caf4b0f81fffcd679ed5a7611e0e3f38e985737f6fa9f76cad15b"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "xnucade · 007over汉化",
       "description": "低电量时将状态栏时钟变为琥珀色，连接电源时恢复原色。",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/springboardaccents.lowbatteryclock-0.1.1-zh1.json",
+      "file": "../packages/springboardaccents.lowbatteryclock-0.1.1-zh1.json?v=1da1eaee",
       "sha256": "1da1eaeea747daa9de810636c2d02c07585b3ffa5d0524973657bdc1885c4527"
     }
   ]

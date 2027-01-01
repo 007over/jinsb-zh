@@ -9,7 +9,7 @@
       "author": "Shef · 007over汉化",
       "description": "在状态栏用自定义文字替代运营商名称（仿 Zeppelin）。（同类「运营商文字」3 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.shef.carriertext-1.2-zh1.json",
+      "file": "../packages/com.shef.carriertext-1.2-zh1.json?v=4dee30d9",
       "sha256": "4dee30d93b1acef121fdd0dd03bae8a577c3ee3301555c72ee7d639e67e6bc01"
     }
   ]

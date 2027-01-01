@@ -9,7 +9,7 @@
       "author": "F1Z",
       "description": "在 iPhone 上开启 iPad 风格悬浮程序坞（含资源库、位置和左右图标数量控制）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.xiemu.ipaddock-3.1.json",
+      "file": "../packages/com.xiemu.ipaddock-3.1.json?v=c57b089d",
       "sha256": "c57b089d13c1494fe6bff90f143e8cedb4cf0cd5eac33aa40905499c8b352754"
     }
   ]

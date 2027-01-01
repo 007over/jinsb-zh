@@ -9,7 +9,7 @@
       "author": "Ryan Nair、kyuuriq197",
       "description": "⚠️实验性 · 网易云音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.ajie.cask3.netease-1.0.6.json",
+      "file": "../packages/com.ajie.cask3.netease-1.0.6.json?v=ae1c87ae",
       "sha256": "ae1c87aeeba80b637217c5d32c5ca5591e297bf818c8f00f8ecaa9b9a9f7be08"
     }
   ]

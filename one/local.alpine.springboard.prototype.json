@@ -9,7 +9,7 @@
       "author": "rmorozovs15 · 007over汉化",
       "description": "⚠️实验性 · 在 SpringBoard 中请求 Apple TV 的操作样式（非原版 Alpine 插件）。",
       "section": "10 外观动画",
-      "file": "../packages/local.alpine.springboard.prototype-0.2.0-zh1.json",
+      "file": "../packages/local.alpine.springboard.prototype-0.2.0-zh1.json?v=47a5f43c",
       "sha256": "47a5f43c32fecaea3974ee3d65bbf719c78836cad9de275d97ac8e10d8a0ef6b"
     }
   ]

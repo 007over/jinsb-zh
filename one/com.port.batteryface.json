@@ -1,16 +1,16 @@
 {
   "name": "电池变色反色版 · BatteryBuddy (inverted) · 007over汉化",
-  "description": "BatteryBuddy 反色版：电池明亮、表情灰色，可实时调节灰度与背景亮度，使用时请关闭原版。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "description": "BatteryBuddy 反色版：电池明亮、表情灰色，可实时调节灰度与背景亮度，使用时请关闭原版。（同类「电池变色/样式」12 选 1，勿同时启用）",
   "packages": [
     {
       "id": "com.port.batteryface",
       "name": "电池变色反色版 · BatteryBuddy (inverted)",
       "version": "0.3-zh1",
       "author": "skylo、port · 007over汉化",
-      "description": "BatteryBuddy 反色版：电池明亮、表情灰色，可实时调节灰度与背景亮度，使用时请关闭原版。（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "description": "BatteryBuddy 反色版：电池明亮、表情灰色，可实时调节灰度与背景亮度，使用时请关闭原版。（同类「电池变色/样式」12 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.port.batteryface-0.3-zh1.json",
-      "sha256": "57042dc70558fa2131747bf6f099037488de8e785283d5c8bf9554d3ecab569a"
+      "file": "../packages/com.port.batteryface-0.3-zh1.json?v=9e3402b5",
+      "sha256": "9e3402b546aa7e611605b867bf27a3e87b42734336611b7ab9c8c301ffa08926"
     }
   ]
 }

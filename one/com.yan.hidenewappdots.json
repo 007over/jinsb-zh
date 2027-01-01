@@ -9,7 +9,7 @@
       "author": "Yan · 007over汉化",
       "description": "⚠️注意 · 隐藏新 App 圆点：移除 iOS 在新安装和最近更新的 App 名称旁显示的蓝点，并在下次注销之前阻止新的蓝点出现。适配 iOS 27.0.1。",
       "section": "03 主屏幕",
-      "file": "../packages/com.yan.hidenewappdots-1.0.0-zh1.json",
+      "file": "../packages/com.yan.hidenewappdots-1.0.0-zh1.json?v=60aab0d1",
       "sha256": "60aab0d1b5dcef07d7cc4b87f8d51bdef5116c395e0a217cf27854e7d8f38beb"
     }
   ]

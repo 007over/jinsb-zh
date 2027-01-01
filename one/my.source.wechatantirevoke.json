@@ -1,0 +1,16 @@
+{
+  "name": "防撤回提示",
+  "description": "独立插件：对方撤回消息时保留原消息，并在聊天里插入一条居中提示，格式如“张三 在 14:23:05 撤回了：原消息内容”；提示文字颜色可设置。（同类「微信防撤回」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "my.source.wechatantirevoke",
+      "name": "防撤回提示",
+      "version": "1.1.1",
+      "author": "QQ127",
+      "description": "独立插件：对方撤回消息时保留原消息，并在聊天里插入一条居中提示，格式如“张三 在 14:23:05 撤回了：原消息内容”；提示文字颜色可设置。（同类「微信防撤回」5 选 1，勿同时启用）",
+      "section": "06 应用增强 · 微信",
+      "file": "../packages/my.source.wechatantirevoke-1.1.1.json?v=7bcf851d",
+      "sha256": "7bcf851d6b67d850a6c2ed3efa0b495660e6621ef7d1f876b5d7150aa70cec6e"
+    }
+  ]
+}

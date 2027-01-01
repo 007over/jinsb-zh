@@ -9,7 +9,7 @@
       "author": "Hann · 007over汉化",
       "description": "为 App Store 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.hann.cask.appstore-1.0-zh1.json",
+      "file": "../packages/com.hann.cask.appstore-1.0-zh1.json?v=541a0154",
       "sha256": "541a0154e58227d9df078596710605d4053fe93842cff8d17ce149469cb5716f"
     }
   ]

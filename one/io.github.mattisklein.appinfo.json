@@ -9,7 +9,7 @@
       "author": "mattisklein · 007over汉化",
       "description": "⚠️注意 · 在 App 图标上上滑，弹出液态玻璃卡片显示 App 详情、存储占用，以及打开、分享、复制等操作。（同类「AppData 应用数据」8 选 1，勿同时启用）",
       "section": "09 系统工具",
-      "file": "../packages/io.github.mattisklein.appinfo-0.2.1-zh1.json",
+      "file": "../packages/io.github.mattisklein.appinfo-0.2.1-zh1.json?v=61a92df6",
       "sha256": "61a92df61d739d31a383a15f72df9816a142c110ba417235836e9fa261c2b76a"
     }
   ]

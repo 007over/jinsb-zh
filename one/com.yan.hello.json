@@ -9,7 +9,7 @@
       "author": "Yan · 007over汉化",
       "description": "示例插件：加载时在日志里记一行。发布自己的插件时可以删掉它，或照着它改。",
       "section": "09 系统工具",
-      "file": "../packages/com.yan.hello-1.0.1-zh1.json",
+      "file": "../packages/com.yan.hello-1.0.1-zh1.json?v=7bc995f7",
       "sha256": "7bc995f73a3d5e006d2e537bd045533bf4300c46890590cfa6d139df2a8b3325"
     }
   ]

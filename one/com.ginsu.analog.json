@@ -9,7 +9,7 @@
       "author": "Ginsu、jbjfnb666 · 007over汉化",
       "description": "在锁屏上用模拟表盘时钟替代数字时钟。（同类「锁屏时钟」16 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.ginsu.analog-1.0-zh1.json",
+      "file": "../packages/com.ginsu.analog-1.0-zh1.json?v=27d477c0",
       "sha256": "27d477c016dad23eff3a8a6fda96d83825bb4525a6ad9f1f8abd3e82622972f5"
     }
   ]

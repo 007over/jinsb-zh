@@ -1,0 +1,16 @@
+{
+  "name": "角标文字化 · BadgeWords · 007over汉化",
+  "description": "把红色数字角标换成文字：图标下方名称变成「3 封邮件」这类说法，可按 App 自定义量词。",
+  "packages": [
+    {
+      "id": "com.jzmxl.badgewords",
+      "name": "角标文字化 · BadgeWords",
+      "version": "1.0-zh1",
+      "author": "jzmxl · 007over汉化",
+      "description": "把红色数字角标换成文字：图标下方名称变成「3 封邮件」这类说法，可按 App 自定义量词。",
+      "section": "03 主屏幕",
+      "file": "../packages/com.jzmxl.badgewords-1.0-zh1.json?v=cd1524ba",
+      "sha256": "cd1524baf337ac12cbf828f25ae95d21d10a1ec5f0f79b81ff75a583b337939c"
+    }
+  ]
+}

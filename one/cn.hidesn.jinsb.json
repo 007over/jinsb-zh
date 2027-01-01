@@ -9,7 +9,7 @@
       "author": "ichitaso · 007over汉化",
       "description": "在设置 App 的“通用 → 关于本机”中隐藏序列号，可填自己的代替文字；还可同时隐藏 Wi-Fi 地址、蓝牙地址、IMEI / MEID / ICCID / EID。",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/cn.hidesn.jinsb-1.0-zh1.json",
+      "file": "../packages/cn.hidesn.jinsb-1.0-zh1.json?v=b88f7356",
       "sha256": "b88f7356212108117e3eab795794c573d3087ba5f573f98b434c3205dbc973ae"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "port · 007over汉化",
       "description": "将被限制的动画帧率请求提升至 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用）",
       "section": "09 系统工具",
-      "file": "../packages/com.port.force120-1.0-zh1.json",
+      "file": "../packages/com.port.force120-1.0-zh1.json?v=1d821037",
       "sha256": "1d8210377e452056c909d7e1345bfdacbf223a22482d610cae7c0e6e49a100a5"
     }
   ]

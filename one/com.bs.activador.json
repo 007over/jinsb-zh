@@ -5,12 +5,12 @@
     {
       "id": "com.bs.activador",
       "name": "手势动作绑定 · BS Activador",
-      "version": "1.4.3-zh1",
+      "version": "1.5.3-zh1",
       "author": "BS, Jond_ie · 007over汉化",
       "description": "类似经典 Activator，为按键、主屏幕手势、状态栏和事件分配动作，基于 Jond_ie 的 Triggr Lite，GPL-3.0。",
       "section": "08 效率与手势",
-      "file": "../packages/com.bs.activador-1.4.3-zh1.json",
-      "sha256": "aa179f4a62ab0e00d2e652c114f4b90176019cef4a4cce9bb8a46a7776f54143"
+      "file": "../packages/com.bs.activador-1.5.3-zh1.json?v=7e194acf",
+      "sha256": "7e194acf66129704ae67737a4c57e0389e1d1b48653f4f799528fc1a56c5220a"
     }
   ]
 }

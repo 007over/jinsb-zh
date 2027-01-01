@@ -9,7 +9,7 @@
       "author": "Ryan Nair、kyuuriq197 · 007over汉化",
       "description": "⚠️实验性 · App Store列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.ajie.cask3.appstore-1.0.6-zh1.json",
+      "file": "../packages/com.ajie.cask3.appstore-1.0.6-zh1.json?v=0a7dee2a",
       "sha256": "0a7dee2a91dc1955f59135af872db6d0f80a54dcbd11cb0ee95cc350ad7d41c6"
     }
   ]

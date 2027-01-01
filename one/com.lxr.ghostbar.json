@@ -9,7 +9,7 @@
       "author": "lxreeeeeeeeenz · 007over汉化",
       "description": "选择性隐藏状态栏中的单个元素。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.lxr.ghostbar-1.0-zh1.json",
+      "file": "../packages/com.lxr.ghostbar-1.0-zh1.json?v=f43354ff",
       "sha256": "f43354ff987cd360599004894bc484603d835b7e5ea3cc1b1e0bf3843e6b5772"
     }
   ]

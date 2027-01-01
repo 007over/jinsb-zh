@@ -9,7 +9,7 @@
       "author": "amania · 007over汉化",
       "description": "⚠️注意 · 锁屏和主屏幕背后循环播放网络地址的视频；在 App 内、息屏显示和熄屏时暂停。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.amania.videowallpaper-1.0-zh1.json",
+      "file": "../packages/com.amania.videowallpaper-1.0-zh1.json?v=e16005e6",
       "sha256": "e16005e6fd93b83ca95f2b9233739d10bec31c8bee879ad468926eb89410270e"
     }
   ]

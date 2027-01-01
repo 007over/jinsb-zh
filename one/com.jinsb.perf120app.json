@@ -9,7 +9,7 @@
       "author": "jinsb、ZDJDZDA · 007over汉化",
       "description": "在应用内锁定 120 fps、开启 ProMotion 并将温度状态报告为正常，关闭应用后失效。（目标应用：com.yhhy.neon）（同类「120Hz 高刷」7 选 1，勿同时启用）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.jinsb.perf120app-1.0-zh1.json",
+      "file": "../packages/com.jinsb.perf120app-1.0-zh1.json?v=0a3b33d7",
       "sha256": "0a3b33d7a3792d862b73b710b647309224b91d70b8f91d96ffc0a4f8799338c5"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "port · 007over汉化",
       "description": "自定义主屏幕图标圆角半径，0 为直角方形。（同类「图标形状/圆角」7 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.port.iconround-1.2-zh1.json",
+      "file": "../packages/com.port.iconround-1.2-zh1.json?v=5db516af",
       "sha256": "5db516af7c37ef696a0e4ae459b5cbac22cfc6138c7395714c34f108f66a9f7b"
     }
   ]

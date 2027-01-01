@@ -9,7 +9,7 @@
       "author": "EPHS",
       "description": "微博框架层去广告净化（v2.0.0）：UINavigationItem 原生零闪现去超话与右上角红包、开屏窗口 0ms 秒隐、WBS3 全线程信息流去广告、无损视频贴片拦截、去除视频 Tab、默认最新微博。",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.ephs.wbnoads-2.0.6.json",
+      "file": "../packages/com.ephs.wbnoads-2.0.6.json?v=18fdd488",
       "sha256": "18fdd488eb949ea2362e73163dd138bbda2f60b3ce7825b857daf3099a2fcd21"
     }
   ]

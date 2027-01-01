@@ -9,7 +9,7 @@
       "author": "Jond_ie · 007over汉化",
       "description": "⚠️注意 · 长按或上滑应用图标查看版本、文件夹与 Bundle ID，还可改角标、清缓存或跳转该应用设置。源自 Fouad Raheb 的 AppData 创意。（同类「AppData 应用数据」8 选 1，勿同时启用）",
       "section": "09 系统工具",
-      "file": "../packages/com.johndie.appdata-1.1.1-zh1.json",
+      "file": "../packages/com.johndie.appdata-1.1.1-zh1.json?v=cd0ac446",
       "sha256": "cd0ac446f498a86362a245096bf1427f600be7ec16d487f832823fc4b136e399"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "jbjfnb666 (script port of the Velvet 2 lite native tweak) · 007over汉化",
       "description": "美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。（同类「通知样式」5 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.jbjfnb666.velvet2-1.0-zh1.json",
+      "file": "../packages/com.jbjfnb666.velvet2-1.0-zh1.json?v=cddd9a2a",
       "sha256": "cddd9a2ac58fe6f1ffd286f3166ace1b40cd1c28e1f882fb5a300971c63ac035"
     }
   ]

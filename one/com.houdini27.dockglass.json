@@ -9,7 +9,7 @@
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义 Dock 透明度、模糊呈现与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.houdini27.dockglass-1.0-zh1.json",
+      "file": "../packages/com.houdini27.dockglass-1.0-zh1.json?v=a8720e5d",
       "sha256": "a8720e5dfbecdfc63a365e22bed0edb01f075aec91d048a618b3ecc42e072075"
     }
   ]

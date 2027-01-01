@@ -9,7 +9,7 @@
       "author": "小m",
       "description": "翻咔（新版）去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.jiccos.aloha）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.xiaom.fankanew.adloc-1.13.json",
+      "file": "../packages/com.xiaom.fankanew.adloc-1.13.json?v=2059d1cf",
       "sha256": "2059d1cfac28d08780e8ced1b394e15fc57f889a87925ed9d112b993f50dfd3b"
     }
   ]

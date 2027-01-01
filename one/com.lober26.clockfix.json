@@ -9,7 +9,7 @@
       "author": "Lober26 · 007over汉化",
       "description": "切换应用时保持时间和日期大小一致。启用第二个双行时钟，并在两个插件中设定一致的大小。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.lober26.clockfix-1.0.0-zh1.json",
+      "file": "../packages/com.lober26.clockfix-1.0.0-zh1.json?v=27b92403",
       "sha256": "27b924030a41d1ac97a97d8b20cdea032a29e73726d1dd0d5a1ff555614ae579"
     }
   ]

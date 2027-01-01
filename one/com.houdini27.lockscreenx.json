@@ -9,7 +9,7 @@
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义锁屏时钟与日期视图：缩放时钟、隐藏日期/时间。（同类「锁屏时钟」16 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.houdini27.lockscreenx-1.0-zh1.json",
+      "file": "../packages/com.houdini27.lockscreenx-1.0-zh1.json?v=59f5dc7b",
       "sha256": "59f5dc7bf33dead752ed1f829f4acc8d0b7a5093c4a064e1b7636b17edc982ce"
     }
   ]

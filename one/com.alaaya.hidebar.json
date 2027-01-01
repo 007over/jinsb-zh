@@ -9,7 +9,7 @@
       "author": "Alaaaya · 007over汉化",
       "description": "隐藏锁屏底部手势指示条，也可隐藏桌面和应用中的横条。不会影响上滑解锁或返回桌面，关闭即可恢复。（与「隐藏横条 · HideBar」功能相同，二选一）",
       "section": "09 系统工具",
-      "file": "../packages/com.alaaya.hidebar-1.0-zh1.json",
+      "file": "../packages/com.alaaya.hidebar-1.0-zh1.json?v=a79c3607",
       "sha256": "a79c3607baa46ab476ddee217bcec9f5870a362fde02c6d099a3a48802bfa5a3"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "ScreenCat · 007over汉化",
       "description": "在主屏幕显示五只像素猫，需手动启用其中一只；支持预设、玩耍模式与恶作剧模式。",
       "section": "11 趣味娱乐",
-      "file": "../packages/screen-cat-1.5.0-zh1.json",
+      "file": "../packages/screen-cat-1.5.0-zh1.json?v=92f708fb",
       "sha256": "92f708fb9e35e9e3919279e826b454f163ef7d036f929b16ed741fbb645b3d05"
     }
   ]

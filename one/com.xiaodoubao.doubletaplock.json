@@ -9,7 +9,7 @@
       "author": "小豆包",
       "description": "双击主屏幕空白处锁屏，不用按侧边键。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
       "section": "08 效率与手势",
-      "file": "../packages/com.xiaodoubao.doubletaplock-1.0.3.json",
+      "file": "../packages/com.xiaodoubao.doubletaplock-1.0.3.json?v=2d707e98",
       "sha256": "2d707e98db7e408e9f0f70f78b2e2a66ae93045726797d8251fb62d3cf52b78c"
     }
   ]

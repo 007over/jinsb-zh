@@ -9,7 +9,7 @@
       "author": "Jond_ie · 007over汉化",
       "description": "把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。（同类「图标形状/圆角」7 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.johndie.iconshapes-1.0.3-zh1.json",
+      "file": "../packages/com.johndie.iconshapes-1.0.3-zh1.json?v=7a2410ee",
       "sha256": "7a2410ee4feb2a06d0a3f6e7cb07efc3a18062f660918d4cee1e64a769c3780b"
     }
   ]

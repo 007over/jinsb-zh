@@ -9,7 +9,7 @@
       "author": "jbjfnb666 · 007over汉化",
       "description": "缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。（同类「动画速度」5 选 1，勿同时启用）",
       "section": "10 外观动画",
-      "file": "../packages/com.jbjfnb666.speedster-1.0-zh1.json",
+      "file": "../packages/com.jbjfnb666.speedster-1.0-zh1.json?v=5aca91ba",
       "sha256": "5aca91ba8fba06cac3d88c9facea646c38d9da141b8eadb4945f79f214525ec5"
     }
   ]

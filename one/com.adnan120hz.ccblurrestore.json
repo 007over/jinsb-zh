@@ -1,16 +1,16 @@
 {
   "name": "iOS 18 控制中心 · iOS 18 Control Center · 007over汉化",
-  "description": "关闭 Solarium（液态玻璃）后恢复深色半透明控制中心磁贴：淡化圆形按钮、模块容器和滑杆内的纯色背景，让真实模糊底衬透出，图标不变；可调磁贴圆角，拖动亮度/音量滑杆时圆角保持。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "description": "关闭 Solarium（液态玻璃）后恢复深色半透明控制中心磁贴：淡化圆形按钮、模块容器和滑杆内的纯色背景，让真实模糊底衬透出，图标不变；可调磁贴圆角，拖动亮度/音量滑杆时圆角保持。（同类「控制中心样式」11 选 1，勿同时启用）",
   "packages": [
     {
       "id": "com.adnan120hz.ccblurrestore",
       "name": "iOS 18 控制中心 · iOS 18 Control Center",
       "version": "1.6.5-zh1",
       "author": "Adnan · 007over汉化",
-      "description": "关闭 Solarium（液态玻璃）后恢复深色半透明控制中心磁贴：淡化圆形按钮、模块容器和滑杆内的纯色背景，让真实模糊底衬透出，图标不变；可调磁贴圆角，拖动亮度/音量滑杆时圆角保持。（同类「控制中心样式」9 选 1，勿同时启用）",
+      "description": "关闭 Solarium（液态玻璃）后恢复深色半透明控制中心磁贴：淡化圆形按钮、模块容器和滑杆内的纯色背景，让真实模糊底衬透出，图标不变；可调磁贴圆角，拖动亮度/音量滑杆时圆角保持。（同类「控制中心样式」11 选 1，勿同时启用）",
       "section": "05 控制中心",
-      "file": "../packages/com.adnan120hz.ccblurrestore-1.6.5-zh1.json",
-      "sha256": "16cda5e5a3034fbe233439f63e77bdcde401eb16548f3d0bd361969d063a4e5e"
+      "file": "../packages/com.adnan120hz.ccblurrestore-1.6.5-zh1.json?v=262445b0",
+      "sha256": "262445b068591eb956b90bd652d67ec800d9287b502c92bf3bb31eeb18cba771"
     }
   ]
 }

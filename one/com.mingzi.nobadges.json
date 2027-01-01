@@ -9,7 +9,7 @@
       "author": "mingzi、mingzi88066 · 007over汉化",
       "description": "隐藏 App 图标、文件夹和 Dock 的角标，通知本身不受影响。（同类「隐藏角标」4 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.mingzi.nobadges-1.0-zh1.json",
+      "file": "../packages/com.mingzi.nobadges-1.0-zh1.json?v=cca8d29a",
       "sha256": "cca8d29af508b72b73a10cfa9a99c8ea0d8266fb6498b2d127d341268300123e"
     }
   ]

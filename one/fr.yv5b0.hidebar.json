@@ -9,7 +9,7 @@
       "author": "Alaaaya · 007over汉化",
       "description": "隐藏锁屏底部的横条，可选同时隐藏主屏幕和 App 内的横条，上滑手势照常可用。（与「隐藏底部横条 · HideBar」功能相同，二选一）",
       "section": "09 系统工具",
-      "file": "../packages/fr.yv5b0.hidebar-1.0-zh1.json",
+      "file": "../packages/fr.yv5b0.hidebar-1.0-zh1.json?v=b67d5a48",
       "sha256": "b67d5a48d9a9b824165cb384dd8e264aac772c3283d6e1f9dd15502702182547"
     }
   ]

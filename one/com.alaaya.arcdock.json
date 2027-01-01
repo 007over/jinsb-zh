@@ -9,7 +9,7 @@
       "author": "Alaaaya · 007over汉化",
       "description": "⚠️实验性 · 增加 Dock 图标数量，支持多种形状和外观，并提供滑动与动态效果。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.alaaya.arcdock-1.15-zh1.json",
+      "file": "../packages/com.alaaya.arcdock-1.15-zh1.json?v=7fc1c0c2",
       "sha256": "7fc1c0c2408f01fbc372b990cd0418ca7c9f4965e0f39eba54e9198ecc694a6e"
     }
   ]

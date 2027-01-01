@@ -9,7 +9,7 @@
       "author": "jinsbTweaks、yedhu-afk · 007over汉化",
       "description": "⚠️实验性 · 阻止 WhatsApp 上报在线状态（早期测试版、非官方，使用有账号受限风险）。",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/freeze-last-seen-for-whatsapp-0.1-zh1.json",
+      "file": "../packages/freeze-last-seen-for-whatsapp-0.1-zh1.json?v=4758c0a8",
       "sha256": "4758c0a81d646ce6bd9d3cc0e85292a29be343cfc9f88b4a95fee8978b69f884"
     }
   ]

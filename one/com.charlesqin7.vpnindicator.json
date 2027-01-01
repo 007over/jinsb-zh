@@ -9,7 +9,7 @@
       "author": "charlesqin7 · 007over汉化",
       "description": "VPN 连接时将 4G/5G 网络类型标识和 Wi-Fi 图标变为绿色，断开后恢复原色。",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.charlesqin7.vpnindicator-1.1.1-zh1.json",
+      "file": "../packages/com.charlesqin7.vpnindicator-1.1.1-zh1.json?v=21ebfbf7",
       "sha256": "21ebfbf76d67bfa499b59bb9f53b3f21988dd42d327d7145b8f8ed53c01829bb"
     }
   ]

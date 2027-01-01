@@ -9,7 +9,7 @@
       "author": "Aoiw · 007over汉化",
       "description": "主屏幕上飘雪。（同类「飘雪」3 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/aoiw.snowfall-1.1-zh1.json",
+      "file": "../packages/aoiw.snowfall-1.1-zh1.json?v=ccc4267d",
       "sha256": "ccc4267d4854717420336f1f8a25a0d87208c213e584e108fadbe173b6d8dadf"
     }
   ]

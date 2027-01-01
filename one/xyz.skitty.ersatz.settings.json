@@ -1,0 +1,16 @@
+{
+  "name": "设置 App 文字替换 · Ersatz (Settings) · 007over汉化",
+  "description": "替换「设置」App 内的任意文字：菜单标题、页面名称等。填入原文与替换文，标签即显示新文字。在 Apps 标签页选「设置」注入，关闭 App 后失效。",
+  "packages": [
+    {
+      "id": "xyz.skitty.ersatz.settings",
+      "name": "设置 App 文字替换 · Ersatz (Settings)",
+      "version": "1.0-zh1",
+      "author": "Skitty, ported for jinsb、ezvxxx · 007over汉化",
+      "description": "替换「设置」App 内的任意文字：菜单标题、页面名称等。填入原文与替换文，标签即显示新文字。在 Apps 标签页选「设置」注入，关闭 App 后失效。",
+      "section": "06 应用增强 · 其他应用",
+      "file": "../packages/xyz.skitty.ersatz.settings-1.0-zh1.json?v=8794a3d9",
+      "sha256": "8794a3d9b06f3cf40fcb5b4bc742fc25f119df505078527cabeca9cc52918cbb"
+    }
+  ]
+}

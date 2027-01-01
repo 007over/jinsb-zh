@@ -9,7 +9,7 @@
       "author": "lxreeeeeeeeenz · 007over汉化",
       "description": "让状态栏文字透明度呼吸脉动。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.lxr.pulseclock-1.0-zh1.json",
+      "file": "../packages/com.lxr.pulseclock-1.0-zh1.json?v=52cedf82",
       "sha256": "52cedf82129d0741d73c15bccf4dea2819c3f46ff916cbc153d12e42ae888419"
     }
   ]

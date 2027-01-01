@@ -1,0 +1,16 @@
+{
+  "name": "灵动岛常显（纯黑）· Always Show Dynamic Island · 007over汉化",
+  "description": "灵动岛位置常显一条纯黑色岛体。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」5 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.adnan120hz.alwaysshowdynamicisland",
+      "name": "灵动岛常显（纯黑）· Always Show Dynamic Island",
+      "version": "1.0.0-zh1",
+      "author": "Adnan · 007over汉化",
+      "description": "灵动岛位置常显一条纯黑色岛体。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」5 选 1，勿同时启用）",
+      "section": "01 状态栏与灵动岛",
+      "file": "../packages/com.adnan120hz.alwaysshowdynamicisland-1.0.0-zh1.json?v=56f875a7",
+      "sha256": "56f875a7de959013b1269f8dd5743296fceee0c62aefc32297cf0e0d93d0c63d"
+    }
+  ]
+}

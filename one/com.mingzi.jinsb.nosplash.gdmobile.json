@@ -9,7 +9,7 @@
       "author": "mingzi88066",
       "description": "中国移动广东 App 开屏广告拦截（NoSplashAd 拆分）。（目标应用：com.gdmobile.gmcchh）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.mingzi.jinsb.nosplash.gdmobile-1.0.json",
+      "file": "../packages/com.mingzi.jinsb.nosplash.gdmobile-1.0.json?v=a323a378",
       "sha256": "a323a37866c532e51fdb038e2d6e80a167ae12716a51d6c04f5da269e7723377"
     }
   ]

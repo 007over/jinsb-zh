@@ -1,0 +1,16 @@
+{
+  "name": "静音截屏 · Captura silenciosa · 007over汉化",
+  "description": "截屏时不发出快门声，即使不在静音模式；截图照常保存。GPL-3.0。",
+  "packages": [
+    {
+      "id": "com.bs.capturasilenciosa",
+      "name": "静音截屏 · Captura silenciosa",
+      "version": "1.0.0-zh1",
+      "author": "BS · 007over汉化",
+      "description": "截屏时不发出快门声，即使不在静音模式；截图照常保存。GPL-3.0。",
+      "section": "09 系统工具",
+      "file": "../packages/com.bs.capturasilenciosa-1.0.0-zh1.json?v=c1adff08",
+      "sha256": "c1adff085ec9e879a845b5e621401a7c0762c8e7abba8171f187c36b7c7cdd3d"
+    }
+  ]
+}

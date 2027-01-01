@@ -9,7 +9,7 @@
       "author": "mingzi88066",
       "description": "把系统状态胶囊从灵动岛上隐藏：录屏、定位、热点、蓝牙、面容、麦克风、充电、AirPods。移植自 ZhenLingDongDao 的 LimeDisableEvents（通知上岛部分需要运行时新建类与手势回调，超出 jinsb 能力，未包含）。",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.mingzi.jinsb.lime-disable-1.0.json",
+      "file": "../packages/com.mingzi.jinsb.lime-disable-1.0.json?v=6f1572be",
       "sha256": "6f1572be4b3c105993eca44e4d60c848ff231ac1ec5b0a0b8a3080be2c9ce9c1"
     }
   ]

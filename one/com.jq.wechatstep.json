@@ -5,13 +5,12 @@
     {
       "id": "com.jq.wechatstep",
       "name": "微信增强",
-      "version": "3.4.31-zh1",
+      "version": "3.4.36-zh1",
       "author": "JQ · 007over汉化",
       "description": "⚠️注意 · 步数、朋友圈转发、语音转发",
       "section": "06 应用增强 · 微信",
-      "file": "../packages/com.jq.wechatstep-3.4.31-zh1.json",
-      "sha256": "647eb976126c818dadbbd6182c6ef16292da306527db136a86d9b548d4faeae7",
-      "app": "com.tencent.xin"
+      "file": "../packages/com.jq.wechatstep-3.4.36-zh1.json?v=4ae30c3a",
+      "sha256": "4ae30c3aed4d67148cfc514c7493a644f0fc58193af24a0168ffb1fbb91026c4"
     }
   ]
 }

@@ -9,7 +9,7 @@
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 隐藏状态栏常见项目组（运营商/时间/电池）。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.houdini27.statuskit-1.0-zh1.json",
+      "file": "../packages/com.houdini27.statuskit-1.0-zh1.json?v=0d8cadba",
       "sha256": "0d8cadbaf4c894a613ea205811d32126b406d14ccde501541ebf5eed77e08e99"
     }
   ]

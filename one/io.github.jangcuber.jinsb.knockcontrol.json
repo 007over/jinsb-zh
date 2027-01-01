@@ -9,7 +9,7 @@
       "author": "jangcuber · 007over汉化",
       "description": "双击或三击锁定屏幕（不含点亮/解锁），未经真机验证。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
       "section": "08 效率与手势",
-      "file": "../packages/io.github.jangcuber.jinsb.knockcontrol-0.1.0-zh2.json",
+      "file": "../packages/io.github.jangcuber.jinsb.knockcontrol-0.1.0-zh2.json?v=c6871a31",
       "sha256": "c6871a31cde4ed2ef6da1aeabe6f884381579bdc93301757d477fa425acbcf63"
     }
   ]

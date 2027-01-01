@@ -9,7 +9,7 @@
       "author": "Johnny Corbett、Joel Einbinder、Ashwin Narayanan（jinsb 移植）· 007over汉化",
       "description": "让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。",
       "section": "03 主屏幕",
-      "file": "../packages/com.darksword.motion-1.0.1-zh1.json",
+      "file": "../packages/com.darksword.motion-1.0.1-zh1.json?v=0dae750f",
       "sha256": "0dae750f2acd882154dc5c49d187f4a98e1b615405a073de50eed67f8c2fdf29"
     }
   ]

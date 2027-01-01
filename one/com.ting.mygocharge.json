@@ -9,7 +9,7 @@
       "author": "ting · 007over汉化",
       "description": "接上电源时播放一次透明的 MyGO!!!!! 手寫标誌，拔掉电源即停止。原速 2.8 秒，可独立启用。让 jinsb 留在背景，熄屏时可能延至亮屏才显示。",
       "section": "10 外观动画",
-      "file": "../packages/com.ting.mygocharge-1.0-zh1.json",
+      "file": "../packages/com.ting.mygocharge-1.0-zh1.json?v=47ba6f60",
       "sha256": "47ba6f607e11f05989da5ed9594c54490b5ef32239f29e436e88ac015becd3d4"
     }
   ]

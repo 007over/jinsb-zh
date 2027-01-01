@@ -9,7 +9,7 @@
       "author": "lhhlzz",
       "description": "⚠️注意 · 自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.lhhlzz.clockformat-1.0.1.json",
+      "file": "../packages/com.lhhlzz.clockformat-1.0.1.json?v=2b71b300",
       "sha256": "2b71b300e96bc1eee9a0134bded8d99caa69fb7b554475464d81e0c39ea066ad"
     }
   ]

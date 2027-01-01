@@ -9,7 +9,7 @@
       "author": "Ryan Nair、kyuuriq197",
       "description": "⚠️实验性 · 抖音列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.ajie.cask3.douyin-1.0.6.json",
+      "file": "../packages/com.ajie.cask3.douyin-1.0.6.json?v=889c2b3e",
       "sha256": "889c2b3ed334f5c2880265cea76eadc4e9c008969b513dc227cef0e5470cd98d"
     }
   ]

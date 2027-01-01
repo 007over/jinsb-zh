@@ -5,12 +5,12 @@
     {
       "id": "com.xiemu.notisland",
       "name": "灵动岛通知（F1Z 版） · Notisland",
-      "version": "1.0.3-zh1",
+      "version": "1.0.6-zh1",
       "author": "F1Z · 007over汉化",
       "description": "在灵动岛中显示通知：左侧应用图标、右侧应用名，展开时显示标题和内容。点击可打开该通知。（与 YangJiiii 版灵动岛通知功能相同，二选一）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.xiemu.notisland-1.0.3-zh1.json",
-      "sha256": "5eff26ff35e76fe2b5af02da4df5e38647f3c916761f98567acbb728342246ac"
+      "file": "../packages/com.xiemu.notisland-1.0.6-zh1.json?v=903358c5",
+      "sha256": "903358c59892a7b582d61c3d6299f99c4a8c3601914c2b900fbe516112999a16"
     }
   ]
 }

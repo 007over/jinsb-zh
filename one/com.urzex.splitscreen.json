@@ -5,12 +5,12 @@
     {
       "id": "com.urzex.splitscreen",
       "name": "上下分屏 · SplitScreen Duo",
-      "version": "2.0.0-zh1",
+      "version": "2.0.3-zh1",
       "author": "JinsbSplitScreen · port for jinsb、urzex-cool · 007over汉化",
       "description": "上下分屏两个独立窗口（iOS 27.0–27.2.x）：按 bundle id 承载两个 App，各占一个圆角窗格悬浮于主屏幕之上，不依赖 MilkyWay。拖动深色分隔条调大小（吸附 30/50/70），双击回 50/50，长按出菜单（交换、替换上/下窗口、重置、收起上/下窗口）；含已装 App 选择器与收起恢复胶囊，会话跨注销保留。",
       "section": "08 效率与手势",
-      "file": "../packages/com.urzex.splitscreen-2.0.0-zh1.json",
-      "sha256": "19c90ed8a50206a9703039c810233bb7c6e9c5f09bf0c3f9ff94245d8495f987"
+      "file": "../packages/com.urzex.splitscreen-2.0.3-zh1.json?v=e17f63dc",
+      "sha256": "e17f63dc419d3e54533dca088b7eea5f54221d28bd1faf0833b2afcb0ebf9b0b"
     }
   ]
 }

@@ -9,7 +9,7 @@
       "author": "mingzi、mingzi88066 · 007over汉化",
       "description": "调节 Dock 背景强度，0 为完全透明、100 为保持原样。（同类「Dock 背景透明」8 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.mingzi.dockfade-1.0-zh1.json",
+      "file": "../packages/com.mingzi.dockfade-1.0-zh1.json?v=aa470aa4",
       "sha256": "aa470aa4920ed7892821357c3ced4a2efe9c669788507cac040e18a11fb61a82"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "rmorozovs15 · 007over汉化",
       "description": "在 SpringBoard 中调用已加载的原生 FLEX，含只读视图检查，不加载 dylib 也不安装手势。",
       "section": "09 系统工具",
-      "file": "../packages/local.flexing.inspector-2.1.0-zh1.json",
+      "file": "../packages/local.flexing.inspector-2.1.0-zh1.json?v=44c0db22",
       "sha256": "44c0db224d4ffd917ddcd4587e513ff962f755019232f69460812c94771dd5d7"
     }
   ]

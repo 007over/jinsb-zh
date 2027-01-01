@@ -9,7 +9,7 @@
       "author": "Jond_ie · 007over汉化",
       "description": "主屏幕最后一页之后不再出现 App 资源库。（同类「App 资源库」4 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.johndie.noapplibrary-1.0.0-zh1.json",
+      "file": "../packages/com.johndie.noapplibrary-1.0.0-zh1.json?v=0ca386e3",
       "sha256": "0ca386e36d7f248b5af70dc75887fe1ab97c582d833dd4ecf0470638b31976a6"
     }
   ]

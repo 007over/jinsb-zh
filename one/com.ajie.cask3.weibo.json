@@ -9,7 +9,7 @@
       "author": "Ryan Nair、kyuuriq197",
       "description": "⚠️实验性 · 微博列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.ajie.cask3.weibo-1.0.6.json",
+      "file": "../packages/com.ajie.cask3.weibo-1.0.6.json?v=826d1b4d",
       "sha256": "826d1b4dbd7e2edd2aa3cb8b7f85a55049c96ec6bcd64a9defc59424aa838a41"
     }
   ]

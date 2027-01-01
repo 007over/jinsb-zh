@@ -9,7 +9,7 @@
       "author": "Yan · 007over汉化",
       "description": "⚠️注意 · 隐藏程序坞图标后方的底板，让图标直接显示在墙纸上。图标及其布局保持不变。关闭此插件即可恢复底板，注销同样会恢复。（同类「Dock 背景透明」8 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.yan.hidedock-1.0.9-zh1.json",
+      "file": "../packages/com.yan.hidedock-1.0.9-zh1.json?v=7b2604b3",
       "sha256": "7b2604b3f86d94b60160a3b683e05e6b8e9af37193a55f64d2a51ae1de1a39eb"
     }
   ]

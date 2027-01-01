@@ -5,12 +5,12 @@
     {
       "id": "com.bytevalley.spotify.lyrics",
       "name": "歌词增强 · Spotify",
-      "version": "0.0.6",
+      "version": "0.0.7-js.3",
       "author": "ByteValley",
       "description": "从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.bytevalley.spotify.lyrics-0.0.6.json",
-      "sha256": "c323de1cf2a05484c893f3e5cbf5529456359ed65ba0f6559c2d3231755fc5a1"
+      "file": "../packages/com.bytevalley.spotify.lyrics-0.0.7-js.3.json?v=63ff607c",
+      "sha256": "63ff607cf8f015cf666094b5aa3c87f75b904dfbec04644773a3e251cca8d8fe"
     }
   ]
 }

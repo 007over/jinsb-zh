@@ -9,7 +9,7 @@
       "author": "Ryan Nair、kyuuriq197",
       "description": "⚠️实验性 · QQ音乐列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.ajie.cask3.qqmusic-1.0.6.json",
+      "file": "../packages/com.ajie.cask3.qqmusic-1.0.6.json?v=4944663e",
       "sha256": "4944663e4dd77d5b9ad9b27f294522e2044c637208e0cbcda9464e3e405b1cb2"
     }
   ]

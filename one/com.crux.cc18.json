@@ -1,16 +1,16 @@
 {
   "name": "iOS 18 风格控制中心 · CC18 — iOS 18 Control Center (Glassmorphic) · 007over汉化",
-  "description": "将 iOS 26/27 控制中心还原为 iOS 18 的磨砂模块、圆形开关与胶囊滑块外观。（同类「控制中心样式」9 选 1，勿同时启用）",
+  "description": "将 iOS 26/27 控制中心还原为 iOS 18 的磨砂模块、圆形开关与胶囊滑块外观。（同类「控制中心样式」11 选 1，勿同时启用）",
   "packages": [
     {
       "id": "com.crux.cc18",
       "name": "iOS 18 风格控制中心 · CC18 — iOS 18 Control Center (Glassmorphic)",
       "version": "2.0.0-zh1",
       "author": "Crux · 007over汉化",
-      "description": "将 iOS 26/27 控制中心还原为 iOS 18 的磨砂模块、圆形开关与胶囊滑块外观。（同类「控制中心样式」9 选 1，勿同时启用）",
+      "description": "将 iOS 26/27 控制中心还原为 iOS 18 的磨砂模块、圆形开关与胶囊滑块外观。（同类「控制中心样式」11 选 1，勿同时启用）",
       "section": "05 控制中心",
-      "file": "../packages/com.crux.cc18-2.0.0-zh1.json",
-      "sha256": "b24ea212f149dd0fe6b858ce30451e81b09d01f694e440db8083ae68ff85bbe3"
+      "file": "../packages/com.crux.cc18-2.0.0-zh1.json?v=dcff80ac",
+      "sha256": "dcff80ac9f32d392eb36f6ef2e07de55eeab033afe2acf21c10e047451e2fb7b"
     }
   ]
 }

@@ -9,7 +9,7 @@
       "author": "mingzi88066",
       "description": "去除有道翻译官开屏广告（启动期与首屏广告判断）。移植自 com.mingzi88066.youdaonoads。（目标应用：youdao.trans）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.mingzi.jinsb.youdao-1.0.json",
+      "file": "../packages/com.mingzi.jinsb.youdao-1.0.json?v=e36cef7b",
       "sha256": "e36cef7b93bb610d7a9cd210381a9a93dc6b1c8d6e2d3d9308b6d69fadec6abb"
     }
   ]

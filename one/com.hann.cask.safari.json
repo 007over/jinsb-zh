@@ -9,7 +9,7 @@
       "author": "Hann · 007over汉化",
       "description": "为 Safari 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（与同 App 的其他 Cask 滚动动画功能相同，二选一）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.hann.cask.safari-1.0-zh1.json",
+      "file": "../packages/com.hann.cask.safari-1.0-zh1.json?v=664503af",
       "sha256": "664503afcc3e210dc6019aae4df8ce3fb82f29c23dfd5d449ccdd51c0460805a"
     }
   ]

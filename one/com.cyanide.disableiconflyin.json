@@ -9,7 +9,7 @@
       "author": "Cyanide · 007over汉化",
       "description": "解锁后跳过主屏幕图标的飞入弹性动画。",
       "section": "03 主屏幕",
-      "file": "../packages/com.cyanide.disableiconflyin-1.0.0-zh1.json",
+      "file": "../packages/com.cyanide.disableiconflyin-1.0.0-zh1.json?v=b677c662",
       "sha256": "b677c662a2aa59a0d8548c4c8a056b8d17e3a595ecdab946fc5f475364d0a1b3"
     }
   ]

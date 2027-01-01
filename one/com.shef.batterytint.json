@@ -1,16 +1,16 @@
 {
   "name": "电池染色 · BatteryTint · 007over汉化",
-  "description": "给状态栏电池指示器染色（仿 Vivy 2）。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "description": "给状态栏电池指示器染色（仿 Vivy 2）。（同类「电池变色/样式」12 选 1，勿同时启用）",
   "packages": [
     {
       "id": "com.shef.batterytint",
       "name": "电池染色 · BatteryTint",
       "version": "1.0-zh1",
       "author": "Shef · 007over汉化",
-      "description": "给状态栏电池指示器染色（仿 Vivy 2）。（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "description": "给状态栏电池指示器染色（仿 Vivy 2）。（同类「电池变色/样式」12 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.shef.batterytint-1.0-zh1.json",
-      "sha256": "46874126be789db4ef6a7ce65f8375f3e53bf5789532d23ec33d749fc6f17fde"
+      "file": "../packages/com.shef.batterytint-1.0-zh1.json?v=9adf9ed7",
+      "sha256": "9adf9ed7649c57459273c5f5f6c6221e7f79c2bd6e182173d83459fd8de7b9a1"
     }
   ]
 }

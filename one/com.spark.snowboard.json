@@ -9,7 +9,7 @@
       "author": "SparkDev · port for jinsb、urzex-cool · 007over汉化",
       "description": "SnowBoard 2.0.6 主题引擎移植版，从网页地址或主题 deb 读取图标、遮罩、程序坞等素材并应用到主屏幕。（同类「飘雪」3 选 1，勿同时启用）",
       "section": "10 外观动画",
-      "file": "../packages/com.spark.snowboard-2.0.6-zh1.json",
+      "file": "../packages/com.spark.snowboard-2.0.6-zh1.json?v=9bb35321",
       "sha256": "9bb35321fc7dc518a4b4aa064250ebbedaa45d04a1cc4dd13786b8562bc50caf"
     }
   ]

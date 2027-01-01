@@ -9,7 +9,7 @@
       "author": "Aiden · 007over汉化",
       "description": "⚠️注意 · 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。（同类「动态/视频壁纸」10 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/io.github.justaiden9.driftclips-1.0.1-zh1.json",
+      "file": "../packages/io.github.justaiden9.driftclips-1.0.1-zh1.json?v=6f8b48b5",
       "sha256": "6f8b48b5f7b08772b1bfa638ec1590aebb233c7af6a4ccb1b5afcae9ad983a09"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "QQ127",
       "description": "独立插件：朋友圈发图菜单“从相册选择（原图）”、相册“原图”勾选框；图片跳过客户端压缩。视频由微信服务器压缩，不支持。",
       "section": "06 应用增强 · 微信",
-      "file": "../packages/my.source.momentsoriginal-2.2.json",
+      "file": "../packages/my.source.momentsoriginal-2.2.json?v=2166d63b",
       "sha256": "2166d63b90ab7bd388bef805f010ceccb88a517289e22b1d9f1bd7442d64338c"
     }
   ]

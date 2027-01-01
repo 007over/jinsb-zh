@@ -1,0 +1,16 @@
+{
+  "name": "防拉群",
+  "description": "别人把你拉进群后自动退群（秒退）。微信没有可用的“禁止被拉群”接口，无法阻止服务端先把你加进去，只能检测到入群提示后立刻退出。",
+  "packages": [
+    {
+      "id": "my.source.wechatantigroup",
+      "name": "防拉群",
+      "version": "1.0.2",
+      "author": "QQ127",
+      "description": "别人把你拉进群后自动退群（秒退）。微信没有可用的“禁止被拉群”接口，无法阻止服务端先把你加进去，只能检测到入群提示后立刻退出。",
+      "section": "06 应用增强 · 微信",
+      "file": "../packages/my.source.wechatantigroup-1.0.2.json?v=9f56aad6",
+      "sha256": "9f56aad6a288c1f9e99717a8c3a708847a75b4fac07b626298869dc2ec5ec62c"
+    }
+  ]
+}

@@ -9,7 +9,7 @@
       "author": "martinn000 · 007over汉化",
       "description": "修复 iOS 27.1 部分应用竖屏锁定失效，强制应用与主屏幕保持锁定方向。",
       "section": "09 系统工具",
-      "file": "../packages/com.martinn000.rotationlockfix-1.0.0-zh1.json",
+      "file": "../packages/com.martinn000.rotationlockfix-1.0.0-zh1.json?v=7880d37b",
       "sha256": "7880d37b68ba5c623a23d2f6f2a78b1208228d3e67939b79178ff97005880dd5"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义主屏幕图标圆角与缩放，保留原始图标。（同类「图标形状/圆角」7 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.houdini27.iconify-1.0-zh1.json",
+      "file": "../packages/com.houdini27.iconify-1.0-zh1.json?v=099692f7",
       "sha256": "099692f7276c20d32d93dec6c71e3f1fde6f709240c21131baeaed4e5e4332b7"
     }
   ]

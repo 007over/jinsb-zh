@@ -9,7 +9,7 @@
       "author": "Skitty, ported for jinsb、ezvxxx · 007over汉化",
       "description": "全系统替换任意文字，标签、文本以及应用和文件夹名称都会显示为替换后的内容。",
       "section": "09 系统工具",
-      "file": "../packages/xyz.skitty.ersatz-1.0-zh1.json",
+      "file": "../packages/xyz.skitty.ersatz-1.0-zh1.json?v=4a21c833",
       "sha256": "4a21c8330745871b92e2aa0ea132b3838f4e372011f2fd11e8779273f3eff156"
     }
   ]

@@ -9,7 +9,7 @@
       "author": "Jond_ie · 007over汉化",
       "description": "Face ID 解锁后无需上滑直接进入，还可加快解锁动画。",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.johndie.faceskip-1.0.0-zh1.json",
+      "file": "../packages/com.johndie.faceskip-1.0.0-zh1.json?v=1d85de31",
       "sha256": "1d85de31e533f93be48d8b95d830d496ec15b386387d5ca9496eb99d057388cc"
     }
   ]

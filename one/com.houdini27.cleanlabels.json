@@ -9,7 +9,7 @@
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 隐藏主屏幕与 Dock 图标下方的应用名称，保留图标与角标。（同类「图标名称显隐」5 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.houdini27.cleanlabels-1.0-zh1.json",
+      "file": "../packages/com.houdini27.cleanlabels-1.0-zh1.json?v=9bc44a28",
       "sha256": "9bc44a288405f8ec64b5e0736fa85ec5ed7e83375447c3beecd6e207f9b3690e"
     }
   ]

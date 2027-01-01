@@ -9,7 +9,7 @@
       "author": "Cyanide · 007over汉化",
       "description": "在状态栏自定义运营商显示名称，支持双卡/eSIM；留空恢复真实名称。（同类「运营商文字」3 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.cyanide.carrieralias-1.0.0-zh1.json",
+      "file": "../packages/com.cyanide.carrieralias-1.0.0-zh1.json?v=c0102a47",
       "sha256": "c0102a477f04ad4574f0000ed78ca1f6be25bf5bd25c173907686eb5cbc08e1d"
     }
   ]

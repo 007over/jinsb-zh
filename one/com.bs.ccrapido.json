@@ -1,0 +1,16 @@
+{
+  "name": "控制中心快速关闭 · BSQuickCC · 007over汉化",
+  "description": "在控制中心展开菜单里选完 Wi-Fi 网络或蓝牙设备后自动关闭控制中心；在控制中心内长按也可关闭。灵感来自 ichitaso 的 QuickCC，代码为新写。GPL-3.0。",
+  "packages": [
+    {
+      "id": "com.bs.ccrapido",
+      "name": "控制中心快速关闭 · BSQuickCC",
+      "version": "1.0.0-zh1",
+      "author": "BS · 007over汉化",
+      "description": "在控制中心展开菜单里选完 Wi-Fi 网络或蓝牙设备后自动关闭控制中心；在控制中心内长按也可关闭。灵感来自 ichitaso 的 QuickCC，代码为新写。GPL-3.0。",
+      "section": "05 控制中心",
+      "file": "../packages/com.bs.ccrapido-1.0.0-zh1.json?v=668e7f8e",
+      "sha256": "668e7f8e02d5e8c5ac9c7fd3a41af0c48a435b5bdbdda6824710e2e0090d4a0d"
+    }
+  ]
+}

@@ -9,7 +9,7 @@
       "author": "gohu · 007over汉化",
       "description": "⚠️实验性 · 实验性：在 iPhone 上使用 iPad 风格的 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/gohu.paddock-0.1-zh1.json",
+      "file": "../packages/gohu.paddock-0.1-zh1.json?v=117cc7a2",
       "sha256": "117cc7a296c476e3122112b814a1980e101db1a051f669d5113c42188ce3bda0"
     }
   ]

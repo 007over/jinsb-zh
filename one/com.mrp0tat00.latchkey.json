@@ -9,7 +9,7 @@
       "author": "Mr-P0tat00 · 007over汉化",
       "description": "自定义锁屏 Face ID 锁图标：移动位置、缩放、改颜色、隐藏锁图标，或隐藏运营商文字。原作 MDausch。",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.mrp0tat00.latchkey-1.0-zh1.json",
+      "file": "../packages/com.mrp0tat00.latchkey-1.0-zh1.json?v=adb7e367",
       "sha256": "adb7e3671c2704299e2a5f1ba60589d7feda4241eeb3fac8b2dbae421099710b"
     }
   ]

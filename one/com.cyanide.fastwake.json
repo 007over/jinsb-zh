@@ -9,7 +9,7 @@
       "author": "Cyanide · 007over汉化",
       "description": "去掉背光淡入淡出，加速亮屏/熄屏的唤醒动画。",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.cyanide.fastwake-1.0.0-zh1.json",
+      "file": "../packages/com.cyanide.fastwake-1.0.0-zh1.json?v=d5954c12",
       "sha256": "d5954c12b8157af12725a030b4c72cbceeab6934fc895a5ac4966a63568999cd"
     }
   ]

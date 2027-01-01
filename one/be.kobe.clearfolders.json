@@ -9,7 +9,7 @@
       "author": "Kobe · 007over汉化",
       "description": "分别隐藏文件夹背景，并调整主屏幕上关闭状态文件夹的大小。（同类「文件夹样式」10 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/be.kobe.clearfolders-0.2.1-zh1.json",
+      "file": "../packages/be.kobe.clearfolders-0.2.1-zh1.json?v=c86a0066",
       "sha256": "c86a00661c4ceb6e63333e28a7e429994c4a67f3ac2d05abd9de517d5ecedc4e"
     }
   ]

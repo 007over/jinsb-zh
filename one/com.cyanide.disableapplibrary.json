@@ -9,7 +9,7 @@
       "author": "Cyanide · 007over汉化",
       "description": "移除主屏幕末尾的 App 资源库页面及其页面圆点。（同类「App 资源库」4 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.cyanide.disableapplibrary-1.0.0-zh1.json",
+      "file": "../packages/com.cyanide.disableapplibrary-1.0.0-zh1.json?v=6456b21d",
       "sha256": "6456b21de128764df2fc1b08d9e48d8d77d67a3ce547b1c6cca400c3f2c66c51"
     }
   ]

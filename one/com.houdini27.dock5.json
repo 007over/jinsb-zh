@@ -9,7 +9,7 @@
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 缩放 Dock 图标列表，不改变应用排布。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.houdini27.dock5-1.0-zh1.json",
+      "file": "../packages/com.houdini27.dock5-1.0-zh1.json?v=295059d4",
       "sha256": "295059d4c9e9303fef42087d6454ede10a5b8ecb95a7ca225ae3c5ac5d8ced39"
     }
   ]

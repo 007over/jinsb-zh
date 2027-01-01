@@ -9,7 +9,7 @@
       "author": "ZYN · 007over汉化",
       "description": "强力阻止在主屏幕第一页继续左滑进入「今日视图」（快速连滑也拦得住），不影响键盘和上滑回主屏幕。原名 NoTodayView。",
       "section": "03 主屏幕",
-      "file": "../packages/com.nightvibes33.notodayview-1.0.5-zh1.json",
+      "file": "../packages/com.nightvibes33.notodayview-1.0.5-zh1.json?v=a0b0e621",
       "sha256": "a0b0e6217c77f9ba3c380fb6bbce137202a5fc672f2cc569a0420fa2cae5d559"
     }
   ]

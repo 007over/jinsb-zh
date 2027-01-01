@@ -9,7 +9,7 @@
       "author": "MinePlayer16 (ported) · 007over汉化",
       "description": "隐藏底部的 Home 指示条。（同类「小白条/手势条」7 选 1，勿同时启用）",
       "section": "09 系统工具",
-      "file": "../packages/com.mineplayer16.hidehomebar-1.0.0-zh1.json",
+      "file": "../packages/com.mineplayer16.hidehomebar-1.0.0-zh1.json?v=eb092ffc",
       "sha256": "eb092ffc7c29ea01e13b43fc7208edd2ae14ec9934f49ea26461e5b2b9546c08"
     }
   ]

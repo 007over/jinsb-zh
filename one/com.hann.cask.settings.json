@@ -9,7 +9,7 @@
       "author": "Hann · 007over汉化",
       "description": "为 Settings 设置 的列表滚动添加 Cask 3 风格动画：14 种样式，可调动画时长与新视图动画。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.hann.cask.settings-1.0-zh1.json",
+      "file": "../packages/com.hann.cask.settings-1.0-zh1.json?v=c97d78f3",
       "sha256": "c97d78f39b0241523050e2bd4669dbe6c3815bbffbc901406d46e77a331544e1"
     }
   ]

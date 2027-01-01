@@ -1,16 +1,16 @@
 {
   "name": "电量变色 · Battery Mood · 007over汉化",
-  "description": "电池图标颜色随电量从绿色渐变为红色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+  "description": "电池图标颜色随电量从绿色渐变为红色。（同类「电池变色/样式」12 选 1，勿同时启用）",
   "packages": [
     {
       "id": "com.lxr.batterymood",
       "name": "电量变色 · Battery Mood",
       "version": "1.0-zh1",
       "author": "lxreeeeeeeeenz · 007over汉化",
-      "description": "电池图标颜色随电量从绿色渐变为红色。（同类「电池变色/样式」11 选 1，勿同时启用）",
+      "description": "电池图标颜色随电量从绿色渐变为红色。（同类「电池变色/样式」12 选 1，勿同时启用）",
       "section": "01 状态栏与灵动岛",
-      "file": "../packages/com.lxr.batterymood-1.0-zh1.json",
-      "sha256": "6ca65e6a91bf85ec895aebab21b06e3e91a750da6c2f4d10104d94fb28a6ac56"
+      "file": "../packages/com.lxr.batterymood-1.0-zh1.json?v=be5da76c",
+      "sha256": "be5da76c33d94481a5cf377c63741fd63356b49d890d9a36951ccc4888e36ed0"
     }
   ]
 }

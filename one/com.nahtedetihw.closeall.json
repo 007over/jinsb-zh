@@ -9,7 +9,7 @@
       "author": "ETHN (nahtedetihw) · port for jinsb、urzex-cool · 007over汉化",
       "description": "在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。（同类「一键关闭全部」4 选 1，勿同时启用）",
       "section": "04 程序坞与多任务",
-      "file": "../packages/com.nahtedetihw.closeall-1.1.6-zh1.json",
+      "file": "../packages/com.nahtedetihw.closeall-1.1.6-zh1.json?v=188e8660",
       "sha256": "188e86605da7590f417aca0b015f9976d99e61f1082ff9b2829299bd4cbe6e0a"
     }
   ]

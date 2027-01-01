@@ -9,7 +9,7 @@
       "author": "blueskycrb (AppData by Fouad Raheb) · 007over汉化",
       "description": "⚠️注意 · 在目标应用右侧边缘添加 AD 按钮，点击查看 Bundle ID、版本及容器路径，并可复制 ID 或清理缓存与临时文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用）",
       "section": "09 系统工具",
-      "file": "../packages/com.blueskycrb.appdata.app-1.1-zh2.json",
+      "file": "../packages/com.blueskycrb.appdata.app-1.1-zh2.json?v=06390f4a",
       "sha256": "06390f4a376a4259e698df200e757e2af20117f3a1bef7d7d64e775e7b029411"
     }
   ]

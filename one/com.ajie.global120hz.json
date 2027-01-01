@@ -9,7 +9,7 @@
       "author": "Muse · 007over汉化",
       "description": "把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。（同类「120Hz 高刷」7 选 1，勿同时启用）",
       "section": "09 系统工具",
-      "file": "../packages/com.ajie.global120hz-1.0-zh1.json",
+      "file": "../packages/com.ajie.global120hz-1.0-zh1.json?v=dc8ae188",
       "sha256": "dc8ae1884324042a371b54c9014d969b439da1612d0bd574bbdcac471a9780ff"
     }
   ]

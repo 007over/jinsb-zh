@@ -9,7 +9,7 @@
       "author": "Ryan Nair、kyuuriq197",
       "description": "⚠️实验性 · 百度列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
       "section": "06 应用增强 · Cask 滚动动画",
-      "file": "../packages/com.ajie.cask3.baidu-1.0.6.json",
+      "file": "../packages/com.ajie.cask3.baidu-1.0.6.json?v=40a4dcea",
       "sha256": "40a4dcea2b3b5b7706b2113738aea53bf6b6a698b08abf974b3d8c062083e0af"
     }
   ]

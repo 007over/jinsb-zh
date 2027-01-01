@@ -9,7 +9,7 @@
       "author": "John Herry · 007over汉化",
       "description": "相机控制键按一下、两下、三下分别执行不同动作：操作按钮、手电筒、静音模式、相机控制或按包名打开应用。（同类「相机键动作」5 选 1，勿同时启用）",
       "section": "08 效率与手势",
-      "file": "../packages/com.johnherry.cameraclick-1.3-zh1.json",
+      "file": "../packages/com.johnherry.cameraclick-1.3-zh1.json?v=5729ae52",
       "sha256": "5729ae52cca861c552302f9209516b64a5abc1a8382874b6cdbc4a118e16ee15"
     }
   ]

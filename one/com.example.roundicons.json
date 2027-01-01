@@ -9,7 +9,7 @@
       "author": "Tirzuu · 007over汉化",
       "description": "把主屏幕上的 App 图标变成圆形。（同类「图标形状/圆角」7 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.example.roundicons-1.1-zh1.json",
+      "file": "../packages/com.example.roundicons-1.1-zh1.json?v=1fd047b6",
       "sha256": "1fd047b6a7d74c63c08ec29a0b5fd821f965920a40dccc6ca248a13069146cfa"
     }
   ]

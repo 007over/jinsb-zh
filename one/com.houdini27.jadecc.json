@@ -1,0 +1,16 @@
+{
+  "name": "Jade 风格控制中心 · Jade Control Center · 007over汉化",
+  "description": "⚠️实验性 · iOS 27 上 Jade 风格的控制中心界面（原生视图）。（同类「控制中心样式」11 选 1，勿同时启用）",
+  "packages": [
+    {
+      "id": "com.houdini27.jadecc",
+      "name": "Jade 风格控制中心 · Jade Control Center",
+      "version": "0.2-zh1",
+      "author": "Houdini27 · 007over汉化",
+      "description": "⚠️实验性 · iOS 27 上 Jade 风格的控制中心界面（原生视图）。（同类「控制中心样式」11 选 1，勿同时启用）",
+      "section": "05 控制中心",
+      "file": "../packages/com.houdini27.jadecc-0.2-zh1.json?v=7978a66c",
+      "sha256": "7978a66c0cec8deba07fed2c023090350db4e4c58895696675b2e21f6a8bf43d"
+    }
+  ]
+}

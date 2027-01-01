@@ -9,7 +9,7 @@
       "author": "Skylo · 007over汉化",
       "description": "紧凑的锁屏时钟：分别显示日期、时间及电量。（同类「锁屏时钟」16 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.skylo.lunajin-0.2-zh1.json",
+      "file": "../packages/com.skylo.lunajin-0.2-zh1.json?v=1246b071",
       "sha256": "1246b071b25679548993d1a087006eeb8b3c0e8ab82a242c8adee74fd05256fd"
     }
   ]

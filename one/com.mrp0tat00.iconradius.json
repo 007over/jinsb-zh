@@ -9,7 +9,7 @@
       "author": "Mr-P0tat00 · 007over汉化",
       "description": "自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。（同类「图标形状/圆角」7 选 1，勿同时启用）",
       "section": "03 主屏幕",
-      "file": "../packages/com.mrp0tat00.iconradius-1.0-zh1.json",
+      "file": "../packages/com.mrp0tat00.iconradius-1.0-zh1.json?v=a3c2b5a8",
       "sha256": "a3c2b5a890ab28e3048172e0770723d58563b008565bc3ba39989ea2c59ec478"
     }
   ]

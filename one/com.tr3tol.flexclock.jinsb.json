@@ -9,7 +9,7 @@
       "author": "tr3tol、Nnnnnnn274 · 007over汉化",
       "description": "⚠️实验性 · 用动态图片数字替换锁屏时钟，支持自定义 PNG 素材包，实验性移植，面向 iOS 27.0.1。（同类「锁屏时钟」16 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/com.tr3tol.flexclock.jinsb-0.1.0-zh1.json",
+      "file": "../packages/com.tr3tol.flexclock.jinsb-0.1.0-zh1.json?v=bf03cec1",
       "sha256": "bf03cec139293654f73501793e9564e7fa493d3f9647fb7e993f32b7da8664fc"
     }
   ]

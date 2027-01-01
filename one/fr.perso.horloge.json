@@ -9,7 +9,7 @@
       "author": "YV5B0 · 007over汉化",
       "description": "锁屏显示中文日期、时间和电量，灵感来自 Lunajin（Skylo）。（同类「锁屏时钟」16 选 1，勿同时启用）",
       "section": "02 锁屏与通知",
-      "file": "../packages/fr.perso.horloge-1.1.1-zh1.json",
+      "file": "../packages/fr.perso.horloge-1.1.1-zh1.json?v=c15e61df",
       "sha256": "c15e61df3d584a7d69b1939c01184469b509b7717687a2eedceb940430358a5e"
     }
   ]

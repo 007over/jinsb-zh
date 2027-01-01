@@ -9,7 +9,7 @@
       "author": "mingzi88066",
       "description": "去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.17zuoye.homework）",
       "section": "06 应用增强 · 其他应用",
-      "file": "../packages/com.mingzi.jinsb.yiqizuoye-1.0.json",
+      "file": "../packages/com.mingzi.jinsb.yiqizuoye-1.0.json?v=17a37f57",
       "sha256": "17a37f57453ddb910110d766f9ec6d1f0999bb8553ab19f368b1d825b05024e1"
     }
   ]

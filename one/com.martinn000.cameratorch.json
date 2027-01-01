@@ -9,7 +9,7 @@
       "author": "elixss、martinn000 · 007over汉化",
       "description": "按相机控制键立即开关原生手电筒，锁屏或解锁均可，无延迟无需先激活。（同类「相机键动作」5 选 1，勿同时启用）",
       "section": "08 效率与手势",
-      "file": "../packages/com.martinn000.cameratorch-1.1.0-zh1.json",
+      "file": "../packages/com.martinn000.cameratorch-1.1.0-zh1.json?v=c5b67d2c",
       "sha256": "c5b67d2c12f8b54c212f6989e0aa55fcb32b587204f8a67564aaf171b7e74690"
     }
   ]
