@@ -4,7 +4,7 @@
   "version": "1.0.6-zh1",
   "author": "Jond_ie · 007over汉化",
   "description": "自定义操作按钮、锁屏键和音量键的功能，支持单击、双击和长按。",
-  "section": "系统工具",
+  "section": "Jond_ie",
   "prefs": [
     {
       "key": "actionPress",
