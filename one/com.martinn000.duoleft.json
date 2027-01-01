@@ -1,16 +1,16 @@
 {
-  "name": "左手模式（martinn000 版 · DuoLeft · 007over汉化",
+  "name": "左手模式（martinn000 版） · DuoLeft · 007over汉化",
   "description": "⚠️Duo 专属 · 仅 iPhone Duo。把闭合手机的 Dock、状态区、主屏幕布局、锁屏快捷按钮和 App 控件移到左侧（通知移到右侧）；灵动岛保持原位，App 内和锁屏隐藏状态区。双击另一侧边缘切换左右。",
   "packages": [
     {
       "id": "com.martinn000.duoleft",
-      "name": "左手模式（martinn000 版 · DuoLeft",
+      "name": "左手模式（martinn000 版） · DuoLeft",
       "version": "0.7.0-zh1",
       "author": "elixss、martinn000 · 007over汉化",
       "description": "⚠️Duo 专属 · 仅 iPhone Duo。把闭合手机的 Dock、状态区、主屏幕布局、锁屏快捷按钮和 App 控件移到左侧（通知移到右侧）；灵动岛保持原位，App 内和锁屏隐藏状态区。双击另一侧边缘切换左右。",
       "section": "08 效率与手势",
       "file": "../packages/com.martinn000.duoleft-0.7.0-zh1.json",
-      "sha256": "0ff109665b641046d98f8281ca1a88df6676174ca34f510a271f5c4deff7c757"
+      "sha256": "6b0199f554acc3dbb77956dbfc463c3c73024db88cdbe901d44c08f569f61651"
     }
   ]
 }
