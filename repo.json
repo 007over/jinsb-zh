@@ -5,7 +5,7 @@
   "packages": [
     {
       "id": "com.34306.duobar",
-      "name": "三合一状态栏 · DuoBar",
+      "name": "状态栏胶囊 · 三合一状态栏 · DuoBar",
       "version": "2.0-beta.1-zh1",
       "author": "34306 · 007over汉化",
       "description": "iPhone Duo 风格的圆形电池、Wi-Fi、蜂窝网络及飞行模式综合指示器。（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：电池 battery 电量 主题 theme 状态栏与灵动岛 statusbar",
@@ -28,7 +28,7 @@
     },
     {
       "id": "com.lhhlzz.duobarring.dualsim",
-      "name": "双卡版 · DuoBar Ring",
+      "name": "状态栏胶囊 · 双卡版 · DuoBar Ring",
       "version": "1.1.2",
       "author": "lhhlzz",
       "description": "安装会自动启用。已撤下的另一款双卡版 1.0.0 曾有注入后重启的反馈。本版尚未真机验证。\n双卡信号分两排显示。灵动岛占用空间时，圆环中央仍按当前网络显示 Wi-Fi 图标或蜂窝制式。系统状态栏指示 VPN 已连接时，环内的 Wi-Fi、4G、LTE、5G 和 5Gᴬ 标记变绿，断开后恢复原色。无法识别制式时显示「—」。请先移除已撤下的 1.0.0，停用其他 DuoBar 和电池样式插件。\n双卡版作者 lhhlzz。基于 DuoBar Ring 1.1.0，设计灵感来自 34306 的 DuoBar。\n原作者 Lober26 · 上游仓库 https://github.com/LoberJailed/Lober26-Source（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：VPN 电池 battery 电量 图标 icon 灵动岛 island 状态栏 状态栏与灵动岛 statusbar",
@@ -39,10 +39,10 @@
     },
     {
       "id": "local.duobar.capsule.dualsim",
-      "name": "双卡胶囊 · DuoBar",
+      "name": "状态栏胶囊 · ★最优 双卡胶囊 · DuoBar",
       "version": "1.2.4-zh6",
       "author": "Lober26 · 007over汉化",
-      "description": "★推荐 · 在状态栏胶囊中显示电量、双卡信号和 Wi-Fi 或蜂窝网络类型。分层图像缓存、自动跳过隐藏状态栏与低开销 1s 刷新，支持紧跟灵动岛 / 右侧居中 / 靠右对齐、副卡蜂窝数据识别与低电量模式黄环。启用前请关闭原版 DuoBar Ring 和 Capsule。（007over 优化版：适配国内 5Gᴬ 显示、电量变色联动（装 Battery Mood 才变色）；与 VPNIndicator 联动，VPN 连接时网络文字/Wi-Fi 图标同步变绿。）（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：隐藏 hide VPN 电池 battery 电量 图标 icon 清理 灵动岛 island 状态栏",
+      "description": "★最优推荐 · 在状态栏胶囊中显示电量、双卡信号和 Wi-Fi 或蜂窝网络类型。分层图像缓存、自动跳过隐藏状态栏与低开销 1s 刷新，支持紧跟灵动岛 / 右侧居中 / 靠右对齐、副卡蜂窝数据识别与低电量模式黄环。启用前请关闭原版 DuoBar Ring 和 Capsule。（007over 优化版：适配国内 5Gᴬ 显示、电量变色联动（装 Battery Mood 才变色）；与 VPNIndicator 联动，VPN 连接时网络文字/Wi-Fi 图标同步变绿。）（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：隐藏 hide VPN 电池 battery 电量 图标 icon 清理 灵动岛 island 状态栏",
       "section": "01 状态栏与灵动岛",
       "file": "packages/local.duobar.capsule.dualsim-1.2.4-zh6.json?v=b52b581c",
       "sha256": "b52b581cf14839bfc654e45de3d040146217ba671bbb34e9b262a7e045572169",
@@ -50,7 +50,7 @@
     },
     {
       "id": "com.lober26.clockfix",
-      "name": "双行时钟修复 · 2nd Clock Fix",
+      "name": "状态栏时钟 · 双行时钟修复 · 2nd Clock Fix",
       "version": "1.0.0-zh1",
       "author": "Lober26 · 007over汉化",
       "description": "切换应用时保持时间和日期大小一致。启用第二个双行时钟，并在两个插件中设定一致的大小。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：锁屏 lockscreen 状态栏 状态栏与灵动岛 statusbar",
@@ -61,7 +61,7 @@
     },
     {
       "id": "com.skylo.batterybuddy",
-      "name": "可爱电池表情 · BatteryBuddy",
+      "name": "电池样式 · 可爱电池表情 · BatteryBuddy",
       "version": "0.2-zh1",
       "author": "Alexandra、Neil Sardesai · 007over汉化",
       "description": "在电池图标内显示开心、平静或难过的表情，充电时显示插头。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：电量 图标 icon 锁屏 lockscreen 状态栏 状态栏与灵动岛",
@@ -83,7 +83,7 @@
     },
     {
       "id": "com.lxr.pulseclock",
-      "name": "呼吸状态栏 · Pulse Clock",
+      "name": "状态栏时钟 · 呼吸状态栏 · Pulse Clock",
       "version": "1.0-zh1",
       "author": "lxreeeeeeeeenz · 007over汉化",
       "description": "让状态栏文字透明度呼吸脉动。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：透明 锁屏 lockscreen 状态栏与灵动岛 statusbar 时钟",
@@ -94,7 +94,7 @@
     },
     {
       "id": "com.xiemu.duobar",
-      "name": "圆弧电量状态栏 · DuoBar",
+      "name": "状态栏胶囊 · 圆弧电量状态栏 · DuoBar",
       "version": "1.1.20-zh1",
       "author": "F1Z · 007over汉化",
       "description": "在状态栏中用圆弧显示电量，中央显示 Wi-Fi 信号或蜂窝网络类型。单卡显示一排信号点，双卡显示两排。请一次只启用一种样式。设计灵感来自 34306 的 DuoBar。（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：双卡 电池 battery 图标 icon 灵动岛 island 状态栏与灵动岛 statusbar",
@@ -127,7 +127,7 @@
     },
     {
       "id": "com.houdini27.batterypill",
-      "name": "悬浮电池胶囊 · BatteryPill",
+      "name": "电池样式 · 悬浮电池胶囊 · BatteryPill",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 在主屏幕上方悬浮显示电量百分比胶囊，充电时带闪电标记。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：电量 状态栏 状态栏与灵动岛",
@@ -149,7 +149,7 @@
     },
     {
       "id": "com.leslie.nethudplus",
-      "name": "样式 · NetHUD+",
+      "name": "网速显示 · 样式 · NetHUD+",
       "version": "1.1",
       "author": "Leslie & Muse",
       "description": "给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：透明 网速 流量 主题 theme 状态栏 状态栏与灵动岛",
@@ -171,7 +171,7 @@
     },
     {
       "id": "com.m3trika.islandoffset",
-      "name": "灵动岛下移 · Island Offset",
+      "name": "灵动岛偏移 · 灵动岛下移 · Island Offset",
       "version": "0.5.2-zh1",
       "author": "m3trika · 007over汉化",
       "description": "⚠️实验性 · 竖屏时将已有的灵动岛移到刘海下方（实验性，需灵动岛处于活动状态）。（同类「灵动岛偏移」3 选 1，勿同时启用） 关键词：实验 状态栏与灵动岛",
@@ -182,10 +182,10 @@
     },
     {
       "id": "cn.llld.ldd",
-      "name": "灵动岛偏移",
+      "name": "灵动岛偏移 · ★最优 灵动岛偏移",
       "version": "1.2",
       "author": "来了老弟",
-      "description": "调节灵动岛（SBSystemApertureWindow）的左右/上下偏移，以及大小（transform 的 a/d 值）。（同类「灵动岛偏移」3 选 1，勿同时启用） 关键词：island 状态栏与灵动岛",
+      "description": "★最优推荐 · 调节灵动岛（SBSystemApertureWindow）的左右/上下偏移，以及大小（transform 的 a/d 值）。（同类「灵动岛偏移」3 选 1，勿同时启用） 关键词：island 状态栏与灵动岛",
       "section": "01 状态栏与灵动岛",
       "file": "packages/cn.llld.ldd-1.2.json?v=ab4c51c7",
       "sha256": "ab4c51c71834f7ec8534bd903e9c78788ad7e323ff782f676070909eb9f84be9",
@@ -259,7 +259,7 @@
     },
     {
       "id": "springboardaccents.quietbar",
-      "name": "状态栏信号淡化 · Quiet Bar",
+      "name": "状态栏隐藏 · 状态栏信号淡化 · Quiet Bar",
       "version": "0.1.1-zh1",
       "author": "xnucade · 007over汉化",
       "description": "降低状态栏 Wi-Fi 及蜂窝信号指示器的不透明度。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：透明 状态栏与灵动岛 statusbar 隐藏 hide",
@@ -270,7 +270,7 @@
     },
     {
       "id": "com.houdini27.statusplus",
-      "name": "状态栏元素控制 · StatusPlus",
+      "name": "状态栏隐藏 · 状态栏元素控制 · StatusPlus",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 状态栏元素可见性控制（时间/电池/信号与 Wi-Fi）。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：隐藏 hide 电池 battery 电量 状态栏与灵动岛 statusbar",
@@ -281,10 +281,10 @@
     },
     {
       "id": "com.lxr.ghostbar",
-      "name": "状态栏元素隐藏 · Ghost Bar",
+      "name": "状态栏隐藏 · ★最优 Ghost Bar",
       "version": "1.0-zh1",
       "author": "lxreeeeeeeeenz · 007over汉化",
-      "description": "选择性隐藏状态栏中的单个元素。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电池 battery 电量 状态栏与灵动岛 statusbar",
+      "description": "★最优推荐 · 选择性隐藏状态栏中的单个元素。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电池 battery 电量 状态栏与灵动岛 statusbar",
       "section": "01 状态栏与灵动岛",
       "file": "packages/com.lxr.ghostbar-1.0-zh1.json?v=f43354ff",
       "sha256": "f43354ff987cd360599004894bc484603d835b7e5ea3cc1b1e0bf3843e6b5772",
@@ -303,7 +303,7 @@
     },
     {
       "id": "fr.perso.heuredate",
-      "name": "状态栏日期 · Heure et Date",
+      "name": "状态栏时钟 · 状态栏日期 · Heure et Date",
       "version": "1.0.1-zh1",
       "author": "YV5B0 · 007over汉化",
       "description": "在状态栏时间下方显示中文日期，各 App 中大小保持一致，可替代 2nd 与 2nd Clock Fix。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：锁屏 lockscreen 状态栏与灵动岛 statusbar 时钟 clock",
@@ -314,7 +314,7 @@
     },
     {
       "id": "com.charlesqin7.secondplus",
-      "name": "状态栏日期农历 · 2nd Plus",
+      "name": "状态栏时钟 · 状态栏日期农历 · 2nd Plus",
       "version": "1.3.0-zh1",
       "author": "charlesqin7 · 007over汉化",
       "description": "在状态栏时钟下方显示日期，支持中文星期和农历；可选把内置 NetHUD 的网速写进同一个状态栏标签，第三行可只显示上传、只显示下载、两者或都不显示，并可显示 GlobalRefresh-PiP 的 120Hz 隐藏状态标记。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：隐藏 hide 网速 nethud 流量 锁屏 lockscreen 灵动岛 island 后台播放 状态栏与灵动岛 statusbar",
@@ -336,10 +336,10 @@
     },
     {
       "id": "io.github.mattisklein.seconds.bar",
-      "name": "状态栏秒数 · Seconds",
+      "name": "状态栏时钟 · ★最优 状态栏秒数 · Seconds",
       "version": "0.2.2-zh1",
       "author": "mattisklein · 007over汉化",
-      "description": "点按左上角时钟，秒数以原字体滑入旁边，相邻图标按需让位；再点一次恢复原显示。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 锁屏 lockscreen 状态栏与灵动岛 statusbar 字体 font 时钟 clock",
+      "description": "★最优推荐 · 点按左上角时钟，秒数以原字体滑入旁边，相邻图标按需让位；再点一次恢复原显示。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 锁屏 lockscreen 状态栏与灵动岛 statusbar 字体 font 时钟 clock",
       "section": "01 状态栏与灵动岛",
       "file": "packages/io.github.mattisklein.seconds.bar-0.2.2-zh1.json?v=dfcccdb0",
       "sha256": "dfcccdb0dc9f48c9d2ad368782f8751a6644a0f9afa2cda119ec99aa03a7099e",
@@ -347,7 +347,7 @@
     },
     {
       "id": "com.houdini27.statuskit",
-      "name": "状态栏隐藏工具 · StatusKit",
+      "name": "状态栏隐藏 · 工具 · StatusKit",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 隐藏状态栏常见项目组（运营商/时间/电池）。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电池 battery 电量 状态栏与灵动岛 statusbar 运营商 carrier",
@@ -358,7 +358,7 @@
     },
     {
       "id": "com.houdini27.statusbarcustomizer",
-      "name": "状态栏项目隐藏 · StatusBarCustomizer",
+      "name": "状态栏隐藏 · 状态栏项目隐藏 · StatusBarCustomizer",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 隐藏选定的主屏幕状态栏项目（电池/运营商/Wi-Fi/信号/时间）。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电池 battery 电量 状态栏与灵动岛 运营商 carrier",
@@ -369,7 +369,7 @@
     },
     {
       "id": "com.lober26.duobar.ring",
-      "name": "环形状态栏 · DuoBar Ring",
+      "name": "状态栏胶囊 · 环形状态栏 · DuoBar Ring",
       "version": "1.1.0-zh1",
       "author": "Lober26 · 007over汉化",
       "description": "将电量、Wi-Fi 和蜂窝信号整合到状态栏右侧。可调整与灵动岛间距或锁定位置。受 34306 的 DuoBar 启发；一次仅启用一种样式。（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：电池 battery 电量 图标 icon 灵动岛 island 状态栏与灵动岛 statusbar",
@@ -380,7 +380,7 @@
     },
     {
       "id": "pink.rin.batterygif",
-      "name": "电池 GIF 动画 · BatteryGIF",
+      "name": "电池样式 · 电池 GIF 动画 · BatteryGIF",
       "version": "1.0.0-zh1",
       "author": "SimplyRin · 007over汉化",
       "description": "⚠️注意 · 在电池图标显示 GIF 动画，随图标在灵动岛旁移动。支持内置列表、网址或自选文件。AGPL-3.0，基于 Terminus（GPL-3.0）。源代码：https://github.com/SimplyRin/BatteryGIF（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：animation 电量 文件夹 folder 图标 icon 灵动岛 island 状态栏 状态栏与灵动岛",
@@ -392,7 +392,7 @@
     },
     {
       "id": "com.jbjfnb666.batterybuddy",
-      "name": "电池变色 · BatteryBuddy (script port)",
+      "name": "电池样式 · BatteryBuddy (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "让状态栏电池变色：充电时绿色、低电量时红色、其余白色。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：电量 主题 theme 状态栏 状态栏与灵动岛 statusbar",
@@ -403,7 +403,7 @@
     },
     {
       "id": "com.port.batteryface",
-      "name": "电池变色反色版 · BatteryBuddy (inverted)",
+      "name": "电池样式 · 反色版 · BatteryBuddy (inverted)",
       "version": "0.3-zh1",
       "author": "skylo、port · 007over汉化",
       "description": "BatteryBuddy 反色版：电池明亮、表情灰色，可实时调节灰度与背景亮度，使用时请关闭原版。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：电量 锁屏 lockscreen 状态栏 状态栏与灵动岛 亮度 brightness",
@@ -414,7 +414,7 @@
     },
     {
       "id": "com.shef.batterytint",
-      "name": "电池染色 · BatteryTint",
+      "name": "电池样式 · 电池染色 · BatteryTint",
       "version": "1.0-zh1",
       "author": "Shef · 007over汉化",
       "description": "给状态栏电池指示器染色（仿 Vivy 2）。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：电量 主题 theme 状态栏 状态栏与灵动岛 statusbar",
@@ -425,7 +425,7 @@
     },
     {
       "id": "com.jbjfnb666.vivy2",
-      "name": "电池染色 · Vivy 2 (script port)",
+      "name": "电池样式 · 电池染色 · Vivy 2 (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "将状态栏电池图标染成自选颜色。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：battery 电量 图标 icon 主题 theme 状态栏 状态栏与灵动岛 statusbar",
@@ -447,7 +447,7 @@
     },
     {
       "id": "com.houdini27.batterylab",
-      "name": "电池百分比开关 · BatteryLab",
+      "name": "电池样式 · 电池百分比开关 · BatteryLab",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 显示或隐藏状态栏电池百分比。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：隐藏 hide 电量 状态栏 状态栏与灵动岛 statusbar",
@@ -469,10 +469,10 @@
     },
     {
       "id": "com.lxr.batterymood",
-      "name": "电量变色 · Battery Mood",
+      "name": "电池样式 · ★最优 电量变色 · Battery Mood",
       "version": "1.0-zh1",
       "author": "lxreeeeeeeeenz · 007over汉化",
-      "description": "电池图标颜色随电量从绿色渐变为红色。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：电池 图标 icon 主题 theme 状态栏 状态栏与灵动岛",
+      "description": "★最优推荐 · 电池图标颜色随电量从绿色渐变为红色。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：电池 图标 icon 主题 theme 状态栏 状态栏与灵动岛",
       "section": "01 状态栏与灵动岛",
       "file": "packages/com.lxr.batterymood-1.0-zh1.json?v=be5da76c",
       "sha256": "be5da76c33d94481a5cf377c63741fd63356b49d890d9a36951ccc4888e36ed0",
@@ -524,7 +524,7 @@
     },
     {
       "id": "com.tian.netfont",
-      "name": "网速字体 · NetFont",
+      "name": "网速显示 · 网速字体 · NetFont",
       "version": "1.1.1",
       "author": "田",
       "description": "给内置 NetHUD 网速换字体：大小、粗细可调。需先打开内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：nethud 流量 主题 theme 状态栏 状态栏与灵动岛",
@@ -535,10 +535,10 @@
     },
     {
       "id": "local.nethud.contrast",
-      "name": "网速对比度 · NetHUD",
+      "name": "网速显示 · ★最优 网速对比度 · NetHUD",
       "version": "1.3.2-zh1",
       "author": "x-dr · 007over汉化",
-      "description": "按网速文字颜色搭配半透明底色，低开销 1s 节拍，支持最低 20% 不透明度、动态深浅色自适应与稳定态低频扫描。只使用内置 NetHUD 的顶部单行布局，无需安装 DuoBar。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：隐藏 hide 透明 流量 主题 theme 状态栏 状态栏与灵动岛",
+      "description": "★最优推荐 · 按网速文字颜色搭配半透明底色，低开销 1s 节拍，支持最低 20% 不透明度、动态深浅色自适应与稳定态低频扫描。只使用内置 NetHUD 的顶部单行布局，无需安装 DuoBar。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：隐藏 hide 透明 流量 主题 theme 状态栏 状态栏与灵动岛",
       "section": "01 状态栏与灵动岛",
       "file": "packages/local.nethud.contrast-1.3.2-zh1.json?v=1a1e3b30",
       "sha256": "1a1e3b3035a3a1da99df689e75d36e0a2f73823ec42a8e224e9ddbf1b5de5e0b",
@@ -546,7 +546,7 @@
     },
     {
       "id": "com.charlesqin7.nethudadaptive",
-      "name": "网速颜色自适应 · NetHUD Adaptive",
+      "name": "网速显示 · 网速颜色自适应 · NetHUD Adaptive",
       "version": "1.0.3-zh1",
       "author": "charlesqin7 · 007over汉化",
       "description": "让 jinsb 内置 NetHUD 顶部一行的文字颜色跟随当前可见的状态栏（浅色页面自动变深色），也可手动选白色或黑色。内置 NetHUD 需保持开启并使用一条线在顶部的布局。（同类「网速 NetHUD」4 选 1，勿同时启用） 关键词：流量 主题 theme 状态栏 状态栏与灵动岛 statusbar",
@@ -558,7 +558,7 @@
     },
     {
       "id": "com.lober26.duobar.capsule",
-      "name": "胶囊状态栏 · DuoBar Capsule",
+      "name": "状态栏胶囊 · 胶囊状态栏 · DuoBar Capsule",
       "version": "1.1.0-zh1",
       "author": "Lober26 · 007over汉化",
       "description": "将电量、Wi-Fi 和蜂窝信号整合到状态栏右侧。可调整与灵动岛间距或锁定位置。受 34306 的 DuoBar 启发；一次仅启用一种样式。（同类「DuoBar 状态栏」6 选 1，勿同时启用） 关键词：电池 battery 电量 图标 icon 灵动岛 island 状态栏与灵动岛 statusbar",
@@ -569,7 +569,7 @@
     },
     {
       "id": "com.lhhlzz.clockformat",
-      "name": "自定义时钟格式",
+      "name": "状态栏时钟 · 自定义时钟格式",
       "version": "1.0.1",
       "author": "lhhlzz",
       "description": "⚠️注意 · 自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。（同类「状态栏时钟日期」7 选 1，勿同时启用） 关键词：角标 badge 红点 状态栏 状态栏与灵动岛 statusbar clock",
@@ -580,10 +580,10 @@
     },
     {
       "id": "com.shef.carriertext",
-      "name": "自定义运营商 · CarrierText",
+      "name": "运营商文字 · ★最优 自定义运营商 · CarrierText",
       "version": "1.2-zh1",
       "author": "Shef · 007over汉化",
-      "description": "在状态栏用自定义文字替代运营商名称（仿 Zeppelin）。（同类「运营商文字」3 选 1，勿同时启用） 关键词：状态栏 状态栏与灵动岛 statusbar",
+      "description": "★最优推荐 · 在状态栏用自定义文字替代运营商名称（仿 Zeppelin）。（同类「运营商文字」3 选 1，勿同时启用） 关键词：状态栏 状态栏与灵动岛 statusbar",
       "section": "01 状态栏与灵动岛",
       "file": "packages/com.shef.carriertext-1.2-zh1.json?v=4dee30d9",
       "sha256": "4dee30d93b1acef121fdd0dd03bae8a577c3ee3301555c72ee7d639e67e6bc01",
@@ -591,7 +591,7 @@
     },
     {
       "id": "com.cyanide.carrieralias",
-      "name": "运营商名称自定义 · Carrier Alias",
+      "name": "运营商文字 · 运营商名称自定义 · Carrier Alias",
       "version": "1.0.0-zh1",
       "author": "Cyanide · 007over汉化",
       "description": "在状态栏自定义运营商显示名称，支持双卡/eSIM；留空恢复真实名称。（同类「运营商文字」3 选 1，勿同时启用） 关键词：双卡 状态栏 状态栏与灵动岛 statusbar",
@@ -602,7 +602,7 @@
     },
     {
       "id": "com.iosjs.carriertext",
-      "name": "运营商文字",
+      "name": "运营商文字 · 运营商文字",
       "version": "1.2",
       "author": "iosjs",
       "description": "把状态栏运营商文字换成你自己写的字，设置里随时改。（同类「运营商文字」3 选 1，勿同时启用） 关键词：状态栏 状态栏与灵动岛 statusbar carrier",
@@ -635,7 +635,7 @@
     },
     {
       "id": "com.shef.nostatusbar",
-      "name": "隐藏状态栏 · NoStatusBar",
+      "name": "状态栏隐藏 · 隐藏状态栏 · NoStatusBar",
       "version": "1.0-zh1",
       "author": "Shef · 007over汉化",
       "description": "在主屏幕和应用中完全隐藏状态栏。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 状态栏与灵动岛",
@@ -646,7 +646,7 @@
     },
     {
       "id": "com.shef.noclock",
-      "name": "隐藏状态栏时间 · NoClock",
+      "name": "状态栏隐藏 · 隐藏状态栏时间 · NoClock",
       "version": "1.0-zh1",
       "author": "Shef · 007over汉化",
       "description": "去除状态栏的时间显示。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 锁屏 lockscreen 状态栏与灵动岛 statusbar",
@@ -657,7 +657,7 @@
     },
     {
       "id": "com.shef.nobattery",
-      "name": "隐藏电池图标 · NoBattery",
+      "name": "状态栏隐藏 · 隐藏电池图标 · NoBattery",
       "version": "1.0-zh1",
       "author": "Shef · 007over汉化",
       "description": "隐藏状态栏电池图标，百分比保留。（同类「状态栏元素隐藏」8 选 1，勿同时启用） 关键词：hide 电量 icon 状态栏 状态栏与灵动岛 statusbar",
@@ -668,7 +668,7 @@
     },
     {
       "id": "com.adnan120hz.alwaysshowdynamicisland",
-      "name": "灵动岛常显（纯黑）· Always Show Dynamic Island",
+      "name": "灵动岛图片 · 灵动岛常显（纯黑）· Always Show Dynamic Island",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛位置常显一条纯黑色岛体。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛",
@@ -679,10 +679,10 @@
     },
     {
       "id": "com.adnan120hz.dynamicislandcustomphoto",
-      "name": "灵动岛自定义图片 · Dynamic Island Custom Photo",
+      "name": "灵动岛图片 · ★最优 灵动岛自定义图片 · Dynamic Island Custom Photo",
       "version": "1.1.1-zh1",
       "author": "Adnan · 007over汉化",
-      "description": "⚠️注意 · 在设置里填图片 URL 或文件路径，灵动岛内常显该图片；注入前先注销。jinsb 没有选图器，推荐 16:9 宽图。填 URL 时会联网下载该图片。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛 下载 download",
+      "description": "★最优推荐 · ⚠️注意 · 在设置里填图片 URL 或文件路径，灵动岛内常显该图片；注入前先注销。jinsb 没有选图器，推荐 16:9 宽图。填 URL 时会联网下载该图片。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛 下载 download",
       "section": "01 状态栏与灵动岛",
       "file": "packages/com.adnan120hz.dynamicislandcustomphoto-1.1.1-zh1.json?v=9263890e",
       "sha256": "9263890e3acfc5b3a8a7eb6084f0f093d08a4e5c5c884b35c935499f5bb6e49b",
@@ -690,7 +690,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislanddoraemon",
-      "name": "灵动岛哆啦A梦图片 · Dynamic Island Doraemon",
+      "name": "灵动岛图片 · 灵动岛哆啦A梦图片 · Dynamic Island Doraemon",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显哆啦A梦、大雄与静香的图片。注入前先注销主屏幕。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛",
@@ -701,7 +701,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislandnaruto",
-      "name": "灵动岛火影忍者图片 · Dynamic Island Naruto",
+      "name": "灵动岛图片 · 灵动岛火影忍者图片 · Dynamic Island Naruto",
       "version": "1.0.1-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显火影忍者图片。注入前先注销主屏幕。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛",
@@ -712,7 +712,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislandonepiece",
-      "name": "灵动岛海贼王图片 · Dynamic Island One Piece",
+      "name": "灵动岛图片 · 灵动岛海贼王图片 · Dynamic Island One Piece",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显海贼王图片。注入前先注销主屏幕。（同类「灵动岛常显图片」12 选 1，勿同时启用） 关键词：状态栏与灵动岛",
@@ -723,7 +723,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislanddemonslayer",
-      "name": "灵动岛鬼灭之刃图片 · Dynamic Island Demon Slayer",
+      "name": "灵动岛图片 · 灵动岛鬼灭之刃图片 · Dynamic Island Demon Slayer",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显鬼灭之刃图片。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用）",
@@ -734,7 +734,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislanddetectiveconan",
-      "name": "灵动岛名侦探柯南图片 · Dynamic Island Detective Conan",
+      "name": "灵动岛图片 · 灵动岛名侦探柯南图片 · Dynamic Island Detective Conan",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显名侦探柯南图片。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用）",
@@ -745,7 +745,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislanddragonball",
-      "name": "灵动岛龙珠图片 · Dynamic Island Dragon Ball",
+      "name": "灵动岛图片 · 灵动岛龙珠图片 · Dynamic Island Dragon Ball",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显龙珠图片。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用）",
@@ -756,7 +756,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislandjujutsukaisen",
-      "name": "灵动岛咒术回战图片 · Dynamic Island Jujutsu Kaisen",
+      "name": "灵动岛图片 · 灵动岛咒术回战图片 · Dynamic Island Jujutsu Kaisen",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显咒术回战图片。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用）",
@@ -767,7 +767,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislandpokemon",
-      "name": "灵动岛宝可梦图片 · Dynamic Island Pokemon",
+      "name": "灵动岛图片 · 灵动岛宝可梦图片 · Dynamic Island Pokemon",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显宝可梦图片。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用）",
@@ -778,7 +778,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislandshinchan",
-      "name": "灵动岛蜡笔小新图片 · Dynamic Island Shinchan",
+      "name": "灵动岛图片 · 灵动岛蜡笔小新图片 · Dynamic Island Shinchan",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显蜡笔小新图片。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用）",
@@ -789,7 +789,7 @@
     },
     {
       "id": "com.adnan120hz.dynamicislandupinipin",
-      "name": "灵动岛Upin Ipin图片 · Dynamic Island Upin Ipin",
+      "name": "灵动岛图片 · 灵动岛Upin Ipin图片 · Dynamic Island Upin Ipin",
       "version": "1.0.0-zh1",
       "author": "Adnan · 007over汉化",
       "description": "灵动岛内常显Upin Ipin图片。注入前先注销主屏幕（Respring）。（同类「灵动岛常显图片」12 选 1，勿同时启用）",
@@ -844,7 +844,7 @@
     },
     {
       "id": "com.lsnguyen.ios26battery",
-      "name": "iOS 26 电池图标 · iOS 26 Battery",
+      "name": "电池样式 · iOS 26 电池图标 · iOS 26 Battery",
       "version": "1.0.1-zh1",
       "author": "LSNguyen · 007over汉化",
       "description": "iOS 27 上显示 iOS 26 样式电池图标：带电池帽的描边、填充比例、内部百分比，充电/低电量模式/低电量有不同颜色。经作者许可移植。（同类「电池变色/样式」12 选 1，勿同时启用） 关键词：电量 状态栏 statusbar 状态栏与灵动岛 icon",
@@ -855,7 +855,7 @@
     },
     {
       "id": "io.github.justaiden9.driftclips",
-      "name": "Drift 锁屏过渡视频 · Drift Clips",
+      "name": "动态壁纸 · Drift 锁屏过渡视频 · Drift Clips",
       "version": "1.0.1-zh1",
       "author": "Aiden · 007over汉化",
       "description": "⚠️注意 · 为 Drift 壁纸添加可选的一次性唤醒与锁屏过渡视频，叠加在实时循环之上播放。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：动画 animation 壁纸 wallpaper lockscreen 锁屏与通知 video",
@@ -866,7 +866,7 @@
     },
     {
       "id": "com.johnherry.vivostyle",
-      "name": "vivo风格锁屏壁纸 · VivoStyle",
+      "name": "动态壁纸 · vivo风格锁屏壁纸 · VivoStyle",
       "version": "1.2-zh1",
       "author": "John Herry · 007over汉化",
       "description": "vivo OriginOS 风格锁屏壁纸：倾斜手机翻卡切换图片（带转场效果），或循环视频背景。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：隐藏 hide 动画 animation 文件夹 folder wallpaper lockscreen 锁屏与通知 视频 video",
@@ -877,7 +877,7 @@
     },
     {
       "id": "com.skylo.lunajin",
-      "name": "三行锁屏时钟 · Lunajin",
+      "name": "锁屏时钟 · 三行锁屏时钟 · Lunajin",
       "version": "0.2-zh1",
       "author": "Skylo · 007over汉化",
       "description": "紧凑的锁屏时钟：分别显示日期、时间及电量。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：隐藏 hide 透明 电池 battery 电量 lockscreen 主题 theme 锁屏与通知 clock",
@@ -899,10 +899,10 @@
     },
     {
       "id": "io.github.justaiden9.drift",
-      "name": "动态壁纸 · Drift",
+      "name": "动态壁纸 · ★最优 Drift",
       "version": "1.0.8-zh1",
       "author": "Aiden · 007over汉化",
-      "description": "⚠️注意 · 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：动画 animation 电池 battery 电量 wallpaper 锁屏 lockscreen 锁屏与通知 视频 video",
+      "description": "★最优推荐 · ⚠️注意 · 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：动画 animation 电池 battery 电量 wallpaper 锁屏 lockscreen 锁屏与通知 视频 video",
       "section": "02 锁屏与通知",
       "file": "packages/io.github.justaiden9.drift-1.0.8-zh1.json?v=9e197cff",
       "sha256": "9e197cff37e95a118c6f04ab87660c4459e943498ee8629b4f6e86f587736ae3",
@@ -910,10 +910,10 @@
     },
     {
       "id": "com.anitime.lockscreen",
-      "name": "动漫时钟锁屏 · AniTime",
+      "name": "锁屏时钟 · ★最优 动漫时钟锁屏 · AniTime",
       "version": "1.0.10-zh1",
       "author": "AniTime 1.0.3 (Havoc) · port for jinsb、urzex-cool · 007over汉化",
-      "description": "在 iOS 27.0–27.2.x 锁屏上用 AniTime 动漫少女数字精灵覆盖原系统时间，保留日期。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：动画 animation lockscreen 锁屏与通知 clock",
+      "description": "★最优推荐 · 在 iOS 27.0–27.2.x 锁屏上用 AniTime 动漫少女数字精灵覆盖原系统时间，保留日期。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：动画 animation lockscreen 锁屏与通知 clock",
       "section": "02 锁屏与通知",
       "file": "packages/com.anitime.lockscreen-1.0.10-zh1.json?v=8656b470",
       "sha256": "8656b4701c4cf7efcc2f9c8b91521833b36138f219b6882071a22dcd0aaac83a",
@@ -921,7 +921,7 @@
     },
     {
       "id": "hvrizxn.animeclock",
-      "name": "动漫锁屏时钟 · Anime Clock",
+      "name": "锁屏时钟 · 动漫锁屏时钟 · Anime Clock",
       "version": "4.3.0-zh1",
       "author": "rAze-ux · 007over汉化",
       "description": "⚠️注意 · 锁屏动漫时钟，使用独立计时器每秒更新。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：隐藏 hide lockscreen 锁屏与通知",
@@ -932,7 +932,7 @@
     },
     {
       "id": "com.lober26.anitime",
-      "name": "动画锁屏时钟 · AniTime",
+      "name": "锁屏时钟 · 动画锁屏时钟 · AniTime",
       "version": "0.1.3-zh1",
       "author": "Lober26 · 007over汉化",
       "description": "通过动画字符显示锁屏的时、分、秒。可调大小、位置及动画速度，需保持 jinsb 后台运行才能更新时间。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：animation lockscreen 锁屏与通知 clock",
@@ -943,7 +943,7 @@
     },
     {
       "id": "com.jbjfnb666.dualclock",
-      "name": "双时区时钟 · DualClock (script port)",
+      "name": "锁屏时钟 · 双时区时钟 · DualClock (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "在锁屏时钟下方显示一个小巧的第二时区胶囊。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：锁屏 lockscreen 锁屏与通知",
@@ -965,7 +965,7 @@
     },
     {
       "id": "com.tr3tol.flexclock.jinsb",
-      "name": "图片数字时钟 · FlexClock for jinsb",
+      "name": "锁屏时钟 · 图片数字时钟 · FlexClock for jinsb",
       "version": "0.1.0-zh1",
       "author": "tr3tol、Nnnnnnn274 · 007over汉化",
       "description": "⚠️实验性 · 用动态图片数字替换锁屏时钟，支持自定义 PNG 素材包，实验性移植，面向 iOS 27.0.1。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：隐藏 hide 动画 animation 电池 battery 电量 锁屏 lockscreen 实验 锁屏与通知",
@@ -976,7 +976,7 @@
     },
     {
       "id": "com.jbjfnb666.glow",
-      "name": "时钟光晕 · Glow (script port)",
+      "name": "锁屏时钟 · 时钟光晕 · Glow (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "为锁屏时钟添加柔和的彩色光晕。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：动画 animation 锁屏 lockscreen 主题 theme 锁屏与通知 clock",
@@ -987,7 +987,7 @@
     },
     {
       "id": "com.ginsu.analog",
-      "name": "模拟时钟锁屏 · Analog",
+      "name": "锁屏时钟 · 模拟时钟锁屏 · Analog",
       "version": "1.0-zh1",
       "author": "Ginsu、jbjfnb666 · 007over汉化",
       "description": "在锁屏上用模拟表盘时钟替代数字时钟。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：隐藏 hide 透明 壁纸 wallpaper lockscreen 主题 theme 锁屏与通知 clock",
@@ -998,7 +998,7 @@
     },
     {
       "id": "com.houdini27.velvet",
-      "name": "液态玻璃通知 · Velvet",
+      "name": "通知样式 · 液态玻璃通知 · Velvet",
       "version": "0.1-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 实验性 Velvet 风格通知样式：横幅圆角、图标色背景、描边与辉光。（同类「通知样式」5 选 1，勿同时启用） 关键词：透明 图标 icon 实验 锁屏与通知 notification",
@@ -1020,7 +1020,7 @@
     },
     {
       "id": "com.butterflycrusader.videowallpaper",
-      "name": "视频壁纸 · Video Wallpaper",
+      "name": "动态壁纸 · 视频壁纸 · Video Wallpaper",
       "version": "1.4-zh1",
       "author": "butterflycrusader · 007over汉化",
       "description": "将视频设为壁纸，可显示在主屏幕图标后、锁屏上，或两者同时。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：文件夹 folder 图标 icon 锁屏 lockscreen 锁屏与通知",
@@ -1031,7 +1031,7 @@
     },
     {
       "id": "com.amania.videowallpaper",
-      "name": "视频壁纸 · VideoWallpaper",
+      "name": "动态壁纸 · 视频壁纸 · VideoWallpaper",
       "version": "1.0-zh1",
       "author": "amania · 007over汉化",
       "description": "⚠️注意 · 锁屏和主屏幕背后循环播放网络地址的视频；在 App 内、息屏显示和熄屏时暂停。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：锁屏 lockscreen 锁屏与通知",
@@ -1053,7 +1053,7 @@
     },
     {
       "id": "com.houdini27.noticenter",
-      "name": "通知卡片美化 · NotiCenter",
+      "name": "通知样式 · 通知卡片美化 · NotiCenter",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义通知卡片不透明度与圆角。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 锁屏与通知 notification",
@@ -1064,7 +1064,7 @@
     },
     {
       "id": "com.houdini27.notifyx",
-      "name": "通知横幅美化 · NotifyX",
+      "name": "通知样式 · 通知横幅美化 · NotifyX",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 调节通知横幅圆角与半透明度。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 锁屏与通知 notification",
@@ -1086,10 +1086,10 @@
     },
     {
       "id": "com.jbjfnb666.velvet2",
-      "name": "通知美化 · Velvet 2 (script port)",
+      "name": "通知样式 · ★最优 通知美化 · Velvet 2 (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 (script port of the Velvet 2 lite native tweak) · 007over汉化",
-      "description": "美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 主题 theme 锁屏与通知 notification",
+      "description": "★最优推荐 · 美化通知横幅与通知中心样式，支持圆角背景、边框、外发光和文字颜色自定义。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 主题 theme 锁屏与通知 notification",
       "section": "02 锁屏与通知",
       "file": "packages/com.jbjfnb666.velvet2-1.0-zh1.json?v=cddd9a2a",
       "sha256": "cddd9a2ac58fe6f1ffd286f3166ace1b40cd1c28e1f882fb5a300971c63ac035",
@@ -1097,7 +1097,7 @@
     },
     {
       "id": "com.belubruh123.velvet3.jinsb",
-      "name": "通知美化 · Velvet 3 for jinsb",
+      "name": "通知样式 · 通知美化 · Velvet 3 for jinsb",
       "version": "0.1.1-zh1",
       "author": "NoisyFlake, belubruh123、Nnnnnnn274 · 007over汉化",
       "description": "⚠️实验性 · 自定义通知的颜色、圆角、边框、发光与强调条纹，是适配 iOS 27.0.1 的实验性移植。（同类「通知样式」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon 主题 theme 实验 锁屏与通知 notification",
@@ -1119,7 +1119,7 @@
     },
     {
       "id": "com.jbjfnb666.events",
-      "name": "锁屏今日胶囊 · Events (script port)",
+      "name": "锁屏时钟 · 锁屏今日胶囊 · Events (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "在锁屏日期下方显示今日信息胶囊。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：lockscreen 锁屏与通知 时钟 clock",
@@ -1130,7 +1130,7 @@
     },
     {
       "id": "com.houdini27.depthx",
-      "name": "锁屏壁纸景深 · DepthX",
+      "name": "动态壁纸 · 锁屏壁纸景深 · DepthX",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 实验性锁屏壁纸视图样式，类可用性随 iOS 27 版本而异。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：透明 wallpaper lockscreen 实验 锁屏与通知 视频 video",
@@ -1152,7 +1152,7 @@
     },
     {
       "id": "com.jbjfnb666.legibilly",
-      "name": "锁屏日期变色 · LegiBilly14 (script port)",
+      "name": "锁屏时钟 · 锁屏日期变色 · LegiBilly14 (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "自定义锁屏日期标签的颜色。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：lockscreen 主题 theme 锁屏与通知 时钟 clock",
@@ -1186,7 +1186,7 @@
     },
     {
       "id": "com.ginsu.dodo",
-      "name": "锁屏时钟下移 · Dodo",
+      "name": "锁屏时钟 · 下移 · Dodo",
       "version": "1.0-zh1",
       "author": "Ginsu、jbjfnb666 · 007over汉化",
       "description": "将锁屏时钟与日期移至左下角并自定义格式，隐藏原生锁屏元素，通知上移至时钟上方。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon lockscreen 锁屏与通知 通知 notification clock",
@@ -1197,7 +1197,7 @@
     },
     {
       "id": "com.mrp0tat00.timemover",
-      "name": "锁屏时钟位置 · TimeMover",
+      "name": "锁屏时钟 · 位置 · TimeMover",
       "version": "1.0-zh1",
       "author": "Mr-P0tat00 · 007over汉化",
       "description": "自由移动、缩放并调整锁屏时钟。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：透明 lockscreen 锁屏与通知 clock",
@@ -1208,7 +1208,7 @@
     },
     {
       "id": "local.clockline.time",
-      "name": "锁屏时钟字体 · Clockline",
+      "name": "锁屏时钟 · 字体 · Clockline",
       "version": "0.3.1-zh1",
       "author": "skoobertsigma · 007over汉化",
       "description": "八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：隐藏 hide 壁纸 wallpaper lockscreen 主题 theme 锁屏与通知 font",
@@ -1219,7 +1219,7 @@
     },
     {
       "id": "com.houdini27.lockscreenx",
-      "name": "锁屏时钟调节 · LockScreenX",
+      "name": "锁屏时钟 · 调节 · LockScreenX",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义锁屏时钟与日期视图：缩放时钟、隐藏日期/时间。（同类「锁屏时钟」16 选 1，勿同时启用） 关键词：隐藏 hide 锁屏与通知 clock",
@@ -1230,7 +1230,7 @@
     },
     {
       "id": "com.34306.lockhtml",
-      "name": "锁屏网页 · LockHTML Reborn",
+      "name": "动态壁纸 · 锁屏网页 · LockHTML Reborn",
       "version": "1.3-zh1",
       "author": "jxyytf · 007over汉化",
       "description": "⚠️注意 · 锁屏背后显示实时网页或动画 HTML：可用内置动画，或指向任意 URL（自托管页面、着色器、CodePen）。位于壁纸之上、时钟与通知之下。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：动画 animation 壁纸 wallpaper lockscreen 锁屏与通知 通知 notification 视频 video 时钟 clock",
@@ -1241,7 +1241,7 @@
     },
     {
       "id": "com.34306.videolockscreen",
-      "name": "锁屏视频 · VideoLockscreen",
+      "name": "动态壁纸 · 锁屏视频 · VideoLockscreen",
       "version": "1.8-zh1",
       "author": "jxyytf · 007over汉化",
       "description": "锁屏背后循环播放视频。把片段以 lockscreen.mov 或 lockscreen.mp4 存入「文件」中的 jinsb 文件夹。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：文件夹 folder 剪贴板 锁屏与通知 壁纸 wallpaper",
@@ -1373,10 +1373,10 @@
     },
     {
       "id": "aoiw.snowfall",
-      "name": "主屏幕飘雪 · Snowfall",
+      "name": "桌面飘雪 · ★最优 主屏幕飘雪 · Snowfall",
       "version": "1.1-zh1",
       "author": "Aoiw · 007over汉化",
-      "description": "主屏幕上飘雪。（同类「飘雪」3 选 1，勿同时启用） 关键词：隐藏 hide 壁纸",
+      "description": "★最优推荐 · 主屏幕上飘雪。（同类「飘雪」3 选 1，勿同时启用） 关键词：隐藏 hide 壁纸",
       "section": "03 主屏幕",
       "file": "packages/aoiw.snowfall-1.1-zh1.json?v=ccc4267d",
       "sha256": "ccc4267d4854717420336f1f8a25a0d87208c213e584e108fadbe173b6d8dadf",
@@ -1384,7 +1384,7 @@
     },
     {
       "id": "com.m3trika.roundicons",
-      "name": "全圆形图标 · Round Icons",
+      "name": "图标形状 · 全圆形图标 · Round Icons",
       "version": "1.7.0-zh1",
       "author": "m3trika · 007over汉化",
       "description": "让主屏幕、文件夹内和 Dock 中的 App 图标与文件夹变圆。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：文件夹 folder Dock 图标与布局 主屏幕",
@@ -1395,7 +1395,7 @@
     },
     {
       "id": "io.github.jangcuber.jinsb.panoramapages",
-      "name": "全景壁纸翻页 · PanoramaPages",
+      "name": "动态壁纸 · 全景壁纸翻页 · PanoramaPages",
       "version": "0.1.0-zh2",
       "author": "jangcuber · 007over汉化",
       "description": "主屏幕背景随页面切换移动，形成全景效果（未经真机验证）。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：隐藏 hide wallpaper 主屏幕 视频 video",
@@ -1461,7 +1461,7 @@
     },
     {
       "id": "com.cyanide.homelabels",
-      "name": "图标名称显隐 · Home Labels",
+      "name": "图标名称 · 显隐 · Home Labels",
       "version": "1.0.0-zh1",
       "author": "Cyanide · 007over汉化",
       "description": "分别控制主屏幕、文件夹和 Dock 里应用名称的显示或隐藏。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：隐藏 hide 文件夹 folder icon Dock 图标与布局 主屏幕",
@@ -1472,10 +1472,10 @@
     },
     {
       "id": "com.34306.labelfade",
-      "name": "图标名称淡化 · LabelFade",
+      "name": "图标名称 · ★最优 淡化 · LabelFade",
       "version": "1.0-zh1",
       "author": "34306 · 007over汉化",
-      "description": "淡化或隐藏主屏幕图标下方的名称。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 icon 图标与布局 主屏幕",
+      "description": "★最优推荐 · 淡化或隐藏主屏幕图标下方的名称。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：隐藏 hide 透明 icon 图标与布局 主屏幕",
       "section": "03 主屏幕",
       "file": "packages/com.34306.labelfade-1.0-zh1.json?v=28b45e96",
       "sha256": "28b45e96d93443f64877b170313570973db0d8bf11a36d762854bc3ef40f9f19",
@@ -1483,7 +1483,7 @@
     },
     {
       "id": "com.houdini27.iconify",
-      "name": "图标圆角缩放 · Iconify",
+      "name": "图标形状 · 图标圆角缩放 · Iconify",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义主屏幕图标圆角与缩放，保留原始图标。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：图标与布局 主屏幕",
@@ -1494,7 +1494,7 @@
     },
     {
       "id": "com.port.iconround",
-      "name": "图标圆角自定义 · IconRound",
+      "name": "图标形状 · 图标圆角自定义 · IconRound",
       "version": "1.2-zh1",
       "author": "port · 007over汉化",
       "description": "自定义主屏幕图标圆角半径，0 为直角方形。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：图标与布局 主屏幕",
@@ -1527,10 +1527,10 @@
     },
     {
       "id": "com.johndie.iconshapes",
-      "name": "图标形状 · Icon Shapes",
+      "name": "图标形状 · ★最优 Icon Shapes",
       "version": "1.0.3-zh1",
       "author": "Jond_ie · 007over汉化",
-      "description": "把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：文件夹 folder 图标与布局 主屏幕",
+      "description": "★最优推荐 · 把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：文件夹 folder 图标与布局 主屏幕",
       "section": "03 主屏幕",
       "file": "packages/com.johndie.iconshapes-1.0.3-zh1.json?v=7a2410ee",
       "sha256": "7a2410ee4feb2a06d0a3f6e7cb07efc3a18062f660918d4cee1e64a769c3780b",
@@ -1560,7 +1560,7 @@
     },
     {
       "id": "aoiw.labelalpha",
-      "name": "图标标签透明度 · LabelAlpha",
+      "name": "图标名称 · 图标标签透明度 · LabelAlpha",
       "version": "1.1-zh1",
       "author": "Aoiw · 007over汉化",
       "description": "滑杆调节应用图标标签透明度。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：icon 图标与布局 主屏幕",
@@ -1571,7 +1571,7 @@
     },
     {
       "id": "com.example.roundicons",
-      "name": "圆形图标 · RoundIcons",
+      "name": "图标形状 · 圆形图标 · RoundIcons",
       "version": "1.1-zh1",
       "author": "Tirzuu · 007over汉化",
       "description": "把主屏幕上的 App 图标变成圆形。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：图标与布局 主屏幕",
@@ -1593,7 +1593,7 @@
     },
     {
       "id": "com.jbjfnb666.exsto15",
-      "name": "大文件夹 · Exsto15 (script port)",
+      "name": "文件夹样式 · 大文件夹 · Exsto15 (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "更宽敞的圆角文件夹，容纳 5×4 个应用图标。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：folder 图标 icon 主屏幕",
@@ -1604,7 +1604,7 @@
     },
     {
       "id": "com.jbjfnb666.boldersreborn",
-      "name": "大文件夹重生 · BoldersReborn (script port)",
+      "name": "文件夹样式 · 大文件夹重生 · BoldersReborn (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "更大无边框文件夹：隐藏背景、零圆角、更宽展开视图、可调行列槽位和大标题。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide folder 图标 icon 主屏幕",
@@ -1615,7 +1615,7 @@
     },
     {
       "id": "com.jbjfnb666.lower",
-      "name": "小写标签 · Lower (script port)",
+      "name": "图标名称 · 小写标签 · Lower (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "将主屏幕标签与按钮标题的文字显示为小写。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：图标与布局 主屏幕 图标 icon",
@@ -1648,10 +1648,10 @@
     },
     {
       "id": "com.jbjfnb666.folderplus",
-      "name": "文件夹增强 · FolderPlus (script port)",
+      "name": "文件夹样式 · ★最优 文件夹增强 · FolderPlus (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
-      "description": "文件夹图标多行显示（4 列），可选择隐藏文件夹标题。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 主屏幕",
+      "description": "★最优推荐 · 文件夹图标多行显示（4 列），可选择隐藏文件夹标题。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 主屏幕",
       "section": "03 主屏幕",
       "file": "packages/com.jbjfnb666.folderplus-1.0-zh1.json?v=6d9dde5c",
       "sha256": "6d9dde5cf96e6cae6507f2b75e482bdf5936bbbad45476f91453f441ba30b8a7",
@@ -1659,7 +1659,7 @@
     },
     {
       "id": "com.jbjfnb666.foldercontroller14",
-      "name": "文件夹外观定制 · FolderController14 (script port)",
+      "name": "文件夹样式 · 文件夹外观定制 · FolderController14 (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "自定义文件夹圆角半径并可设置透明文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：透明 主屏幕",
@@ -1670,7 +1670,7 @@
     },
     {
       "id": "com.houdini27.foldercustomizer",
-      "name": "文件夹外观调节 · FolderCustomizer",
+      "name": "文件夹样式 · 文件夹外观调节 · FolderCustomizer",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 调节主屏幕文件夹不透明度与圆角。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：透明 主屏幕",
@@ -1681,7 +1681,7 @@
     },
     {
       "id": "com.houdini27.folderflow",
-      "name": "文件夹样式调节 · FolderFlow",
+      "name": "文件夹样式 · 调节 · FolderFlow",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义文件夹面板形状、不透明度与图标网格缩放。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：透明 图标 icon 主屏幕",
@@ -1692,7 +1692,7 @@
     },
     {
       "id": "com.houdini27.boldersreborn",
-      "name": "文件夹网格增强 · Bolders Reborn",
+      "name": "文件夹样式 · 文件夹网格增强 · Bolders Reborn",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · Bolders 风格：调节文件夹行列数、图标缩放与标题位置。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：folder 图标 icon 主屏幕",
@@ -1703,7 +1703,7 @@
     },
     {
       "id": "be.kobe.clearfolders",
-      "name": "文件夹透明 · ClearFolders",
+      "name": "文件夹样式 · 文件夹透明 · ClearFolders",
       "version": "0.2.1-zh1",
       "author": "Kobe · 007over汉化",
       "description": "分别隐藏文件夹背景，并调整主屏幕上关闭状态文件夹的大小。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 主屏幕",
@@ -1714,7 +1714,7 @@
     },
     {
       "id": "com.mrp0tat00.iconradius",
-      "name": "桌面图标圆角 · IconRadius",
+      "name": "图标形状 · 桌面图标圆角 · IconRadius",
       "version": "1.0-zh1",
       "author": "Mr-P0tat00 · 007over汉化",
       "description": "自定义桌面图标的圆角，可变成全圆、直角方形或方圆形，并可添加描边。（同类「图标形状/圆角」7 选 1，勿同时启用） 关键词：文件夹 folder 主题 theme 图标与布局 主屏幕",
@@ -1780,7 +1780,7 @@
     },
     {
       "id": "com.houdini27.classicfolders2",
-      "name": "经典文件夹 · ClassicFolders 2",
+      "name": "文件夹样式 · 经典文件夹 · ClassicFolders 2",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · iOS 6 风格文件夹面板样式与紧凑布局。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon 主屏幕",
@@ -1791,7 +1791,7 @@
     },
     {
       "id": "com.jbjfnb666.classicfolders3",
-      "name": "经典文件夹 · ClassicFolders 3 (script port)",
+      "name": "文件夹样式 · 经典文件夹 · ClassicFolders 3 (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "在文件夹图标后显示浅色圆角面板，并隐藏原生文件夹背景。（同类「文件夹样式」10 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon 主屏幕",
@@ -1813,7 +1813,7 @@
     },
     {
       "id": "com.houdini27.applibraryplus",
-      "name": "资源库增强 · AppLibraryPlus App",
+      "name": "应用资源库 · 资源库增强 · AppLibraryPlus App",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 调节 App 资源库背景不透明度，可隐藏搜索框（视系统支持）。（同类「App 资源库」4 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标与布局 主屏幕",
@@ -1824,7 +1824,7 @@
     },
     {
       "id": "com.adnan120hz.applibraryfrosted",
-      "name": "资源库毛玻璃 · App Library Frosted Blur",
+      "name": "应用资源库 · 资源库毛玻璃 · App Library Frosted Blur",
       "version": "1.0.5-zh1",
       "author": "Adnan · 007over汉化",
       "description": "关闭 Solarium 后，App 资源库搜索栏和分类卡片恢复深色磨砂半透明，不再是纯白，图标不变。（同类「App 资源库」4 选 1，勿同时启用） 关键词：透明 图标 icon 图标与布局 主屏幕 applibrary",
@@ -1846,10 +1846,10 @@
     },
     {
       "id": "com.afnas.badgehider",
-      "name": "隐藏/玻璃角标 · Badge Hider",
+      "name": "隐藏角标 · ★最优 隐藏/玻璃角标 · Badge Hider",
       "version": "1.2-zh1",
       "author": "Afnas · 007over汉化",
-      "description": "隐藏主屏幕图标角标，或改成玻璃/紫色/蓝色/黑色角标样式。（同类「隐藏角标」4 选 1，勿同时启用） 关键词：红点 图标 icon 主屏幕",
+      "description": "★最优推荐 · 隐藏主屏幕图标角标，或改成玻璃/紫色/蓝色/黑色角标样式。（同类「隐藏角标」4 选 1，勿同时启用） 关键词：红点 图标 icon 主屏幕",
       "section": "03 主屏幕",
       "file": "packages/com.afnas.badgehider-1.2-zh1.json?v=62f20df2",
       "sha256": "62f20df25f86b18f54b3e9f2f69e6f2808b00588a857ff969e5bba272e97308d",
@@ -1857,7 +1857,7 @@
     },
     {
       "id": "com.cyanide.disableapplibrary",
-      "name": "隐藏App资源库 · Disable App Library",
+      "name": "应用资源库 · 隐藏App资源库 · Disable App Library",
       "version": "1.0.0-zh1",
       "author": "Cyanide · 007over汉化",
       "description": "移除主屏幕末尾的 App 资源库页面及其页面圆点。（同类「App 资源库」4 选 1，勿同时启用） 关键词：hide 图标与布局 主屏幕 applibrary",
@@ -1868,7 +1868,7 @@
     },
     {
       "id": "com.houdini27.cleanlabels",
-      "name": "隐藏图标名称 · CleanLabels",
+      "name": "图标名称 · 隐藏图标名称 · CleanLabels",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 隐藏主屏幕与 Dock 图标下方的应用名称，保留图标与角标。（同类「图标名称显隐」5 选 1，勿同时启用） 关键词：hide 角标 badge 红点 icon Dock 图标与布局 主屏幕",
@@ -1956,10 +1956,10 @@
     },
     {
       "id": "com.johndie.noapplibrary",
-      "name": "隐藏资源库 · No App Library",
+      "name": "应用资源库 · ★最优 隐藏资源库 · No App Library",
       "version": "1.0.0-zh1",
       "author": "Jond_ie · 007over汉化",
-      "description": "主屏幕最后一页之后不再出现 App 资源库。（同类「App 资源库」4 选 1，勿同时启用） 关键词：hide 图标与布局 主屏幕 applibrary",
+      "description": "★最优推荐 · 主屏幕最后一页之后不再出现 App 资源库。（同类「App 资源库」4 选 1，勿同时启用） 关键词：hide 图标与布局 主屏幕 applibrary",
       "section": "03 主屏幕",
       "file": "packages/com.johndie.noapplibrary-1.0.0-zh1.json?v=0ca386e3",
       "sha256": "0ca386e36d7f248b5af70dc75887fe1ab97c582d833dd4ecf0470638b31976a6",
@@ -1989,7 +1989,7 @@
     },
     {
       "id": "com.34306.snow",
-      "name": "飘雪壁纸 · Snow",
+      "name": "动态壁纸 · 飘雪壁纸 · Snow",
       "version": "1.0-zh1",
       "author": "34306 · 007over汉化",
       "description": "在主屏幕图标后方的壁纸上飘落雪花。（同类「动态/视频壁纸」10 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon wallpaper 主屏幕 视频 video",
@@ -2011,7 +2011,7 @@
     },
     {
       "id": "com.port.atriadock",
-      "name": "Atria 程序坞设置 · Atria Dock (no editor)",
+      "name": "程序坞布局 · Atria 程序坞设置 · Atria Dock (no editor)",
       "version": "1.2-zh1",
       "author": "port · 007over汉化",
       "description": "在此设置 Atria 程序坞的列数、图标大小、间距与边距，替代其易崩溃的编辑器。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：图标 icon 程序坞与多任务",
@@ -2033,7 +2033,7 @@
     },
     {
       "id": "com.port.dockcols",
-      "name": "Dock 定制 · Dock",
+      "name": "程序坞布局 · Dock 定制 · Dock",
       "version": "1.2-zh1",
       "author": "port, glass part based on ClearDock by 34306 · 007over汉化",
       "description": "全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 程序坞 程序坞与多任务",
@@ -2044,7 +2044,7 @@
     },
     {
       "id": "com.lober26.dockplus",
-      "name": "Dock 扩容 · DockPlus",
+      "name": "程序坞布局 · Dock 扩容 · DockPlus",
       "version": "0.1.1-zh1",
       "author": "Lober26 · 007over汉化",
       "description": "⚠️实验性 · 在标准 iOS Dock 中选择 4–8 个图标位。SpringBoard 自动安排间距；测试版最新修复尚需真机验证。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：图标 icon 实验 程序坞 程序坞与多任务",
@@ -2066,7 +2066,7 @@
     },
     {
       "id": "com.mingzi.dockfade",
-      "name": "Dock 背景淡化 · DockFade",
+      "name": "程序坞背景 · Dock 背景淡化 · DockFade",
       "version": "1.0-zh1",
       "author": "mingzi、mingzi88066 · 007over汉化",
       "description": "调节 Dock 背景强度，0 为完全透明、100 为保持原样。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：隐藏 hide 透明 程序坞 程序坞与多任务",
@@ -2077,7 +2077,7 @@
     },
     {
       "id": "gohu.paddock",
-      "name": "iPad 风格 Dock · PadDock",
+      "name": "程序坞布局 · iPad 风格 Dock · PadDock",
       "version": "0.1-zh1",
       "author": "gohu · 007over汉化",
       "description": "⚠️实验性 · 实验性：在 iPhone 上使用 iPad 风格的 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：图标 icon 实验 程序坞 程序坞与多任务",
@@ -2088,7 +2088,7 @@
     },
     {
       "id": "dev.0ruka.paddock",
-      "name": "iPad悬浮Dock · Pad Dock",
+      "name": "程序坞布局 · iPad悬浮Dock · Pad Dock",
       "version": "0.1.7-zh1",
       "author": "Jamie · 007over汉化",
       "description": "在 iPhone 上使用 iPad 的悬浮 Dock，主屏幕和 App 内都能用。提前松手也会留住 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：程序坞 程序坞与多任务",
@@ -2099,10 +2099,10 @@
     },
     {
       "id": "com.nahtedetihw.closeall",
-      "name": "一键关闭全部 · CloseAll",
+      "name": "一键关闭后台 · ★最优 CloseAll",
       "version": "1.1.6-zh1",
       "author": "ETHN (nahtedetihw) · port for jinsb、urzex-cool · 007over汉化",
-      "description": "在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。（同类「一键关闭全部」4 选 1，勿同时启用） 关键词：隐藏 hide 角标 badge 红点 手势 gesture 清理 多任务 程序坞与多任务",
+      "description": "★最优推荐 · 在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。（同类「一键关闭全部」4 选 1，勿同时启用） 关键词：隐藏 hide 角标 badge 红点 手势 gesture 清理 多任务 程序坞与多任务",
       "section": "04 程序坞与多任务",
       "file": "packages/com.nahtedetihw.closeall-1.1.6-zh1.json?v=188e8660",
       "sha256": "188e86605da7590f417aca0b015f9976d99e61f1082ff9b2829299bd4cbe6e0a",
@@ -2110,7 +2110,7 @@
     },
     {
       "id": "com.bs.cerrartodo",
-      "name": "一键关闭全部应用 · Cerrar todo",
+      "name": "一键关闭后台 · 应用 · Cerrar todo",
       "version": "1.0.1-zh1",
       "author": "BS · 007over汉化",
       "description": "在多任务界面向下拖动任意卡片即可关闭全部应用。（同类「一键关闭全部」4 选 1，勿同时启用） 关键词：剪贴板 多任务 程序坞与多任务",
@@ -2121,7 +2121,7 @@
     },
     {
       "id": "com.ginsu.killcontrol",
-      "name": "一键杀后台 · KillControl",
+      "name": "一键关闭后台 · 一键杀后台 · KillControl",
       "version": "1.0-zh1",
       "author": "Ginsu、jbjfnb666 · 007over汉化",
       "description": "在应用切换器中下滑卡片一键杀掉全部应用（可选先确认），也可在锁屏时自动清理应用。（同类「一键关闭全部」4 选 1，勿同时启用） 关键词：角标 badge 红点 手势 gesture 清理 锁屏 lockscreen 多任务 程序坞与多任务 killall",
@@ -2143,7 +2143,7 @@
     },
     {
       "id": "com.custom.sidedock",
-      "name": "侧边程序坞 · SideDock",
+      "name": "程序坞布局 · 侧边程序坞 · SideDock",
       "version": "1.0-zh1",
       "author": "H250604 · 007over汉化",
       "description": "把程序坞移到左侧或右侧，呈类似 iPhone Duo 的竖向玻璃胶囊，自动推移 App 网格并保留打开/关闭 App 动画。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：动画 animation 图标 icon 程序坞与多任务",
@@ -2154,7 +2154,7 @@
     },
     {
       "id": "local.aion.native",
-      "name": "后台卡片圆角 · Aion (SpringBoard)",
+      "name": "多任务卡片 · 后台卡片圆角 · Aion (SpringBoard)",
       "version": "1.1-zh1",
       "author": "rmorozovs15 · 007over汉化",
       "description": "⚠️实验性 · 调整 App 切换器卡片圆角的实验性视觉适配。（同类「多任务卡片」7 选 1，勿同时启用） 关键词：实验 多任务 程序坞与多任务",
@@ -2187,7 +2187,7 @@
     },
     {
       "id": "com.houdini27.dock5",
-      "name": "图标缩放 · Dock5 Dock",
+      "name": "程序坞布局 · 图标缩放 · Dock5 Dock",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 缩放 Dock 图标列表，不改变应用排布。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：icon 程序坞 程序坞与多任务",
@@ -2198,7 +2198,7 @@
     },
     {
       "id": "com.houdini27.switcherplus",
-      "name": "多任务切换器美化 · SwitcherPlus",
+      "name": "多任务卡片 · 多任务切换器美化 · SwitcherPlus",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义多任务切换器卡片圆角与不透明度。（同类「多任务卡片」7 选 1，勿同时启用） 关键词：透明 程序坞与多任务",
@@ -2209,7 +2209,7 @@
     },
     {
       "id": "com.jbjfnb666.switchshades",
-      "name": "多任务卡片染色 · SwitchShades (script port)",
+      "name": "多任务卡片 · 染色 · SwitchShades (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "为多任务切换器卡片添加半透明彩色覆层，色调由卡片哈希决定。（同类「多任务卡片」7 选 1，勿同时启用） 关键词：透明 程序坞与多任务",
@@ -2220,7 +2220,7 @@
     },
     {
       "id": "com.houdini27.multitaskx",
-      "name": "多任务卡片美化 · MultiTaskX",
+      "name": "多任务卡片 · 美化 · MultiTaskX",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 调节多任务切换器卡片不透明度与圆角。（同类「多任务卡片」7 选 1，勿同时启用） 关键词：透明 程序坞与多任务",
@@ -2231,10 +2231,10 @@
     },
     {
       "id": "com.alaaya.switcherstyle",
-      "name": "多任务卡片风格 · SwitcherStyle",
+      "name": "多任务卡片 · ★最优 风格 · SwitcherStyle",
       "version": "1.3-zh1",
       "author": "Alaaaya · 007over汉化",
-      "description": "为应用切换器卡片提供十种样式，可改变圆角、面板颜色、描边、阴影及扇形、堆叠、展开或环形布局。（同类「多任务卡片」7 选 1，勿同时启用） 关键词：主题 theme 程序坞与多任务",
+      "description": "★最优推荐 · 为应用切换器卡片提供十种样式，可改变圆角、面板颜色、描边、阴影及扇形、堆叠、展开或环形布局。（同类「多任务卡片」7 选 1，勿同时启用） 关键词：主题 theme 程序坞与多任务",
       "section": "04 程序坞与多任务",
       "file": "packages/com.alaaya.switcherstyle-1.3-zh1.json?v=f43f90dc",
       "sha256": "f43f90dc1a79d2c7e2f2ea98062cb329fbf1a9ab5a395010fd3cfb4d2e38530e",
@@ -2242,7 +2242,7 @@
     },
     {
       "id": "com.jbjfnb666.appswitchergrid",
-      "name": "多任务网格布局 · AppSwitcherGrid (script port)",
+      "name": "多任务卡片 · 多任务网格布局 · AppSwitcherGrid (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "让多任务切换器使用 SpringBoard 的网格/卡组样式。（同类「多任务卡片」7 选 1，勿同时启用） 关键词：程序坞与多任务",
@@ -2253,7 +2253,7 @@
     },
     {
       "id": "com.cyanide.appswitchergrid",
-      "name": "应用切换器网格布局 · App Switcher Grid",
+      "name": "多任务卡片 · 应用切换器网格布局 · App Switcher Grid",
       "version": "1.0.0-zh1",
       "author": "Cyanide · 007over汉化",
       "description": "把应用切换器改成 iPad 风格的网格布局，下次打开切换器时生效。（同类「多任务卡片」7 选 1，勿同时启用） 关键词：多任务 程序坞与多任务",
@@ -2264,7 +2264,7 @@
     },
     {
       "id": "com.alaaya.arcdock",
-      "name": "弧形 Dock · ArcDock",
+      "name": "程序坞布局 · 弧形 Dock · ArcDock",
       "version": "1.15-zh1",
       "author": "Alaaaya · 007over汉化",
       "description": "⚠️实验性 · 增加 Dock 图标数量，支持多种形状和外观，并提供滑动与动态效果。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：隐藏 hide 透明 动画 animation 电池 battery 电量 图标 icon 手势 gesture",
@@ -2275,10 +2275,10 @@
     },
     {
       "id": "com.johndie.floatingdock",
-      "name": "悬浮程序坞 · Floating Dock",
+      "name": "程序坞布局 · ★最优 悬浮程序坞 · Floating Dock",
       "version": "1.1.0-zh1",
       "author": "Jond_ie · 007over汉化",
-      "description": "程序坞最多放六个应用，旁边带最近使用与 App 资源库，像 iPad 一样。仅主屏幕。源自 nahtedetihw 的 FloatingDockXVI 创意。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：程序坞与多任务 资源库 applibrary",
+      "description": "★最优推荐 · 程序坞最多放六个应用，旁边带最近使用与 App 资源库，像 iPad 一样。仅主屏幕。源自 nahtedetihw 的 FloatingDockXVI 创意。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：程序坞与多任务 资源库 applibrary",
       "section": "04 程序坞与多任务",
       "file": "packages/com.johndie.floatingdock-1.1.0-zh1.json?v=0441870e",
       "sha256": "0441870ee9b0a14a476fbff8e2253a9c9b7f79345c68766deec5e998a7b9d646",
@@ -2286,7 +2286,7 @@
     },
     {
       "id": "com.jzmxl.endlessdock",
-      "name": "无限 Dock · EndlessDock",
+      "name": "程序坞布局 · 无限 Dock · EndlessDock",
       "version": "1.0-zh2",
       "author": "jzmxl · 007over汉化",
       "description": "Dock 可放入任意多应用，左右滑动切换。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：动画 animation 图标 icon 手势 gesture 程序坞 程序坞与多任务",
@@ -2297,7 +2297,7 @@
     },
     {
       "id": "com.jbjfnb666.killbackground13",
-      "name": "清空后台 · KillBackground13 (script port)",
+      "name": "一键关闭后台 · 清空后台 · KillBackground13 (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "多任务切换器出现时自动移除全部应用卡片。（同类「一键关闭全部」4 选 1，勿同时启用） 关键词：多任务 程序坞与多任务",
@@ -2308,7 +2308,7 @@
     },
     {
       "id": "com.houdini27.dockglass",
-      "name": "玻璃效果 · DockGlass Dock",
+      "name": "程序坞背景 · 玻璃效果 · DockGlass Dock",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 自定义 Dock 透明度、模糊呈现与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：透明 程序坞 程序坞与多任务",
@@ -2330,7 +2330,7 @@
     },
     {
       "id": "com.johndie.nodockbackground",
-      "name": "程序坞去底 · No Dock Background",
+      "name": "程序坞背景 · 程序坞去底 · No Dock Background",
       "version": "1.0.0-zh1",
       "author": "Jond_ie · 007over汉化",
       "description": "去掉程序坞图标背后的玻璃底板。可与 Floating Dock 悬浮程序坞配合使用。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：图标 icon 程序坞与多任务",
@@ -2341,7 +2341,7 @@
     },
     {
       "id": "com.cla33ic.dockplus",
-      "name": "程序坞增强 · DockPlus",
+      "name": "程序坞布局 · 程序坞增强 · DockPlus",
       "version": "1.0.1-zh1",
       "author": "cla33ic · 007over汉化",
       "description": "隐藏程序坞背景，最多容纳八个图标并自动缩小让位。不适用于 iPad 或 iPhone Duo。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：隐藏 hide 文件夹 folder 图标 icon 程序坞与多任务",
@@ -2364,7 +2364,7 @@
     },
     {
       "id": "com.houdini27.ios6dock",
-      "name": "经典玻璃 Dock · iOS 6 Dock",
+      "name": "程序坞布局 · 经典玻璃 Dock · iOS 6 Dock",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · iOS 6 风格玻璃面板 Dock。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：隐藏 hide 透明 程序坞 程序坞与多任务",
@@ -2375,7 +2375,7 @@
     },
     {
       "id": "com.houdini27.dockcustomizer",
-      "name": "背景调节 · DockCustomizer Dock",
+      "name": "程序坞背景 · 背景调节 · DockCustomizer Dock",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 调节主屏幕 Dock 背景不透明度与圆角。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：透明 程序坞 程序坞与多任务",
@@ -2386,7 +2386,7 @@
     },
     {
       "id": "io.github.mattisklein.orbitdock",
-      "name": "轮盘程序坞 · OrbitDock",
+      "name": "程序坞布局 · 轮盘程序坞 · OrbitDock",
       "version": "0.1.1-zh1",
       "author": "mattisklein · 007over汉化",
       "description": "⚠️实验性 · 滑动旋转程序坞，可选轮盘、线性或 Cover Flow。适用于原为四格的横向 iPhone 程序坞的测试版。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：手势 gesture 实验 程序坞与多任务",
@@ -2398,10 +2398,10 @@
     },
     {
       "id": "com.34306.cleardock",
-      "name": "透明 Dock · ClearDock",
+      "name": "程序坞背景 · ★最优 透明 Dock · ClearDock",
       "version": "1.2-zh1",
       "author": "34306 · 007over汉化",
-      "description": "移除 Dock 后方的玻璃背景，使图标直接显示在壁纸上。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 壁纸 wallpaper 程序坞 程序坞与多任务",
+      "description": "★最优推荐 · 移除 Dock 后方的玻璃背景，使图标直接显示在壁纸上。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：隐藏 hide 图标 icon 壁纸 wallpaper 程序坞 程序坞与多任务",
       "section": "04 程序坞与多任务",
       "file": "packages/com.34306.cleardock-1.2-zh1.json?v=c1d48a96",
       "sha256": "c1d48a96ce7e8dece9f04e34729d30b7c350445577aa6fa7158e170d8cd50f8e",
@@ -2409,7 +2409,7 @@
     },
     {
       "id": "aoiw.dockalpha",
-      "name": "透明度 · DockAlpha Dock",
+      "name": "程序坞背景 · 透明度 · DockAlpha Dock",
       "version": "1.1-zh1",
       "author": "Aoiw · 007over汉化",
       "description": "滑杆调节 Dock 透明度。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：程序坞 程序坞与多任务",
@@ -2420,7 +2420,7 @@
     },
     {
       "id": "com.cyanide.hidedockbg",
-      "name": "隐藏Dock背景 · Hide Dock Background",
+      "name": "程序坞背景 · 隐藏Dock背景 · Hide Dock Background",
       "version": "1.0.0-zh1",
       "author": "Cyanide · 007over汉化",
       "description": "移除 Dock 背后的模糊/玻璃背景，不隐藏图标；普通与悬浮 Dock 都适用。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：透明 图标 icon 程序坞 程序坞与多任务",
@@ -2431,7 +2431,7 @@
     },
     {
       "id": "com.yan.hidedock",
-      "name": "隐藏程序坞底板（HideDock）",
+      "name": "程序坞背景 · 隐藏程序坞底板（HideDock）",
       "version": "1.0.9-zh1",
       "author": "Yan · 007over汉化",
       "description": "⚠️注意 · 隐藏程序坞图标后方的底板，让图标直接显示在墙纸上。图标及其布局保持不变。关闭此插件即可恢复底板，注销同样会恢复。（同类「Dock 背景透明」8 选 1，勿同时启用） 关键词：图标 icon 程序坞与多任务",
@@ -2442,7 +2442,7 @@
     },
     {
       "id": "com.houdini27.solo",
-      "name": "风格 Dock · Solo",
+      "name": "程序坞布局 · 风格 Dock · Solo",
       "version": "0.1-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 保守的 Solo 风格主屏幕 Dock 与状态样式移植，未验证的布局功能已剔除。（同类「Dock 布局扩容」14 选 1，勿同时启用） 关键词：隐藏 hide 透明 图标 icon 程序坞 程序坞与多任务",
@@ -2475,7 +2475,7 @@
     },
     {
       "id": "com.lober26.controlcenter27",
-      "name": "iOS 15 风格控制中心 · ControlCenter27",
+      "name": "控制中心样式 · iOS 15 风格控制中心 · ControlCenter27",
       "version": "1.0.0-zh1",
       "author": "Lober26 · port of ControlCenter27 (Ning) for jinsb · 007over汉化",
       "description": "在 iOS 27 上呈现 iOS 15 圆形瓷砖样式的控制中心，可去除模块标签并选择玻璃或无背景。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：隐藏 hide 控制中心模块 cc",
@@ -2486,7 +2486,7 @@
     },
     {
       "id": "com.adnan120hz.ccblurrestore",
-      "name": "iOS 18 控制中心 · iOS 18 Control Center",
+      "name": "控制中心样式 · iOS 18 控制中心 · iOS 18 Control Center",
       "version": "1.6.5-zh1",
       "author": "Adnan · 007over汉化",
       "description": "关闭 Solarium（液态玻璃）后恢复深色半透明控制中心磁贴：淡化圆形按钮、模块容器和滑杆内的纯色背景，让真实模糊底衬透出，图标不变；可调磁贴圆角，拖动亮度/音量滑杆时圆角保持。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：透明 图标 icon 控制中心模块 cc 音量 volume 亮度 brightness",
@@ -2497,7 +2497,7 @@
     },
     {
       "id": "com.crux.cc18",
-      "name": "iOS 18 风格控制中心 · CC18 — iOS 18 Control Center (Glassmorphic)",
+      "name": "控制中心样式 · iOS 18 风格控制中心 · CC18 — iOS 18 Control Center (Glassmorphic)",
       "version": "2.0.0-zh1",
       "author": "Crux · 007over汉化",
       "description": "将 iOS 26/27 控制中心还原为 iOS 18 的磨砂模块、圆形开关与胶囊滑块外观。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：透明 控制中心模块",
@@ -2508,10 +2508,10 @@
     },
     {
       "id": "com.urzex.controlcenter18",
-      "name": "iOS 18 风格控制中心 · ControlCenter18",
+      "name": "控制中心样式 · ★最优 iOS 18 风格控制中心 · ControlCenter18",
       "version": "2.0.0-zh1",
       "author": "urzex-cool · iOS 18 Control Center for jinsb · 007over汉化",
-      "description": "在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：透明 控制中心模块 cc 音量 volume 亮度 brightness",
+      "description": "★最优推荐 · 在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：透明 控制中心模块 cc 音量 volume 亮度 brightness",
       "section": "05 控制中心",
       "file": "packages/com.urzex.controlcenter18-2.0.0-zh1.json?v=43a07143",
       "sha256": "43a07143cb971f9d28f36cabbb6d1828f0b07196867b401701b03e8fa4dda493",
@@ -2519,7 +2519,7 @@
     },
     {
       "id": "com.noisyflake.magmaevo.jinsb",
-      "name": "控制中心主题 · Magma Evo for jinsb",
+      "name": "控制中心样式 · 控制中心主题 · Magma Evo for jinsb",
       "version": "0.1.0-zh1",
       "author": "NoisyFlake、Nnnnnnn274 · 007over汉化",
       "description": "⚠️实验性 · 为控制中心模块、控件、连接开关和滑杆换主题色，实验性移植，面向 iOS 27.0.1。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：透明 图标 icon theme 实验 控制中心模块 cc",
@@ -2530,7 +2530,7 @@
     },
     {
       "id": "com.houdini27.ccsquircle",
-      "name": "控制中心方圆角 · CCSquircle",
+      "name": "控制中心样式 · 控制中心方圆角 · CCSquircle",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 让控制中心模块更方正但保留圆角，接近 iOS 18 观感。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：控制中心模块",
@@ -2541,7 +2541,7 @@
     },
     {
       "id": "com.houdini27.ccenhancer",
-      "name": "控制中心模块美化 · CCEnhancer",
+      "name": "控制中心样式 · 控制中心模块美化 · CCEnhancer",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 调节控制中心模块的不透明度与圆角。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：透明",
@@ -2552,7 +2552,7 @@
     },
     {
       "id": "com.houdini27.controlx",
-      "name": "控制中心模块调节 · ControlX",
+      "name": "控制中心样式 · 控制中心模块调节 · ControlX",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 调节控制中心模块的不透明度与圆角。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：透明 cc",
@@ -2563,7 +2563,7 @@
     },
     {
       "id": "com.lxrenz.legacycc",
-      "name": "旧版控制中心 · LegacyCC",
+      "name": "控制中心样式 · 旧版控制中心 · LegacyCC",
       "version": "1.7-zh1",
       "author": "lxrenz、lxreeeeeeeeenz · 007over汉化",
       "description": "关闭 Solarium 时呈现 iOS 18 风格的深色半透明控制中心。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：透明 控制中心模块",
@@ -2585,7 +2585,7 @@
     },
     {
       "id": "com.houdini27.jadecc",
-      "name": "Jade 风格控制中心 · Jade Control Center",
+      "name": "控制中心样式 · Jade 风格控制中心 · Jade Control Center",
       "version": "0.2-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · iOS 27 上 Jade 风格的控制中心界面（原生视图）。（同类「控制中心样式」11 选 1，勿同时启用） 关键词：cc",
@@ -2596,7 +2596,7 @@
     },
     {
       "id": "com.urzex.classiccc16",
-      "name": "iOS 16 风格控制中心 · ClassicCC16",
+      "name": "控制中心样式 · iOS 16 风格控制中心 · ClassicCC16",
       "version": "1.0.2-zh1",
       "author": "urzex-cool · 007over汉化",
       "description": "iOS 16 风格控制中心（iOS 27.0–27.2.x）：模块磁贴与按钮变回圆角方形，去掉液态玻璃边框与高光，模块下加深色磨砂模糊。只改现有控制中心视图、不加覆盖窗口，不挡屏幕。（同类「控制中心样式」11 选 1，勿同时启用）",
@@ -3233,7 +3233,7 @@
     },
     {
       "id": "com.port.safari120",
-      "name": "Safari 120Hz 高刷 · Safari 120Hz",
+      "name": "120Hz高刷 · Safari 120Hz 高刷 · Safari 120Hz",
       "version": "1.3-zh1",
       "author": "port · 007over汉化",
       "description": "⚠️实验性 · 在 Safari 内强制启用 ProMotion 120Hz 刷新率。（同类「120Hz 高刷」7 选 1，勿同时启用） 关键词：动画 animation 实验 应用增强 刷新率",
@@ -3299,7 +3299,7 @@
     },
     {
       "id": "com.port.x120",
-      "name": "X 强制 120Hz · X 120Hz",
+      "name": "120Hz高刷 · X 强制 120Hz · X 120Hz",
       "version": "1.3-zh1",
       "author": "port · 007over汉化",
       "description": "⚠️实验性 · 在 X（Twitter）内强制 ProMotion 120Hz，运行于 App 内而非 SpringBoard。（同类「120Hz 高刷」7 选 1，勿同时启用） 关键词：动画 animation 实验 应用增强",
@@ -3310,7 +3310,7 @@
     },
     {
       "id": "com.port.yt120",
-      "name": "YouTube 强制120Hz · YouTube 120Hz",
+      "name": "120Hz高刷 · YouTube 强制120Hz · YouTube 120Hz",
       "version": "1.0-zh1",
       "author": "port · 007over汉化",
       "description": "⚠️实验性 · 在 YouTube 应用内强制开启 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用） 关键词：动画 animation 实验 应用增强",
@@ -3469,7 +3469,7 @@
     },
     {
       "id": "com.jinsb.perf120app",
-      "name": "应用120帧 · JinsbPerf 120",
+      "name": "120Hz高刷 · 应用120帧 · JinsbPerf 120",
       "version": "1.0-zh1",
       "author": "jinsb、ZDJDZDA · 007over汉化",
       "description": "在应用内锁定 120 fps、开启 ProMotion 并将温度状态报告为正常，关闭应用后失效。（目标应用：com.yhhy.neon）（同类「120Hz 高刷」7 选 1，勿同时启用） 关键词：隐藏 hide com.yhhy.neon 应用增强",
@@ -3841,7 +3841,7 @@
     },
     {
       "id": "cn.chunqing.jinsb",
-      "name": "微信消息防撤回",
+      "name": "微信防撤回 · 微信消息防撤回",
       "version": "1.0-zh1",
       "author": "cpdd18 · 007over汉化",
       "description": "在微信里拦截撤回消息：对方撤回的消息仍保留在聊天中。基于纯情の助手 2.0 的防撤回实现做简化移植。（同类「微信防撤回」5 选 1，勿同时启用） 关键词：应用增强 wechat",
@@ -3853,10 +3853,10 @@
     },
     {
       "id": "cn.yy.antirevoke",
-      "name": "微信消息防撤回（带提示）",
+      "name": "微信防撤回 · ★最优 微信消息防撤回（带提示）",
       "version": "3.1",
       "author": "YY",
-      "description": "驻留版：关掉 jinsb 后仍防撤回。自己撤回临时放行、重新编辑可用；对方撤回保留原消息，提示在能走主线程时显示。（同类「微信防撤回」5 选 1，勿同时启用） 关键词：应用增强 wechat",
+      "description": "★最优推荐 · 驻留版：关掉 jinsb 后仍防撤回。自己撤回临时放行、重新编辑可用；对方撤回保留原消息，提示在能走主线程时显示。（同类「微信防撤回」5 选 1，勿同时启用） 关键词：应用增强 wechat",
       "section": "06 应用增强 · 微信",
       "file": "packages/cn.yy.antirevoke-3.1.json?v=611f6057",
       "sha256": "611f605739cf360c850fe2f6c5063d6854d7f37e6f2a87af778829ddea4d840f",
@@ -3865,7 +3865,7 @@
     },
     {
       "id": "com.jaxson.wx.antirecall",
-      "name": "微信防撤回",
+      "name": "微信防撤回 · 微信防撤回",
       "version": "1.1.0",
       "author": "Jaxson",
       "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示（同类「微信防撤回」5 选 1，勿同时启用） 关键词：应用增强 wechat",
@@ -3877,7 +3877,7 @@
     },
     {
       "id": "local.wechat.antirevoke",
-      "name": "微信防撤回（核心版）",
+      "name": "微信防撤回 · （核心版）",
       "version": "1.1",
       "author": "after chunqing-ios anti-revoke hooks (MIT)",
       "description": "对方撤回后原消息保留。v1.1 排查版：默认只挂主入口 MessageRevokeMgr，备用入口 CMessageMgr 默认关且不安装，主入口无效再开。自己撤回在本地也会被拦，没有自制提示和高亮。微信关闭后需重新 Inject。（同类「微信防撤回」5 选 1，勿同时启用） 关键词：应用增强 wechat",
@@ -3923,7 +3923,7 @@
     },
     {
       "id": "my.source.wechatantirevoke",
-      "name": "防撤回提示",
+      "name": "微信防撤回 · 防撤回提示",
       "version": "1.1.1",
       "author": "QQ127",
       "description": "独立插件：对方撤回消息时保留原消息，并在聊天里插入一条居中提示，格式如“张三 在 14:23:05 撤回了：原消息内容”；提示文字颜色可设置。（同类「微信防撤回」5 选 1，勿同时启用） 关键词：微信 应用增强 wechat",
@@ -4058,10 +4058,10 @@
     },
     {
       "id": "com.johndie.taptolock",
-      "name": "双击锁屏 · Tap to Lock",
+      "name": "双击锁屏 · ★最优 Tap to Lock",
       "version": "1.0.0-zh1",
       "author": "Jond_ie · 007over汉化",
-      "description": "双击主屏幕空白处锁定手机。（同类「双击/敲击锁屏」6 选 1，勿同时启用） 关键词：手势 gesture lockscreen 手势与快捷 效率与手势",
+      "description": "★最优推荐 · 双击主屏幕空白处锁定手机。（同类「双击/敲击锁屏」6 选 1，勿同时启用） 关键词：手势 gesture lockscreen 手势与快捷 效率与手势",
       "section": "08 效率与手势",
       "file": "packages/com.johndie.taptolock-1.0.0-zh1.json?v=ed4d07d0",
       "sha256": "ed4d07d0e9a600b9c18d877ca3ee3d0977f2a43fa5ba024f2eab47a7c204181f",
@@ -4069,7 +4069,7 @@
     },
     {
       "id": "com.yan.doubletaplock",
-      "name": "双击锁屏（DoubleTapLock）",
+      "name": "双击锁屏 · （DoubleTapLock）",
       "version": "1.0.0-zh1",
       "author": "Yan · 007over汉化",
       "description": "⚠️注意 · 双击锁屏：主屏幕空白处双击锁屏，锁屏界面空白处双击息屏。双击图标、Dock、小组件、通知、按钮和密码键盘不会触发。适配 iOS 27.0.1。（同类「双击/敲击锁屏」6 选 1，勿同时启用） 关键词：图标 icon 手势 gesture lockscreen Dock 手势与快捷 效率与手势 通知 notification 键盘 keyboard",
@@ -4135,7 +4135,7 @@
     },
     {
       "id": "io.github.jangcuber.jinsb.knockcontrol",
-      "name": "敲击锁屏 · KnockControl",
+      "name": "双击锁屏 · 敲击锁屏 · KnockControl",
       "version": "0.1.0-zh2",
       "author": "jangcuber · 007over汉化",
       "description": "双击或三击锁定屏幕（不含点亮/解锁），未经真机验证。（同类「双击/敲击锁屏」6 选 1，勿同时启用） 关键词：隐藏 hide 手势 gesture lockscreen 手势与快捷 效率与手势",
@@ -4146,7 +4146,7 @@
     },
     {
       "id": "com.martinn000.cameraclick",
-      "name": "相机按键三击 · CameraClick",
+      "name": "相机键动作 · 相机按键三击 · CameraClick",
       "version": "1.0.0-zh1",
       "author": "elixss、martinn000 · 007over汉化",
       "description": "为相机控制键设置单击、双击、三击三种动作，可选操作按钮、手电筒、静音或相机控制，锁屏与息屏均可用。（同类「相机键动作」5 选 1，勿同时启用） 关键词：手势 gesture 锁屏 lockscreen 手势与快捷 效率与手势 手电筒 flashlight",
@@ -4157,7 +4157,7 @@
     },
     {
       "id": "io.github.elixss.cameraclick",
-      "name": "相机控制按键 · CameraClick",
+      "name": "相机键动作 · 相机控制按键 · CameraClick",
       "version": "1.0-zh1",
       "author": "elixss · 007over汉化",
       "description": "相机控制按键的单击、双击、三击可分别设为操作按钮动作（如快捷指令）、手电筒、相机或静音模式，锁屏和熄屏时也可用。（同类「相机键动作」5 选 1，勿同时启用） 关键词：手势 gesture 锁屏 lockscreen 手势与快捷 效率与手势 手电筒 flashlight",
@@ -4168,7 +4168,7 @@
     },
     {
       "id": "com.martinn000.cameratorch",
-      "name": "相机键手电筒 · CameraTorch",
+      "name": "相机键动作 · 相机键手电筒 · CameraTorch",
       "version": "1.1.0-zh1",
       "author": "elixss、martinn000 · 007over汉化",
       "description": "按相机控制键立即开关原生手电筒，锁屏或解锁均可，无延迟无需先激活。（同类「相机键动作」5 选 1，勿同时启用） 关键词：锁屏 lockscreen 手势与快捷 效率与手势 flashlight",
@@ -4179,10 +4179,10 @@
     },
     {
       "id": "com.johnherry.cameraclick",
-      "name": "相机键连按动作 · CameraClick",
+      "name": "相机键动作 · ★最优 相机键连按动作 · CameraClick",
       "version": "1.3-zh1",
       "author": "John Herry · 007over汉化",
-      "description": "相机控制键按一下、两下、三下分别执行不同动作：操作按钮、手电筒、静音模式、相机控制或按包名打开应用。（同类「相机键动作」5 选 1，勿同时启用） 关键词：手势 gesture 锁屏 lockscreen 手势与快捷 效率与手势 手电筒 flashlight",
+      "description": "★最优推荐 · 相机控制键按一下、两下、三下分别执行不同动作：操作按钮、手电筒、静音模式、相机控制或按包名打开应用。（同类「相机键动作」5 选 1，勿同时启用） 关键词：手势 gesture 锁屏 lockscreen 手势与快捷 效率与手势 手电筒 flashlight",
       "section": "08 效率与手势",
       "file": "packages/com.johnherry.cameraclick-1.3-zh1.json?v=5729ae52",
       "sha256": "5729ae52cca861c552302f9209516b64a5abc1a8382874b6cdbc4a118e16ee15",
@@ -4190,7 +4190,7 @@
     },
     {
       "id": "com.xandergreer.camremap",
-      "name": "相机键重映射 · Camera Remap",
+      "name": "相机键动作 · 相机键重映射 · Camera Remap",
       "version": "1.1-zh1",
       "author": "xandergreer · 007over汉化",
       "description": "重映射 iPhone 16/17 的相机控制键，按下执行自选动作而非打开相机。（同类「相机键动作」5 选 1，勿同时启用） 关键词：手势与快捷 效率与手势",
@@ -4267,10 +4267,10 @@
     },
     {
       "id": "com.ajie.global120hz",
-      "name": "全局120Hz · Global120Hz",
+      "name": "120Hz高刷 · ★最优 全局120Hz · Global120Hz",
       "version": "1.0-zh1",
       "author": "Muse · 007over汉化",
-      "description": "把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。（同类「120Hz 高刷」7 选 1，勿同时启用） 关键词：隐藏 hide 电池 battery 电量 锁屏 lockscreen 系统工具 控制中心 cc",
+      "description": "★最优推荐 · 把 SpringBoard 的帧率请求钉到 120Hz（桌面/锁屏/控制中心等系统界面）。改不了其他 App 内部的帧率上限。（同类「120Hz 高刷」7 选 1，勿同时启用） 关键词：隐藏 hide 电池 battery 电量 锁屏 lockscreen 系统工具 控制中心 cc",
       "section": "09 系统工具",
       "file": "packages/com.ajie.global120hz-1.0-zh1.json?v=dc8ae188",
       "sha256": "dc8ae1884324042a371b54c9014d969b439da1612d0bd574bbdcac471a9780ff",
@@ -4322,7 +4322,7 @@
     },
     {
       "id": "io.github.mattisklein.appinfo",
-      "name": "应用信息 · App-Infos",
+      "name": "应用数据 · 应用信息 · App-Infos",
       "version": "0.2.1-zh1",
       "author": "mattisklein · 007over汉化",
       "description": "⚠️注意 · 在 App 图标上上滑，弹出液态玻璃卡片显示 App 详情、存储占用，以及打开、分享、复制等操作。（同类「AppData 应用数据」8 选 1，勿同时启用） 关键词：动画 animation 角标 badge 红点 图标 icon 剪贴板 应用数据 系统工具",
@@ -4366,7 +4366,7 @@
     },
     {
       "id": "com.blueskycrb.appdata",
-      "name": "应用数据查看 · AppData",
+      "name": "应用数据 · 查看 · AppData",
       "version": "1.1-zh2",
       "author": "blueskycrb (port of Fouad Raheb's AppData) · 007over汉化",
       "description": "⚠️注意 · 长按主屏幕图标选择 AppData，即可查看应用的 Bundle ID、版本、角标及容器路径，并可复制 ID 或清理缓存与临时文件。（同类「AppData 应用数据」8 选 1，勿同时启用） 关键词：角标 badge 红点 图标 icon 手势 gesture 剪贴板 清理 系统工具",
@@ -4377,7 +4377,7 @@
     },
     {
       "id": "com.blueskycrb.appdata.app",
-      "name": "应用数据查看（应用内） · AppData (in-app)",
+      "name": "应用数据 · 查看（应用内） · AppData (in-app)",
       "version": "1.1-zh2",
       "author": "blueskycrb (AppData by Fouad Raheb) · 007over汉化",
       "description": "⚠️注意 · 在目标应用右侧边缘添加 AD 按钮，点击查看 Bundle ID、版本及容器路径，并可复制 ID 或清理缓存与临时文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用） 关键词：文件夹 folder 图标 icon 手势 gesture 剪贴板 清理 系统工具",
@@ -4399,7 +4399,7 @@
     },
     {
       "id": "local.appdata.native",
-      "name": "应用数据路径复制 · AppData (SpringBoard)",
+      "name": "应用数据 · 路径复制 · AppData (SpringBoard)",
       "version": "1.1-zh2",
       "author": "rmorozovs15 · 007over汉化",
       "description": "⚠️实验性 · 在主屏幕添加快捷方式，用于复制应用数据容器路径（实验性）。（同类「AppData 应用数据」8 选 1，勿同时启用） 关键词：图标 icon 手势 gesture 剪贴板 实验 系统工具",
@@ -4410,10 +4410,10 @@
     },
     {
       "id": "com.bs.appdatapanel",
-      "name": "应用数据面板 · AppData Panel",
+      "name": "应用数据 · ★最优 面板 · AppData Panel",
       "version": "1.0.0-zh2",
       "author": "BS, Jond_ie · 007over汉化",
-      "description": "★推荐 · 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用） 关键词：文件夹 folder 图标 icon 清理 系统工具",
+      "description": "★最优推荐 · 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用） 关键词：文件夹 folder 图标 icon 清理 系统工具",
       "section": "09 系统工具",
       "file": "packages/com.bs.appdatapanel-1.0.0-zh2.json?v=dcf40767",
       "sha256": "dcf40767157ef6eff73829679f9725f40e8b5cca921991fcc0861b8a40bc27ac",
@@ -4454,7 +4454,7 @@
     },
     {
       "id": "com.port.force120",
-      "name": "强制120Hz · Force120",
+      "name": "120Hz高刷 · 强制120Hz · Force120",
       "version": "1.0-zh1",
       "author": "port · 007over汉化",
       "description": "将被限制的动画帧率请求提升至 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用） 关键词：动画 animation 系统工具",
@@ -4465,10 +4465,10 @@
     },
     {
       "id": "com.xiemu.homebar",
-      "name": "手势条 · HomeBar",
+      "name": "隐藏小白条 · ★最优 手势条 · HomeBar",
       "version": "1.1.8",
       "author": "F1Z",
-      "description": "仅在 App 内常驻显示底部手势条，尺寸和位置跟随系统。支持自动切换黑白、自定义颜色、渐变、流光和不透明度。（同类「小白条/手势条」7 选 1，勿同时启用） 关键词：隐藏 hide 透明 动画 animation gesture 主题 theme 系统工具 小白条 横条",
+      "description": "★最优推荐 · 仅在 App 内常驻显示底部手势条，尺寸和位置跟随系统。支持自动切换黑白、自定义颜色、渐变、流光和不透明度。（同类「小白条/手势条」7 选 1，勿同时启用） 关键词：隐藏 hide 透明 动画 animation gesture 主题 theme 系统工具 小白条 横条",
       "section": "09 系统工具",
       "file": "packages/com.xiemu.homebar-1.1.8.json?v=4f1142d7",
       "sha256": "4f1142d749d6901865c02db7497af27a03d8f503e60afa6ab79870af8def37d1",
@@ -4652,7 +4652,7 @@
     },
     {
       "id": "com.houdini27.springmotion",
-      "name": "主屏幕动画速度 · SpringMotion",
+      "name": "动画速度 · 主屏幕动画速度 · SpringMotion",
       "version": "1.0-zh1",
       "author": "Houdini27 · 007over汉化",
       "description": "⚠️实验性 · 调节主屏幕图标与文件夹动画速度，可减少图标弹跳。（同类「动画速度」5 选 1，勿同时启用） 关键词：animation 文件夹 folder 图标 icon 外观与动画 外观动画",
@@ -4696,7 +4696,7 @@
     },
     {
       "id": "com.jbjfnb666.speedster",
-      "name": "动画加速 · Speedster (script port)",
+      "name": "动画速度 · 动画加速 · Speedster (script port)",
       "version": "1.0-zh1",
       "author": "jbjfnb666 · 007over汉化",
       "description": "缩放 SpringBoard 窗口的 Core Animation 时间倍率，1.0 为原速、2.0 为两倍速。（同类「动画速度」5 选 1，勿同时启用） 关键词：animation 外观与动画 外观动画",
@@ -4707,7 +4707,7 @@
     },
     {
       "id": "com.langshiyunyi.fluidity",
-      "name": "动画调节 · Fluidity",
+      "name": "动画速度 · 动画调节 · Fluidity",
       "version": "1.3-zh1",
       "author": "RomashkaTea · 007over汉化",
       "description": "SpringBoard 动画调节：App 开关、回弹、文件夹、锁屏和多任务效果。（同类「动画速度」5 选 1，勿同时启用） 关键词：animation 文件夹 folder 图标 icon 壁纸 wallpaper 手势 gesture 锁屏 lockscreen 外观与动画",
@@ -4718,10 +4718,10 @@
     },
     {
       "id": "com.port.fluidity",
-      "name": "动画速度调节 · Fluidity",
+      "name": "动画速度 · ★最优 调节 · Fluidity",
       "version": "1.4-zh1",
       "author": "ported from RomashkaTea · 007over汉化",
-      "description": "实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。（同类「动画速度」5 选 1，勿同时启用） 关键词：animation 壁纸 wallpaper 外观与动画 外观动画",
+      "description": "★最优推荐 · 实时调节 SpringBoard 打开/关闭 App 的动画速度，1.00 为原版。（同类「动画速度」5 选 1，勿同时启用） 关键词：animation 壁纸 wallpaper 外观与动画 外观动画",
       "section": "10 外观动画",
       "file": "packages/com.port.fluidity-1.4-zh1.json?v=5ec7d3ca",
       "sha256": "5ec7d3cac8eede71fbc71b0f8590a37c7a1d83e140f7d8e6bda8c033fb8dfde1",
@@ -4729,7 +4729,7 @@
     },
     {
       "id": "cn.animspeed.jinsb",
-      "name": "动画速率调整",
+      "name": "动画速度 · 动画速率调整",
       "version": "1.1",
       "author": "alexis",
       "description": "调整 SpringBoard 界面动画（解锁、启动/关闭 App、文件夹开合、控制中心、通知中心等）的播放速度，范围 50%–300%。1.1：改为直接修改 UIKit 的全局动画拖拽系数（UIAnimationDragCoefficient），和 DarkSword 的 override_drag_coefficient 同一原理。（同类「动画速度」5 选 1，勿同时启用） 关键词：animation 文件夹 folder 清理 锁屏 lockscreen Dock 外观与动画 外观动画 控制中心 cc 通知",
