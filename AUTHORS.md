@@ -1,6 +1,6 @@
 # 按作者拆分的子源
 
-共 48 个作者子源，与合集源内容一致，只含该作者的插件。合集源（按作者分类）：https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
+共 46 个作者子源，与合集源内容一致，只含该作者的插件。合集源（按作者分类）：https://raw.githubusercontent.com/007over/jinsb-zh/main/repo.json
 
 - 34306（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/34306.json
 - Adnan（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/adnan.json
@@ -13,10 +13,9 @@
 - Hann（15 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/hann.json
 - Houdini27（43 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/houdini27.json
 - JQ（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jq.json
-- Jake James（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jake-james.json
 - Jaxson（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jaxson.json
 - Johnny Corbett、Joel Einbinder（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/johnny-joel.json
-- Jond_ie（13 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jond-ie.json
+- Jond_ie（15 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jond-ie.json
 - Kobe（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/kobe.json
 - Lober26（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lober26.json
 - Mr-P0tat00（15 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mr-p0tat00.json
@@ -32,7 +31,6 @@
 - alexis（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/alexis.json
 - amania（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/amania.json
 - boshao1996（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/boshao1996.json
-- c1d3r（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/c1d3r.json
 - charlesqin7（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/charlesqin7.json
 - cla33ic（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cla33ic.json
 - cpdd18（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cpdd18.json
