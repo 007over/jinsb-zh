@@ -4,7 +4,7 @@
   "version": "0.2.1-zh1",
   "author": "mattisklein · 007over汉化",
   "description": "在 App 图标上上滑，弹出液态玻璃卡片显示 App 详情、存储占用，以及打开、分享、复制等操作。",
-  "section": "系统工具",
+  "section": "mattisklein",
   "prefs": [
     {
       "kind": "note",

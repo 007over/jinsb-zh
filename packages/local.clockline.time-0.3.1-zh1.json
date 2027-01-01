@@ -4,7 +4,7 @@
   "version": "0.3.1-zh1",
   "author": "skoobertsigma · 007over汉化",
   "description": "八种原创液态玻璃表盘，包括手写连笔数字的 Autograph；可调整高度，或从十种 iPhone 字体中选择。",
-  "section": "锁屏",
+  "section": "skoobertsigma",
   "prefs": [
     {
       "key": "face",

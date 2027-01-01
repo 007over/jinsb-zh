@@ -4,7 +4,7 @@
   "version": "0.2.3-zh1",
   "author": "mattisklein · 007over汉化",
   "description": "在「样式」中选用 Dawn 设计，或自行定制时钟、日期与电量，可选通知时间。适用于竖屏 iPhone。",
-  "section": "锁屏",
+  "section": "mattisklein",
   "prefs": [
     {
       "kind": "note",

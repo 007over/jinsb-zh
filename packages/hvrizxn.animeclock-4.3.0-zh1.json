@@ -4,7 +4,7 @@
   "version": "4.3.0-zh1",
   "author": "rAze-ux · 007over汉化",
   "description": "锁屏动漫时钟，使用独立计时器每秒更新。",
-  "section": "锁屏",
+  "section": "rAze-ux",
   "prefs": [
     {
       "key": "enabled",

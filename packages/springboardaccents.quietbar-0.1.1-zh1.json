@@ -4,7 +4,7 @@
   "version": "0.1.1-zh1",
   "author": "xnucade · 007over汉化",
   "description": "降低状态栏 Wi-Fi 及蜂窝信号指示器的不透明度。",
-  "section": "状态栏",
+  "section": "xnucade",
   "prefs": [
     {
       "key": "opacity",
