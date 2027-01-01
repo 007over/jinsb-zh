@@ -4,7 +4,7 @@
   "version": "0.2.1-zh1",
   "author": "Kobe · 007over汉化",
   "description": "分别隐藏文件夹背景，并调整主屏幕上关闭状态文件夹的大小。",
-  "section": "主屏幕",
+  "section": "Kobe",
   "prefs": [
     {
       "key": "closed",

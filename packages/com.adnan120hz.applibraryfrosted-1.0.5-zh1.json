@@ -4,7 +4,7 @@
   "version": "1.0.5-zh1",
   "author": "Adnan · 007over汉化",
   "description": "关闭 Solarium 后，App 资源库搜索栏和分类卡片恢复深色磨砂半透明，不再是纯白，图标不变。",
-  "section": "主屏幕",
+  "section": "Adnan",
   "prefs": [
     {
       "default": 40,

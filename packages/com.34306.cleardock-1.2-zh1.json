@@ -4,7 +4,7 @@
   "version": "1.2-zh1",
   "author": "34306 · 007over汉化",
   "description": "移除 Dock 后方的玻璃背景，使图标直接显示在壁纸上。",
-  "section": "程序坞",
+  "section": "34306",
   "prefs": [
     {
       "key": "background",

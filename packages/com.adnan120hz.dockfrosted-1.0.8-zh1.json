@@ -4,7 +4,7 @@
   "version": "1.0.8-zh1",
   "author": "Adnan · 007over汉化",
   "description": "关闭 Solarium 后，程序坞和主屏幕搜索胶囊恢复深色磨砂半透明，不再是纯白，图标不变。",
-  "section": "程序坞",
+  "section": "Adnan",
   "prefs": [
     {
       "default": 40,
