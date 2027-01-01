@@ -33,7 +33,7 @@
 | jxyytf's Repo | https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json | https://github.com/JayyBG/jinsb-cooltweaks | 无许可证 | 2 |
 | cla33ic | https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json | https://github.com/Cla33ic/jinsb-tweaks | MIT | 2 |
 | My jinsb Tweaks | https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json | https://github.com/H250604/jinsb-source | 无许可证 | 2 |
-| elixss | https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json | https://github.com/elixss/jinsb-source | GPL-3.0 | 1 |
+| elixss | https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json | https://github.com/elixss/jinsb-source | GPL-3.0 | 2 |
 | Afnas Tweaks | https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json | https://github.com/Afnas-shan/jinsb-source | 无许可证 | 1 |
 | ClearFolders | https://raw.githubusercontent.com/TheTeacherK/jinsb-repo/main/repo.json | https://github.com/TheTeacherK/jinsb-repo | 无许可证 | 1 |
 | EdgeLauncher Source | https://raw.githubusercontent.com/Echtar/Launcher/main/repo.json | https://github.com/Echtar/Launcher | 无许可证 | 1 |
@@ -69,9 +69,9 @@
 | Vastrilliant/Thinbar | https://raw.githubusercontent.com/Vastrilliant/Thinbar/master/repo.json | https://github.com/Vastrilliant/Thinbar | 见上游 | 1 |
 | lxreeeeeeeeenz/jinsb-tweaks | https://raw.githubusercontent.com/lxreeeeeeeeenz/jinsb-tweaks/master/source.json | https://github.com/lxreeeeeeeeenz/jinsb-tweaks | 见上游 | 5 |
 | lxreeeeeeeeenz/LegacyCC | https://raw.githubusercontent.com/lxreeeeeeeeenz/LegacyCC/main/LegacyCC_source.json | https://github.com/lxreeeeeeeeenz/LegacyCC | 见上游 | 1 |
-| martinn000/jinsb-tweaks | https://raw.githubusercontent.com/martinn000/jinsb-tweaks/main/repo.json | https://github.com/martinn000/jinsb-tweaks | 见上游 | 5 |
+| martinn000/jinsb-tweaks | https://raw.githubusercontent.com/martinn000/jinsb-tweaks/main/repo.json | https://github.com/martinn000/jinsb-tweaks | 见上游 | 8 |
 | DjiN18/jinsb-source | https://raw.githubusercontent.com/DjiN18/jinsb-source/main/repo.json | https://github.com/DjiN18/jinsb-source | 见上游 | 1 |
-| mingzi88066/jinsb-source | https://raw.githubusercontent.com/mingzi88066/jinsb-source/main/docs/repo.json | https://github.com/mingzi88066/jinsb-source | 见上游 | 11 |
+| mingzi88066/jinsb-source | https://raw.githubusercontent.com/mingzi88066/jinsb-source/main/docs/repo.json | https://github.com/mingzi88066/jinsb-source | 见上游 | 12 |
 | abs571/jinsb-source | https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json | https://github.com/abs571/jinsb-source | 见上游 | 1 |
 | baban-bomzh/my-jinsb-source | https://raw.githubusercontent.com/baban-bomzh/my-jinsb-source/main/stable.json | https://github.com/baban-bomzh/my-jinsb-source | 见上游 | 1 |
 | stephendaddario/jinsb-tweaks | https://raw.githubusercontent.com/stephendaddario/jinsb-tweaks/main/repo.json | https://github.com/stephendaddario/jinsb-tweaks | 见上游 | 9 |
@@ -88,7 +88,7 @@
 | Yaryk007/jinsb-source | https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json | https://github.com/Yaryk007/jinsb-source | 见上游 | 2 |
 | R71il/jinsb-source | https://raw.githubusercontent.com/R71il/jinsb-source/main/repo.json | https://github.com/R71il/jinsb-source | 见上游 | 1 |
 | liu1694959932/jinsb-source | https://raw.githubusercontent.com/liu1694959932/jinsb-source/main/repo.json | https://github.com/liu1694959932/jinsb-source | 见上游 | 1 |
-| jamie950315/jinsb-tweaks | https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json | https://github.com/jamie950315/jinsb-tweaks | 见上游 | 2 |
+| jamie950315/jinsb-tweaks | https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json | https://github.com/jamie950315/jinsb-tweaks | 见上游 | 7 |
 | HLVM04/jinsb-source | https://raw.githubusercontent.com/HLVM04/jinsb-source/main/repo.json | https://github.com/HLVM04/jinsb-source | 见上游 | 1 |
 | yedhu-afk/noads-for-reddit | https://raw.githubusercontent.com/yedhu-afk/noads-for-reddit/main/docs/repo.json | https://github.com/yedhu-afk/noads-for-reddit | 见上游 | 4 |
 | wujiyan09/GlassSnap-jinsb-source | https://raw.githubusercontent.com/wujiyan09/GlassSnap-jinsb-source/main/repo.json | https://github.com/wujiyan09/GlassSnap-jinsb-source | 见上游 | 1 |
@@ -97,6 +97,6 @@
 | stackrainbow/sunbird-lite | https://raw.githubusercontent.com/stackrainbow/sunbird-lite/main/source.json | https://github.com/stackrainbow/sunbird-lite | 见上游 | 1 |
 | rmorozovs15/alpine-jinsb-source | https://raw.githubusercontent.com/rmorozovs15/alpine-jinsb-source/main/repo.json | https://github.com/rmorozovs15/alpine-jinsb-source | 见上游 | 4 |
 | yvettekitchin6-afk/jinsb-source | https://raw.githubusercontent.com/yvettekitchin6-afk/jinsb-source/main/repo.json | https://github.com/yvettekitchin6-afk/jinsb-source | 见上游 | 1 |
-| QQ127/jinsb-my-source | https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json | https://github.com/QQ127/jinsb-my-source | 见上游 | 3 |
+| QQ127/jinsb-my-source | https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json | https://github.com/QQ127/jinsb-my-source | 见上游 | 4 |
 | hmoodqisii/ScreenCat | https://raw.githubusercontent.com/hmoodqisii/ScreenCat/main/repo.json | https://github.com/hmoodqisii/ScreenCat | 见上游 | 1 |
 | ezvxxx/jinsb_source | https://ezvxxx.github.io/jinsb_source/repo.json | https://github.com/ezvxxx/jinsb_source | 见上游 | 1 |

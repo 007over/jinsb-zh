@@ -23,7 +23,7 @@
 - Hann（15 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/hann.json
 - Houdini27（43 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/houdini27.json
 - JQ（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jq.json
-- Jamie（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jamie.json
+- Jamie（7 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jamie.json
 - Jaxson（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/jaxson.json
 - John Herry（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/john-herry.json
 - Johnny Corbett、Joel Einbinder（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/johnny-joel.json
@@ -34,7 +34,7 @@
 - MinePlayer16（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mineplayer16.json
 - Mr-P0tat00（16 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mr-p0tat00.json
 - Nnnnnnn274（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/nnnnnnn274.json
-- QQ127（3 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/qq127.json
+- QQ127（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/qq127.json
 - R71il（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/r71il.json
 - RomashkaTea（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/romashkatea.json
 - ScreenCat（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/screencat.json
@@ -64,7 +64,7 @@
 - cpdd18（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cpdd18.json
 - cz2028（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/cz2028.json
 - dijia-ios（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/dijia-ios.json
-- elixss（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/elixss.json
+- elixss（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/elixss.json
 - ezvxxx（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/ezvxxx.json
 - gohu（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/gohu.json
 - ichitaso（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/ichitaso.json
@@ -77,9 +77,9 @@
 - lhhlzz（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lhhlzz.json
 - lxreeeeeeeeenz（6 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/lxreeeeeeeeenz.json
 - m3trika（2 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/m3trika.json
-- martinn000（5 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/martinn000.json
+- martinn000（8 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/martinn000.json
 - mattisklein（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mattisklein.json
-- mingzi88066（11 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mingzi88066.json
+- mingzi88066（12 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/mingzi88066.json
 - port（9 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/port.json
 - rAze-ux（1 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/raze-ux.json
 - rmorozovs15（4 个）：https://raw.githubusercontent.com/007over/jinsb-zh/main/authors/rmorozovs15.json

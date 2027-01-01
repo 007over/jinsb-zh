@@ -274,10 +274,10 @@
   {
     "id": "com.cla33ic.lockicon",
     "upstream_source": "https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json",
-    "upstream_version": "1.2.1",
-    "our_version": "1.2.1-zh1",
+    "upstream_version": "1.3",
+    "our_version": "1.3-zh1",
     "author": "cla33ic",
-    "upstream_sha256": "e7c2248790229463d15e1d93bba2712efd3faa4a8284a9580c175a332fae04c6"
+    "upstream_sha256": "06539dac8eb91b1c4b3950851ad867b581af35187478202d91d6f2986c78b9b5"
   },
   {
     "id": "com.custom.sbsize",
@@ -1471,7 +1471,7 @@
   },
   {
     "id": "cn.yy.ipadlogin",
-    "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/jinsb-ipadlogin-repo.json",
+    "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/repo.json",
     "upstream_version": "3.1",
     "our_version": "3.1",
     "author": "YY",
@@ -1479,9 +1479,9 @@
   },
   {
     "id": "cn.yy.antirevoke",
-    "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/jinsb-ipadlogin-repo.json",
-    "upstream_version": "2.4",
-    "our_version": "2.4",
+    "upstream_source": "https://raw.githubusercontent.com/Make-tao/jinsb-ipadlogin/main/repo.json",
+    "upstream_version": "2.5",
+    "our_version": "2.5",
     "author": "YY",
     "upstream_sha256": null
   },
@@ -2353,9 +2353,9 @@
     "id": "com.jzmxl.endlessdock",
     "upstream_source": "https://raw.githubusercontent.com/jzmxl/jinsb-tweaks/main/repo/repo.json",
     "upstream_version": "1.0",
-    "our_version": "1.0-zh1",
+    "our_version": "1.0-zh2",
     "author": "jzmxl",
-    "upstream_sha256": "569c7904faec09febfdf9e897571b44d73b7c103f51e87ed6ebaf20bd45f9cf5"
+    "upstream_sha256": "71bbbf17c400a60be24b2905adbbcd8de7ad23414827d3f9e274d5112c338fea"
   },
   {
     "id": "com.lebang.douyinclean",
@@ -2384,10 +2384,10 @@
   {
     "id": "com.local.thinbar",
     "upstream_source": "https://raw.githubusercontent.com/Vastrilliant/Thinbar/master/repo.json",
-    "upstream_version": "0.1.0",
-    "our_version": "0.1.0-zh1",
+    "upstream_version": "0.2.0",
+    "our_version": "0.2.0-zh1",
     "author": "Vastrilliant",
-    "upstream_sha256": "e837b029a5b0690342a3786dc4638a8620c5a33eee89b2e4c394e887b80c4c6f"
+    "upstream_sha256": "1e6fe36665c7f67c4aaa2345a8637ef74bbb9b35ed39985913e0f4e3aa81e04f"
   },
   {
     "id": "com.lxr.batterymood",
@@ -2904,10 +2904,10 @@
   {
     "id": "com.xiemu.homebar",
     "upstream_source": "https://raw.githubusercontent.com/Xiemu129/jinsb-tweaks/main/repo.json",
-    "upstream_version": "1.1.5",
-    "our_version": "1.1.5",
+    "upstream_version": "1.1.7",
+    "our_version": "1.1.7",
     "author": "F1Z",
-    "upstream_sha256": "50169627655ea4796d8183b1eb56a75d7ae46ab9cda60087e8cf67c33daf4fcf"
+    "upstream_sha256": "6b3273a8273ce8755d2ac15e97186f8e91498e06a2309cb22303815f1bcf3a28"
   },
   {
     "id": "com.xiemu.ipaddock",
@@ -3200,10 +3200,10 @@
   {
     "id": "screen-cat",
     "upstream_source": "https://raw.githubusercontent.com/hmoodqisii/ScreenCat/main/repo.json",
-    "upstream_version": "1.1.1",
-    "our_version": "1.1.1-zh1",
+    "upstream_version": "1.1.2",
+    "our_version": "1.1.2-zh1",
     "author": "ScreenCat",
-    "upstream_sha256": "e67cd275b4b523a73f5ec9c461a4765d51e2593e6b7a2b54a48b40355b843d43"
+    "upstream_sha256": "e5260708fd99dbb6ccb50e173ed5f27ff99d750dc2d58bf8b3fcd699c28a7201"
   },
   {
     "id": "xyz.skitty.ersatz",
@@ -3212,5 +3212,93 @@
     "our_version": "1.0-zh1",
     "author": "Skitty, ported for jinsb、ezvxxx",
     "upstream_sha256": "0bcde8721d983a85e3a29bb31643d82bebf498f45799db1b1bc8e32b34316b4b"
+  },
+  {
+    "id": "io.github.elixss.duoleft",
+    "upstream_source": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0-zh1",
+    "author": "elixss",
+    "upstream_sha256": "9c50f331c4fa4787eee3447629ce9df0b3ad4c30c3d30b15f84fb3dd3bfcee5f"
+  },
+  {
+    "id": "com.martinn000.alwaysfocus",
+    "upstream_source": "https://raw.githubusercontent.com/martinn000/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.2.0",
+    "our_version": "1.2.0-zh1",
+    "author": "martinn000",
+    "upstream_sha256": "c5690d6d99b5d687d20414d154f384a3c863d163ccdd66ed8f9debe8410fedde"
+  },
+  {
+    "id": "com.martinn000.duoleft",
+    "upstream_source": "https://raw.githubusercontent.com/martinn000/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.7.0",
+    "our_version": "0.7.0-zh1",
+    "author": "elixss、martinn000",
+    "upstream_sha256": "ae47c8c438741568abb4fe6aaf8745423e738e3d48e5f4da60e4b82669fb54f1"
+  },
+  {
+    "id": "com.martinn000.duopencil",
+    "upstream_source": "https://raw.githubusercontent.com/martinn000/jinsb-tweaks/main/repo.json",
+    "upstream_version": "1.0.2",
+    "our_version": "1.0.2-zh1",
+    "author": "martinn000",
+    "upstream_sha256": "c5b76a1cd58c2032756aa0f5f6f64cd3cdd1d013d2785d1155494b7411d7f9e7"
+  },
+  {
+    "id": "com.mingzi.jinsb.lime-disable",
+    "upstream_source": "https://raw.githubusercontent.com/mingzi88066/jinsb-source/main/docs/repo.json",
+    "upstream_version": "1.0",
+    "our_version": "1.0",
+    "author": "mingzi88066",
+    "upstream_sha256": "aa6df6b8cb2449a38976c2a4e629aadf212187bfaf703c0bf0432009a301223f"
+  },
+  {
+    "id": "dev.0ruka.charge",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0",
+    "author": "Jamie",
+    "upstream_sha256": "cc120596b45aa7aa5aa1a9a9f12c842557e2949ca5e3726a6a45eccc2708df18"
+  },
+  {
+    "id": "dev.0ruka.chroma",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0",
+    "author": "Jamie",
+    "upstream_sha256": "88d33dc20750581e0aac819beb7e7df66035ec443e6304ff3a0c91ed07cbf2d6"
+  },
+  {
+    "id": "dev.0ruka.edgy",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0",
+    "author": "Jamie",
+    "upstream_sha256": "b2ef4476a6acfb3496a83736b3d4535b48ebd24d2e9b42ba39f515134051e2a6"
+  },
+  {
+    "id": "dev.0ruka.goose",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0",
+    "author": "Jamie",
+    "upstream_sha256": "add763c21ab933c4cf6b0c2ddd068c8fcb43900e2e1ce37f7c606dfaaaa6a6fb"
+  },
+  {
+    "id": "dev.0ruka.gravity",
+    "upstream_source": "https://raw.githubusercontent.com/jamie950315/jinsb-tweaks/main/repo.json",
+    "upstream_version": "0.1.0",
+    "our_version": "0.1.0",
+    "author": "Jamie",
+    "upstream_sha256": "e57104df0137e76d09fd7608caab711fb2d5fb4e7fa64206c922d0fcd94619be"
+  },
+  {
+    "id": "my.source.wechatvoiceforward",
+    "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
+    "upstream_version": "1.5",
+    "our_version": "1.5",
+    "author": "QQ127",
+    "upstream_sha256": "9aecb1f8751f44bd1b86b4b95e444ba88c0aff409acfebd9902568737bbe8614"
   }
 ]

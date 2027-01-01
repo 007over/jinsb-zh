@@ -1,6 +1,6 @@
 # jinsb 中文插件合集目录
 
-共 182 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
+共 415 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
 
 ## 主屏幕（32）
 
@@ -74,7 +74,7 @@
 | HideBar 隐藏横条 | 隐藏底部 Home 横条 | 1.0-zh1 | Alaaaya · 007over汉化 / YV5B0 Repo | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | Horloge 锁屏时钟 | 锁屏中文日期时间与电量 | 1.1.1-zh1 | YV5B0 · 007over汉化 / YV5B0 Repo | 审计：未发现网络请求/删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | LockHTML Reborn 锁屏网页 | 锁屏背后显示网页/动画 | 1.3-zh1 | jxyytf · 007over汉化 / jxyytf's Repo | ⚠️ 审计：使用 WKWebView 加载用户在设置中填写的 URL（功能本身，默认内置动画不联网）；未发现删文件/剪贴板/通讯录访问。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
-| LockIcon 锁屏锁图标 | 定制锁屏 Face ID 锁图标 | 1.2.1-zh1 | cla33ic · 007over汉化 / cla33ic | 审计：未发现网络请求/删文件/剪贴板/通讯录访问；脚本中 URL 为注释与 CoreAnimation 命名空间。设计素材源自 LatchKey。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
+| LockIcon 锁屏锁图标 | 移动、缩放、变色或隐藏锁屏 Face ID 锁图标，或在灵动岛内换样式，附带 LatchKey 十一种动画设计 | 1.3-zh1 | cla33ic · 007over汉化 / cla33ic | 审计：未发现网络请求/删文件/剪贴板/通讯录访问；脚本中 URL 为注释与 CoreAnimation 命名空间。设计素材源自 LatchKey。 choice 选项已译中文，脚本双值兼容（中文新值与原旧值都认）。 |
 | LatchKey 锁屏锁图标调节 | 自定义锁屏 Face ID 锁图标位置、缩放与颜色，可隐藏锁图标或运营商文字 | 1.0-zh1 | Mr-P0tat00 · 007over汉化 / Mr-P0tat00 duobar 原源（Tieyingcai1 汉化版未收录，补录） | 静态扫描未发现网络请求/删文件/剪贴板/通讯录访问。 |
 | LockScreenX 锁屏时钟调节 | 调节锁屏时钟与日期 | 1.0-zh1 | Houdini27 · 007over汉化 / Houdini27 | 实验性；iOS 27 私有类名/selector 可能随版本变化，请逐个启用测试，出问题先停用最近启用的。依赖锁屏私有视图类，版本间可能失效。 |
 | No Camera Swipe 禁锁屏左滑相机 | 禁止锁屏左滑打开相机 | 1.0.0-zh1 | Jond_ie · 007over汉化 / jond-ie | 无网络请求/删文件/剪贴板/通讯录访问。 |
@@ -252,7 +252,7 @@
 | DYYY Lite (抖音) | 抖音去广告、屏蔽更新与青少年模式弹窗、自动播放等。 | 3.0.2-lite.1 | huami1314 | DYYY 精简移植（MIT）；未见网络请求。 |
 | 微信去广告 (WeChat Ad Blocker) | 微信公众号、朋友圈、视频号与开屏广告拦截。 | 1.1.8 | abox.plus | FuckWeChatAdBlocker 移植；含绕过越狱/Hook 检测选项，未见数据外传。 |
 | 微信 iPad 登录+Duo120帧 | 微信 iPad 模式扫码登录伪装。 | 3.1 | YY | ⚠️ 设备伪装有封号风险，作者已注明；需未登录状态注入。 |
-| 微信消息防撤回（带提示） | 微信消息防撤回，保留原文并插入本地提示。 | 2.4 | YY | 原作 cpdd18/纯情の助手；作者称 2.3 已真机验证提示成功。 |
+| 微信消息防撤回（带提示） | 微信消息防撤回，保留原文并插入本地提示；2.5 删紫色气泡钩子修掉帧。 | 2.5 | YY | 原作 cpdd18/纯情の助手；作者称 2.3 已真机验证提示成功。读取微信消息数据（防撤回功能预期）；未见网络外传。 |
 | 灵动岛通知 · Notisland | 通知显示在灵动岛上，展开看标题内容，点按打开。 | 1.0-zh1 | YangJiiii · 007over汉化 | 读取通知内容显示（功能预期），未见网络请求。 |
 | 图标名称淡化 · LabelFade | 淡化或隐藏主屏幕图标下方的名称。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
 | 隐藏页面圆点 · NoPageDots | 隐藏主屏幕底部的页面指示圆点。 | 1.0-zh1 | 34306 · 007over汉化 | jinsb 内置源插件，未见网络请求。 |
@@ -366,11 +366,11 @@
 | CameraClick | Tác giả: John Herry — Một, hai, ba lần bấm nút Camera Control mỗi lần chạy một hành động: Action Button, Đèn pin, Chế độ im lặng, Camera Control hoặc mở app theo bundle. 🇬🇧 EN: One, two or three presses of the Camera Con… | 1.3 | John Herry / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Dynamic Island Liquid Glass | Tác giả: John Herry — Xóa sạch nền đen, lớp kính, bóng đổ và mọi lớp phủ của Dynamic Island (kể cả khi quay màn hình); có tùy chọn ẩn hẳn Dynamic Island/viên thuốc. 🇬🇧 EN: Removes all black backgrounds, glass, shadows an… | 1.4 | John Herry / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | VivoStyle | Tác giả: John Herry — Nền màn hình khóa kiểu vivo OriginOS: nghiêng máy để chuyển ảnh (Flip Card) với hiệu ứng chuyển cảnh, hoặc video nền lặp. 🇬🇧 EN: vivo OriginOS-style Lock Screen wallpaper: tilt the phone to flip thr… | 1.2 | John Herry / minhdepzai11200-hash/John-Herry-Repo | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| 无限 Dock · EndlessDock | Dock 可放入任意多应用，左右滑动切换。 | 1.0-zh1 | jzmxl · 007over汉化 / jzmxl/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 无限 Dock · EndlessDock | Dock 可放入任意多应用，左右滑动切换（上游同版号内容更新）。 | 1.0-zh2 | jzmxl · 007over汉化 / jzmxl/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 抖音界面净化 | 按 DYYY 的类名复刻的界面净化 + 底部液态玻璃胶囊底栏。 | 2.3.2 | 聪明的乐邦 / evelynnsb/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | NetHUD+ 样式 | 给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。 | 1.1 | Leslie & Muse / Lesliecheung1144/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | iOS 15 风格控制中心 · ControlCenter27 | 在 iOS 27 上呈现 iOS 15 圆形瓷砖样式的控制中心，可去除模块标签并选择玻璃或无背景。 | 1.0.0-zh1 | Lober26 · port of ControlCenter27 (Ning) for jinsb · 007over汉化 / urzex-cool/Lober26-Source | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| 细状态栏图标 · ThinBar | 让信号、Wi-Fi 和电池图标更细。 | 0.1.0-zh1 | Vastrilliant · 007over汉化 / Vastrilliant/Thinbar | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 细状态栏图标 · ThinBar | 让信号和 Wi-Fi 图标更细（0.2.0 改为粗细调节，移除电池项）。 | 0.2.0-zh1 | Vastrilliant · 007over汉化 / Vastrilliant/Thinbar | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 电量变色 · Battery Mood | 电池图标颜色随电量从绿色渐变为红色。 | 1.0-zh1 | lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 时钟翻转 · Flip Time | 将时钟文字旋转 180 度倒着显示。 | 1.0-zh1 | lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 状态栏元素隐藏 · Ghost Bar | 选择性隐藏状态栏中的单个元素。 | 1.0-zh1 | lxreeeeeeeeenz · 007over汉化 / lxreeeeeeeeenz/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
@@ -435,7 +435,7 @@
 | 美图秀秀去广告+虚拟定位 | 美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 1.13 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 夸克网盘去广告+虚拟定位 | 夸克网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。 | 1.13 | 小m / wang-guang42/jinsb-adloc-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | DuoBar | 在状态栏中用圆弧显示电量，中央显示 Wi-Fi 信号或蜂窝网络类型。单卡显示一排信号点，双卡显示两排。请一次只启用一种样式。设计灵感来自 34306 的 DuoBar。 | 1.1.20 | F1Z / Xiemu129/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
-| HomeBar 手势条 | 仅在 App 内常驻显示底部手势条，尺寸和位置跟随系统。支持自动切换黑白、自定义颜色、渐变、流光和不透明度。 | 1.1.5 | F1Z / Xiemu129/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| HomeBar 手势条 | 仅在 App 内常驻显示底部手势条，尺寸和位置跟随系统。支持自动切换黑白、自定义颜色、渐变、流光和不透明度。 | 1.1.7 | F1Z / Xiemu129/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | iPad 程序坞 | 在 iPhone 上开启 iPad 风格悬浮程序坞（含资源库、位置和左右图标数量控制） | 3.1 | F1Z / Xiemu129/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | iPhone 分屏 · Dynamic Stage | 为 iPhone 带来 iPad 台前调度式分屏，拖动底部手柄将当前应用缩至上半屏，下方选择另一应用并排运行。 | 1.0-zh1 | Yaryk007 · 007over汉化 / Yaryk007/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 插件管理面板 · Tweak Installer | 三击状态栏打开越狱风格插件设置面板，在主屏幕直接查看和管理已装插件开关。 | 1.1-zh1 | Yaryk007 · 007over汉化 / Yaryk007/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
@@ -472,5 +472,21 @@
 | Instagram 去广告 · NoAds for Instagram | 从 Instagram 信息流中移除赞助帖子，保留推荐帖子（测试版、非官方）。 | 0.1-zh1 | NoAds、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Reddit 去广告 · NoAds for Reddit | 折叠 Reddit 信息流中的广告（实验性、非官方）。 | 0.3-zh1 | NoAds for Reddit、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | Spotify 去广告 · NoAds for Spotify | 实验性：过滤 Spotify 部分广告域名，可选前台静音已识别广告，部分广告仍会播放。 | 0.1-zh1 | jinsbTweaks、yedhu-afk · 007over汉化 / yedhu-afk/noads-for-reddit | ⚠️ 有网络请求（见简介功能）。 |
-| 屏幕像素猫 · ScreenCat | 在主屏幕显示五只像素猫，需手动启用其中一只。 | 1.1.1-zh1 | ScreenCat · 007over汉化 / hmoodqisii/ScreenCat | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| 屏幕像素猫 · ScreenCat | 在主屏幕显示五只像素猫，需手动启用其中一只。 | 1.1.2-zh1 | ScreenCat · 007over汉化 / hmoodqisii/ScreenCat | 审计：未发现网络请求/删文件/剪贴板外传。 |
 | 全系统文字替换 · Ersatz | 全系统替换任意文字，标签、文本以及应用和文件夹名称都会显示为替换后的内容。 | 1.0-zh1 | Skitty, ported for jinsb、ezvxxx · 007over汉化 / ezvxxx/jinsb_source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+
+## 2027-01-01 同步新增（11）
+
+| 插件 | 功能 | 版本 | 原作者/来源 | 备注 |
+|---|---|---|---|---|
+| DuoLeft 左手模式 | 左手使用闭合的 iPhone Duo：Dock、时钟、状态图标、灵动岛和 App 控件移到左侧，双击边缘切换 | 1.0-zh1 | elixss · 007over汉化 / elixss | 审计：未发现网络请求/删文件/剪贴板外传。勿与 martinn000 版同时启用。 |
+| DuoLeft 左手模式（martinn000 版） | 同上，另含锁屏快捷按钮左移、通知右移、App 内隐藏状态区 | 0.7.0-zh1 | elixss、martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。勿与 elixss 版同时启用。 |
+| AlwaysFocus 锁屏专注常驻 | iPhone Duo 锁屏专注模式按钮常驻显示 | 1.2.0-zh1 | martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| DuoPencil Pencil 配对 | iPhone Duo 在 iOS 27.1 配对 Apple Pencil（USB-C） | 1.0.2-zh1 | martinn000 · 007over汉化 / martinn000/jinsb-tweaks | 审计：未发现网络请求/删文件/剪贴板外传。需能注入系统应用的 jinsb。 |
+| 真灵动岛 · 禁止事件 | 隐藏灵动岛系统状态胶囊（录屏/定位/热点/蓝牙/面容/麦克风/充电/AirPods） | 1.0 | mingzi88066 / mingzi88066/jinsb-source | 审计：未发现网络请求/删文件/剪贴板外传。 |
+| Charge 充电动画 | 插充电器时全屏电量动画（Liquid/Ring/Pulse），自动淡出 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
+| Chroma 彩色边缘 | 屏幕边缘与底部指示条流彩色渐层，可自订配色/宽度/柔光 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
+| Edgy 通知流光 | 通知时沿屏幕圆角跑出 App 主题色流光 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
+| Goose 大鹅 | 几只大鹅在主屏幕与 App 上闲晃、叫 HONK、留泥脚印，不挡触控 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
+| Gravity 图标重力 | 主屏幕两指双击图标掉落堆叠、随倾斜滚动，再双击飞回 | 0.1.0 | Jamie / jamie950315/jinsb-tweaks | 繁体中文原包。审计：未发现网络请求/删文件/剪贴板外传。 |
+| 微信语音转发 | 微信长按语音消息转发给好友/群，对方收到可播放语音 | 1.5 | QQ127 / QQ127/jinsb-my-source | 读取微信语音消息数据（转发功能预期）；未见网络外传。 |
