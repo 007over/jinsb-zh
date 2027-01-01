@@ -1,0 +1,10 @@
+{
+  "id": "com.afnas.badgehider",
+  "name": "Badge Hider 隐藏角标",
+  "version": "0.2-zh1",
+  "author": "Afnas",
+  "description": "隐藏主屏幕图标角标。",
+  "section": "实用工具",
+  "prefs": [],
+  "script": "// Badge Hider for jinsb - hides home screen icon badges\nlet enabled = true;\nfunction apply() {\n  for (const v of views(\"SBIconBadgeView\")) {\n    try { v.setHidden_(enabled); v.setAlpha_(enabled ? 0 : 1); } catch (e) {}\n  }\n  log(\"[BadgeHider]\", enabled ? \"badges hidden\" : \"badges shown\");\n}\nhook(\"SBIconBadgeView\", \"didMoveToWindow\", (self, orig) => {\n  orig();\n  try { self.setHidden_(enabled); self.setAlpha_(enabled ? 0 : 1); } catch (e) {}\n});\nhook(\"SBIconBadgeView\", \"layoutSubviews\", (self, orig) => {\n  orig();\n  if (enabled) { try { self.setHidden_(true); self.setAlpha_(0); } catch (e) {} }\n});\nonSwitch(on => { enabled = on; apply(); });\napply();\n"
+}
