@@ -1,0 +1,36 @@
+{
+ "id": "com.custom.rainbowbadges",
+ "name": "彩色角标 · RainbowBadges",
+ "version": "1.0-zh1",
+ "author": "Custom (emiralpturkyilmaz-dot) · 007over汉化",
+ "description": "把红色通知角标染成彩色：每个应用不同色，或统一蓝/绿/紫/粉/橙/灰，鲜艳度可调。\n⚠️实验性\n同类「彩色角标」勿与同类角标改色插件同时启用\n关键词：彩色角标 RainbowBadges 通知",
+ "section": "03 主屏幕",
+ "prefs": [
+  {
+   "key": "colour",
+   "title": "颜色",
+   "kind": "choice",
+   "default": "每个应用不同",
+   "options": [
+    "每个应用不同",
+    "蓝色",
+    "绿色",
+    "紫色",
+    "粉色",
+    "橙色",
+    "灰色"
+   ]
+  },
+  {
+   "key": "soft",
+   "title": "鲜艳度 (%)",
+   "kind": "slider",
+   "default": 75,
+   "min": 30,
+   "max": 100,
+   "step": 5
+  }
+ ],
+ "script": "/* 007over汉化：旧版选项值兼容（双值） */\ntry { var __zhPref = pref, __zhMap = {\"colour\": {\"Her uygulama farklı\": \"每个应用不同\", \"Mavi\": \"蓝色\", \"Yeşil\": \"绿色\", \"Mor\": \"紫色\", \"Pembe\": \"粉色\", \"Turuncu\": \"橙色\", \"Gri\": \"灰色\"}}; pref = function (k) { var v = __zhPref(k), m = __zhMap[k]; return m && Object.prototype.hasOwnProperty.call(m, v) ? m[v] : v; }; } catch (e) {}\nlet active = true;\nconst safely = (what, fn) => { try { return fn(); } catch (e) { log(what + \": \" + e); } };\nconst can = (o, s) => !!o && !!o.respondsToSelector_(s);\nconst HUE = { \"蓝色\": 0.6, \"绿色\": 0.37, \"紫色\": 0.76, \"粉色\": 0.93, \"橙色\": 0.08 }, SET = \"setOverrideBadgeBackgroundColor:\";\nfunction hueOf(id) { let h = 7; for (const c of id) h = (h * 31 + c.charCodeAt(0)) % 9973; return (h * 0.618034) % 1; }\nfunction colourFor(icon) {\nconst pick = pref(\"colour\"), C = cls(\"UIColor\"); if (pick === \"灰色\") return C.colorWithWhite_alpha_(0.42, 1);\nconst id = can(icon, \"applicationBundleID\") ? icon.applicationBundleID() : null, hue = pick in HUE ? HUE[pick] : hueOf(String(id || \"folder\")), s = Number(pref(\"soft\"));\nreturn C.colorWithHue_saturation_brightness_alpha_(hue, (s >= 30 ? s : 75) / 100, 0.82, 1);\n}\nfunction paint(badge, icon) { if (active && icon && can(badge, SET)) badge.call(SET, colourFor(icon)); }\nconst on = (name, sel, fn) => { const c = cls(name); return !!c && !!c.instancesRespondToSelector_(sel) && hook(name, sel, fn); };\nconst done = [\"configureForIcon:infoProvider:\", \"configureAnimatedForIcon:infoProvider:animator:\"].map(sel => on(\"SBIconBadgeView\", sel, (self, orig, icon) => { safely(\"badge\", () => paint(self, icon)); orig(); }));\nfunction refresh() {\nlet n = 0; for (const view of views(\"SBIconView\")) safely(\"icon\", () => {\nconst badge = can(view, \"accessoryView\") ? view.accessoryView() : null; if (!can(badge, SET)) return;\nif (active) paint(badge, view.icon()); else badge.call(SET, null); if (can(view, \"_updateAccessoryViewAnimated:\")) view.call(\"_updateAccessoryViewAnimated:\", false); n++;\n}); return n;\n}\nlog(\"RainbowBadges 1.0 hooks \" + JSON.stringify(done) + \" 个角标 \" + refresh()); onPrefs(refresh); onSwitch(s => { active = s; refresh(); });",
+ "iconData": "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"
+}
