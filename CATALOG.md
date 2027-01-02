@@ -914,7 +914,7 @@
 
 ## 2027-01-02 10:44 上游盯梢同步（新增 3 · 更新 4）
 
-合集共 572 个插件（569 → 572）。审计：新增包静态扫描，Duo27、BSTouch 未见网络请求/删文件/剪贴板/通讯录/定位；KomiTranslate 会把英文文本发到 Google 翻译接口（已在简介标注 ⚠️注意），作者注明测试版未真机验证（⚠️实验性）。同类计数更新：「DuoBar 状态栏」6 → 7。图标为合集补制 B 深空发光（3 个新增）。
+合集共 572 个插件（736 → 572）。审计：新增包静态扫描，Duo27、BSTouch 未见网络请求/删文件/剪贴板/通讯录/定位；KomiTranslate 会把英文文本发到 Google 翻译接口（已在简介标注 ⚠️注意），作者注明测试版未真机验证（⚠️实验性）。同类计数更新：「DuoBar 状态栏」6 → 7。图标为合集补制 B 深空发光（3 个新增）。
 
 ### 新增
 
@@ -932,3 +932,169 @@
 | 侧边全能效率面板 · EdgeQuickPanel | 更新 1.5.0 → 1.5.1：修复锁屏后重新亮屏/解锁把手消失（实时同步锁屏状态 + 亮屏/解锁恢复回调）。 | 1.5.1 | 樂樂觀 | 分类：08 效率与手势；中文原包 |
 | 应用抽屉 · AppDrawer | 更新 0.3 → 0.6：液态玻璃面板、顶部拖拽把手下拉关闭、安全区偏移、独立窗口，打开时禁用上下滑手势防冲突。 | 0.6-zh1 | Shef · 007over汉化 | 分类：03 主屏幕；only: bar；面板标题/空列表提示/设置项已汉化 |
 | 窗口旋转 · Milky Rotate | 更新 0.3.0 → 0.3.1：YouTube 横屏改用原始场景尺寸，缩放/播放器层替换后仍保持；全屏请用「自动」。 | 0.3.1-zh1 | munteanumadalin193-alt · 007over汉化（脚本署名 ChatGPT） | 分类：04 程序坞与多任务 |
+
+## 2027-01-02 扩大搜索面收录（164 个，合集 736）
+- 状态栏信号图标 · SignalImages 2.2-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）把状态栏 5G 图标换成 5G UC 或 5G+，间距与左右偏移可调。
+- iOS 18 磨砂外观 · iOS18Look 1.1-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）把程序坞、搜索、文件夹、通知等玻璃面换成 iOS 18 式磨砂底衬；深度模式覆盖更广但风险更高。
+- 桌面飘雪 · SnowHome 1.2-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）主屏幕下雪，雪在程序坞上积起，可用手指扫雪；雪花数量、速度、形状与积雪厚度可调。
+- 主屏幕星空夜景 · NightSky 2.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）图标后方的星空：按当日真实月相的月亮、应季星座、流星与流星雨之夜；可仅夜间显示。
+- 一键关闭后台 · CloseAll 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）在应用切换器加一个按钮，一键关闭全部应用；可保留正在播放的音乐，按钮位置上下可选。
+- 双击锁屏 · DoubleTapLock 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）在主屏幕空白处双击（或三击）锁屏。
+- 彩色角标 · RainbowBadges 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）把红色通知角标染成彩色：每个应用不同色，或统一蓝/绿/紫/粉/橙/灰，鲜艳度可调。
+- 主屏幕极简清理 · HomeClean 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）极简化主屏幕：隐藏图标名称、搜索胶囊、底部小白条，各有独立开关。
+- 双指画形开应用 · DoodleOpen 1.1-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）在主屏幕双指画形状打开应用：圆、V、倒 V、Z、L、S 各绑定一个应用（填包名）；不碰密码界面。
+- 程序坞呼吸光晕 · DockGlow 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）程序坞四周一圈呼吸般的彩色光晕，颜色、周期与粗细可调。
+- 主屏幕问候语 · HomeGreeting 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）第一页主屏幕顶部按时段显示问候语，可加你的名字与电量百分比。
+- 图标漂浮 · FloatIcons 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）图标像浮在水面上一样缓缓漂动，幅度与周期可调，程序坞图标可选。
+- 屏幕边缘电量线 · BatteryLine 2.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）用屏幕边缘一条细彩线显示电量：直线、贴合圆角或环绕屏幕，应用内也可见，充电时有流动光。
+- 程序坞小宠物 · DockPet 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）程序坞上散步的小动物：猫、企鹅、乌龟、兔子或刺猬，点按会跳。
+- 灵动岛钩索小人 · HookMan 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）围围巾的火柴人向灵动岛抛钩索吊在下方荡，偶尔松手翻跟头再抓住；不阻挡触摸。
+- 屏幕边缘充电光效 · EdgeGlow 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）类似 iOS 18 Siri 光效的边缘环绕彩光：接通充电、充满、低电量时亮起数秒；锁屏不显示。
+- 主屏幕电量水位 · AquaHome 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）主屏幕按电量百分比蓄水：图标后方水波荡漾，电量越低水位越低，充电冒泡，鱼在水中游；点空白处落水滴。
+- 全天变色壁纸层 · DayWall 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）仿 iOS 18 全天动态壁纸：主屏幕后方黎明粉、正午蓝、日落橙、夜晚深蓝的柔和底色，深色模式自动压暗；不改真实壁纸、不使用定位。
+- 程序坞放大镜 · DockLens 1.0-zh1（Custom (emiralpturkyilmaz-dot) · 007over汉化）手指在程序坞上横滑，下方图标如放大镜般放大、邻居让开并显示应用名；可选抬指打开。
+- 方向锁定 · Safari · OrientLock Safari 1.1-zh1（Akuu · 007over汉化）把 Safari 的方向锁定为竖屏，或横屏顶部在左/在右，不再随设备转动。
+- 方向锁定 · Google · OrientLock Google 1.1-zh1（Akuu · 007over汉化）把 Google 的方向锁定为竖屏，或横屏顶部在左/在右，不再随设备转动。
+- 方向锁定 · Nuvio · OrientLock Nuvio 1.1-zh1（Akuu · 007over汉化）把 Nuvio 的方向锁定为竖屏，或横屏顶部在左/在右，不再随设备转动。
+- 方向锁定 · Nuvio（变体 2） · OrientLock Nuvio (variante 2) 1.1-zh1（Akuu · 007over汉化）把 Nuvio（变体 2） 的方向锁定为竖屏，或横屏顶部在左/在右，不再随设备转动。
+- 屏幕常亮 · Safari · Écran allumé Safari 1.1-zh1（Akuu · 007over汉化）在 Safari 内保持屏幕常亮，不自动熄屏。
+- 屏幕常亮 · Google · Écran allumé Google 1.1-zh1（Akuu · 007over汉化）在 Google 内保持屏幕常亮，不自动熄屏。
+- 屏幕常亮 · Nuvio · Écran allumé Nuvio 1.1-zh1（Akuu · 007over汉化）在 Nuvio 内保持屏幕常亮，不自动熄屏。
+- 屏幕常亮 · Nuvio（变体 2） · Écran allumé Nuvio (variante 2) 1.1-zh1（Akuu · 007over汉化）在 Nuvio（变体 2） 内保持屏幕常亮，不自动熄屏。
+- 夜间滤镜 · Safari · Filtre nuit Safari 1.1-zh1（Akuu · 007over汉化）给 Safari 盖一层夜间滤镜，强度可调，夜里看更柔和。
+- 夜间滤镜 · Google · Filtre nuit Google 1.1-zh1（Akuu · 007over汉化）给 Google 盖一层夜间滤镜，强度可调，夜里看更柔和。
+- 夜间滤镜 · Nuvio · Filtre nuit Nuvio 1.1-zh1（Akuu · 007over汉化）给 Nuvio 盖一层夜间滤镜，强度可调，夜里看更柔和。
+- 夜间滤镜 · Nuvio（变体 2） · Filtre nuit Nuvio (variante 2) 1.1-zh1（Akuu · 007over汉化）给 Nuvio（变体 2） 盖一层夜间滤镜，强度可调，夜里看更柔和。
+- 动画加速 · Safari · Animations rapides Safari 1.1-zh1（Akuu · 007over汉化）加快 Safari 内的动画速度，倍速可调。
+- 动画加速 · Google · Animations rapides Google 1.1-zh1（Akuu · 007over汉化）加快 Google 内的动画速度，倍速可调。
+- 动画加速 · Nuvio · Animations rapides Nuvio 1.1-zh1（Akuu · 007over汉化）加快 Nuvio 内的动画速度，倍速可调。
+- 动画加速 · Nuvio（变体 2） · Animations rapides Nuvio (variante 2) 1.1-zh1（Akuu · 007over汉化）加快 Nuvio（变体 2） 内的动画速度，倍速可调。
+- 相机控制滚动 · TikTok · SideScroll for TikTok 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 TikTok 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · TikTok（亚洲版） · SideScroll for TikTok (Asia) 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 TikTok（亚洲版） 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · Instagram · SideScroll for Instagram 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 Instagram 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · Threads · SideScroll for Threads 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 Threads 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · YouTube · SideScroll for YouTube 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 YouTube 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · X · SideScroll for X 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 X 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · Reddit · SideScroll for Reddit 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 Reddit 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · Facebook · SideScroll for Facebook 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 Facebook 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · Discord · SideScroll for Discord 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 Discord 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 相机控制滚动 · Chrome · SideScroll for Chrome 1.4.1-zh1（magnickolas (MIT), ported to jinsb · 007over汉化）用相机控制按键在 Chrome 里滚动与翻页：滑动滚动、按压暂停、双击点赞、长按反转方向。需相机控制按键与该应用的相机权限。
+- 图标重力 · Gravity 0.5.0-zh1（Jamie (GPL-3.0), shake trigger added · 007over汉化）摇一摇（或双指双击）让主屏幕图标掉落、碰撞、随倾斜滚动；可按住手指吸引图标，小组件可一起掉。
+- 锁屏时钟 · 数字动画时钟 · AniClock 0.2.0-zh1（original (sosiska-killer-of) · 007over汉化）动画锁屏时钟：系统时间变成逐位动画数字（彩虹/弹跳/脉冲）；不内置角色素材，可自备帧图。
+- 框选贴图 · 截图钉住 · PinShot 0.1.0-zh1（original (sosiska-killer-of) · 007over汉化）截图时框选裁剪、涂鸦、打码，再把图钉在所有应用上方；可复制、保存或分享，也可由快捷指令触发。
+- 主屏幕应用地图 · Atlas 0.2.0-zh1（Pomona · 007over汉化）在主屏幕双指捏合升到全景：所有应用按类别分区排在一张地图上，放大看实时卡片，再放大直接打开应用；长按可移动位置，真实布局不改动。
+- 自动化连线面板 · Circuit 0.2.0-zh1（Pomona · 007over汉化）双指按住主屏幕打开连线板：把触发、条件、动作像电路一样用手指连线，看信号跑过整条线路；可测试、删除与改值。
+- 情景自动化规则 · Context 0.2.0-zh1（Pomona · 007over汉化）手机自己改设置：六条「当……就……」规则，如耳机连接调音量 40、电量降到 30 开低电量；可设安静时段与执行提示。
+- 锁屏微缩世界 · Diorama 0.2.0-zh1（Pomona · 007over汉化）锁屏壁纸上的一座小世界：电量点亮窗户，通知化作船或火车到达，音乐开起演唱会，世界逐日长大；港湾/太空/霓虹三种世界。
+- 图标动画工作室 · Director 0.2.0-zh1（Pomona · 007over汉化）手机上的动画工作室：亲手画解锁、回主屏幕、充电、通知等时刻图标怎么动，实时预览，场景可复制成短代码分享或粘贴导入。
+- 双面主屏幕 · Flipside 0.2.0-zh1（Pomona · 007over汉化）主屏幕背面的第二块主屏幕：拖动折角整机翻面，另一套应用、程序坞与壁纸；可按时间自动翻面，如上班自动切到工作面。
+- 滑动光标 · 备忘录 · GlideCursor (Notes) 0.2.0-zh1（Pomona · 007over汉化）在备忘录文字上横滑移动光标，双指滑动选文字；注入备忘录使用。
+- 滑动光标 · 信息 · GlideCursor (Messages) 0.2.0-zh1（Pomona · 007over汉化）在信息文字上横滑移动光标，双指滑动选文字；注入信息应用使用。
+- 滑动光标 · 邮件 · GlideCursor (Mail) 0.2.0-zh1（Pomona · 007over汉化）在邮件文字上横滑移动光标，双指滑动选文字；注入邮件应用使用。
+- 双指画字手势 · Glyph 0.2.0-zh1（Pomona · 007over汉化）双指画一个字母执行动作：C 开相机、M 播音乐、Z 开低电量等；主屏幕与锁屏均可，十个形状各自绑定动作或应用。
+- 锁屏下个闹钟 · NextAlarm 0.2.0-zh1（Pomona · 007over汉化）锁屏显示距下个闹钟还有多久，晚上没设闹钟时提醒；读不到时钟应用时可手填闹钟。
+- 主屏幕翻页特效 · PageFX 0.2.0-zh1（Pomona · 007over汉化）十一种主屏幕翻页特效：立方体、旋转木马、黑洞、雨落、多米诺等，也可随机惊喜。
+- 图标岁月痕迹 · Patina 0.2.0-zh1（Pomona · 007over汉化）久不打开的图标会积灰、结霜、爬藤或生锈，三个月后开裂；双指双击拿抹布擦干净，常用应用保持光亮。
+- 图标滑动预览卡 · Peek 0.2.0-zh1（Pomona · 007over汉化）在应用图标上滑动弹出实时卡片：角标、最新通知、音乐控制与快捷操作；可隐藏消息文字。
+- 便捷访问面板 · ReachDeck 0.2.0-zh1（Pomona · 007over汉化）填满便捷访问上方的空位：音乐控制、六个开关按钮与常用应用，下拉即达。
+- 通知时光回溯 · Rewind 0.2.0-zh1（Pomona · 007over汉化）手机的时光机：下拉边缘标签看之前屏幕上的通知、应用、歌曲与电量；历史只存本机，可设遗忘天数与永不记录的应用。
+- 锁屏通知图标栏 · StackBar 0.2.0-zh1（Pomona · 007over汉化）把锁屏通知收成一排带数量的应用图标：点按只看该应用，长按清除。
+- 日光图标阴影 · Sundial 0.2.0-zh1（Pomona · 007over汉化）真实太阳照亮主屏幕：图标影子随时间移动，壁纸在日落时变暖，带角标的应用向邻居发光；地点只存本机、不联网。
+- 拨号前确认 · SureCall 0.2.0-zh1（Pomona · 007over汉化）电话拨出前先问一句「拨打此人？」；三位及以下号码如 911 永不拦截。注入电话应用使用。
+- 插件冲突医生 · Tweak Doctor 0.2.0-zh1（Pomona · 007over汉化）三指双击主屏幕：看哪些插件在改同一处、实时关掉任意插件、保存三套预设；崩溃后会询问新插件，再犯则保持关闭。
+- 通知样式 · 锁屏通知分组轻量版 · Axon Reborn Lite 1.3.3-zh1（eskaseptian · 007over汉化）锁屏通知按 App 分组：通知上方一排 App 图标，点哪个只看哪个的通知，再点一次收起；可显示通知数角标、调节图标大小。灵感来自 Nepeta 的 Axon。
+- Instagram 下载 · IG-Downloader 1.1-zh1（eskaseptian · 007over汉化）在 Instagram 帖子下方、Reels 与快拍中加下载按钮，照片与视频以 Instagram 提供的最高分辨率保存到「照片」；需 jinsb 2.6.0。
+- 灵动岛通知发光 · SKyislandGlow 1.2-zh1（eskaseptian · 007over汉化）息屏时收到通知，灵动岛边缘按该 App 图标颜色亮起并显示图标，七种效果可选（发光/流水灯/涟漪/屏幕边缘/彩虹/闪烁/常亮）。需带灵动岛的 iPhone。
+- 图标主题 · JosJis Theme 1.2.2-zh1（eskaseptian · 007over汉化）亮色渐变加白色符号的图标主题，覆盖 Apple 应用、常见应用与印尼常用应用；主屏幕、Dock、文件夹、App 资源库与通知均生效，图标内置不下载。
+- 通知染色 · NotifTint 1.2.1-zh1（eskaseptian · 007over汉化）锁屏、通知中心与横幅通知按所属 App 图标主色染色，强度可调，白色与灰色图标也可轻染。
+- 控制中心真关闭 Wi-Fi/蓝牙 · RealCeCe Lite 1.0-zh1（eskaseptian · 007over汉化）控制中心 Wi-Fi 与蓝牙按钮真正关闭无线，而非仅断开到次日；再点一次重新打开。
+- 文件夹样式 · 大文件夹增强 · SKFolderPlus 1.0-zh1（eskaseptian · 007over汉化）文件夹可放大到全屏、每页图标更多（3×3 至 5×5），并按文件夹内图标取色给文件夹染色。
+- Spotify 增强 · Spotipi 1.8-zh1（eskaseptian · 007over汉化）跳过播客赞助等片段（SponsorBlock，类别可勾选）、拦截遥测追踪（Google Analytics、Firebase 等）与评分弹窗。基于 EeveeSpotifyReincarnated（GPL-3.0）。
+- WhatsApp 增强 · WeA Lite 1.11-zh1（eskaseptian · 007over汉化）WhatsApp 隐私与小功能：隐藏在线/输入中/已读/已播放回执、静默看状态并保存、保留被删消息、聊天列表末条消息模糊、去 Meta AI 按钮、消息秒数、键盘与声音等。
+- 锁屏时钟 · 位置天气日历 · TimeMover Plus 2.7-zh1（liquid-me（原作 Mr-P0tat00）· 007over汉化）移动缩放锁屏时钟，可隐藏日期、日期单独偏移并与时钟左对齐，时钟下方可加天气（图标+温度）与日历日程行。
+- 程序坞背景 · 隐藏 Dock 背景 · Hide Dock 1.3-zh1（liquid-me · 007over汉化）隐藏主屏幕 Dock 背景，图标保留。
+- 隐藏锁屏控制中心横条 · NoCCBar 1.0-zh1（liquid-me · 007over汉化）隐藏锁屏状态图标下方的小控制中心横条，从右上角下滑仍可打开控制中心。
+- 彩色角标 · 边框版（德版）· ColorBadge DE 1.4-de3-zh1（liquid-me（原作 YV5B0）· 007over汉化）每个通知角标按所属 App 颜色显示或全角标统一颜色，新增角标边框与角标大小调节。源自 YV5B0 的 ColorBadge 1.4（GPLv3）。
+- 彩色角标 · 边框版（英版）· ColorBadge EN 1.4-en3-zh1（liquid-me（原作 YV5B0）· 007over汉化）每个通知角标按所属 App 颜色显示或全角标统一颜色，新增角标边框与角标大小调节。源自 YV5B0 的 ColorBadge 1.4（GPLv3）。
+- 程序坞布局 · Dock 五图标 · FiveIconDock 1.1-zh1（liquid-me · 007over汉化）Dock 放五个图标，图标大小可调；把第五个直接拖进去即可。
+- 主屏幕布局 · 五列图标 · FiveColumns 1.1-zh1（liquid-me · 007over汉化）主屏幕每页五列图标，行数（4–8）、图标大小、名称隐藏与间距可调，小组件可适配网格。
+- 锁屏时钟 · 图片数字时钟 · FlexClock 0.8-zh1（Lumid（原作 tr3tol）· 007over汉化）用图片数字拼成的锁屏时钟：基础/少女/Pixel/CRT/樱花五套数字，动画或静态，大小、间距、染色可调。移植自 FlexClock（GPL-3.0），适用于 iOS 27。
+- Telegram 隐藏顶栏 · Hide Telegram Plaque 1.0-zh1（Fluxxis · 007over汉化）隐藏 Telegram 屏幕顶部的标牌。在 jinsb 里打开「应用」、选 Telegram 点「注入」。
+- 控制中心样式 · 安卓快捷设置 · LineageQS 1.5-zh1（Fluxxis（源自 Lumid / makr）· 007over汉化）用安卓快捷设置面板替代控制中心，强调色可在 jinsb 设置里选；磁贴原地开关，移动数据、个人热点、夜览、定位等不再关闭面板。源自 Lumid / makr。
+- 外观 · 去液态玻璃 · NoLiquidGlass 1.1-zh1（Fluxxis · 007over汉化）把液态玻璃换回 iOS 18 磨砂外观：Dock、文件夹、小组件等表面改模糊玻璃，图标去掉玻璃光泽。
+- 主屏幕 · Linux 桌面 · PhoshHome 1.0-zh1（Fluxxis · 007over汉化）手机 Linux 风格主屏幕：细顶栏、大时钟、收藏胶囊，上滑打开应用抽屉；隐藏 iOS 图标网格与玻璃 Dock。
+- 像素宠物 · PixelPet 1.3-zh1（Fluxxis · 007over汉化）可拖动的悬浮像素小伙伴（24 个角色：男生、动物、女生），会对点按、拖动、充电、低电量、音乐、夜间、通知与静音模式作出反应。
+- 多任务小窗 · Qennnt Windows 1.11-zh1（qennnt · 007over汉化）打开应用切换器，长按应用卡片，该应用以小悬浮窗打开；窗口可拖动，红关、黄最小化、绿全屏。
+- 动画速度 · 应用开关速度 · App Animation Speed 1.0.0-zh1（Myofa · 007over汉化）调节 SpringBoard 应用打开与关闭动画速度（1.0x 为原厂），可连带主屏幕与壁纸过渡。
+- 动画 · 并行动画 · Parallel Animations 1.0.0-zh1（Myofa · 007over汉化）让符合条件的 SpringBoard UIKit 过渡从当前视觉状态直接开始，不必等上一个动画结束。
+- 角标透明度 · Badge Opacity 2.0.0-zh1（Myofa · 007over汉化）调节通知角标不透明度，关闭时恢复原始透明度。
+- 程序坞背景 · Dock 透明度 · Dock Opacity 2.0.0-zh1（Myofa · 007over汉化）调节标准 Dock 不透明度，不轮询视图树。
+- 图标圆角 · Icon Radius 2.0.0-zh1（Myofa · 007over汉化）改变主屏幕图标图片裁切圆角，关闭时恢复每层原始值。
+- 程序坞布局 · 侧边 Dock · Dock Edge 1.0-zh1（ApexT · 007over汉化）用 SpringBoard 自带 dockEdge 把 Dock 移到右边缘或左边缘，可隐藏 Dock 玻璃；关闭恢复底部。
+- 主屏幕横屏 · Home Rotate 0.7（ApexT）整页横屏实验版。翻页时预留图标位置，调整文件夹标题空间，从 App 返回桌面时保留最近的有效方向。共享状态栏使用系统方向。
+- 程序坞布局 · iPad Dock 增强 · iPad Dock Plus 0.6.1-zh1（ApexT（原作 Lumid）· 007over汉化）SpringBoard 自带悬浮 iPad Dock，带最近使用应用与 App 资源库按钮，可移除 App 资源库页面。源自 Lumid 的 iPad Dock 0.3（AGPL-3.0），适用于 iOS 27。
+- 多任务窗口 · 台前调度外观 · Stage 0.7-zh1（ApexT · 007over汉化）Stage Manager 风格应用窗口：iPadOS 26 窗口控制（小圆点点开变玻璃卡）、大圆角加阴影、系统缩放把手，绿点全屏，带可拖到任意边缘的应用 Dock。
+- 状态栏 VPN 名称 · VPN Display 0.4.2-zh1（ApexT · 007over汉化）VPN 开启时，其名称以小字显示在状态栏左侧时间下方。适用于 iOS 27。
+- 动画 · 经典优雅动画 · Velvet 1.2.2（xiaochen）丝滑打断精调版：修复部分居中缩放小组件打开异常，优雅轻快打开与舒缓关闭（独立双滑块），App 与小组件连续打断不吞点击，经典壁纸缩放（零后台耗电，实时生效）。
+- 返回手势 · 右边缘返回 · EdgeBack 1.0.0（xiaochen）全局右边缘左滑返回：单手从屏幕右侧边缘往左轻划松手即可返回上一页，无视觉弹窗与震动打扰；自动避开桌面、锁屏、键盘与右下角 ArcWin 小窗，横屏默认自动暂停防打游戏误触，零后台轮询省电。
+- 多任务小窗 · 扇形小窗 · ArcWin 1.4.4（xiaochen）关闭静音省电与横屏全适配版：修复关闭抖音/视频小窗后后台继续发声耗电，横屏游戏小窗与气泡自动跟转正屏，魅族 4+1 扇形菜单，全边框 120Hz 自由缩放拉大全屏。
+- 系统工具 · jinsb 保活 · StayCore 1.1.1（xiaochen）锁屏自动休眠省电版：防多任务划掉误杀，亮屏防冻结保活，锁屏自动释放锁让手机深度休眠，解锁自动恢复。
+- 系统工具 · 智能省电 · EcoSleep 1.0.1（xiaochen）锁屏自动开启系统低电量模式降频省电、解锁恢复流畅；支持低电量自动开与插电自动关。
+- 控制中心按钮样式 · CCButtonStyle 0.1.1-zh1（nezumi0627 · 007over汉化）控制中心按钮：改模块、圆形按钮与滑杆的背景颜色与圆角程度，染色保留玻璃或纯色替换。
+- 控制中心整图背景 · ControlCanvas 0.1.4-zh1（nezumi0627 · 007over汉化）一张图片铺满所有控制中心模块，每个模块显示其下方那部分图片，像拼图拼成一幅设计；可自填图片 URL 或文件路径，空则用内置星系图。
+- 状态栏音乐 · MusicHUD 0.1.17-zh1（nezumi0627 · 007over汉化）状态栏时钟下方两行显示正在播放的歌曲：标题与艺人（字号可调），长行横向滚动。点按播放/暂停，双击下一首；停止播放时隐藏。
+- 状态栏 AirPods 电量 · PodsHUD 0.1.21-zh1（nezumi0627 · 007over汉化）状态栏电池下方显示 AirPods 电量，点按看左/右/充电盒；AirPods 未连接时隐藏。
+- 图标形状 · 圆形图标 · RoundIcons 0.1.2-zh1（nezumi0627 · 007over汉化）主屏幕应用图标变圆形而非圆角方形，覆盖主屏幕、Dock、文件夹、App 资源库与聚焦搜索，关闭恢复原样。
+- DSH 后台保活 · DSHGuard 1.0（Fengpooiiiu）给 DshIOS（Fish Pocket）用的后台保活：注入后用静音音频保持后台运行，避免被 iOS 挂起。
+- 应用数据查看 · AppData 1.1.0-zh1（Fouad Raheb · mlgm · ChiinL · 007over汉化）上滑或长按应用图标查看占用大小、快速清缓存、打开数据文件夹，还能复制标识、强行停止、清角标、在 App Store 查看或用悬浮窗打开。
+- 图标缩小与灵动岛玻璃 · LiquidFlow 1.0.0-zh1（ChiinL · 007over汉化）缩小主屏幕与程序坞图标让布局更紧凑，优化应用开合动画，并把灵动岛变成透明液态玻璃。
+- 悬浮窗多开 · PullOverX 2.4.1-zh1（c1d3rDev · mlgm · akusio · ChiinL · 007over汉化）多个应用以悬浮窗打开，自由拖到任意位置，双指捏合任意角缩放，还有边缘把手快速切换最近/收藏/全部应用。
+- 相机键双击动作 · DoubleCam 1.3.0-zh1（Made with Claude · 007over汉化）相机控制键单击、双击分别执行不同动作：打开相机、打开应用、运行快捷指令、手电筒、截图、锁屏、静音或无动作。
+- 灵动岛小猫 · IslandPal 1.1.1-zh1（Made with Claude · 007over汉化）一只像素小猫住在灵动岛上或 Home 条上：在所有应用里走来走去、坐下、眨眼、蹦跳、打盹，点它可以摸摸。
+- 分屏窗口 · SplitStack 0.4.6-zh1（Made with Claude · 007over汉化）iPad 式应用窗口：把应用边缘的小横条向内拖，应用变窗口；拖顶部移动，拖角缩放，甩到顶部或底部占半屏。
+- 图标呼吸 · IconBreath 1.0（Eilan / miyou）主屏幕图标像波浪一样轻轻呼吸缩放，关掉开关恢复原样。
+- 边角弧形菜单 · CornerMenu 0.11（Evan）液态玻璃边角弧形菜单：从边角滑出弧形按钮（主页、锁屏、控制中心、通知、截图、手电、播放、上个应用、Siri、静音），可动态添加应用、浮窗拖动排序。
+- 充电功率 · ChargeWatt 1.0（jinsb）显示真实充电功率、电压电流和电池温度；插电时弹出功率胶囊，之后在灵动岛下方常驻一行小字。
+- 锁屏同步歌词 · LockLyrics 1.0.0-zh1（katuneko0 · 007over汉化）在锁屏显示正在播放歌曲的同步歌词（滚动或双行），可调行数、位置、字号与时序。
+- iPad 悬浮拉出 · PullOver Pad 0.2.6-zh1（c1d3r, Jond_ie · 007over汉化）PullOver Pro 的 iPad 适配版：从屏幕边缘把手把一个应用拉到当前应用之上，快速切换最近/收藏应用。
+- 灵动岛点按长按互换 · Reverse Island 1.0.3-zh1（FreZZyBuilds · 007over汉化）互换灵动岛的点按与长按：点按展开，长按打开应用。
+- Duo 状态栏 · 双卡版 DuoBar 2.8.1（Lober26 Community / Muse 修复 · 双卡适配）DuoBar Ring 双卡版：圆环底部两排信号点，上排主卡、下排副卡（单卡自动一排），可跟随灵动岛、锁定位置、显示电量百分比。
+- 状态栏秒钟 · ClockSeconds 1.0.0（Luna）开启即生效：状态栏时间变成时:分:秒，每秒跳动，关掉自动恢复系统时间。无设置项。
+- 抖音液态玻璃 · Luna版 0.2.0（Luna）抖音底部标签栏毛玻璃 + 大圆角，掀掉抖音自己的底栏背景层。目标适配抖音 iOS 41.7.0。
+- 微信小助手 · Luna版 0.1.0（Luna）微信消息防撤回（第一版）：注入微信后在应用页开启，日志会写明挂上了哪个入口。
+- 专辑封面流 · CoverFlow 1.0.1-zh1（nmt3325 · 007over汉化）Apple Music 里的经典 3D Cover Flow：横屏自动进入，真 3D 透视、地板倒影、惯性滚动，点封面翻到曲目列表，播放控制与快速定位专辑一应俱全。
+- iOS 6 锁屏 · Six (LS) 1.0.6-zh1（nmt3325 (inspired by Skittyblock/SixLS) · 007over汉化）经典 iOS 6 锁屏：亮面时间日期条、可滑动解锁条与金属箭头、原汁原味 iOS 6 锁定/解锁音、相机抓手、壁纸暗角和绿色充电电池界面。
+- 蜂窝主屏幕 · WatchHome 1.1.0-zh1（nmt3325 · 007over汉化）Apple Watch 风格蜂窝主屏幕：圆形图标六边形螺旋排列，双向拖动带惯性回弹，捏合缩放，watchOS 鱼眼边缘缩放，原生长按菜单，双击回正。
+- 边控 · EdgeControl 1.5.0（TongCore）边缘效率面板：DIY 布局、双击/长按手势、指定 App 自动隐藏、多主题。
+- 边播 · EdgePlay 1.4.0（TongCore）屏幕边缘唤出迷你播放器，支持 QQ 音乐 / 网易云 / 酷狗歌词与封面，可切换偏好并记住手选。
+- 静盾 · QuietShield 1.0.0（TongCore）按关键词/App 静音营销通知，锁屏自动遮罩验证码与资金类敏感预览，支持试运行。
+- 相机键连按动作 · CameraClick 修复版 1.3.6（基于 elixss 版机制重写）相机控制键按 1/2/3 次或长按分别执行不同动作：操作按钮、手电筒、静音模式、打开相机或按包名打开应用，各档可填不同包名。
+- 抖音双击存相册 · DYYY 1.0.0（基于 DYYY Lite 精简版 2.6（huami1314/DYYY）改）抖音增强：去广告、最高画质、去水印；双击视频直接下载无水印原片存相册。
+- MilkyWay 优化 · MilkyWay Plus 1.0.3（小凡修复源）配合 MilkyWay：游戏横屏悬浮窗方向自动跟随；拖到屏幕左右边缘外松手收纳，点箭头拉回；左上角三按钮扩大点击区域；同一应用只保留一个悬浮窗。四功能可分别开关。
+- 锁屏音乐波浪 · Musik Sperrbildschirm 0.6-zh1（Flori201 · 007over汉化）音乐播放时，锁屏底部泛起平静的彩色波浪；暂停时柔和落下。只做视觉效果，不控制音乐。
+- 隐藏 AI 按钮 · WhatsApp ohne Agenten 0.1-zh1（Flori201, Methodennamen aus WeA Lite von eskaseptian · 007over汉化）隐藏 WhatsApp 聊天列表右下角的圆形 AI 按钮，只改显示，不动消息。
+- YouTube 增强 · YouTube Lite Plus 0.1-zh1（Flori201, nach YouTube Lite von 34306, YouTube-X von PoomSmart und YouMod von Tonwalter888 · 007over汉化）YouTube Lite 加强版：去广告、后台播放，并按 YouTube 内部广告标记额外过滤首页。
+- 灵动岛玻璃渐变 · Island Fade 0.3-zh1（rodrialo1302 · 007over汉化）展开的灵动岛从黑色渐变为液态玻璃，黑色仍遮住物理岛。
+- 灵动岛通知 · 小胶囊版 1.0（YangJiiii、F1Z · cy 定制）通知只占灵动岛一个小胶囊：左侧图标，右侧先显示名字，再分段滚动显示内容，点按打开通知；也可自动展开大通知。
+- WhatsApp 玻璃气泡 · WhatsGlass 0.2.3-zh1（rodrialo1302 · 007over汉化）WhatsApp 聊天气泡变液态玻璃：收到的透明，发出的带色彩。
+- 右边缘返回 · 文件 EdgeBack 0.1.0-zh1（Ramix · 007over汉化）给「文件」加上原生右边缘滑动返回手势（UIKit 导航）。
+- 右边缘返回 · 设置 EdgeBack 0.1.0-zh1（Ramix · 007over汉化）给「设置」加上原生右边缘滑动返回手势（UIKit 导航）。
+- 右边缘返回 · SideCut EdgeBack 0.1.0-zh1（Ramix · 007over汉化）给 SideCut 加上原生右边缘滑动返回手势（UIKit 导航）。
+- 主屏幕小猫 · SpringPet 0.1.0-zh1（Ramix · 007over汉化）一只小虎斑猫在主屏幕上散步动画，不拦截触摸。
+- 角标修复 · BadgeFix 0.1-zh1（King Tuất · 007over汉化）修复开关勿扰模式后红色角标在图标上放大铺满屏幕的问题；正常角标不受影响。
+- 悬浮窗与聊天泡泡 · MilkyWay Fix 0.10-zh1（King Tuất · 007over汉化）iPadOS 风格的 MilkyWay 应用窗口，加上安卓式聊天泡泡：新消息时图标浮在屏幕边缘，内容直接显示在红色角标上代替横幅，点按看最近 3 段聊天并全屏打开。
+- 刘海来电与图片暂存 · NotchCall 0.4-zh1（King Tuất · 007over汉化）刘海展开提示来电、插电、静音和音量；把图片拖到刘海上暂存，点左侧复制、点右侧展开并拖动调大小；验证码显示在刘海上点按复制，充到设定电量提醒拔线。为 iPhone 13（刘海机型）制作。
+- 钢琴解锁 · PianoPad 0.2-zh1（King Tuất · 007over汉化）用钢琴弹奏解锁 iPhone：可设专属钢琴密码（最多 30 个音，不必与数字密码相同），或让每个琴键对应一位数字密码；有按钮与数字键盘互换。
+- 玻璃灵动岛 · Glass Island（Lumid版） 0.8-zh1（Lumid · 007over汉化）灵动岛变成清透的液态玻璃，紧凑与展开状态都生效；玻璃压暗、挖孔融合、只剩双挖孔等可调。源自 khanhduytran0 的 LiquidGlassDynamicIsland（MIT），适用于 iOS 27。
+- 图标形状 · 异形图标 · Icon Shapes 0.3-zh1（Lumid · 007over汉化）应用图标变成圆形、心形、圆角方形、六边形、花形、星形、水滴形、方形等，主屏幕、Dock、App 资源库及开关应用动画都生效，文件夹可选。适用于 iOS 27。
+- 桌面飘雪 · 雪与雨 · Snow & Rain 0.2-zh1（Lumid · 007over汉化）锁屏和主屏幕飘雪、下雨或雪雨同下，可在时钟和图标后方或前方；数量、速度、大小、风力、不透明度可调，低电量模式可停止。适用于 iOS 27。
+- 状态栏配色 · Status Colors 0.1-zh1（Lumid · 007over汉化）状态栏的时钟、信号、移动网络、Wi-Fi、电池、专注模式和静音图标各自独立配色，可填自定义颜色（#RRGGBB）；低电量仍为红色、低电量模式仍为黄色。适用于 iOS 27。
+- 去液态玻璃 · noglass 0.1-zh1（meowfox · 007over汉化）把液态玻璃换回经典磨砂：Dock、文件夹与 App 资源库、搜索、通知、经典键盘、控制中心、经典 Wi-Fi 菜单等逐项开关。
+- 图标重力 · Gravity（killed.wtf版） 1.0.46-zh1（killed.wtf · 007over汉化）主屏图标原地受 UIKit 重力影响：摇一摇在掉落与平滑还原间切换，倾斜改变落向，含页面与旋转恢复；重力、弹跳、摩擦、阻力可调，可包含 Dock。
+- 运营商文字 · 运营商名称覆盖 · Carrier Override 1.0.2-zh1（jinsb · 007over汉化）实时改主/副 SIM 的运营商名称，或写入 StatusBarOverrides.archive 持久保存（注销后生效，可回滚恢复原名）；字段留空保留原名。
+- 泰米尔数字 · 主屏全局 · Tamil Numerals 1.2-zh1（Santhosh · 007over汉化）整个 SpringBoard 使用传统泰米尔数字：时间、日期、电量百分比、通知、控制中心；小组件和第三方 App 在独立进程运行，不受影响。
+- 锁屏时钟 · 泰米尔数字 · Tamil Lock Clock 1.2-zh1（Santhosh · 007over汉化）锁屏时间使用传统泰米尔数字，可调大小和位置。
+- 微信净化 · 微信助手测试版 · WeChat Lite 0.9（MilkyWay Plus）微信广告过滤与界面精简：朋友圈、视频号硬广告、小程序、公众号、搜索推荐及发现页入口逐项开关，所有开关默认关闭。
+- 图标重力 · Gravity（Lumid版） 0.2-zh1（Lumid · 007over汉化）在主屏幕摇一摇手机，图标掉落、弹跳并跟随倾斜，再摇一次飞回原位；也可自动启动，可包含 Dock 图标。适用于 iOS 27。
+- iPad 程序坞 · iPad Dock（Lumid版） 0.3-zh1（Lumid · 007over汉化）SpringBoard 自带的悬浮 iPad Dock，带最近应用和 App 资源库（可分别开关）。需要 jinsb 2.0 或更新，适用于 iOS 27。
+- 锁屏时钟 · 令和纪年 · Lunajin Reiwa 0.2.1-zh1（Skylo（sho 修改） · 007over汉化）Lunajin 三行锁屏时钟，日期显示为日本令和纪年格式 Rww MM/dd（曜日），例如 R09 01/01（金）；对齐、日期/电量显示、字号、间距、不透明度和颜色可调。
