@@ -115,3 +115,4 @@
 | TrollStoreX Jinsb 源（TrollSpeed 汉化） | https://trollstorex.github.io/TrollStoreX-Jinsb-Source/repo.json | https://github.com/trollstorex/TrollStoreX-Jinsb-Source | 见上游 | 1 |
 | Ginsu | https://noahlittle.net/jinsb/repo.json | https://noahlittle.net/jinsb/repo.json | 见上游 | 1 |
 | Alaa（Alaaaya 分支源） | https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json | https://github.com/Alaaaya/jinsb | 见上游 | 1 |
+- MilkyRotate（munteanumadalin193-alt）：https://raw.githubusercontent.com/munteanumadalin193-alt/MilkyRotate/main/repo.json

@@ -910,3 +910,4 @@
 | 控制中心样式 · iOS 18 圆角控制中心 V2 · Control Center V2.0 | 更新 2.0.12 → 2.0.17：上游撤下滑杆拖动缩放补偿/固定遮罩一版做法，回到直接圆角裁切。 | 2.0.17-zh1 | Adnan (adnan120hz) · 007over汉化 | 分类：05 控制中心 |
 | 程序坞毛玻璃 · Dock Frosted Blur | 更新 1.0.17 → 1.0.18：程序坞玻璃源头拦截换磨砂材质（灵感来自 meowfox 的 noglass），插入面板作兜底，搜索胶囊/滑杆不变。 | 1.0.18-zh1 | Adnan · 007over汉化 | 分类：04 程序坞与多任务 |
 | 程序坞布局 · 越南 Solo 卡片 · Solo Việt Cards | 上游同版号 0.3.10 换包：新增英文选项值（Right/Left）兼容映射；汉化版合并中文映射并递增修订号。 | 0.3.10-zh2 | Solo Việt • Bản cộng đồng · 007over汉化 | 分类：04 程序坞与多任务 |
+| 窗口旋转 · Milky Rotate | YouTube 全屏跟随播放器方向；标题栏按钮加宽窗口不旋转竖屏页，配合 MilkyWay 悬浮窗口 | 0.3.0-zh1 | munteanumadalin193-alt · 007over汉化（脚本署名 ChatGPT） | 审计：无网络/删文件/剪贴板/通讯录/定位 |

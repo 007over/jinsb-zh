@@ -4771,5 +4771,13 @@
   "upstream_sha256": "24a985518657a3b1320c4ebdd15be5a3f94c94a81f558529a0a79f416f5d2c0d",
   "upstream_source": "https://ezvxxx.github.io/jinsb_source/repo.json",
   "upstream_version": "1.0"
+ },
+ {
+  "author": "munteanumadalin193-alt",
+  "id": "local.milkyrotate.iphone",
+  "our_version": "0.3.0-zh1",
+  "upstream_sha256": "ce09660eab6427b031e0447886b430bb2e41da99f99a4c94fca090fe32886eb8",
+  "upstream_source": "https://raw.githubusercontent.com/munteanumadalin193-alt/MilkyRotate/main/repo.json",
+  "upstream_version": "0.3.0"
  }
 ]
