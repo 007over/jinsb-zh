@@ -16,6 +16,17 @@
    "icon": "icons/com.leslie.duobarjs.png"
   },
   {
+   "id": "com.lengleng.duostatus",
+   "name": "状态栏胶囊 · Duo状态栏（冷冷版）",
+   "version": "1.0.4-zh1",
+   "author": "冷冷",
+   "description": "【优化版·精简】调整双卡信号、紧凑布局、灵动岛跟随与网络制式识别。请勿同时开启其他 DuoBar。 本版将内嵌状态栏素材降至 102px（34pt 显示的 @3x 分辨率）并量化精简，脚本体积降至驻留上限内，功能与原版一致。\n关键词：Duo 状态栏 Duo状态栏",
+   "section": "01 状态栏与灵动岛",
+   "file": "packages/com.lengleng.duostatus-1.0.4-zh1.json?v=f1d19b69",
+   "sha256": "f1d19b69fd7e093226eb49e3964f3e02a5bd0b915edcb6820c6153314915b9ff",
+   "icon": "icons/com.lengleng.duostatus.png"
+  },
+  {
    "id": "com.leslie.duobarjs.dual",
    "name": "Duo 状态栏 · 双卡版 DuoBar",
    "version": "2.8.1",
@@ -2408,6 +2419,17 @@
    "file": "packages/com.custom.homegreeting-1.0-zh1.json?v=14b738c7",
    "sha256": "14b738c78298f82c793dea6209e15b2c8e1cce7a3fe60f91d904ee2ecc3f5228",
    "icon": "icons/com.custom.homegreeting.png"
+  },
+  {
+   "id": "com.i0czf.themesplus",
+   "name": "图标玻璃遮罩 · ThemesPlus",
+   "version": "1.0.3-zh1",
+   "author": "i0czf · 007over汉化",
+   "description": "【优化版·精简】为图标叠加“全透立体遮罩”的玻璃特效层，并在图标下方加透明贴边阴影（默认 35% / 2pt）。叠加图与 10 档阴影已内嵌，无需把主题文件夹放入 jinsb/Themes；可在设置中开关玻璃叠层/图标阴影，并调节阴影不透明度与模糊。 本版将内嵌图片重编码精简（原尺寸不变，叠加图无损、阴影 alpha 近无损），脚本体积降至驻留上限内，功能与原版一致。\n关键词：全透立体遮罩增强 全透立体遮罩增强",
+   "section": "03 主屏幕",
+   "file": "packages/com.i0czf.themesplus-1.0.3-zh1.json?v=29941a5a",
+   "sha256": "29941a5a0107a18d9da0de9cae34f27f8db95582919e86ed3d466664ecec8b92",
+   "icon": "icons/com.i0czf.themesplus.png"
   },
   {
    "id": "com.hann.cask.springboard",
@@ -8722,6 +8744,17 @@
    "icon": "icons/dev.0ruka.goose.png"
   },
   {
+   "id": "com.tomergamertv.shimeji",
+   "name": "桌面宠物 · Shimeji",
+   "version": "1.2-zh1",
+   "author": "Skylo, TomerGamerTV · 007over汉化",
+   "description": "【优化版·精简】小家伙们住在你的主屏幕上：走来走去、爬屏幕边缘、绕着灵动岛爬并吊在下面、站在程序坞上（iPad 程序坞也可以）、打盹，还能被抓起来扔出去。也可以加载你自己的 Shimeji 宠物包。本版将内置帧图降尺寸、量化并去除重复帧，脚本体积降至驻留上限内，功能与原版一致（画面略柔和）。原作：Skylo 的 Sproutling 分支，TomerGamerTV 制作，受 pixelomer 的 Shijima 启发。\n关键词：桌面宠物 Shimeji Shimeji",
+   "section": "11 趣味娱乐",
+   "file": "packages/com.tomergamertv.shimeji-1.2-zh1.json?v=ffb84e4c",
+   "sha256": "ffb84e4c10bd2aa1f08c3a79f98c278bd8d8047a81794abfea422773b3893a88",
+   "icon": "icons/com.tomergamertv.shimeji.png"
+  },
+  {
    "id": "com.yu.desktoppet",
    "name": "桌面小宠物",
    "version": "1.2",
@@ -8786,6 +8819,234 @@
    "file": "packages/com.mrp0tat00.gravitylite-1.1-zh1.json?v=ecbbc0ed",
    "sha256": "ecbbc0edc4ecfd5aa5576fcef33865e24200ab49dd77f7988a66387560c7f6d7",
    "icon": "icons/com.mrp0tat00.gravitylite.png"
+  },
+  {
+   "id": "com.alaaya.instaauto",
+   "name": "Instagram 阿拉伯语界面（自动版） · InstaAuto",
+   "version": "1.0.0-zh1",
+   "author": "Alaaaya · 007over汉化",
+   "description": "全自动把 Instagram 界面换成阿拉伯语：内置英阿词典替换，新界面文字在线翻译后缓存。注入 Instagram。\n⚠️特殊栏位·外传：在线翻译默认开启，新出现的短界面文字会发往 translate.googleapis.com 翻译；写入 Documents/InstaAuto/cache.json 与 log.txt（每 60 秒一行日志）。关掉「在线翻译」只用内置词典可避免外发。\n关键词：特殊栏位 instaauto",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.alaaya.instaauto-1.0.0-zh1.json?v=57e1b6af",
+   "sha256": "57e1b6afaeea418f531b4348f6b2f11405c5438b75e5d5ca5f52470685626d4d",
+   "icon": "icons/com.alaaya.instaauto.png",
+   "app": "com.burbn.instagram"
+  },
+  {
+   "id": "com.alaaya.arabize.instagram",
+   "name": "Instagram 阿拉伯语界面（记录上传版） · Arabize - Instagram",
+   "version": "1.0.0-zh1",
+   "author": "Alaaaya · 007over汉化",
+   "description": "把 Instagram 界面文字换成阿拉伯语：阶段1记录界面字符串，阶段2按服务器词典替换。注入 Instagram。\n⚠️特殊栏位·外传：默认开启记录，每 60 秒及退后台时把记录的 Instagram 界面字符串（带出现次数）POST 到作者服务器（设置里的 Upload URL），并从该服务器拉词典；写入 Documents/Arabize/strings.json 与 ar.json。作者称不记录帖子/评论/私信/快拍/人名，但无法保证不含敏感界面文字。\n关键词：特殊栏位 instagram",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.alaaya.arabize.instagram-1.0.0-zh1.json?v=0aaa5ab1",
+   "sha256": "0aaa5ab1f8de94c4891989f7d073b87e34ba4ac0fbd0ea94b42e696bd0755b7d",
+   "icon": "icons/com.alaaya.arabize.instagram.png",
+   "app": "com.burbn.instagram"
+  },
+  {
+   "id": "com.rkyy.tiktokcustomview",
+   "name": "TikTok 自定义界面（演示） · TikTok Custom View",
+   "version": "1.0.5-zh1",
+   "author": "rkyy · 007over汉化",
+   "description": "注入 TikTok 后隐藏其全部界面，换成一张自定义卡片（标题/副标题可改，带一个弹窗按钮）。\n⚠️特殊栏位：演示占位，无实际 TikTok 功能，启用后 TikTok 界面会被整页替换、无法正常使用。作者简介原文「Replaces everything inside TikTok with a custom UIKit view.」审计：无联网/删文件。\n关键词：特殊栏位 tiktokcustomview",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.rkyy.tiktokcustomview-1.0.5-zh1.json?v=e6828130",
+   "sha256": "e682813059babd2f0afb486cec26e8bc71c8f72a26e5938fc95ac3959bda5c97",
+   "icon": "icons/com.rkyy.tiktokcustomview.png",
+   "app": "com.zhiliaoapp.musically"
+  },
+  {
+   "id": "com.houdini27.appkiller",
+   "name": "一键关闭应用（已禁用） · AppKiller",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "原意一键关闭全部应用；当前为作者禁用占位包，只打日志，不关闭任何应用。\n⚠️特殊栏位：作者简介原文「Disabled placeholder: a safe close-all implementation requires a verified iOS 27 app-dismissal API. No apps are terminated.」无实际功能。\n关键词：特殊栏位 appkiller",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.houdini27.appkiller-1.0-zh1.json?v=a4335bd9",
+   "sha256": "a4335bd961aa4bd27b5b347cc7267f664c8649612e726c05ff3b51de81c08e93",
+   "icon": "icons/com.houdini27.appkiller.png"
+  },
+  {
+   "id": "com.yu.memberquery",
+   "name": "会员查询自动回复 · 会员查询自动回复",
+   "version": "0.1.2-zh1",
+   "author": "常熟阿诺",
+   "description": "微信指定聊天发手机号，自动回复黑金/会籍卡/私教卡/签到/合同并同步人脸，移植自 ReproPerf。\n⚠️特殊栏位·外传：会把手机号与你填的 Authorization 令牌发往第三方服务器 www.repro.asia:10001 查询并同步人脸相关数据，涉及他人手机号与会员隐私，令牌泄露风险自担。简介原文「指定聊天里发手机号，自动回复黑金/会籍卡/私教卡/签到/合同并同步人脸。移植自 ReproPerf。」\n关键词：特殊栏位 memberquery",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.yu.memberquery-0.1.2-zh1.json?v=8ba9c4e8",
+   "sha256": "8ba9c4e8a017250a6cae8589c121b95e110f459a60be859e9e08ac1b3bcab06f",
+   "icon": "icons/com.yu.memberquery.png",
+   "app": "com.tencent.xin"
+  },
+  {
+   "id": "com.houdini27.chargefx",
+   "name": "充电特效（已禁用） · ChargeFX",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "原意充电覆盖层特效；当前为作者禁用占位包，只打日志，不改充电界面。\n⚠️特殊栏位：作者简介原文「Disabled placeholder: charging overlay selectors are not verified on iOS 27. No charging UI is modified.」无实际功能。\n关键词：特殊栏位 chargefx",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.houdini27.chargefx-1.0-zh1.json?v=8c1ee2ee",
+   "sha256": "8c1ee2ee0468665294be6ed140ff856019a7af3098ee987ebafa392789ffc1e9",
+   "icon": "icons/com.houdini27.chargefx.png"
+  },
+  {
+   "id": "com.jinsb.iap.armor",
+   "name": "内购解锁 Armor · Armor Sandbox 内购解锁",
+   "version": "1.0-zh1",
+   "author": "jinsb · 007over汉化",
+   "description": "Armor Sandbox 本地 StoreKit 内购解锁：拦截 SKPaymentQueue，伪造已购交易回传应用并记住商品 id，运行至应用关闭。\n⚠️特殊栏位：内购解锁/绕过付费，可能违反应用条款与当地规则，自行承担后果。审计：无联网，仅本地 hook 与 NSUserDefaults 记录商品 id。\n关键词：特殊栏位 armor",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.jinsb.iap.armor-1.0-zh1.json?v=ffde37b5",
+   "sha256": "ffde37b543166643adb1ebbc31fb02a57c56ee49ea9f4d4bb4adac1f26a8b3c7",
+   "icon": "icons/com.jinsb.iap.armor.png",
+   "app": "com.armorsimulation.app"
+  },
+  {
+   "id": "com.jinsb.iap.matter",
+   "name": "内购解锁 Matter · Matter Sandbox 内购解锁",
+   "version": "1.0-zh1",
+   "author": "jinsb · 007over汉化",
+   "description": "Matter Sandbox 本地 StoreKit 内购解锁：拦截 SKPaymentQueue，伪造已购交易回传应用并记住商品 id，运行至应用关闭。\n⚠️特殊栏位：内购解锁/绕过付费，可能违反应用条款与当地规则，自行承担后果。审计：无联网，仅本地 hook 与 NSUserDefaults 记录商品 id。\n关键词：特殊栏位 matter",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.jinsb.iap.matter-1.0-zh1.json?v=740a79b7",
+   "sha256": "740a79b7f6fd36bb3ef2b3e4d6af2f4c729d7f076daa1a8d80d74fbbe85fead8",
+   "icon": "icons/com.jinsb.iap.matter.png",
+   "app": "com.mattersandbox.app"
+  },
+  {
+   "id": "com.ajie.cask3.settings",
+   "name": "列表动画（设置版） · Cask 3（设置）",
+   "version": "1.0.6-zh1",
+   "author": "Ryan Nair（原版）/ kyuuriq197（jinsb 移植）",
+   "description": "Cask 3 列表入场动画的设置 App 版，16 种效果样式可调时长。\n⚠️特殊栏位：作者简介原文「jinsb 目前注入不了设置 App（系统 App 没有数据容器，注入时会提示“未安装此应用”），装了也没效果，等 jinsb 更新支持系统 App 后再用。」当前无效果。审计：无联网/删文件。\n关键词：特殊栏位 settings",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.ajie.cask3.settings-1.0.6-zh1.json?v=a61127aa",
+   "sha256": "a61127aa3ee116035c820468db651d2ba40075948f2c36f2e61ff26fe02db0ab",
+   "icon": "icons/com.ajie.cask3.settings.png",
+   "app": "com.apple.Preferences"
+  },
+  {
+   "id": "com.houdini27.motionlab",
+   "name": "动画实验室（已停用） · MotionLab",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "原意全局缩放 UIView 动画时长；当前脚本已停用，只打日志，设置项无效。\n⚠️特殊栏位：作者停用占位，脚本注释原文称全局 +UIView 动画 hook 影响 SpringBoard 每个动画并与 LaunchFX 冲突，已移除。无实际功能。\n关键词：特殊栏位 motionlab",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.houdini27.motionlab-1.0-zh1.json?v=d5f0ea45",
+   "sha256": "d5f0ea45081bac5f1cc0d1da89d75879fa2995af384171f40899e011519279e2",
+   "icon": "icons/com.houdini27.motionlab.png"
+  },
+  {
+   "id": "com.houdini27.launchfx",
+   "name": "启动动画（已停用） · LaunchFX",
+   "version": "1.0-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "原意调整 App 启动动画时长；当前脚本已停用，只打日志，设置项无效。\n⚠️特殊栏位：作者停用占位，脚本注释原文称全局 UIView 动画 hook 与 MotionLab 冲突、影响整个 SpringBoard 与注入应用，已移除待作用域明确的启动 API。无实际功能。\n关键词：特殊栏位 launchfx",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.houdini27.launchfx-1.0-zh1.json?v=aef1fdc4",
+   "sha256": "aef1fdc4092fe9a1730db7fa21b4e697f32254f611142d9773054a7566012ef3",
+   "icon": "icons/com.houdini27.launchfx.png"
+  },
+  {
+   "id": "com.houdini27.gravity",
+   "name": "图标重力（已禁用） · Gravity",
+   "version": "1.1-zh1",
+   "author": "Houdini27 · 007over汉化",
+   "description": "原意摇一摇让主屏幕图标掉落；当前包脚本已被作者禁用，只打日志，无任何功能，设置项无效。\n⚠️特殊栏位：作者简介原文「Temporarily disabled: the original shake hook caused SpringBoard to respring on iOS 27. Do not enable until a safe motion-event trigger is verified.」曾致 SpringBoard respring，现为禁用占位。审计：无联网/文件操作，仅 log。\n关键词：特殊栏位 gravity",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.houdini27.gravity-1.1-zh1.json?v=2b9b17b6",
+   "sha256": "2b9b17b66402bad0bbdc65ca3d7da3789af9aa123628bb3ab51d9df00132632b",
+   "icon": "icons/com.houdini27.gravity.png"
+  },
+  {
+   "id": "com.rok.datalite",
+   "name": "应用数据文件管理 · DataLite BROKEN",
+   "version": "3.0-zh1",
+   "author": "Rok · 007over汉化",
+   "description": "长按 App 图标进入「应用数据」文件管理：浏览应用容器/App Group，预览图片、编辑文本/plist（保存留 .bak）、复制/移动/重命名/删除、ZIP 解压压缩、从 iCloud 等导入。\n⚠️特殊栏位：作者名称原文「DataLite BROKEN」，标注已损坏/不稳定。审计：无联网；但会真实删改应用文件、保存/删除/移动前杀掉目标 App 进程，并调用 /usr/bin/zip、unzip，误操作可损坏应用数据。\n关键词：特殊栏位 datalite",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.rok.datalite-3.0-zh1.json?v=b1ec9fd5",
+   "sha256": "b1ec9fd595404b2cb0e860a10f5d7bd10b6f7d39567414860770cb0011028426",
+   "icon": "icons/com.rok.datalite.png"
+  },
+  {
+   "id": "com.jonny.wechatplus",
+   "name": "微信增强（骨架版） · WeChatPlus",
+   "version": "0.1.0-zh1",
+   "author": "Jonny · 007over汉化",
+   "description": "微信增强骨架验证版：仅启动日志与开关回显，无 hook、无实际功能。注入微信。\n⚠️特殊栏位：作者简介原文「微信增强插件（骨架验证版，暂无功能）。」装了不会有任何微信增强效果。\n关键词：特殊栏位 wechatplus",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.jonny.wechatplus-0.1.0-zh1.json?v=1657bfde",
+   "sha256": "1657bfde6e9a75773ab09abf466417116352fb6a77c10e136c7baa30cdfb8d3e",
+   "icon": "icons/com.jonny.wechatplus.png",
+   "app": "com.tencent.xin"
+  },
+  {
+   "id": "com.yourname.myfirsttweak",
+   "name": "截屏检测绕过 · Capture Spoof",
+   "version": "1.5-zh1",
+   "author": "Your Name · 007over汉化",
+   "description": "让 SpringBoard 报告未在截屏/录屏：hook UIScreen.isCaptured 恒返回 false、UITraitCollection.sceneCaptureState 恒返回未截屏。\n⚠️特殊栏位：绕过截屏/录屏检测，可能违反应用规则与他人隐私预期，自行承担后果。作者简介原文「SpringBoard capture spoof (safe build)」。审计：无联网/文件操作。\n关键词：特殊栏位 myfirsttweak",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.yourname.myfirsttweak-1.5-zh1.json?v=b9e5c63a",
+   "sha256": "b9e5c63a1c85adba1e89054cd46a8d5ce992f4d3aa7a7ecc13c8581f4dffca63",
+   "icon": "icons/com.yourname.myfirsttweak.png"
+  },
+  {
+   "id": "com.houdini27.mobilegoose",
+   "name": "桌面鹅（已停用） · MobileGoose",
+   "version": "1.1-zh1",
+   "author": "Houdini27 / pixelomer · 007over汉化",
+   "description": "原意一只鹅在主屏幕走动、冒 HONK 气泡、可拖动；当前脚本已停用，只打日志，设置项无效。\n⚠️特殊栏位：作者停用占位，脚本注释原文称旧版全局 hook UIWindow sendEvent: 可能拦截无关触摸、 destabilize SpringBoard，已移除。无实际功能。\n关键词：特殊栏位 mobilegoose",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.houdini27.mobilegoose-1.1-zh1.json?v=6f474a37",
+   "sha256": "6f474a374bbff591d43c3191d48c7746296baf5cb9034772895bb7c6e7e58e19",
+   "icon": "icons/com.houdini27.mobilegoose.png"
+  },
+  {
+   "id": "com.vddhff.espowerlay",
+   "name": "游戏透视覆盖层 · ESPOverlay",
+   "version": "2.8-zh1",
+   "author": "vddh · 007over汉化",
+   "description": "在 SpringBoard 绘制 ESP 透视框：从本地 ESPHost HTTP 服务（默认 http://127.0.0.1:8710/esp）轮询坐标，画方框/连线/骨骼/背敌标记，需另有数据源。\n⚠️特殊栏位·作弊：游戏透视覆盖层，使用可能被游戏封号并违反游戏规则，自行承担后果。审计：只连设置里的数据 URL（默认本机 127.0.0.1），改 URL 后会向该地址发请求；无文件删除。\n关键词：特殊栏位 espowerlay",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.vddhff.espowerlay-2.8-zh1.json?v=439b424b",
+   "sha256": "439b424b0c076151f0e04f8a91b1b8742fee66cd204036a3ed0ff12dffed4134",
+   "icon": "icons/com.vddhff.espowerlay.png"
+  },
+  {
+   "id": "io.github.strezzy.bannerflux",
+   "name": "通知横幅动画 · Banner Flux (Alpha)",
+   "version": "0.1.10-zh1",
+   "author": "Strezzy · 007over汉化",
+   "description": "通知横幅改成经典横幅或灵动岛样式，三种入场动画（柔和回弹/玻璃药丸/果冻），圆角玻璃、按 App 取色，长文点按展开。\n⚠️特殊栏位：作者源分类原文「Work in Progress, Don’t Download」，名称带 (Alpha)，简介原文称 Experimental；作者明确勿下载，属未完成实验版，可能不稳定。审计：无联网、无文件读写，仅装饰已有通知横幅。\n关键词：特殊栏位 bannerflux",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/io.github.strezzy.bannerflux-0.1.10-zh1.json?v=295bcb24",
+   "sha256": "295bcb24880492da9e73a42ae44db0c415f4ae3c44667b130c42d2edf7b1ea66",
+   "icon": "icons/io.github.strezzy.bannerflux.png"
+  },
+  {
+   "id": "com.pornsawas.notisound",
+   "name": "通知音效 · NotiSound",
+   "version": "2.1.2-zh1",
+   "author": "กุมารทอง · 007over汉化",
+   "description": "按 App 分别设置通知音效，并可按发信人/关键词换声音；含预设音、音量、静音开关尊重、VIP 穿透静音、免打扰时段、从 URL 导入声音等（PRO 功能 Open Beta 暂免费试用）。\n⚠️特殊栏位·加密无法审计：脚本为加密混淆的 Protected Build，运行时解码后 eval 执行，无法审计其联网/外传/删文件行为，作者声明原文「NotiSound Protected Build (c) กุมารทอง - Unauthorized redistribution prohibited」；设置里有 License Key 与从 URL 导入声音，实际行为不可验证，装用自担风险。界面内文案在加密脚本内无法汉化，仅汉化设置项。\n关键词：特殊栏位 notisound",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.pornsawas.notisound-2.1.2-zh1.json?v=ce349a20",
+   "sha256": "ce349a205a44b2dd62c3cdea002d0fbb1ef998d31a2fb244098ad11c209fa1ac",
+   "icon": "icons/com.pornsawas.notisound.png"
+  },
+  {
+   "id": "aoiw.whalepet",
+   "name": "鲸鱼娘桌宠 · Whale Pet",
+   "version": "1.20-zh1",
+   "author": "Fengpooiiiu · 007over汉化",
+   "description": "悬浮所有界面的鲸鱼娘桌宠：平滑浮动、点按/拖动、自动换表情和气泡。\n⚠️特殊栏位：依赖包外素材，桌宠图片不在包内且写死作者容器路径，普通用户装了可能无图；长按会截屏并写缓存目录（/var/mobile/Library/Caches/WhalePet/reply.json 等），原简介未披露截屏行为。审计：无联网。\n关键词：特殊栏位 whalepet",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/aoiw.whalepet-1.20-zh1.json?v=9926f778",
+   "sha256": "9926f7788de9d64e363752f9eea16d2c443624046efc91675b4d4daaafad29cb",
+   "icon": "icons/aoiw.whalepet.png"
   }
  ]
 }
