@@ -78,12 +78,12 @@
   {
    "id": "CamControl-Duo",
    "name": "相机键动作 · Duo 相机控制键 · CamControl-Duo",
-   "version": "0.6-zh1",
+   "version": "0.7-zh1",
    "author": "beinglida · 007over汉化",
-   "description": "仅 iPhone Duo。自定义相机控制键：按一下、连按两下、长按各执行一个自选动作（手电筒/相机/静音/截屏/锁定/ClipLog/App/快捷指令），轻按滑动调节屏幕亮度。\n⚠️实验性：作者标注试用版\n⚠️Duo 专属\n同类「相机键动作」与 CameraClick 类二选一，勿同时启用\n更新：0.6 相机类 App 打开时自动让出相机控制键（恢复 iOS 原生变焦等），关闭后恢复自定义动作与亮度滑动。\n关键词：相机控制键 Duo 亮度 快捷指令 CamControl",
+   "description": "仅 iPhone Duo。自定义相机控制键：按一下、连按两下、长按各执行一个自选动作（手电筒/相机/静音/截屏/锁定/ClipLog/微信扫一扫/App/快捷指令），轻按滑动调节屏幕亮度。\n⚠️实验性：作者标注试用版\n⚠️Duo 专属\n同类「相机键动作」与 CameraClick 类二选一，勿同时启用\n更新：0.7 新增「微信扫一扫」动作，直接打开微信扫码，无需填写目标。\n关键词：相机控制键 Duo 亮度 快捷指令 微信扫一扫 CamControl",
    "section": "08 效率与手势",
-   "file": "packages/CamControl-Duo-0.6-zh1.json?v=3b6b4849",
-   "sha256": "3b6b4849602b8dd3a167775803cb00c7d53eb2a0f689fbe8b45c519a3666e679",
+   "file": "packages/CamControl-Duo-0.7-zh1.json?v=48ef5c74",
+   "sha256": "48ef5c741152fb53fd73679dc8a7201c05302895f02f96b6efaca6a8cdd90edd",
    "icon": "icons/CamControl-Duo.png",
    "only": "duo"
   },

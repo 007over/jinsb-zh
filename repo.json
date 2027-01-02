@@ -277,12 +277,12 @@
   {
    "id": "com.yaryk007.dynamicpeninsula",
    "name": "灵动岛 · 动态半岛 · Dynamic Peninsula",
-   "version": "2.2.0-zh1",
+   "version": "2.4.0-zh1",
    "author": "qwenwork（Yaryk007 移植）· 007over汉化",
-   "description": "Beta：音乐、通话、计时器、通知、手电筒等活动环绕灵动岛或刘海显示；自动测量开孔并绕开它，开孔较小时可留出按钮位置、同时显示三个活动。移植自 qwenwork 的 DynamicPeninsula。\n⚠️注意：Beta 版，脚本接近驻留上限；需要开启「关闭 jinsb 后继续运行」。歌词功能开启后会把歌名与歌手发送到 music.163.com 查询歌词，不需要可保持关闭。\n同类：与灵动岛 Dynamic Island、刘海灵动岛 Cove 等同类，多选一，勿同时启用。\n更新：首次收录（上游 2.2.0，界面语言默认改为中文）。\n关键词：动态半岛 dynamicpeninsula 灵动岛 歌词 通知",
+   "description": "Beta：音乐、通话、计时器、通知、手电筒等活动环绕灵动岛或刘海显示；自动测量开孔并绕开它，开孔较小时可留出按钮位置、同时显示三个活动；刘海机型也能显示应用的实时活动。移植自 qwenwork 的 DynamicPeninsula。\n⚠️注意：Beta 版，脚本已贴 192KB 驻留上限（约 192k 字符），个别机型可能不常驻；需要开启「关闭 jinsb 后继续运行」。歌词功能开启后会把歌名与歌手发送到 music.163.com 查询歌词，不需要可保持关闭。\n同类：与灵动岛 Dynamic Island、刘海灵动岛 Cove 等同类，多选一，勿同时启用。\n更新：2.4.0 新增应用实时活动显示、只显示应用与 iOS 推送内容、时钟与状态图标让位、半岛自有音量滑杆（替代原音量条开关）；界面语言默认中文。\n关键词：动态半岛 dynamicpeninsula 灵动岛 歌词 通知 实时活动",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/com.yaryk007.dynamicpeninsula-2.2.0-zh1.json?v=3416de25",
-   "sha256": "3416de25f8f70b50997b0de0701aad98ca01a979b39103a940e7a0c723f82816",
+   "file": "packages/com.yaryk007.dynamicpeninsula-2.4.0-zh1.json?v=1ddcb809",
+   "sha256": "1ddcb809868a9262426db8d846846261a0c088358929852aceae298a038c63b2",
    "icon": "icons/com.yaryk007.dynamicpeninsula.png"
   },
   {
@@ -521,12 +521,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词 · Island Lyrics",
-   "version": "0.115.0",
+   "version": "0.116.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词：歌词显示在灵动岛，外圈进度、液态玻璃、歌词与外圈颜色可调。QQ 音乐歌词需配合「QQ音乐歌词源」注入 QQ 音乐。\n⚠️注意：脚本约 186k，接近 192KB 驻留上限；含封面探测诊断\n与 F1Z 版灵动岛歌词同类，二选一，勿同时启用\n更新：0.115.0 修复 0.114 可选封面接口调用崩溃（改传本地 MROrigin），封面探测继续。\n关键词：灵动岛 歌词 lyrics 音乐 island",
+   "description": "系统级灵动岛歌词：歌词显示在灵动岛，外圈进度、液态玻璃、歌词与外圈颜色可调。QQ 音乐歌词需配合「QQ音乐歌词源」注入 QQ 音乐。\n⚠️注意：脚本约 183k，接近 192KB 驻留上限；含封面探测诊断\n与 F1Z 版灵动岛歌词同类，二选一，勿同时启用\n更新：0.116.0 紧急回滚：0.115 调用可选封面接口后一播放就重启，本版完整恢复 0.113 稳定脚本，移除可选封面接口调用。\n关键词：灵动岛 歌词 lyrics 音乐 island",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/my.source.islandlyrics-0.115.0.json?v=a596b701",
-   "sha256": "a596b701954bfd064799c6ecd4bb83579c0e157953d1220620a55d496ad5c45e",
+   "file": "packages/my.source.islandlyrics-0.116.0.json?v=c587af8b",
+   "sha256": "c587af8bb66f0ef9bf1d0702b9ade97894d2f29d509d091bcc28df11868ba314",
    "icon": "icons/my.source.islandlyrics.png"
   },
   {
@@ -851,6 +851,18 @@
    "file": "packages/com.lxr.pulseclock-1.0-zh1.json?v=52cedf82",
    "sha256": "52cedf82129d0741d73c15bccf4dea2819c3f46ff916cbc153d12e42ae888419",
    "icon": "icons/com.lxr.pulseclock.png"
+  },
+  {
+   "id": "com.manboy.jinsb.clocknethud",
+   "name": "状态栏时钟 · 左上角时钟网速",
+   "version": "1.0.0",
+   "author": "manboy",
+   "description": "iPhone 左上角显示到秒的时间、日期、星期、农历和实时上下行网速。\n⚠️注意：启用时请关闭 jinsb 内置的 2nd 与 NetHUD，避免重复显示；默认位置按 iPhone 13 刘海屏调的，其他机型用宽度和偏移微调。\n同类「状态栏时钟/网速」与 2nd Plus、NetHUD 类勿同时启用\n关键词：状态栏 时钟 网速 农历 左上角 clocknethud",
+   "section": "01 状态栏与灵动岛",
+   "only": "bar",
+   "file": "packages/com.manboy.jinsb.clocknethud-1.0.0.json?v=cbf8669b",
+   "sha256": "cbf8669b09ed6582275bf5fd419610906b3543867aa886187404c13a37a69ac9",
+   "icon": "icons/com.manboy.jinsb.clocknethud.png"
   },
   {
    "id": "fr.perso.heuredate",
@@ -1268,12 +1280,12 @@
   {
    "id": "dev.licht.glassisland",
    "name": "玻璃灵动岛 · GlassIsland",
-   "version": "0.1.1-zh1",
+   "version": "0.1.2-zh1",
    "author": "Licht · 007over汉化",
-   "description": "展开的灵动岛控制区背景由黑变玻璃，紧凑形态保持黑色。⚠️实验性（iOS 27）。\n关键词：玻璃灵动岛 GlassIsland 状态栏 灵动岛 statusbar",
+   "description": "展开的灵动岛控制区背景由黑变玻璃，紧凑形态保持黑色。\n⚠️实验性（iOS 27）。\n更新：0.1.2 去除展开岛内低电量图标后的黑色底块，玻璃背景更干净。\n关键词：玻璃灵动岛 GlassIsland 状态栏 灵动岛 statusbar",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/dev.licht.glassisland-0.1.1-zh1.json?v=e10a97c1",
-   "sha256": "e10a97c1917e55ff775f6e37fad49c342b4d6cb4a10226069a3cac25b0628a0f",
+   "file": "packages/dev.licht.glassisland-0.1.2-zh1.json?v=ce744dc6",
+   "sha256": "ce744dc69feabf789cd7c27e156d7cc3c49be25b2b9ed12725b8d4fc2782962c",
    "icon": "icons/dev.licht.glassisland.png"
   },
   {
@@ -1718,6 +1730,17 @@
    "file": "packages/io.github.justaiden9.drift-1.2.2-zh1.json?v=392a99c2",
    "sha256": "392a99c2040ec0cff17ce19e5e809e0dcf80af43760e7022f1260ea6518d272e",
    "icon": "icons/io.github.justaiden9.drift.png"
+  },
+  {
+   "id": "io.github.flori201.videohintergrund",
+   "name": "动态壁纸 · 视频壁纸 · Video Hintergrund",
+   "version": "0.3.1-zh1",
+   "author": "Flori201 · 007over汉化",
+   "description": "视频静音循环作主屏幕与锁屏背景：可从照片、文件、Mixkit、Apple 航拍或自填链接选源，打开应用或熄屏时自动暂停，始终无声。\n⚠️注意：选在线视频/预览图时会联网下载（Mixkit、Apple 或你填的地址；填 GitHub 仓库地址会查 GitHub 接口列视频），Apple 航拍很大建议 Wi-Fi 下载；选好的视频复制一份存本机。选择窗口与下载需在 jinsb 打开「关闭 jinsb 后继续运行」。\n同类「动态/视频壁纸」与 VideoWallpaper 等勿同时启用\n关键词：视频壁纸 动态壁纸 锁屏 主屏幕 背景 循环 videohintergrund",
+   "section": "02 锁屏与通知",
+   "file": "packages/io.github.flori201.videohintergrund-0.3.1-zh1.json?v=9242fdcd",
+   "sha256": "9242fdcd210c7b6c14c9fd0d8e80ad30308a9ace8fc095be375ff692413caa12",
+   "icon": "icons/io.github.flori201.videohintergrund.png"
   },
   {
    "id": "com.butterflycrusader.videowallpaper",
@@ -2759,12 +2782,12 @@
   {
    "id": "io.github.flori201.musiksperrbildschirm",
    "name": "锁屏音乐波浪 · Musik Sperrbildschirm",
-   "version": "0.6-zh1",
+   "version": "0.6.2-zh1",
    "author": "Flori201 · 007over汉化",
-   "description": "音乐播放时，锁屏底部泛起平静的彩色波浪；暂停时柔和落下。只做视觉效果，不控制音乐。\n⚠️实验性：锁屏结构因机型/iOS 版本而异，无效时请关掉。\n关键词：锁屏 音乐 波浪 极光 播放",
+   "description": "音乐播放时，锁屏底部泛起平静的彩色波浪；暂停时柔和落下。只做视觉效果，不控制音乐。\n⚠️实验性：锁屏结构因机型/iOS 版本而异，无效时请关掉。\n更新：0.6.2 上游仅升版本号，脚本与设置无实质变化。\n关键词：锁屏 音乐 波浪 极光 播放",
    "section": "02 锁屏与通知",
-   "file": "packages/io.github.flori201.musiksperrbildschirm-0.6-zh1.json?v=32c18943",
-   "sha256": "32c18943036d8928bc2f73075d9981bd22a7fa90c72e20b5937c0d327fed8c4a",
+   "file": "packages/io.github.flori201.musiksperrbildschirm-0.6.2-zh1.json?v=c1bb941c",
+   "sha256": "c1bb941c2140f0278a4782adc82c1945589dd20eae2e20575089eb475d00fbcc",
    "icon": "icons/io.github.flori201.musiksperrbildschirm.png"
   },
   {
@@ -2924,12 +2947,12 @@
   {
    "id": "com.sidescroll.mitsuha",
    "name": "音乐波浪 · Mitsuha",
-   "version": "0.1.0-zh1",
+   "version": "0.1.1-zh1",
    "author": "c0ldra1n, Nepeta, Ryan Nair (MIT), ported to jinsb · 007over汉化",
-   "description": "随音乐舞动的果冻波浪，出现在锁屏播放器与主屏幕图标后方，颜色跟随专辑封面。\n⚠️注意：需 jinsb 2.4.0 或更高并开启「无 jinsb 时保持注入」；隔空播放到其他设备的声音无法感知\n关键词：音乐 波浪 锁屏 mitsuha 频谱",
+   "description": "随音乐舞动的果冻波浪，出现在锁屏播放器与主屏幕图标后方，颜色跟随专辑封面。\n⚠️注意：需 jinsb 2.4.0 或更高并开启「无 jinsb 时保持注入」；隔空播放到其他设备的声音无法感知\n更新：0.1.1 波浪层级降到图标下方，关闭应用后图标不再被波浪盖住。\n关键词：音乐 波浪 锁屏 mitsuha 频谱",
    "section": "02 锁屏与通知",
-   "file": "packages/com.sidescroll.mitsuha-0.1.0-zh1.json?v=cbe35e8e",
-   "sha256": "cbe35e8ef93b0213ec5b645017c0462b92123949252541806bcc874f817b03d4",
+   "file": "packages/com.sidescroll.mitsuha-0.1.1-zh1.json?v=6ed0fbc0",
+   "sha256": "6ed0fbc0bfab9e719ccc5bc4b05810073ff299e3d4b349c1153bd349603e58e3",
    "icon": "icons/com.sidescroll.mitsuha.png"
   },
   {
@@ -4270,12 +4293,12 @@
   {
    "id": "com.kzlooo.homenowplaying",
    "name": "桌面正在播放卡片 · HomeNowPlaying",
-   "version": "1.1.1-zh1",
+   "version": "1.1.4-zh1",
    "author": "kzlOOO · 007over汉化",
-   "description": "主屏幕 Dock 区液态玻璃正在播放卡片：封面取色、六柱均衡器、灵动岛波形镜像、可拖动进度条。\n⚠️注意：脚本较大（约 172KB），接近驻留上限，个别机型可能不常驻。\n更新：1.1.1 恢复 192KB 内驻留模式，新增封面点按打开应用、长按快退/快进与整理模式防护。\n关键词：nowplaying 正在播放 音乐卡片 桌面",
+   "description": "主屏幕 Dock 区液态玻璃正在播放卡片：封面取色、六柱均衡器、灵动岛波形镜像、可拖动进度条。\n⚠️注意：脚本约 177KB，接近 192KB 驻留上限，个别机型可能不常驻。\n更新：1.1.4 修复长按快进误变快退（改用明确的 MediaRemote 快进/快退命令）。\n关键词：nowplaying 正在播放 音乐卡片 桌面",
    "section": "03 主屏幕",
-   "file": "packages/com.kzlooo.homenowplaying-1.1.1-zh1.json?v=40c611d1",
-   "sha256": "40c611d13a72ae510860dba4c00345bccf06c7d98856662f20208669b74d18d2",
+   "file": "packages/com.kzlooo.homenowplaying-1.1.4-zh1.json?v=4107e4b5",
+   "sha256": "4107e4b5ae6fcf61490993270be27b0b27cb2d355f908a253bb041de8fa02e52",
    "icon": "icons/com.kzlooo.homenowplaying.png"
   },
   {
@@ -4321,6 +4344,17 @@
    "file": "packages/com.skylo.gridsize-0.3-zh1.json?v=1cfd8d91",
    "sha256": "1cfd8d91758e8f28e9ec7ee00b33d48247127acabadb6bfc56714a959fc9c532",
    "icon": "icons/com.skylo.gridsize.png"
+  },
+  {
+   "id": "com.dakou.desktopbeauty",
+   "name": "桌面美化 · 大口桌面美化",
+   "version": "1.0",
+   "author": "大口吃饭（抖音@大口吃饭网络）",
+   "description": "经典越狱桌面美化合集重构：图标名称透明度、隐藏翻页圆点、Dock 背景透明度、隐藏图标角标、隐藏文件夹背景、图标大小；每个开关关掉立即恢复。\n⚠️注意：多功能合集，与单项图标名称/Dock/角标类插件叠加可能冲突；关不掉时在 jinsb 里注销（Respring）即可全部恢复。\n同类「桌面功能合集」与冷冷桌面功能合集等二选一\n关键词：桌面美化 图标名称 隐藏角标 文件夹背景 dock透明 大口",
+   "section": "03 主屏幕",
+   "file": "packages/com.dakou.desktopbeauty-1.0.json?v=17217d4a",
+   "sha256": "17217d4a8546a001a7fe268b34bd144888f4efa2a130ad13a66d9377a8999a58",
+   "icon": "icons/com.dakou.desktopbeauty.png"
   },
   {
    "id": "com.danperks.atraipp",
@@ -5463,12 +5497,12 @@
   {
    "id": "com.lengleng.floatingwindow.custom",
    "name": "分屏小窗 · 定制版（竖条偏移+扇形排序）· Floating Window Custom",
-   "version": "1.0.37.3",
+   "version": "1.0.37.4",
    "author": "冷冷 / Eilan 定制",
-   "description": "定制版：设置页新增「竖条上下偏移」滑杆（-750~750pt，拉满可贴到屏幕顶部或底部），直接在页面里调侧边小白条的上下位置，实时生效；长按竖条上下拖动仍可调，松手记住位置，两者叠加。新增「扇形顺序」：在设置页打开排序面板，点两个应用即可互换扇形菜单里的位置；勾选页的绿色标记改为序号，就是扇形里的顺序。\n⚠️注意：使用前请先禁用/卸载原版「分屏小窗 · Floating Window（冷冷版）」。\n同类：与分屏小窗原版（冷冷版）二选一；勿与 MilkyWay 类插件同时启用。\n更新：首次收录（定制版 1.0.37.3，基于冷冷原版）。\n关键词：分屏 小窗 悬浮 冷冷 定制 floating window 扇形排序",
+   "description": "定制版：设置页新增「竖条上下偏移」滑杆（-750~750pt，拉满可贴到屏幕顶部或底部），直接在页面里调侧边小白条的上下位置，实时生效；长按竖条上下拖动仍可调，松手记住位置，两者叠加。新增「扇形顺序」：在设置页打开排序面板，点两个应用即可互换扇形菜单里的位置；勾选页的绿色标记改为序号，就是扇形里的顺序。\n⚠️注意：使用前请先禁用/卸载原版「分屏小窗 · Floating Window（冷冷版）」。更新插件后旧版会继续运行，必须关掉 jinsb、重新打开并点「注入」，新版才生效。\n同类：与分屏小窗原版（冷冷版）二选一；勿与 MilkyWay 类插件同时启用。\n更新：1.0.37.4 竖条偏移钳制放宽，竖条位置/朝向变化时自动重排。\n关键词：分屏 小窗 悬浮 冷冷 定制 floating window 扇形排序",
    "section": "04 程序坞与多任务",
-   "file": "packages/com.lengleng.floatingwindow.custom-1.0.37.3.json?v=9259df6e",
-   "sha256": "9259df6e4f1e7109a63f72ecdef80de2680e9a0258f4ab48f877c55b140cb7aa",
+   "file": "packages/com.lengleng.floatingwindow.custom-1.0.37.4.json?v=1dd8185d",
+   "sha256": "1dd8185d5148c61c7490371a3a0d7b2743d122660ee1603ebfafeed9df8e13a5",
    "icon": "icons/com.lengleng.floatingwindow.custom.png"
   },
   {
@@ -5773,12 +5807,12 @@
   {
    "id": "local.floatwindow.fan",
    "name": "悬浮窗专业版（扇形菜单二改）· Floating Window Pro Fan",
-   "version": "1.1.0",
+   "version": "1.2.1",
    "author": "hfut-szt 二改 · John Herry 原作 · 007over汉化底座 · 扇形交互参考 xiaochen 的 ArcWin",
-   "description": "基于我们 Floating Window Pro 2.9.5-zh1 的二次开发：新增角落扇形快捷菜单，从下角斜滑选应用、松手以小窗打开（最多 5 个快捷应用，「更多应用」可翻页）。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；含更新检查，会向作者仓库请求版本号；底座为 2.9.5，不含已收 3.0.0 的右侧玻璃边栏/记住窗口/半屏自适应等新功能，要扇形菜单选本包、要新功能选原版\n同类「悬浮窗口」与原版 Floating Window Pro、冷冷分屏、ArcWin、MilkyWay 勿同时启用，切换后注销重新注入\n更新：1.1.0 扇形菜单跟随深浅色，新增小窗关闭按钮、提示条位置调节与滑动触感反馈，底角起手区默认加宽。\n关键词：悬浮窗 扇形菜单 小窗 floating window fan",
+   "description": "基于我们 Floating Window Pro 2.9.5-zh1 的二次开发：新增角落扇形快捷菜单，从下角斜滑选应用、松手以小窗打开（最多 5 个快捷应用，「更多应用」可翻页）。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；含更新检查，会向作者仓库请求版本号；底座为 2.9.5，不含已收 3.0.0 的右侧玻璃边栏/记住窗口/半屏自适应等新功能，要扇形菜单选本包、要新功能选原版\n同类「悬浮窗口」与原版 Floating Window Pro、冷冷分屏、ArcWin、MilkyWay 勿同时启用，切换后注销重新注入\n更新：1.2.1 小窗左上角新增红/黄/绿点（关闭/收成左侧图标/最大化或还原），减少切换 App 时小窗闪黑。\n关键词：悬浮窗 扇形菜单 小窗 floating window fan",
    "section": "04 程序坞与多任务",
-   "file": "packages/local.floatwindow.fan-1.1.0.json?v=e285ad22",
-   "sha256": "e285ad22cc5c11d4acc75414c523b6d5a9f9f802ea035718b4d496a0479ebfd4",
+   "file": "packages/local.floatwindow.fan-1.2.1.json?v=bf9a0acd",
+   "sha256": "bf9a0acdacad7c98af2d8d38efa729ba25365c5fe50fd0657e1daa521ee77e4f",
    "icon": "icons/local.floatwindow.fan.png"
   },
   {
@@ -5969,6 +6003,17 @@
    "file": "packages/com.apext.dockedge-1.0-zh1.json?v=ed5bae42",
    "sha256": "ed5bae428465bb47e9f3931835c88c1a68027c4af38e5d2f42e01f1d462209c7",
    "icon": "icons/com.apext.dockedge.png"
+  },
+  {
+   "id": "com.yv5b0.dockduo",
+   "name": "程序坞布局 · 侧边程序坞 · DockDuo",
+   "version": "0.3-zh1",
+   "author": "YV5B0 · 007over汉化",
+   "description": "像 iPhone Duo 那样把 Dock 竖放到屏幕左侧或右侧，上方带状态环（电量/Wi-Fi/5G 与信号点），主屏幕网格会自动收紧给它让位；普通机型可用。\n⚠️实验性：作者标注 Beta，注销（Respring）可恢复原样。\n同类「侧边程序坞」与 SideDock、Dock Edge 等二选一；勿与 iPad Dock、Dock5、ArcDock、Atria、DuoBar 同时启用\n关键词：dock 侧边 竖排 程序坞 duo 状态环 dockduo",
+   "section": "04 程序坞与多任务",
+   "file": "packages/com.yv5b0.dockduo-0.3-zh1.json?v=ef14376a",
+   "sha256": "ef14376a702265647316b374c02713ee4700f004b5af65df054de36e900b0d44",
+   "icon": "icons/com.yv5b0.dockduo.png"
   },
   {
    "id": "com.custom.sidedock",
@@ -7897,12 +7942,12 @@
   {
    "id": "io.github.flori201.youtubeliteplus",
    "name": "YouTube 增强 · YouTube Lite Plus",
-   "version": "0.1-zh1",
+   "version": "0.1.2-zh1",
    "author": "Flori201, nach YouTube Lite von 34306, YouTube-X von PoomSmart und YouMod von Tonwalter888 · 007over汉化",
-   "description": "YouTube Lite 加强版：去广告、后台播放，并按 YouTube 内部广告标记额外过滤首页。\n⚠️实验性：需注入 YouTube；启用时请关掉 YouTube Lite，勿同时启用。\n关键词：YouTube 去广告 后台播放 Lite",
+   "description": "YouTube Lite 加强版：去广告、后台播放，并按 YouTube 内部广告标记额外过滤首页。\n⚠️实验性：需注入 YouTube；启用时请关掉 YouTube Lite，勿同时启用。\n更新：0.1.2 上游仅升版本号，脚本无变化。\n关键词：YouTube 去广告 后台播放 Lite",
    "section": "06 应用增强 · 其他应用",
-   "file": "packages/io.github.flori201.youtubeliteplus-0.1-zh1.json?v=8a149b96",
-   "sha256": "8a149b96aa6aff506777364ff7fbfdb4eebc60269b3acc14560fc700811e42f0",
+   "file": "packages/io.github.flori201.youtubeliteplus-0.1.2-zh1.json?v=1da2e32f",
+   "sha256": "1da2e32fbba836090b5155249d1acc5d583195f82b57821c2302733588ed957b",
    "icon": "icons/io.github.flori201.youtubeliteplus.png"
   },
   {
@@ -8739,12 +8784,12 @@
   {
    "id": "io.github.flori201.whatsappohneagenten",
    "name": "隐藏 AI 按钮 · WhatsApp ohne Agenten",
-   "version": "0.1-zh1",
+   "version": "0.1.2-zh1",
    "author": "Flori201, Methodennamen aus WeA Lite von eskaseptian · 007over汉化",
-   "description": "隐藏 WhatsApp 聊天列表右下角的圆形 AI 按钮，只改显示，不动消息。\n⚠️实验性：需注入 WhatsApp；版本更新后按钮位置变化可能失效。\n关键词：WhatsApp AI 按钮 隐藏 聊天列表",
+   "description": "隐藏 WhatsApp 聊天列表右下角的圆形 AI 按钮，只改显示，不动消息。\n⚠️实验性：需注入 WhatsApp；版本更新后按钮位置变化可能失效。\n更新：0.1.2 上游仅升版本号，脚本无变化。\n关键词：WhatsApp AI 按钮 隐藏 聊天列表",
    "section": "06 应用增强 · 其他应用",
-   "file": "packages/io.github.flori201.whatsappohneagenten-0.1-zh1.json?v=a4042cba",
-   "sha256": "a4042cba0323aa1e84aea87e4b3ced9b87d93d74d4b57611c5e79b986a81cf28",
+   "file": "packages/io.github.flori201.whatsappohneagenten-0.1.2-zh1.json?v=231b4284",
+   "sha256": "231b4284db511657aaf146d7821e302ccbaeb71771f62c073754527be18999ff",
    "icon": "icons/io.github.flori201.whatsappohneagenten.png"
   },
   {
@@ -9300,6 +9345,17 @@
    "only": "bar"
   },
   {
+   "id": "com.yu.sidebutton",
+   "name": "侧边功能按钮",
+   "version": "1.0",
+   "author": "常熟阿诺",
+   "description": "屏幕侧边一个悬浮按钮：单击、双击分别静默运行两个不同的快捷指令，不打开「快捷指令」App、不跳转；上下拖动可换位置，位置会记住。\n⚠️注意：与 PullOver Pro 把手在同一侧时会重叠，请拖到别的高度或换到另一侧；锁屏时自动隐藏。运行的快捷指令本身有什么权限就执行什么，请只绑自己放心的指令。\n同类「侧边把手/悬浮按钮」与侧边全能效率面板、侧边快捷打开等勿同侧叠用\n关键词：侧边 悬浮按钮 快捷指令 静默 单击 双击 sidebutton",
+   "section": "08 效率与手势",
+   "file": "packages/com.yu.sidebutton-1.0.json?v=63c8f16b",
+   "sha256": "63c8f16bf404695fce08c879fc4d8d6fb78ff89492899da4a2cb5fec43d10a1d",
+   "icon": "icons/com.yu.sidebutton.png"
+  },
+  {
    "id": "com.jinsb.pulloverlite",
    "name": "侧边快捷打开 · PullOver X",
    "version": "0.3-zh1",
@@ -9710,12 +9766,12 @@
   {
    "id": "com.ting.snip",
    "name": "框选截图 · 区域长截图翻译 · Screen Snip",
-   "version": "0.6.3-zh1",
+   "version": "0.6.5-zh1",
    "author": "ting · 007over汉化",
-   "description": "框选、全屏或手动拼接长截图，支持 Google 译文覆盖、标注、马赛克、OCR、保存、复制与分享。\n⚠️注意：翻译会把 OCR 识别出的文字发给 Google（图片留在本机）；选 Google Cloud 才使用你的 API Key、可能计费，Key 以明文存在本机设置，请限制为 Translation API。\n同类：与框选截图 Snapper、区域截图 HBShot 同类，多选一，勿同时启用。\n更新：首次收录（上游 0.6.3，繁体转简体并去除英文副标题）。\n关键词：框选截图 长截图 ocr 翻译 snip 标注",
+   "description": "框选、全屏或手动拼接长截图，支持 Google 译文覆盖、标注、马赛克、OCR、保存、复制与分享，可选截图外框效果（霓虹/彩虹/流星/涟漪/流动虚线）。\n⚠️注意：翻译会把 OCR 识别出的文字发给 Google（图片留在本机）；选 Google Cloud 才使用你的 API Key、可能计费，Key 以明文存在本机设置，请限制为 Translation API。\n同类：与框选截图 Snapper、区域截图 HBShot 同类，多选一，勿同时启用。\n更新：0.6.5 新增「截图外框效果」设置（默认/霓虹/彩虹/流星/涟漪/流动虚线）。\n关键词：框选截图 长截图 ocr 翻译 snip 标注 外框",
    "section": "08 效率与手势",
-   "file": "packages/com.ting.snip-0.6.3-zh1.json?v=c3355398",
-   "sha256": "c33553986adfce1d4ac71d8ca22d836b9f1f1eeb339c3f09cde025e2d013d696",
+   "file": "packages/com.ting.snip-0.6.5-zh1.json?v=3b77e2eb",
+   "sha256": "3b77e2eb704d4ee2fe736283593049abcf645d19041b33e7cb6c3afadc62d499",
    "icon": "icons/com.ting.snip.png"
   },
   {
@@ -10328,12 +10384,12 @@
   {
    "id": "com.bsxhb.hbappdata",
    "name": "应用数据 · HBAppData",
-   "version": "1.1",
+   "version": "1.3",
    "author": "bsxhb",
-   "description": "上滑图标（或长按菜单）查看与管理应用数据：清理缓存/数据、修改角标、降级、卸载、目录与更多信息。\n⚠️注意：清理缓存点按即删（Library/Caches 与 tmp，无确认）；清理数据删 Library/Documents/tmp（有确认）；卸载保留数据、降级/安装指定版本均有确认，降级查询会联网向 Apple 与第三方版本历史服务发送应用标识；含复制路径到剪贴板、改角标与重命名\n与应用数据 AppData 同类，二选一\n更新：1.1 大重写面板：上滑打开（长按可选）、深浅外观、清理数据、修改角标、降级、卸载保留数据、目录与更多信息。\n关键词：应用数据 缓存 路径 hbappdata",
+   "description": "上滑图标（或长按菜单）查看与管理应用数据：清理缓存/数据、修改角标、降级、卸载、目录与更多信息。\n⚠️注意：清理缓存点按即删（Library/Caches 与 tmp，无确认）；清理数据删 Library/Documents/tmp（有确认）；卸载保留数据、降级/安装指定版本均有确认，降级查询会联网向 Apple 与第三方版本历史服务发送应用标识；含复制路径到剪贴板、改角标与重命名\n与应用数据 AppData 同类，二选一\n更新：1.3 缓存/数据大小统计提速并渐进显示，修正名称/标识符旁图标压字。\n关键词：应用数据 缓存 路径 hbappdata",
    "section": "09 系统工具",
-   "file": "packages/com.bsxhb.hbappdata-1.1.json?v=76616637",
-   "sha256": "76616637354b649344cc061bfbd994df8c4dda3f1afc39eea3a5a6f8948bc45f",
+   "file": "packages/com.bsxhb.hbappdata-1.3.json?v=807280d1",
+   "sha256": "807280d1a5b336db992089739da7d5f88ec1e75d69c5e13edac0bc117a9c3509",
    "icon": "icons/com.bsxhb.hbappdata.png"
   },
   {
@@ -11288,12 +11344,12 @@
   {
    "id": "com.custom.siriglow",
    "name": "屏幕边缘光效 · Siri 彩色光晕 · SiriGlow",
-   "version": "2.4-zh1",
+   "version": "2.5-zh1",
    "author": "Custom · 007over汉化",
-   "description": "Siri 打开时在屏幕边缘显示 Apple Intelligence 风格的柔和彩色旋转光晕，可调颜色、粗细、亮度、旋转速度与呼吸效果，可隐藏中间的 Siri 球、播放打开音效；仅改变外观，不改变 Siri 的声音、智能或回答，锁屏时不显示。\n⚠️实验性：作者标注为实验性（Deneysel）。\n同类：与屏幕边缘充电光效/彩色边缘流光同组。\n更新：2.4 新增 Siri AI 配色（新装默认）与「回答置顶显示」，打开音效可换自定义文件（优先读 Documents 里的 SiriGlow 音频），隐藏 Siri 球识别更全。\n关键词：Siri 光晕 边缘流光 Apple Intelligence 彩虹边框",
+   "description": "Siri 打开时在屏幕边缘显示 Apple Intelligence 风格的柔和彩色旋转光晕，可调颜色、粗细、亮度、旋转速度与呼吸效果，可隐藏中间的 Siri 球、播放打开音效；仅改变外观，不改变 Siri 的声音、智能或回答，锁屏时不显示。\n⚠️实验性：作者标注为实验性（Deneysel）。\n同类：与屏幕边缘充电光效/彩色边缘流光同组。\n更新：2.5 内置打开音效改用更小的压缩格式，脚本体积减小。\n关键词：Siri 光晕 边缘流光 Apple Intelligence 彩虹边框",
    "section": "10 外观动画",
-   "file": "packages/com.custom.siriglow-2.4-zh1.json?v=69d3b2a8",
-   "sha256": "69d3b2a88a6af40805f1a9e8755aa195beccca86264414f81636490126ab0f70",
+   "file": "packages/com.custom.siriglow-2.5-zh1.json?v=204ea755",
+   "sha256": "204ea755e107034bd45e37348dc04df3f76af0fe1cae9e43a7ce7f7fd2d0259b",
    "icon": "icons/com.custom.siriglow.png"
   },
   {
@@ -12133,12 +12189,12 @@
   {
    "id": "io.github.strezzy.slipstream",
    "name": "应用卡片吸入灵动岛 · Slipstream",
-   "version": "1.0.3-zh1",
+   "version": "1.1.0-zh1",
    "author": "Strezzy · 007over汉化",
-   "description": "在应用切换器里上滑应用卡片，把卡片吸入灵动岛；16 种动画配同步触感，受 Billie 的 Swallow 启发，关闭仍由 iOS 处理。\n⚠️注意：脚本约 174k，接近 192KB 驻留上限\n更新：1.0.3 修复多控制器切换器退出时场景类动画被误重置。\n关键词：应用切换器 灵动岛 卡片 slipstream swallow",
+   "description": "在应用切换器里上滑应用卡片，把卡片吸入灵动岛；16 种动画配同步触感，受 Billie 的 Swallow 启发，关闭仍由 iOS 处理。开启「饥饿小怪模式」后，选啃食动画时灵动岛会长出眼睛、流口水，拉开卡片还会瞪眼。\n⚠️注意：脚本已贴 192KB 驻留上限（约 192k 字符），个别机型可能不常驻\n更新：1.1.0 上游改名 Chomp，新增「饥饿小怪模式」，默认动画改为啃食。\n关键词：应用切换器 灵动岛 卡片 slipstream chomp swallow 饥饿小怪",
    "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/io.github.strezzy.slipstream-1.0.3-zh1.json?v=cb237ad3",
-   "sha256": "cb237ad3a00cd5da8427e0185fd8aead34047be32ba1a58f3b4bc26af772203e",
+   "file": "packages/io.github.strezzy.slipstream-1.1.0-zh1.json?v=25bf6d74",
+   "sha256": "25bf6d745eea5c23e5ada9027454a2877781aa1662be4e9907dee690729cf891",
    "icon": "icons/io.github.strezzy.slipstream.png"
   },
   {
@@ -12189,12 +12245,12 @@
   {
    "id": "com.jinsb.meituan.shield",
    "name": "美团众包风控对抗 · 美团盾",
-   "version": "1.6.0",
+   "version": "1.8.0",
    "author": "@leaf5740",
-   "description": "注入美团众包：防封号（环境检测与风控上报拦截）、防 VPN/抓包检测、未上线显示地址、防超速（定位速度限幅+事件拦截）、防红绿灯（事件与取证录制上报拦截）、假装上线（本地状态）、大厅自动取地址；音量键显隐悬浮窗，窗口防截屏。\n⚠️特殊栏位·作弊：对抗平台风控与交通安全监测（超速/红绿灯取证），使用可能被封号、处罚并违反平台规则，涉及行车安全与法律风险，自行承担后果。目标为美团众包（作者按 14.2.6 适配），版本不符可能失效或闪退。审计：无外传请求（仅 hook 代理/证书校验等检测点），定位数据在本机限幅改写。\n更新：1.6.0 新增大厅自动取地址（后台预取详情回填，默认关）。\n关键词：特殊栏位 美团 众包 风控 防封号 meituan",
+   "description": "注入美团众包：防封号（环境检测与风控上报拦截）、防 VPN/抓包检测、未上线显示地址、防超速（定位速度限幅+事件拦截）、防红绿灯（事件与取证录制上报拦截）、假装上线（本地状态）、大厅自动取地址、功能开关记忆、防止派单、允许截图录屏、去除截图/录屏中的姓名和地址水印；音量键显隐分组悬浮窗，含官方频道按钮与文字免责声明。\n⚠️特殊栏位·作弊：对抗平台风控与交通安全监测（超速/红绿灯取证），使用可能被封号、处罚并违反平台规则，涉及行车安全与法律风险，自行承担后果。目标为美团众包（作者按 14.2.6 适配），版本不符可能失效或闪退。审计：无外传请求（仅 hook 代理/证书校验等检测点），定位数据在本机限幅改写；官方频道按钮点按才打开 t.me 链接。\n更新：1.8.0 新增记住各功能开关、防止派单、解除截图录屏限制、去除姓名地址水印，重做分组悬浮窗；记住开关/解除截图限制/去水印默认开，地址字段诊断日志默认关。\n关键词：特殊栏位 美团 众包 风控 防封号 meituan",
    "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/com.jinsb.meituan.shield-1.6.0.json?v=7298105f",
-   "sha256": "7298105fcd890d302ca7a73aac1ae9bb0b64bac4160e9b43bedd2c55af1e213a",
+   "file": "packages/com.jinsb.meituan.shield-1.8.0.json?v=8ae9a41a",
+   "sha256": "8ae9a41a4dd19148af4b3d4c7608b16ce49872251ade35227d76fa3615116369",
    "icon": "icons/com.jinsb.meituan.shield.png",
    "app": "com.meituan.banma.crowdsource"
   },
@@ -12212,12 +12268,12 @@
   {
    "id": "com.libraryhome.tweak",
    "name": "资源库主屏幕 · Library Home",
-   "version": "1.16-zh1",
+   "version": "1.19-zh1",
    "author": "Me（backroom-app）· 007over汉化",
-   "description": "点按锁屏呼出系统密码输入界面（或亮屏直接呼出），左滑手电筒/右滑相机；以 App 资源库作主屏幕（单面板含最近应用与分类、键盘常开）；可给每个应用设每日时长上限，到时退回资源库。\n⚠️特殊栏位：审计确认它并不显示你的密码数字——只是提前让 iOS 显示其自带密码输入界面，仍须输密码或 Face ID；但 Face ID 已匹配时点按会直接离开锁屏，亮屏直呼也会让任何拿到手机的人立刻面对密码输入。时长限制会强制退出应用（可「再用 5 分钟」）；面板里逐应用设的限时即使设置里限时开关关着也生效。改动面大（锁屏手势、主屏幕、控制中心、应用限时），慎用。审计：无联网/外传。\n更新：1.16 面板新增「编辑分类」（排序/隐藏分类）与「每日限时」逐应用设置，应用菜单可「在窗口中打开」悬浮小窗（最多 4 个）。\n关键词：特殊栏位 资源库 主屏幕 锁屏 限时 libraryhome",
+   "description": "点按锁屏呼出系统密码输入界面（或亮屏直接呼出），左滑手电筒/右滑相机；以 App 资源库作主屏幕（单面板含最近应用与分类、键盘常开）；可给每个应用设每日时长上限，到时退回资源库；刘海机型可让灵动岛移出刘海。\n⚠️特殊栏位：审计确认它并不显示你的密码数字——只是提前让 iOS 显示其自带密码输入界面，仍须输密码或 Face ID；但 Face ID 已匹配时点按会直接离开锁屏，亮屏直呼也会让任何拿到手机的人立刻面对密码输入。时长限制会强制退出应用（可「再用 5 分钟」）；面板里逐应用设的限时即使设置里限时开关关着也生效。改动面大（锁屏手势、主屏幕、控制中心、应用限时、灵动岛布局），慎用。审计：无联网/外传。\n更新：1.19 新增「灵动岛移出刘海」（iPhone 13/14 刘海机型，默认开），悬浮小窗新增长按左拖开窗提示、选应用与缩放手柄等改进。\n关键词：特殊栏位 资源库 主屏幕 锁屏 限时 灵动岛 libraryhome",
    "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/com.libraryhome.tweak-1.16-zh1.json?v=bf85d6e8",
-   "sha256": "bf85d6e8a7356f4b3b3f1ecfdde40fe36a00a92f521d2f82d8ab3956d3fb4fc7",
+   "file": "packages/com.libraryhome.tweak-1.19-zh1.json?v=2b5ca1cb",
+   "sha256": "2b5ca1cb8582db07b6a3dfe39fd83663f34e0d361a50cf2f9bffac187c7188df",
    "icon": "icons/com.libraryhome.tweak.png"
   },
   {
