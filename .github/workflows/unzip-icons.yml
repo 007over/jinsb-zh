@@ -1,0 +1,32 @@
+name: 解压插件图标
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - icons.zip
+
+permissions:
+  contents: write
+
+jobs:
+  unzip-icons:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 解压图标并提交
+        run: |
+          unzip -o icons.zip
+          rm icons.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- icons icons.zip
+          if git diff --cached --quiet; then
+            echo "图标无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "解压插件图标"
+          git push
