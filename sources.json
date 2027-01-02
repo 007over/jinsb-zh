@@ -2929,11 +2929,11 @@
  },
  {
   "id": "com.tweakhay.chatheads",
-  "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
-  "upstream_version": "1.8.7",
-  "our_version": "1.8.7-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+  "upstream_version": "1.8.19",
+  "our_version": "1.8.19-zh1",
   "author": "Trần Hữu Long",
-  "upstream_sha256": "ba585659f9879ecf14f95930ee109f62d106053b0e63054fde49548b745e52ae"
+  "upstream_sha256": "155b7217cd3d0902748f69df3f339c3df38d543ec6ef9249a2bd6e64e9a6052c"
  },
  {
   "id": "com.ug404.ugfloat",
