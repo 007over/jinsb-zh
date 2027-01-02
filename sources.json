@@ -242,10 +242,10 @@
  {
   "author": "8DCool",
   "id": "com.8dcool.blurtune",
-  "our_version": "0.1.31-zh1",
-  "upstream_sha256": "61625f98d90a830ea5d6225a4bec4825ec2748b13bb5345cac5d308e1e3e7410",
+  "our_version": "0.1.32-zh1",
+  "upstream_sha256": "93a10cdb7498961c921c2a9f495b5190133c7fae8a737525cecb81dddfee6e1a",
   "upstream_source": "https://8dcool.github.io/jinsb/repo.json",
-  "upstream_version": "0.1.31"
+  "upstream_version": "0.1.32"
  },
  {
   "author": "abox.plus",
@@ -883,6 +883,14 @@
  },
  {
   "author": "Muse 为阿杰制作",
+  "id": "com.ajie.komitranslate",
+  "our_version": "1.0.0",
+  "upstream_sha256": "83be8b3c900bca1409e5a58c282ca87c6adeed067f4a9c2d93b72ddf863e032e",
+  "upstream_source": "https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "Muse 为阿杰制作",
   "id": "com.ajie.nojump",
   "our_version": "1.0.1",
   "upstream_sha256": "2ad4b798aa5287d897eea21c08e1c4c626405965e508647719f143821a6afdd0",
@@ -1106,6 +1114,14 @@
   "upstream_sha256": null,
   "upstream_source": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
   "upstream_version": "1.0.0"
+ },
+ {
+  "author": "BS",
+  "id": "com.bs.touch",
+  "our_version": "1.2.0-zh1",
+  "upstream_sha256": null,
+  "upstream_source": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.2.0"
  },
  {
   "author": "butterflycrusader",
@@ -2513,10 +2529,10 @@
  {
   "author": "樂樂觀",
   "id": "com.leguan.jinsb.edgequickpanel",
-  "our_version": "1.5.0",
-  "upstream_sha256": "f4b3aaee58af8e6cb7da1d2413c407318234276b364dfe49393332957211949f",
+  "our_version": "1.5.1",
+  "upstream_sha256": "3c283e5ca1946c1744d126eddeedb6122a83864151c9b187616e1d5a708f6ae6",
   "upstream_source": "https://jinsb-plugins.leguandev.com/repo.json",
-  "upstream_version": "1.5.0"
+  "upstream_version": "1.5.1"
  },
  {
   "author": "樂樂觀",
@@ -3175,6 +3191,14 @@
  },
  {
   "author": "ZYN",
+  "id": "com.nightvibes33.duo27",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "bbc91bd95a8357eb4138aefaaf7173e7739f00ab9bfdd65a85d16d05ecef007d",
+  "upstream_source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "ZYN",
   "id": "com.nightvibes33.noisland",
   "our_version": "1.0.6-zh1",
   "upstream_sha256": "98467ae6dd4d4b69e7f3eabc82c531e2f1aadda305de66f50cfaf8d8db6b107e",
@@ -3296,10 +3320,10 @@
  {
   "author": "Shef",
   "id": "com.shef.appdrawer",
-  "our_version": "0.3-zh1",
-  "upstream_sha256": "51a6e52bdc7243e7455efe765fa3f79e8ce6920f514438d3116ee06ca2413cfd",
+  "our_version": "0.6-zh1",
+  "upstream_sha256": "52772b49c1b21e4ba90cc978b5db4505ea2159f9aaf353d6c6fc16698bc79691",
   "upstream_source": "https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json",
-  "upstream_version": "0.3"
+  "upstream_version": "0.6"
  },
  {
   "author": "Shef",
@@ -4506,6 +4530,14 @@
   "upstream_version": "0.1"
  },
  {
+  "author": "munteanumadalin193-alt",
+  "id": "local.milkyrotate.iphone",
+  "our_version": "0.3.1-zh1",
+  "upstream_sha256": null,
+  "upstream_source": "https://raw.githubusercontent.com/munteanumadalin193-alt/MilkyRotate/main/repo.json",
+  "upstream_version": "0.3.1"
+ },
+ {
   "author": "x-dr",
   "id": "local.nethud.contrast",
   "our_version": "1.3.2-zh1",
@@ -4771,13 +4803,5 @@
   "upstream_sha256": "24a985518657a3b1320c4ebdd15be5a3f94c94a81f558529a0a79f416f5d2c0d",
   "upstream_source": "https://ezvxxx.github.io/jinsb_source/repo.json",
   "upstream_version": "1.0"
- },
- {
-  "author": "munteanumadalin193-alt",
-  "id": "local.milkyrotate.iphone",
-  "our_version": "0.3.0-zh1",
-  "upstream_sha256": "ce09660eab6427b031e0447886b430bb2e41da99f99a4c94fca090fe32886eb8",
-  "upstream_source": "https://raw.githubusercontent.com/munteanumadalin193-alt/MilkyRotate/main/repo.json",
-  "upstream_version": "0.3.0"
  }
 ]

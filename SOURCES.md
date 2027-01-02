@@ -40,7 +40,7 @@
 | EdgeLauncher Source | https://raw.githubusercontent.com/Echtar/Launcher/main/repo.json | https://github.com/Echtar/Launcher | 无许可证 | 1 |
 | Clockline | https://raw.githubusercontent.com/skoobertsigma/clockline/main/docs/repo.json | https://github.com/skoobertsigma/clockline | 无许可证 | 1 |
 | Motion | https://raw.githubusercontent.com/AshwinNarayanan2011/motion-jinsb/main/repo.json | https://github.com/AshwinNarayanan2011/motion-jinsb | AGPL-3.0 | 1 |
-| ZYN（NightVibes33） | https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json | https://github.com/NightVibes33/jinsb | 无许可证 | 4 |
+| ZYN（NightVibes33） | https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json | https://github.com/NightVibes33/jinsb | 无许可证 | 5 |
 
 ## 2027-01-01 扩源新增上游
 
@@ -48,11 +48,11 @@
 | dijia-ios/jinsb-source | https://raw.githubusercontent.com/dijia-ios/jinsb-source/main/repo.json | https://github.com/dijia-ios/jinsb-source | 见上游 | 2 |
 | jayed5/jinsb-tweaks-repo | https://raw.githubusercontent.com/jayed5/jinsb-tweaks-repo/main/repo.json | https://github.com/jayed5/jinsb-tweaks-repo | 见上游 | 5 |
 | m3trika/tweaks-jinsb | https://raw.githubusercontent.com/m3trika/tweaks-jinsb/main/repo.json | https://github.com/m3trika/tweaks-jinsb | 见上游 | 3 |
-| linfu7427-hue/jinsb-source | https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json | https://github.com/linfu7427-hue/jinsb-source | 见上游 | 56 |
+| linfu7427-hue/jinsb-source | https://raw.githubusercontent.com/linfu7427-hue/jinsb-source/main/repo.json | https://github.com/linfu7427-hue/jinsb-source | 见上游 | 57 |
 | urzex-cool/AniTime-Source | https://urzex-cool.github.io/AniTime-Source/repo.json | https://github.com/urzex-cool/AniTime-Source | 见上游 | 9 |
 | Nnnnnnn274/velvet3-jinsb | https://raw.githubusercontent.com/Nnnnnnn274/velvet3-jinsb/main/repo.json | https://github.com/Nnnnnnn274/velvet3-jinsb | 见上游 | 6 |
 | blueskycrb/jinsb-source-appdata | https://raw.githubusercontent.com/blueskycrb/jinsb-source-appdata/main/repo.json | https://github.com/blueskycrb/jinsb-source-appdata | 见上游 | 2 |
-| bernardojsm89/jinsb-tweaks | https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json | https://github.com/bernardojsm89/jinsb-tweaks | 见上游 | 9 |
+| bernardojsm89/jinsb-tweaks | https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json | https://github.com/bernardojsm89/jinsb-tweaks | 见上游 | 10 |
 | butterflycrusader/jinsb-video-wallpaper | https://raw.githubusercontent.com/butterflycrusader/jinsb-video-wallpaper/main/public/repo.json | https://github.com/butterflycrusader/jinsb-video-wallpaper | 见上游 | 1 |
 | BVN | https://bvnrepo999.github.io/repo.json | https://bvnrepo999.github.io/repo.json | 见上游 | 1 |
 | ByteValley/jinsb-repo | https://raw.githubusercontent.com/ByteValley/jinsb-repo/master/repo.json | https://github.com/ByteValley/jinsb-repo | 见上游 | 1 |
