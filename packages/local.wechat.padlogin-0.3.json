@@ -1,0 +1,29 @@
+{
+ "id": "local.wechat.padlogin",
+ "name": "微信 iPad 登录 · WeChat Pad Login",
+ "version": "0.3",
+ "author": "YY 原版，本地修改去 Duo",
+ "description": "微信 iPad 模式扫码登录伪装（纯净版，无 Duo/120 帧）。先退出登录再注入微信，出现扫码界面后用另一台已登录微信扫码。",
+ "section": "06 应用增强 · 微信",
+ "app": "com.tencent.xin",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "iPad 模式",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "model",
+   "title": "伪装机型",
+   "kind": "text",
+   "default": "iPad"
+  },
+  {
+   "key": "note",
+   "kind": "note",
+   "title": "先退出微信登录再注入；没变扫码界面把日志发回来。"
+  }
+ ],
+ "script": "// 微信 iPad 登录 0.3 精简版：只 hook DeviceInfo 类方法，去掉 isiPhone=0（疑似黑屏元凶，界面分支两头不靠）\n// 基于 cn.yy.ipadlogin（YY）修改，去 Duo。\nconst state={enabled:true};\nfunction flag(k,def){const v=pref(k);if(v===undefined||v===null)return !!def;return !(v===0||v===false||v===\"0\"||v===\"false\");}\nfunction readCfg(){state.enabled=flag(\"enabled\",true);}\nfunction install(){\n readCfg();\n if(!state.enabled){log(\"iPad精简版 开关关，不注入钩子\");return;}\n let n=0;const hits=[];\n const A=(s,v)=>{try{if(always(\"+DeviceInfo\",s,v)){n++;hits.push(s+\"=\"+v);}}catch(e){}};\n A(\"isiPad\",1); A(\"isiPadUniversal\",1); A(\"isBakDeviceOrPad\",1);\n try{if(hook(\"+DeviceInfo\",\"deviceXml\",(s,o)=>{const x=o();return typeof x===\"string\"?x.replace(/iPhone/g,\"iPad\"):x;})){n++;hits.push(\"deviceXml\");}}catch(e){}\n log(\"iPad精简版 命中 \"+n+\": \"+hits.join(\", \"));\n}\nonPrefs(()=>readCfg());\ninstall();\n"
+}
