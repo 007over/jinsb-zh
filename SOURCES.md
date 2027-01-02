@@ -1,6 +1,6 @@
 # 上游源清单
 
-同步日期：2027-01-02（08:44 上游盯梢同步：新增 2、更新 3；未收录 5 个阿拉伯语/诊断/WIP 包，见 CATALOG）。收录数为去重后实际进入合集的插件数。
+同步日期：2027-01-02（10:14 上游盯梢同步：新增 2、更新 3，见 CATALOG）。收录数为去重后实际进入合集的插件数。
 
 | 源 | 入口 URL | 仓库 | 许可证 | 收录 |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@
 | Houdini27 Tweaks | https://raw.githubusercontent.com/jaycetheog081-ux/jinsb-tweaks/main/docs/repo.json | https://github.com/jaycetheog081-ux/jinsb-tweaks | 无许可证 | 45 |
 | jond-ie | https://jond-ie.github.io/jinsb-repo | https://github.com/jond-ie/jinsb-repo | GPL-3.0 | 15 |
 | Hann Tweaks | https://raw.githubusercontent.com/hmk849/jinsb-tweaks/main/repo.json | https://github.com/hmk849/jinsb-tweaks | 无许可证 | 15 |
-| Shef Source | https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json | https://github.com/Vladekbrov/shef-source | 无许可证 | 8 |
+| Shef Source | https://raw.githubusercontent.com/Vladekbrov/shef-source/main/repo.json | https://github.com/Vladekbrov/shef-source | 无许可证 | 9 |
 | Aoiw | https://raw.githubusercontent.com/AoiwWSG/aoiw-jinsb-source/main/repo.json | https://github.com/AoiwWSG/aoiw-jinsb-source | AGPL-3.0 | 5 |
 | YV5B0 Repo | https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json | https://github.com/DamiienL/YV5B0Repo | GPL-3.0 | 13 |
 | mattisklein · JinSB | https://raw.githubusercontent.com/mattisklein/jinsb-source/main/repo.json | https://github.com/mattisklein/jinsb-source | 无许可证 | 5 |
@@ -73,7 +73,7 @@
 | martinn000/jinsb-tweaks | https://raw.githubusercontent.com/martinn000/jinsb-tweaks/main/repo.json | https://github.com/martinn000/jinsb-tweaks | 见上游 | 8 |
 | DjiN18/jinsb-source | https://raw.githubusercontent.com/DjiN18/jinsb-source/main/repo.json | https://github.com/DjiN18/jinsb-source | 见上游 | 1 |
 | mingzi88066/jinsb-source | https://raw.githubusercontent.com/mingzi88066/jinsb-source/main/docs/repo.json | https://github.com/mingzi88066/jinsb-source | 见上游 | 23 |
-| abs571/jinsb-source | https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json | https://github.com/abs571/jinsb-source | 见上游 | 6 |
+| abs571/jinsb-source | https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json | https://github.com/abs571/jinsb-source | 见上游 | 7 |
 | baban-bomzh/my-jinsb-source | https://raw.githubusercontent.com/baban-bomzh/my-jinsb-source/main/stable.json | https://github.com/baban-bomzh/my-jinsb-source | 见上游 | 1 |
 | stephendaddario/jinsb-tweaks | https://raw.githubusercontent.com/stephendaddario/jinsb-tweaks/main/repo.json | https://github.com/stephendaddario/jinsb-tweaks | 见上游 | 10 |
 | smashz | https://smashz.github.io/tweaks/repo.json | https://smashz.github.io/tweaks/repo.json | 见上游 | 1 |
