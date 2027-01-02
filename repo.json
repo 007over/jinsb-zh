@@ -277,12 +277,12 @@
   {
    "id": "com.yaryk007.dynamicpeninsula",
    "name": "灵动岛 · 动态半岛 · Dynamic Peninsula",
-   "version": "2.4.0-zh1",
+   "version": "2.5.0-zh1",
    "author": "qwenwork（Yaryk007 移植）· 007over汉化",
-   "description": "Beta：音乐、通话、计时器、通知、手电筒等活动环绕灵动岛或刘海显示；自动测量开孔并绕开它，开孔较小时可留出按钮位置、同时显示三个活动；刘海机型也能显示应用的实时活动。移植自 qwenwork 的 DynamicPeninsula。\n⚠️注意：Beta 版，脚本已贴 192KB 驻留上限（约 192k 字符），个别机型可能不常驻；需要开启「关闭 jinsb 后继续运行」。歌词功能开启后会把歌名与歌手发送到 music.163.com 查询歌词，不需要可保持关闭。\n同类：与灵动岛 Dynamic Island、刘海灵动岛 Cove 等同类，多选一，勿同时启用。\n更新：2.4.0 新增应用实时活动显示、只显示应用与 iOS 推送内容、时钟与状态图标让位、半岛自有音量滑杆（替代原音量条开关）；界面语言默认中文。\n关键词：动态半岛 dynamicpeninsula 灵动岛 歌词 通知 实时活动",
+   "description": "Beta：音乐、通话、计时器、通知、手电筒等活动环绕灵动岛或刘海显示；自动测量开孔并绕开它，开孔较小时可留出按钮位置、同时显示三个活动；刘海机型也能显示应用的实时活动。移植自 qwenwork 的 DynamicPeninsula。\n⚠️注意：Beta 版，脚本约 196k 字节，已超 192KB 驻留上限，可能不常驻（关闭 jinsb 后可能停止）；需要开启「关闭 jinsb 后继续运行」。歌词功能开启后会把歌名与歌手发送到 music.163.com 查询歌词，不需要可保持关闭。\n同类：与灵动岛 Dynamic Island、刘海灵动岛 Cove 等同类，多选一，勿同时启用。\n更新：2.5.0 作者内部更新（设置项不变）；界面语言默认 Chinese（中文）。\n关键词：动态半岛 dynamicpeninsula 灵动岛 歌词 通知 实时活动",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/com.yaryk007.dynamicpeninsula-2.4.0-zh1.json?v=1ddcb809",
-   "sha256": "1ddcb809868a9262426db8d846846261a0c088358929852aceae298a038c63b2",
+   "file": "packages/com.yaryk007.dynamicpeninsula-2.5.0-zh1.json?v=7148cd7f",
+   "sha256": "7148cd7fae2af4ffc561f617f3d7d188687744fcc6343e518370d4c29a1e5e50",
    "icon": "icons/com.yaryk007.dynamicpeninsula.png"
   },
   {
@@ -521,12 +521,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词 · Island Lyrics",
-   "version": "0.116.0",
+   "version": "0.117.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词：歌词显示在灵动岛，外圈进度、液态玻璃、歌词与外圈颜色可调。QQ 音乐歌词需配合「QQ音乐歌词源」注入 QQ 音乐。\n⚠️注意：脚本约 183k，接近 192KB 驻留上限；含封面探测诊断\n与 F1Z 版灵动岛歌词同类，二选一，勿同时启用\n更新：0.116.0 紧急回滚：0.115 调用可选封面接口后一播放就重启，本版完整恢复 0.113 稳定脚本，移除可选封面接口调用。\n关键词：灵动岛 歌词 lyrics 音乐 island",
+   "description": "系统级灵动岛歌词：歌词显示在灵动岛，外圈进度、液态玻璃、歌词与外圈颜色可调。QQ 音乐歌词需配合「QQ音乐歌词源」注入 QQ 音乐。\n⚠️注意：脚本约 180k，接近 192KB 驻留上限；封面主色改用网络封面源，会把当前歌名、歌手与专辑发送到 music.163.com（网易云公开搜索接口）查询封面，可能匹配到不同专辑版本，网络不可用时回退旧宿主封面颜色。\n与 F1Z 版灵动岛歌词同类，二选一，勿同时启用\n更新：0.117.0 改用网易云公开搜索接口取封面计算主色，不再调用会崩溃的私有系统封面接口。\n关键词：灵动岛 歌词 lyrics 音乐 island",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/my.source.islandlyrics-0.116.0.json?v=c587af8b",
-   "sha256": "c587af8bb66f0ef9bf1d0702b9ade97894d2f29d509d091bcc28df11868ba314",
+   "file": "packages/my.source.islandlyrics-0.117.0.json?v=52f3a4b4",
+   "sha256": "52f3a4b4298858b26450e17047dd083c282b4939d2c2e644b57e748e871e2b0e",
    "icon": "icons/my.source.islandlyrics.png"
   },
   {
@@ -723,12 +723,12 @@
   {
    "id": "dev.nezumi.podshud",
    "name": "状态栏 AirPods 电量 · PodsHUD",
-   "version": "0.1.28-zh1",
+   "version": "0.1.30-zh1",
    "author": "nezumi0627 · 007over汉化",
-   "description": "状态栏电池下方显示 AirPods 电量，点按看左/右/充电盒；AirPods 未连接时隐藏。\n更新：0.1.28 改为每条状态栏常驻显示，显隐交由系统处理，修复闪烁与位置问题。\n关键词：AirPods 电量 状态栏 PodsHUD 耳机",
+   "description": "状态栏电池下方显示 AirPods 电量，点按看左/右/充电盒；AirPods 未连接时隐藏。\n更新：0.1.30 跳过 0.1.29：改用 BatteryCenter 读取 AirPods/充电盒电量并保留蓝牙回退，状态栏显隐交由系统原生处理，修复闪烁与残留标签问题。\n关键词：AirPods 电量 状态栏 PodsHUD 耳机",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/dev.nezumi.podshud-0.1.28-zh1.json?v=7ffb0a2f",
-   "sha256": "7ffb0a2f21a720a59192cd09c0ec4cf99ec9128795065f69a07c25fe897c2669",
+   "file": "packages/dev.nezumi.podshud-0.1.30-zh1.json?v=6315e7fb",
+   "sha256": "6315e7fbef620aa0c5b6590b4340e3226b02bb5042b329c9651d7f84268433d2",
    "icon": "icons/dev.nezumi.podshud.png"
   },
   {
@@ -855,13 +855,13 @@
   {
    "id": "com.manboy.jinsb.clocknethud",
    "name": "状态栏时钟 · 左上角时钟网速",
-   "version": "1.0.0",
+   "version": "1.0.3",
    "author": "manboy",
-   "description": "iPhone 左上角显示到秒的时间、日期、星期、农历和实时上下行网速。\n⚠️注意：启用时请关闭 jinsb 内置的 2nd 与 NetHUD，避免重复显示；默认位置按 iPhone 13 刘海屏调的，其他机型用宽度和偏移微调。\n同类「状态栏时钟/网速」与 2nd Plus、NetHUD 类勿同时启用\n关键词：状态栏 时钟 网速 农历 左上角 clocknethud",
+   "description": "iPhone 左上角显示到秒的时间、日期、星期、农历和实时上下行网速。\n⚠️注意：启用时请关闭 jinsb 内置的 2nd 与 NetHUD，避免重复显示；默认位置按 iPhone 13 刘海屏调的，其他机型用宽度和偏移微调。\n同类「状态栏时钟/网速」与 2nd Plus、NetHUD 类勿同时启用\n更新：1.0.3 日期/星期/农历合并为一行（星期改「周X」、农历去掉前缀），默认外观改为无底跟随状态栏，新增 setAlpha 钩子防系统时钟闪现并每秒巡查隐藏。\n关键词：状态栏 时钟 网速 农历 左上角 clocknethud",
    "section": "01 状态栏与灵动岛",
    "only": "bar",
-   "file": "packages/com.manboy.jinsb.clocknethud-1.0.0.json?v=cbf8669b",
-   "sha256": "cbf8669b09ed6582275bf5fd419610906b3543867aa886187404c13a37a69ac9",
+   "file": "packages/com.manboy.jinsb.clocknethud-1.0.3.json?v=700bd970",
+   "sha256": "700bd9702bac5bd2c3412e3463d91c1797b0ce31adace2c2fc8448124d6799fe",
    "icon": "icons/com.manboy.jinsb.clocknethud.png"
   },
   {
@@ -1734,12 +1734,12 @@
   {
    "id": "io.github.flori201.videohintergrund",
    "name": "动态壁纸 · 视频壁纸 · Video Hintergrund",
-   "version": "0.3.1-zh1",
+   "version": "0.4-zh1",
    "author": "Flori201 · 007over汉化",
-   "description": "视频静音循环作主屏幕与锁屏背景：可从照片、文件、Mixkit、Apple 航拍或自填链接选源，打开应用或熄屏时自动暂停，始终无声。\n⚠️注意：选在线视频/预览图时会联网下载（Mixkit、Apple 或你填的地址；填 GitHub 仓库地址会查 GitHub 接口列视频），Apple 航拍很大建议 Wi-Fi 下载；选好的视频复制一份存本机。选择窗口与下载需在 jinsb 打开「关闭 jinsb 后继续运行」。\n同类「动态/视频壁纸」与 VideoWallpaper 等勿同时启用\n关键词：视频壁纸 动态壁纸 锁屏 主屏幕 背景 循环 videohintergrund",
+   "description": "视频静音循环作主屏幕与锁屏背景：可从照片、文件、动漫（Pixabay）、Mixkit、Apple 航拍或自填链接选源，打开应用或熄屏时自动暂停，始终无声；可选柔和过渡让循环无接缝。\n⚠️注意：选在线视频/预览图时会联网下载（api.github.com、assets.mixkit.co、cdn.pixabay.com、sylvan.apple.com 或你填的地址；填 GitHub 仓库地址会查 GitHub 接口列视频），Apple 航拍很大建议 Wi-Fi 下载；选好的视频复制一份存本机。选择窗口与下载需在 jinsb 打开「关闭 jinsb 后继续运行」。\n同类「动态/视频壁纸」与 VideoWallpaper 等勿同时启用\n更新：0.4 新增来源选择（我的视频/动漫/Mixkit/Apple）与柔和过渡，新增 Pixabay 动漫视频源，Mixkit 增加 1080p。\n关键词：视频壁纸 动态壁纸 锁屏 主屏幕 背景 循环 动漫 Pixabay videohintergrund",
    "section": "02 锁屏与通知",
-   "file": "packages/io.github.flori201.videohintergrund-0.3.1-zh1.json?v=9242fdcd",
-   "sha256": "9242fdcd210c7b6c14c9fd0d8e80ad30308a9ace8fc095be375ff692413caa12",
+   "file": "packages/io.github.flori201.videohintergrund-0.4-zh1.json?v=0e8657c9",
+   "sha256": "0e8657c9aee6422b4a9b340280e0e287ebb499536a315288b374246137710328",
    "icon": "icons/io.github.flori201.videohintergrund.png"
   },
   {
@@ -1886,6 +1886,18 @@
    "icon": "icons/com.colin.widgettintlock.png"
   },
   {
+   "id": "local.ibrahim.standby-unplugged",
+   "name": "待机显示 · 不插电待机 · StandBy Unplugged",
+   "version": "0.1.3-zh1",
+   "author": "Ibrahim · 007over汉化",
+   "description": "不插充电器也能进入原生待机显示（StandBy）：锁屏后横放静置即可，低电量模式下可恢复原本的充电要求。\n⚠️注意：作者称面向 iOS 27.0–27.2.1，已在 iPhone 16 Pro / 27.0.1 与 iPhone 18 Pro Max / 27.2 确认可用，其余组合未验证；原包 only:bar 标记。\n关键词：待机显示 StandBy 不插电 锁屏 standby",
+   "section": "02 锁屏与通知",
+   "file": "packages/local.ibrahim.standby-unplugged-0.1.3-zh1.json?v=fce4a17e",
+   "sha256": "fce4a17e1de6ef8c0d71412ad149875bf231a40bbdedfedfb581897606166f50",
+   "icon": "icons/local.ibrahim.standby-unplugged.png",
+   "only": "bar"
+  },
+  {
    "id": "dev.licht.noface",
    "name": "手表解锁防误开 · NoFace",
    "version": "0.1.0-zh1",
@@ -2021,12 +2033,12 @@
   {
    "id": "com.workbuddy.notifyglow",
    "name": "通知呼吸灯 · NotifyGlow",
-   "version": "1.9",
+   "version": "2.0",
    "author": "WorkBuddy",
-   "description": "锁屏来通知时在状态栏电量一行亮起橙色呼吸小圆点（或圆角 App 图标），面容 ID 未通过、停在锁屏界面时即可看到，解锁后自动隐藏。\n与灵动岛通知增强 Lagoon Plus 的横幅小圆点同源，勿同时启用\n更新：1.9 锁屏判定改用 SBLockScreenManager 与 SBCoverSheetPresentationManager，呼吸点直接加进锁屏界面并持续置顶、随锁屏上滑移动，面容 ID 未通过时即可显示，解锁自动隐藏。\n关键词：通知 呼吸灯 锁屏 圆点 notifyglow",
+   "description": "锁屏来通知时在状态栏电量一行亮起橙色呼吸小圆点（录音小点样式，无外圈填充；或圆角 App 图标），面容 ID 未通过、停在锁屏界面时即可看到，解锁后自动隐藏。\n与灵动岛通知增强 Lagoon Plus 的横幅小圆点同源，勿同时启用\n更新：2.0 测试开关改为模拟「熄屏时来通知」：打开后挂起一条模拟通知，锁屏熄屏再点亮锁屏时按真实流程显示在锁屏界面，不再解锁强制预览；测完关掉再打开可重测。\n关键词：通知 呼吸灯 锁屏 圆点 notifyglow",
    "section": "02 锁屏与通知",
-   "file": "packages/com.workbuddy.notifyglow-1.9.json?v=df6187dd",
-   "sha256": "df6187dd3059e53c735245b966d6beaec390d62a3bd4cb999c8ddbfd5b531990",
+   "file": "packages/com.workbuddy.notifyglow-2.0.json?v=5016d50e",
+   "sha256": "5016d50ebf823276b933f0ad5d833b8b2bf6c916cde1be008b91d3c83d5fd174",
    "icon": "icons/com.workbuddy.notifyglow.png"
   },
   {
@@ -2661,23 +2673,23 @@
   {
    "id": "com.tiendz2k.passcode.orig",
    "name": "锁屏粒子特效 · 原版 · Hiệu ứng màn hình khoá",
-   "version": "3.6-zh1",
+   "version": "3.7-zh1",
    "author": "Tiến · 007over汉化",
-   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️原版：脚本约 262k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；与精简版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.6 新增启用开关，特效引擎更新，移除手动导入特效与主题数据项；脚本超 192KB，分原版与精简版并列。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k",
+   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️原版：脚本约 263k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；与精简版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k",
    "section": "02 锁屏与通知",
-   "file": "packages/com.tiendz2k.passcode.orig-3.6-zh1.json?v=245a46c0",
-   "sha256": "245a46c08e58b2d03059749de590a3b827f27fb8742b3f64a3abaeb870c25095",
+   "file": "packages/com.tiendz2k.passcode.orig-3.7-zh1.json?v=e1ac4d87",
+   "sha256": "e1ac4d87493157b02f88bef8666a535ca4ddf8e9352e2a3f54ca4b7b694c9d61",
    "icon": "icons/com.tiendz2k.passcode.png"
   },
   {
    "id": "com.tiendz2k.passcode",
    "name": "锁屏粒子特效 · 精简版 · Hiệu ứng màn hình khoá",
-   "version": "3.6-zh1",
+   "version": "3.7-zh1",
    "author": "Tiến · 007over汉化",
-   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 168k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.6 新增启用开关，特效引擎更新，移除手动导入特效与主题数据项；脚本超 192KB，分原版与精简版并列。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k",
+   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 169k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k",
    "section": "02 锁屏与通知",
-   "file": "packages/com.tiendz2k.passcode-3.6-zh1.json?v=3e752db7",
-   "sha256": "3e752db79b61b5ffc00f7b179f5cd0545c20516b51ff2703a7eeaa1139b6bd16",
+   "file": "packages/com.tiendz2k.passcode-3.7-zh1.json?v=289b9d05",
+   "sha256": "289b9d05dba59593447f3a2895ff2d1496e5bc5de31612d37ff314649707db88",
    "icon": "icons/com.tiendz2k.passcode.png"
   },
   {
@@ -3311,12 +3323,12 @@
   {
    "id": "com.tiendz2k.icontheme",
    "name": "图标主题 · Theme biểu tượng",
-   "version": "1.2-zh1",
+   "version": "1.3-zh1",
    "author": "Tiến · 007over汉化",
-   "description": "SnowBoard/Anemone（IconBundles）图标主题：把主题文件夹放进「文件 → 我的 iPhone → jinsb → Themes」并在此填主题名，或直接在 jinsb「插件 → 主题」里选（最标准）。\n⚠️注意：不要与 jinsb 内置主题选择同时开启\n同类「图标主题」与 SnowBoard 二选一\n更新：1.2 新增启用开关，移除主题路径高级项。\n关键词：图标主题 snowboard 主题 tiendz2k",
+   "description": "SnowBoard/Anemone（IconBundles）图标主题：把主题文件夹放进「文件 → 我的 iPhone → jinsb → Themes」并在此填主题名（留空自动取第一个找到的主题），或直接在 jinsb「插件 → 主题」里选（最标准）。\n⚠️注意：不要与 jinsb 内置主题选择同时开启\n同类「图标主题」与 SnowBoard 二选一\n更新：1.3 主题名留空自动取第一个找到的主题，主题文件夹名可带或不带 .theme 后缀，搜索路径扩大到 Documents/Library/Themes 等多处。\n关键词：图标主题 snowboard 主题 tiendz2k",
    "section": "03 主屏幕",
-   "file": "packages/com.tiendz2k.icontheme-1.2-zh1.json?v=dd1ba521",
-   "sha256": "dd1ba521115b1cd49820bddabf00afdd168118b60c3a6f0385261d73cebf45f1",
+   "file": "packages/com.tiendz2k.icontheme-1.3-zh1.json?v=93e9e726",
+   "sha256": "93e9e726bf173356f319076688702ff3ea28860c16f74812dd15c611079fab20",
    "icon": "icons/com.tiendz2k.icontheme.png"
   },
   {
@@ -3484,6 +3496,17 @@
    "file": "packages/com.diditweaks.iconcornerradius-1.0-zh1.json?v=f78e04c9",
    "sha256": "f78e04c904c6fbe761123eed696bca9c91d108581ea34f03d56f8c9ae819b95e",
    "icon": "icons/com.diditweaks.iconcornerradius.png"
+  },
+  {
+   "id": "com.custom.icons18",
+   "name": "图标圆角 · iOS 18 圆角图标 · Icons18",
+   "version": "1.0-zh1",
+   "author": "Custom · 007over汉化",
+   "description": "给应用图标恢复 iOS 18 的圆角，并裁掉边缘的玻璃亮线；可选 iOS 18 圆角、近方形、圆形或自定义圆角，图标图案本身不变，关闭后全部恢复。\n⚠️实验性：作者明示 Deneysel（实验性）；不碰小组件、文件夹图标与透明玻璃图标，打开应用时图标可能短暂露出原本形状。\n同类「图标形状/圆角」多选一，勿同时启用\n关键词：图标 圆角 iOS 18 玻璃亮线 主屏幕 icons18",
+   "section": "03 主屏幕",
+   "file": "packages/com.custom.icons18-1.0-zh1.json?v=1015cc30",
+   "sha256": "1015cc3081528527d73e72f876fd710f76cf3095eaeee6af5d47aa5a12c0651f",
+   "icon": "icons/com.custom.icons18.png"
   },
   {
    "id": "com.user.icon18",
@@ -4304,12 +4327,12 @@
   {
    "id": "com.tiendz2k.snow.orig",
    "name": "桌面粒子特效 · 原版 · Hiệu ứng màn hình chính",
-   "version": "2.6-zh1",
+   "version": "2.7-zh1",
    "author": "Tiến · 007over汉化",
-   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️原版：脚本约 255k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；与精简版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.6 新增启用开关，特效引擎更新，移除手动导入特效项；脚本超 192KB，分原版与精简版并列。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k",
+   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️原版：脚本约 256k，超 192KB 驻留上限，不能驻留（关闭 jinsb 即停止），画质原样；与精简版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k",
    "section": "03 主屏幕",
-   "file": "packages/com.tiendz2k.snow.orig-2.6-zh1.json?v=776df9c3",
-   "sha256": "776df9c352e5a8f2bb30cdf9d4bbc5aa2f0ffe3a3afaa776c29dc2e0b45c3179",
+   "file": "packages/com.tiendz2k.snow.orig-2.7-zh1.json?v=e2776db1",
+   "sha256": "e2776db1084c37ffc46afaf31a0ba742fd20764cd7102b7a337862a55d477b28",
    "icon": "icons/com.tiendz2k.snow.png"
   },
   {
@@ -4326,12 +4349,12 @@
   {
    "id": "com.tiendz2k.snow",
    "name": "桌面粒子特效 · 精简版 · Hiệu ứng màn hình chính",
-   "version": "2.6-zh1",
+   "version": "2.7-zh1",
    "author": "Tiến · 007over汉化",
-   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 161k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.6 新增启用开关，特效引擎更新，移除手动导入特效项；脚本超 192KB，分原版与精简版并列。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k",
+   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 162k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k",
    "section": "03 主屏幕",
-   "file": "packages/com.tiendz2k.snow-2.6-zh1.json?v=91e98dc0",
-   "sha256": "91e98dc05f80501d685dafc1168f1757b645e6fe0b0104015fe603bab43b0677",
+   "file": "packages/com.tiendz2k.snow-2.7-zh1.json?v=76f33cfb",
+   "sha256": "76f33cfb8425e52ec41d952bc5ad3eb81d685ba53d61ba7df8a80315ec3a6181",
    "icon": "icons/com.tiendz2k.snow.png"
   },
   {
@@ -4400,6 +4423,17 @@
    "file": "packages/aoiw.snowfall-1.1-zh1.json?v=ccc4267d",
    "sha256": "ccc4267d4854717420336f1f8a25a0d87208c213e584e108fadbe173b6d8dadf",
    "icon": "icons/aoiw.snowfall.png"
+  },
+  {
+   "id": "com.yuchen.snowfall",
+   "name": "桌面飘雪 · 屏幕飘雪",
+   "version": "2.4.3",
+   "author": "砲少（抖音同名）",
+   "description": "主屏、锁屏或所有界面飘雪，下落/重力两种运动模式，圆点、巨魔商店、自定义照片三种样式，数量、速度、大小可调。\n⚠️注意：自定义照片填图片直链会联网取图；雪花数量大费电，建议 200 以内。\n同类「桌面飘雪」多选一，勿同时启用\n关键词：飘雪 下雪 主屏幕 锁屏 snowfall",
+   "section": "03 主屏幕",
+   "file": "packages/com.yuchen.snowfall-2.4.3.json?v=7cea8d70",
+   "sha256": "7cea8d70a6fdab443fee4a2f975ba287dac0c8b500c05901730943889b224ad3",
+   "icon": "icons/com.yuchen.snowfall.png"
   },
   {
    "id": "local.snowrain",
@@ -5782,6 +5816,17 @@
    "icon": "icons/com.baraba.ipaddock.png"
   },
   {
+   "id": "com.overlaycast.scene",
+   "name": "悬浮窗 · 图片视频悬浮叠加 · Overlay Cast",
+   "version": "1.2-zh1",
+   "author": "operator · 007over汉化",
+   "description": "把一张图片或一段视频悬浮叠加在指定应用上方，可带声音；音量键呼出控制面板，从相册或 Files 的 jinsb/Overlay 文件夹选文件，可调宽度、不透明度、位置、圆角与镜像。\n⚠️注意：请勿用于伪造相机画面等欺骗用途；编辑模式关闭时画面不拦截触摸，开启后可拖动缩放。\n同类：与悬浮窗类相邻，功能为媒体叠加，与悬浮小窗可按需分别启用\n关键词：悬浮 叠加 图片 视频 画中画 overlaycast",
+   "section": "04 程序坞与多任务",
+   "file": "packages/com.overlaycast.scene-1.2-zh1.json?v=fcb755c6",
+   "sha256": "fcb755c65e03123f1523dbe7bb2752745cc89f6dfaa8bed14d1064509e5b84b2",
+   "icon": "icons/com.overlaycast.scene.png"
+  },
+  {
    "id": "vn.kingtuat.milkywayfix",
    "name": "悬浮窗与聊天泡泡 · MilkyWay Fix",
    "version": "0.11-zh1",
@@ -5807,12 +5852,12 @@
   {
    "id": "local.floatwindow.fan",
    "name": "悬浮窗专业版（扇形菜单二改）· Floating Window Pro Fan",
-   "version": "1.2.1",
+   "version": "1.2.2",
    "author": "hfut-szt 二改 · John Herry 原作 · 007over汉化底座 · 扇形交互参考 xiaochen 的 ArcWin",
-   "description": "基于我们 Floating Window Pro 2.9.5-zh1 的二次开发：新增角落扇形快捷菜单，从下角斜滑选应用、松手以小窗打开（最多 5 个快捷应用，「更多应用」可翻页）。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；含更新检查，会向作者仓库请求版本号；底座为 2.9.5，不含已收 3.0.0 的右侧玻璃边栏/记住窗口/半屏自适应等新功能，要扇形菜单选本包、要新功能选原版\n同类「悬浮窗口」与原版 Floating Window Pro、冷冷分屏、ArcWin、MilkyWay 勿同时启用，切换后注销重新注入\n更新：1.2.1 小窗左上角新增红/黄/绿点（关闭/收成左侧图标/最大化或还原），减少切换 App 时小窗闪黑。\n关键词：悬浮窗 扇形菜单 小窗 floating window fan",
+   "description": "基于我们 Floating Window Pro 2.9.5-zh1 的二次开发：新增角落扇形快捷菜单，从下角斜滑选应用、松手以小窗打开（最多 5 个快捷应用，「更多应用」可翻页）。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；含更新检查，会向作者仓库请求版本号；底座为 2.9.5，不含已收 3.0.0 的右侧玻璃边栏/记住窗口/半屏自适应等新功能，要扇形菜单选本包、要新功能选原版\n同类「悬浮窗口」与原版 Floating Window Pro、冷冷分屏、ArcWin、MilkyWay 勿同时启用，切换后注销重新注入\n更新：1.2.2 小窗左上角绿点改为把 App 打开到系统前台（不再是最大化/还原），红点关闭、黄点收成左侧图标不变；减少切换 App 时小窗闪黑。\n关键词：悬浮窗 扇形菜单 小窗 floating window fan",
    "section": "04 程序坞与多任务",
-   "file": "packages/local.floatwindow.fan-1.2.1.json?v=bf9a0acd",
-   "sha256": "bf9a0acdacad7c98af2d8d38efa729ba25365c5fe50fd0657e1daa521ee77e4f",
+   "file": "packages/local.floatwindow.fan-1.2.2.json?v=7a7c7691",
+   "sha256": "7a7c76913a320cbf52df99fe6cdc0a7e360131a1e691c46c88f9e04b04b18873",
    "icon": "icons/local.floatwindow.fan.png"
   },
   {
@@ -6007,12 +6052,12 @@
   {
    "id": "com.yv5b0.dockduo",
    "name": "程序坞布局 · 侧边程序坞 · DockDuo",
-   "version": "0.3-zh1",
+   "version": "0.6-zh1",
    "author": "YV5B0 · 007over汉化",
-   "description": "像 iPhone Duo 那样把 Dock 竖放到屏幕左侧或右侧，上方带状态环（电量/Wi-Fi/5G 与信号点），主屏幕网格会自动收紧给它让位；普通机型可用。\n⚠️实验性：作者标注 Beta，注销（Respring）可恢复原样。\n同类「侧边程序坞」与 SideDock、Dock Edge 等二选一；勿与 iPad Dock、Dock5、ArcDock、Atria、DuoBar 同时启用\n关键词：dock 侧边 竖排 程序坞 duo 状态环 dockduo",
+   "description": "像 iPhone Duo 那样把 Dock 竖放到屏幕左侧或右侧，上方带状态环（电量/Wi-Fi/5G 与信号点），下方可加圆形搜索按钮，主屏幕网格会自动收紧给它让位；普通机型可用。\n⚠️实验性：作者标注 Beta，注销（Respring）可恢复原样。开五应用后想回到四个，需先移走一个应用。\n同类「侧边程序坞」与 SideDock、Dock Edge 等二选一；勿与 iPad Dock、Dock5、ArcDock、Atria、DuoBar 同时启用\n更新：0.6 新增 Dock 五应用、圆形搜索按钮、应用图标大小与图标位置（顶部/居中/底部）设置。\n关键词：dock 侧边 竖排 程序坞 duo 状态环 五应用 搜索 dockduo",
    "section": "04 程序坞与多任务",
-   "file": "packages/com.yv5b0.dockduo-0.3-zh1.json?v=ef14376a",
-   "sha256": "ef14376a702265647316b374c02713ee4700f004b5af65df054de36e900b0d44",
+   "file": "packages/com.yv5b0.dockduo-0.6-zh1.json?v=9a706402",
+   "sha256": "9a70640283c5bc526080f0963785e1cab1d98bbadaddf5e8f2f02bdb08cc6681",
    "icon": "icons/com.yv5b0.dockduo.png"
   },
   {
@@ -7615,6 +7660,332 @@
    "icon": "icons/com.ajie.cask3.amap.png"
   },
   {
+   "id": "my.source.wechatswipeback",
+   "name": "左滑返回",
+   "version": "1.3",
+   "author": "QQ127",
+   "description": "独立插件：从屏幕右边缘向左滑、左边缘向右滑都能返回上一页（直接 pop）。朋友圈右边缘带透明窄条，避免被微信自己的手势抢走。\n关键词：透明 手势 gesture 微信 应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/my.source.wechatswipeback-1.3.json?v=47806718",
+   "sha256": "47806718afc98a754166894134eac9c3ac1f271b78ac801a7a61de14f4e9240a",
+   "icon": "icons/my.source.wechatswipeback.png"
+  },
+  {
+   "id": "local.wechat.padlogin",
+   "name": "微信 iPad 登录 · WeChat Pad Login",
+   "version": "0.3",
+   "author": "YY 原版，本地修改去 Duo",
+   "description": "微信 iPad 模式扫码登录伪装（纯净版，无 Duo/120 帧）。先退出登录再注入微信，出现扫码界面后用另一台已登录微信扫码。\n⚠️注意：设备伪装有封号风险，建议先用小号试\n与微信 iPad 登录（YY 版）同类，二选一\n关键词：微信 ipad 登录 扫码 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/local.wechat.padlogin-0.3.json?v=377aa46c",
+   "sha256": "377aa46ca03ccd913ebffb73e6ab2a73832cdd1f0e4a93341803bc2f1ed53cb2",
+   "app": "com.tencent.xin",
+   "icon": "icons/local.wechat.padlogin.png"
+  },
+  {
+   "id": "cn.yy.ipadlogin",
+   "name": "微信 iPad 登录+Duo120帧",
+   "version": "3.1",
+   "author": "YY",
+   "description": "微信 iPad 模式扫码登录伪装。\n⚠️注意\n同类「120Hz 高刷」8 选 1，勿同时启用\n关键词：隐私 应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/cn.yy.ipadlogin-3.1.json?v=aa6a88ad",
+   "sha256": "aa6a88ada0ec2218dbbc183382daf8bc60400014b5e029456248853932609b61",
+   "icon": "icons/cn.yy.ipadlogin.png"
+  },
+  {
+   "id": "com.hejingang9.wechatlite",
+   "name": "微信净化 · 微信助手测试版 · WeChat Lite",
+   "version": "0.9",
+   "author": "MilkyWay Plus",
+   "description": "微信广告过滤与界面精简：朋友圈、视频号硬广告、小程序、公众号、搜索推荐及发现页入口逐项开关，所有开关默认关闭。\n⚠️实验性：作者标注测试版，请逐项开启测试；改选项后完全退出微信并重新注入\n与微信增强 Lite、微信净化精简版等微信去广告插件勿同时启用\n关键词：微信 去广告 净化 朋友圈 视频号 公众号 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.hejingang9.wechatlite-0.9.json?v=e97cd6a0",
+   "sha256": "e97cd6a05a72e7301816d2e74dd48e9745d872cdef3e9d97946bf960c7718c09",
+   "icon": "icons/com.hejingang9.wechatlite.png",
+   "app": "com.tencent.xin"
+  },
+  {
+   "id": "com.qimiao.wcrefine.lite",
+   "name": "微信净化精简版 · WCRefine Lite",
+   "version": "0.2.3-zh1",
+   "author": "君临 · 007over汉化",
+   "description": "WCRefine 轻量版：微信防撤回、朋友圈/小程序/视频号去广告、头像圆角。\n关键词：去广告 广告 防撤回 撤回 清理 应用增强 wechat 视频 video",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.qimiao.wcrefine.lite-0.2.3-zh1.json?v=3798ff5d",
+   "sha256": "3798ff5d6348327a4b5340d5f7e3609275ba6d937e94ab429580f01b5772bc5f",
+   "icon": "icons/com.qimiao.wcrefine.lite.png"
+  },
+  {
+   "id": "my.source.wechathelper",
+   "name": "微信助手",
+   "version": "3.0",
+   "author": "QQ127",
+   "description": "微信（com.tencent.xin）的 jinsb 注入插件：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情。滑动返回已拆为独立插件「左滑返回」。\n关键词：手势 gesture 剪贴板 应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/my.source.wechathelper-3.0.json?v=175e0efd",
+   "sha256": "175e0efd3db05af850ef054b1967d79443c24af58db875177def61899b17ef73",
+   "icon": "icons/my.source.wechathelper.png"
+  },
+  {
+   "id": "com.abox.wechatadblocker",
+   "name": "微信去广告 (WeChat Ad Blocker)",
+   "version": "1.1.8",
+   "author": "abox.plus、cz2028",
+   "description": "微信公众号、朋友圈、视频号与开屏广告拦截。\n关键词：净化 清理 锁屏 lockscreen 应用增强 视频 video",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.abox.wechatadblocker-1.1.8.json?v=18d2bc7a",
+   "sha256": "18d2bc7ae934c0507187d9c8715e70a2927bb154bcbf41202a05a21b7f15e53a",
+   "icon": "icons/com.abox.wechatadblocker.png"
+  },
+  {
+   "id": "com.jq.wechatstep",
+   "name": "微信增强",
+   "version": "3.4.36-zh1",
+   "author": "JQ · 007over汉化",
+   "description": "步数、朋友圈转发、语音转发\n⚠️注意\n更新：升至 3.4.36-zh1。\n关键词：应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.jq.wechatstep-3.4.36-zh1.json?v=4ae30c3a",
+   "sha256": "4ae30c3aed4d67148cfc514c7493a644f0fc58193af24a0168ffb1fbb91026c4",
+   "app": "com.tencent.xin",
+   "icon": "icons/com.jq.wechatstep.png"
+  },
+  {
+   "id": "com.boshao.wechatlite",
+   "name": "微信增强 Lite",
+   "version": "1.0",
+   "author": "boshao1996",
+   "description": "防撤回（聊天内红字时间提示，点击跳转）+全局头像圆角+去广告（朋友圈/小程序/视频号）默认开；头像下方时间默认关。\n更新：同版号 1.0 内容变化。\n关键词：去广告 广告 净化 防撤回 撤回 应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.boshao.wechatlite-1.0.json?v=8faba7a0",
+   "sha256": "8faba7a0e44a82412ce6c81b4b08b1154e6d52fe1896ede63c97246189b25838",
+   "app": "com.tencent.xin",
+   "icon": "icons/com.boshao.wechatlite.png"
+  },
+  {
+   "id": "com.34306.wechat-lite",
+   "name": "微信增强精简版 · WeChat Lite",
+   "version": "1.0-zh1",
+   "author": "WeChat Lite（钩点来自开源 WCDuoStyle / DKWechatHelper） · 007over汉化",
+   "description": "微信增强精简版（jinsb JS 版）：液态玻璃 Duo 样式、大标题导航栏、Duo 样式搜索；消息防撤回是实验功能，默认关，8.0.81 里有没有这个方法还没确认。未在真机验证。\n⚠️实验性\n关键词：去广告 广告 净化 防撤回 撤回 实验 应用增强",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.34306.wechat-lite-1.0-zh1.json?v=7c2031d6",
+   "sha256": "7c2031d69a968b73adab0787b79c1aa4717be4b8f32bd56f544afe52acce89c7",
+   "icon": "icons/com.34306.wechat-lite.png"
+  },
+  {
+   "id": "com.luna.wechathelper",
+   "name": "微信小助手 · Luna版",
+   "version": "0.1.0",
+   "author": "Luna",
+   "description": "微信消息防撤回（第一版）：注入微信后在应用页开启，日志会写明挂上了哪个入口。\n⚠️实验性：目标适配微信 iOS 8.0.81，未真机验证；自己撤回的消息也会被拦。防撤回同类勿同时启用多个。\n关键词：微信 防撤回 Luna",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.luna.wechathelper-0.1.0.json?v=44734729",
+   "sha256": "44734729ca2571935d2b19f2c86c0c04ebdfa59fb0422d1ec534d292c2bdb3c4",
+   "icon": "icons/com.luna.wechathelper.png"
+  },
+  {
+   "id": "com.laoda.wechathelper",
+   "name": "微信常用功能",
+   "version": "1.3",
+   "author": "神话",
+   "description": "微信密友隐藏、消息防撤回与发现页净化。\n关键词：去广告 广告 净化 防撤回 撤回 隐藏 hide 隐私 应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.laoda.wechathelper-1.3.json?v=9a2d4a27",
+   "sha256": "9a2d4a271d0bcad542f6edfa7f8bb472c3439a67a6b02f8b60768de423783758",
+   "icon": "icons/com.laoda.wechathelper.png"
+  },
+  {
+   "id": "cn.cat.wxtts",
+   "name": "微信文字转语音 · WeChat TTS",
+   "version": "0.36",
+   "author": "cat",
+   "description": "把选中或输入的文字用 Fish Audio 合成语音，可试听、确认后发送；需自备接口地址与密钥。\n⚠️注意：文字会发送给所填语音接口，密钥为普通文本设置勿截图分享\n关键词：微信 语音 文字转语音 tts fish audio",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/cn.cat.wxtts-0.36.json?v=ef082756",
+   "sha256": "ef08275621b8c19e9e674de22602093db0ca1e0e7675191426d79e79bc2153a0",
+   "app": "com.tencent.xin",
+   "icon": "icons/cn.cat.wxtts.png"
+  },
+  {
+   "id": "cn.cat.wxtts.host",
+   "name": "微信语音助手 · WeChat Voice Host",
+   "version": "0.24",
+   "author": "cat",
+   "description": "配合文字转语音插件准备并核对临时语音消息，不执行发送；需保持 jinsb 运行。\n关键词：微信 语音 助手 tts host",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/cn.cat.wxtts.host-0.24.json?v=f6077580",
+   "sha256": "f6077580c1754f58e8737c29134e1ca3cc787a7036ad297c397f81b476dc3953",
+   "app": "com.tencent.xin",
+   "icon": "icons/cn.cat.wxtts.host.png"
+  },
+  {
+   "id": "com.fufu523.wcfixglassinputicon",
+   "name": "微信输入栏图标修复 · WCFixGlassInputIcon",
+   "version": "1.1",
+   "author": "huami1314 原作，JS 重写",
+   "description": "修复微信液态玻璃界面切后台回来后输入栏语音/表情/加号图标消失（原作 huami1314，微信 8.0.81 测试）。\n关键词：微信 输入栏 图标修复 玻璃",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.fufu523.wcfixglassinputicon-1.1.json?v=43b2d8bd",
+   "sha256": "43b2d8bdb278e760ee571475d876096083d1abc055279e2d9fb5c096866fe321",
+   "icon": "icons/com.fufu523.wcfixglassinputicon.png",
+   "app": "com.tencent.xin"
+  },
+  {
+   "id": "com.wangwenbo.wechat.norecall",
+   "name": "微信防撤回 · Wang Wenbo 版 · WeChat No Recall",
+   "version": "1.1-zh1",
+   "author": "Wang Wenbo · 007over汉化",
+   "description": "拦截微信撤回处理，保留被撤回的原消息。\n⚠️注意：作者注明未经实测，可能因微信版本不同失效；需在 jinsb 应用页对微信注入。\n同类：微信防撤回多选一，勿同时启用多个防撤回。\n关键词：微信 防撤回 No Recall 注入 未经实测",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.wangwenbo.wechat.norecall-1.1-zh1.json?v=562bdc9e",
+   "sha256": "562bdc9e2f59e069bb4894bcc9b491109b85de94ada33222e1fd86f3930acc31",
+   "icon": "icons/com.wangwenbo.wechat.norecall.png",
+   "app": "com.tencent.xin"
+  },
+  {
+   "id": "com.xuenuo.wechatantirevoke",
+   "name": "微信防撤回 · WeChat Anti-Revoke（雪糯版）",
+   "version": "2.0",
+   "author": "雪糯",
+   "description": "对方撤回保留原消息，自己撤回正常清除；带窗口守卫治上滑重开黑屏。每次打开微信前需在 jinsb 应用页注入。\n同类「微信防撤回」勿同时启用多个防撤回插件\n关键词：微信 防撤回 撤回 wechat antirevoke",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.xuenuo.wechatantirevoke-2.0.json?v=d437729a",
+   "sha256": "d437729a2eaecd5501230a8c83f3b43cb1f939403be1f8a432cba9fbafc29303",
+   "app": "com.tencent.xin",
+   "icon": "icons/com.xuenuo.wechatantirevoke.png"
+  },
+  {
+   "id": "cn.yy.antirevoke",
+   "name": "微信防撤回 · ★ 微信消息防撤回（带提示）",
+   "version": "3.3",
+   "author": "YY",
+   "description": "驻留版：关掉 jinsb 后仍防撤回。自己撤回开 15 秒放行窗口、重新编辑可用；对方撤回保留原消息。\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/cn.yy.antirevoke-3.3.json?v=0d58ac26",
+   "sha256": "0d58ac2674c57299d67b742d91ce826d21298078c03abe22ac4075ed9741084b",
+   "app": "com.tencent.xin",
+   "icon": "icons/cn.yy.antirevoke.png"
+  },
+  {
+   "id": "local.wechat.antirevoke.notice",
+   "name": "微信防撤回 · 带提醒版",
+   "version": "2.9",
+   "author": "custom for jinsb (after chunqing-ios & MikotoHelper)",
+   "description": "拦截对方撤回并保留原消息，聊天内灰字提示加顶部浮窗横幅提醒，可放行自己撤回。\n⚠️注意：新增扩展开关默认全关；自定义微信运动步数、突破转发/多选上限属对抗微信限制，风险自担\n同类「微信防撤回」勿同时启用多个防撤回插件\n更新：2.9 修复常驻引擎下撤回灰字未插入与正文显示「[文字]」的问题，双引擎兼容，保留 6 项默认关闭的扩展功能。\n关键词：微信 防撤回 提醒 横幅 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/local.wechat.antirevoke.notice-2.9.json?v=6b875a14",
+   "sha256": "6b875a145739efb876afda17111646d7561fc3e862c50c127aa6f76c2b527735",
+   "icon": "icons/local.wechat.antirevoke.notice.png",
+   "app": "com.tencent.xin"
+  },
+  {
+   "id": "cn.chunqing.jinsb",
+   "name": "微信防撤回 · 微信消息防撤回",
+   "version": "1.0-zh1",
+   "author": "cpdd18 · 007over汉化",
+   "description": "在微信里拦截撤回消息：对方撤回的消息仍保留在聊天中。基于纯情の助手 2.0 的防撤回实现做简化移植。\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/cn.chunqing.jinsb-1.0-zh1.json?v=e002f97e",
+   "sha256": "e002f97e6d38711b1800efc969754f6980eaadd3b684699bcd34be4c54af6c75",
+   "app": "com.tencent.xin",
+   "icon": "icons/cn.chunqing.jinsb.png"
+  },
+  {
+   "id": "com.jaxson.wx.antirecall",
+   "name": "微信防撤回 · 微信防撤回",
+   "version": "1.1.0",
+   "author": "Jaxson",
+   "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.jaxson.wx.antirecall-1.1.0.json?v=c1bb2d71",
+   "sha256": "c1bb2d71e4c08b072d8bbe89d652113351d315c82b16c645d5ed38cb3a65b38f",
+   "app": "com.tencent.xin",
+   "icon": "icons/com.jaxson.wx.antirecall.png"
+  },
+  {
+   "id": "com.qiumingshan.wx.norevoke",
+   "name": "微信防撤回 · 秋名山版",
+   "version": "1.0.0",
+   "author": "秋名山",
+   "description": "拦截微信撤回处理，对方撤回后原消息留在原处，不变成「撤回了一条消息」；只拦撤回链路，不动聊天记录本身。\n⚠️注意：需在 jinsb 应用页选中微信注入，关闭微信后失效。\n同类：微信防撤回多选一，勿同时启用多个防撤回。\n关键词：微信 防撤回 秋名山 注入",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/com.qiumingshan.wx.norevoke-1.0.0.json?v=989114b2",
+   "sha256": "989114b2ae53e52aabec2df25d99f6eee39e538069f0ebef09a4c0fa756e605a",
+   "icon": "icons/com.qiumingshan.wx.norevoke.png",
+   "app": "com.tencent.xin"
+  },
+  {
+   "id": "my.source.wechatantirevoke",
+   "name": "微信防撤回 · 防撤回提示",
+   "version": "1.1.1",
+   "author": "QQ127",
+   "description": "独立插件：对方撤回消息时保留原消息，并在聊天里插入一条居中提示，格式如“张三 在 14:23:05 撤回了：原消息内容”；提示文字颜色可设置。\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：微信 应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/my.source.wechatantirevoke-1.1.1.json?v=7bcf851d",
+   "sha256": "7bcf851d6b67d850a6c2ed3efa0b495660e6621ef7d1f876b5d7150aa70cec6e",
+   "app": "com.tencent.xin",
+   "icon": "icons/my.source.wechatantirevoke.png"
+  },
+  {
+   "id": "local.wechat.antirevoke",
+   "name": "微信防撤回 · （核心版）",
+   "version": "1.1",
+   "author": "after chunqing-ios anti-revoke hooks (MIT)",
+   "description": "对方撤回后原消息保留。v1.1 排查版：默认只挂主入口 MessageRevokeMgr，备用入口 CMessageMgr 默认关且不安装，主入口无效再开。自己撤回在本地也会被拦，没有自制提示和高亮。微信关闭后需重新 Inject。\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：应用增强 wechat",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/local.wechat.antirevoke-1.1.json?v=b60a3e26",
+   "sha256": "b60a3e26fa682c4c19c83bcefe21f8175e16290de23d058750e6858feb538a45",
+   "icon": "icons/local.wechat.antirevoke.png"
+  },
+  {
+   "id": "my.source.momentsoriginal",
+   "name": "朋友圈原图",
+   "version": "2.2",
+   "author": "QQ127",
+   "description": "独立插件：朋友圈发图菜单“从相册选择（原图）”、相册“原图”勾选框；图片跳过客户端压缩。视频由微信服务器压缩，不支持。\n关键词：微信 应用增强 wechat 视频 video",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/my.source.momentsoriginal-2.2.json?v=2166d63b",
+   "sha256": "2166d63b90ab7bd388bef805f010ceccb88a517289e22b1d9f1bd7442d64338c",
+   "icon": "icons/my.source.momentsoriginal.png"
+  },
+  {
+   "id": "my.source.wechatmsgtime",
+   "name": "消息时间",
+   "version": "1.2.2",
+   "author": "QQ127",
+   "description": "在微信聊天中每条消息的头像下方或上方显示发送时间，格式为 HH:MM:SS（时:分:秒）。\n关键词：微信 wechat 应用增强",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/my.source.wechatmsgtime-1.2.2.json?v=6dc09db1",
+   "sha256": "6dc09db1e77905d4d9e9ac4c204b9a75eec9f6fc5a71f5b6b3f93373268cf74b",
+   "app": "com.tencent.xin",
+   "icon": "icons/my.source.wechatmsgtime.png"
+  },
+  {
+   "id": "my.source.wechatvoiceforward",
+   "name": "语音转发",
+   "version": "2.0",
+   "author": "QQ127",
+   "description": "独立插件：长按语音消息出现“转发”，发给好友/群后对方收到可播放的语音。jinsb 2.4 的驻留脚本模式下会自动退回 jinsb 引擎运行（因此需要 jinsb 保持打开）。\n关键词：手势 gesture 下载 download 微信 应用增强",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/my.source.wechatvoiceforward-2.0.json?v=14f31b7d",
+   "sha256": "14f31b7dd76f5ec2c3dcbe027d4d8a4334af75ecd60347117b9f45500ea45354",
+   "app": "com.tencent.xin",
+   "icon": "icons/my.source.wechatvoiceforward.png"
+  },
+  {
+   "id": "my.source.wechatantigroup",
+   "name": "防拉群",
+   "version": "1.0.3",
+   "author": "QQ127",
+   "description": "别人把你拉进群后自动退群（秒退）。微信没有可用的“禁止被拉群”接口，无法阻止服务端先把你加进去，只能检测到入群提示后立刻退出。\n关键词：微信 wechat 群聊 应用增强",
+   "section": "06 应用增强 · 微信",
+   "file": "packages/my.source.wechatantigroup-1.0.3.json?v=4f06a659",
+   "sha256": "4f06a659ac2117897d9cea3ecdde5ba97f006348cb62c1a6a8c7ddc1d75372f0",
+   "app": "com.tencent.xin",
+   "icon": "icons/my.source.wechatantigroup.png"
+  },
+  {
    "id": "com.port.safari120",
    "name": "120Hz高刷 · Safari 120Hz 高刷 · Safari 120Hz",
    "version": "1.3-zh1",
@@ -8052,6 +8423,18 @@
    "icon": "icons/io.github.mattisklein.breitbild.png"
   },
   {
+   "id": "com.winaero.colorosabout",
+   "name": "关于本机 · ColorOS 风格规格面板 · ColorOSAbout",
+   "version": "1.0.0-zh1",
+   "author": "Winaero · 007over汉化",
+   "description": "注入设置，把「通用 → 关于本机」改成 ColorOS / OxygenOS 风格规格面板：硬件卡片、存储条与序列号隐藏开关，主题色可选。\n⚠️注意：面板上的机型/芯片/内存等规格文字为作者写死的展示内容（不随你的设备变化），只有存储容量读真实值；与隐藏序列号类同页改动可能互相覆盖。\n同类：与「隐藏序列号（关于本机）」同改关于本机页，勿同时启用\n关键词：关于本机 ColorOS OxygenOS 设置 序列号 规格 colorosabout",
+   "section": "06 应用增强 · 其他应用",
+   "file": "packages/com.winaero.colorosabout-1.0.0-zh1.json?v=19e8f665",
+   "sha256": "19e8f6657c64cb911dc73a552e60f7438c4eb64eb1f0bc81307f698bd299e080",
+   "icon": "icons/com.winaero.colorosabout.png",
+   "app": "com.apple.Preferences"
+  },
+  {
    "id": "com.user.about18",
    "name": "关于页面美化 · About 18",
    "version": "1.0.1-zh1",
@@ -8344,6 +8727,18 @@
    "icon": "icons/com.ephs.wbnoads.png"
   },
   {
+   "id": "com.potato.douyinsaver",
+   "name": "抖音一键保存",
+   "version": "1.0",
+   "author": "potato",
+   "description": "注入抖音，悬浮按钮一键把当前视频或图集存进相册，可选图集保存范围，并可同时保存实况/动图的视频。\n⚠️注意：请保持 jinsb 的 Stay without jinsb 开启；仅保存自己有权使用的内容。\n同类：与抖音双击存相册 DYYY 同为抖音保存类，按需选一\n关键词：抖音 保存 下载 相册 图集 douyinsaver",
+   "section": "06 应用增强 · 其他应用",
+   "file": "packages/com.potato.douyinsaver-1.0.json?v=e4b3cca5",
+   "sha256": "e4b3cca5e4d0a17c2a5d62c001a4b0c036d57805b6df1fb5da6b2f346cbb8d3f",
+   "icon": "icons/com.potato.douyinsaver.png",
+   "app": "com.ss.iphone.ugc.Aweme"
+  },
+  {
    "id": "com.jq.douyinlite",
    "name": "抖音净化",
    "version": "3.3-zh1",
@@ -8392,12 +8787,12 @@
   {
    "id": "com.beibei.douyin.doubletapcomment",
    "name": "抖音双击评论 · Douyin Double-Tap Comment",
-   "version": "1.4",
+   "version": "1.8",
    "author": "贝贝",
-   "description": "双击抖音视频直接打开评论区，不再双击点赞；可隐藏右侧头像与关注加号、底栏加号，自动连播时右侧显示播放图标开关。注入抖音后生效。\n⚠️注意\n与抖音增强精简版等占用双击的插件冲突，勿同时启用\n更新：1.4 连播/隐藏/底栏钩子只注册一次、类未加载时自动重试；连播关为强制关不再回落原生状态，底栏四格均分。\n关键词：抖音 双击 评论 点赞 douyin",
+   "description": "双击抖音视频直接打开评论区，不再双击点赞；可隐藏右侧头像与关注加号、底栏加号（底栏四格均分），自动连播时右侧显示播放图标开关；新增私信防撤回：对方撤回后本机保留原消息。注入抖音后生效。\n⚠️注意：私信防撤回只对注入后收到的消息有效，注入前已撤回的无法恢复，重启抖音需重新注入；只在本机保留，不影响对方。\n与抖音增强精简版等占用双击的插件冲突，勿同时启用\n更新：1.8 新增私信防撤回开关（antiRecall，默认开），多层拦截撤回（消息标记/存储重建/本地库/服务器命令）并自动重试注册，附诊断日志。\n关键词：抖音 双击 评论 点赞 私信 防撤回 douyin",
    "section": "06 应用增强 · 其他应用",
-   "file": "packages/com.beibei.douyin.doubletapcomment-1.4.json?v=291b358b",
-   "sha256": "291b358ba18bce1c90a432b389104d06bb65f4ed31f90d45afe4ce5b43257302",
+   "file": "packages/com.beibei.douyin.doubletapcomment-1.8.json?v=c2d1b0e8",
+   "sha256": "c2d1b0e801f60d66e7c67aa86ea278a637c687f4cf0a5262c7d6af27008062f1",
    "icon": "icons/com.beibei.douyin.doubletapcomment.png",
    "app": "com.ss.iphone.ugc.Aweme"
   },
@@ -8839,332 +9234,6 @@
    "icon": "icons/com.mingzi.jinsb.drive.png"
   },
   {
-   "id": "my.source.wechatswipeback",
-   "name": "左滑返回",
-   "version": "1.3",
-   "author": "QQ127",
-   "description": "独立插件：从屏幕右边缘向左滑、左边缘向右滑都能返回上一页（直接 pop）。朋友圈右边缘带透明窄条，避免被微信自己的手势抢走。\n关键词：透明 手势 gesture 微信 应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/my.source.wechatswipeback-1.3.json?v=47806718",
-   "sha256": "47806718afc98a754166894134eac9c3ac1f271b78ac801a7a61de14f4e9240a",
-   "icon": "icons/my.source.wechatswipeback.png"
-  },
-  {
-   "id": "local.wechat.padlogin",
-   "name": "微信 iPad 登录 · WeChat Pad Login",
-   "version": "0.3",
-   "author": "YY 原版，本地修改去 Duo",
-   "description": "微信 iPad 模式扫码登录伪装（纯净版，无 Duo/120 帧）。先退出登录再注入微信，出现扫码界面后用另一台已登录微信扫码。\n⚠️注意：设备伪装有封号风险，建议先用小号试\n与微信 iPad 登录（YY 版）同类，二选一\n关键词：微信 ipad 登录 扫码 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/local.wechat.padlogin-0.3.json?v=377aa46c",
-   "sha256": "377aa46ca03ccd913ebffb73e6ab2a73832cdd1f0e4a93341803bc2f1ed53cb2",
-   "app": "com.tencent.xin",
-   "icon": "icons/local.wechat.padlogin.png"
-  },
-  {
-   "id": "cn.yy.ipadlogin",
-   "name": "微信 iPad 登录+Duo120帧",
-   "version": "3.1",
-   "author": "YY",
-   "description": "微信 iPad 模式扫码登录伪装。\n⚠️注意\n同类「120Hz 高刷」8 选 1，勿同时启用\n关键词：隐私 应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/cn.yy.ipadlogin-3.1.json?v=aa6a88ad",
-   "sha256": "aa6a88ada0ec2218dbbc183382daf8bc60400014b5e029456248853932609b61",
-   "icon": "icons/cn.yy.ipadlogin.png"
-  },
-  {
-   "id": "com.hejingang9.wechatlite",
-   "name": "微信净化 · 微信助手测试版 · WeChat Lite",
-   "version": "0.9",
-   "author": "MilkyWay Plus",
-   "description": "微信广告过滤与界面精简：朋友圈、视频号硬广告、小程序、公众号、搜索推荐及发现页入口逐项开关，所有开关默认关闭。\n⚠️实验性：作者标注测试版，请逐项开启测试；改选项后完全退出微信并重新注入\n与微信增强 Lite、微信净化精简版等微信去广告插件勿同时启用\n关键词：微信 去广告 净化 朋友圈 视频号 公众号 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.hejingang9.wechatlite-0.9.json?v=e97cd6a0",
-   "sha256": "e97cd6a05a72e7301816d2e74dd48e9745d872cdef3e9d97946bf960c7718c09",
-   "icon": "icons/com.hejingang9.wechatlite.png",
-   "app": "com.tencent.xin"
-  },
-  {
-   "id": "com.qimiao.wcrefine.lite",
-   "name": "微信净化精简版 · WCRefine Lite",
-   "version": "0.2.3-zh1",
-   "author": "君临 · 007over汉化",
-   "description": "WCRefine 轻量版：微信防撤回、朋友圈/小程序/视频号去广告、头像圆角。\n关键词：去广告 广告 防撤回 撤回 清理 应用增强 wechat 视频 video",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.qimiao.wcrefine.lite-0.2.3-zh1.json?v=3798ff5d",
-   "sha256": "3798ff5d6348327a4b5340d5f7e3609275ba6d937e94ab429580f01b5772bc5f",
-   "icon": "icons/com.qimiao.wcrefine.lite.png"
-  },
-  {
-   "id": "my.source.wechathelper",
-   "name": "微信助手",
-   "version": "3.0",
-   "author": "QQ127",
-   "description": "微信（com.tencent.xin）的 jinsb 注入插件：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情。滑动返回已拆为独立插件「左滑返回」。\n关键词：手势 gesture 剪贴板 应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/my.source.wechathelper-3.0.json?v=175e0efd",
-   "sha256": "175e0efd3db05af850ef054b1967d79443c24af58db875177def61899b17ef73",
-   "icon": "icons/my.source.wechathelper.png"
-  },
-  {
-   "id": "com.abox.wechatadblocker",
-   "name": "微信去广告 (WeChat Ad Blocker)",
-   "version": "1.1.8",
-   "author": "abox.plus、cz2028",
-   "description": "微信公众号、朋友圈、视频号与开屏广告拦截。\n关键词：净化 清理 锁屏 lockscreen 应用增强 视频 video",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.abox.wechatadblocker-1.1.8.json?v=18d2bc7a",
-   "sha256": "18d2bc7ae934c0507187d9c8715e70a2927bb154bcbf41202a05a21b7f15e53a",
-   "icon": "icons/com.abox.wechatadblocker.png"
-  },
-  {
-   "id": "com.jq.wechatstep",
-   "name": "微信增强",
-   "version": "3.4.36-zh1",
-   "author": "JQ · 007over汉化",
-   "description": "步数、朋友圈转发、语音转发\n⚠️注意\n更新：升至 3.4.36-zh1。\n关键词：应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.jq.wechatstep-3.4.36-zh1.json?v=4ae30c3a",
-   "sha256": "4ae30c3aed4d67148cfc514c7493a644f0fc58193af24a0168ffb1fbb91026c4",
-   "app": "com.tencent.xin",
-   "icon": "icons/com.jq.wechatstep.png"
-  },
-  {
-   "id": "com.boshao.wechatlite",
-   "name": "微信增强 Lite",
-   "version": "1.0",
-   "author": "boshao1996",
-   "description": "防撤回（聊天内红字时间提示，点击跳转）+全局头像圆角+去广告（朋友圈/小程序/视频号）默认开；头像下方时间默认关。\n更新：同版号 1.0 内容变化。\n关键词：去广告 广告 净化 防撤回 撤回 应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.boshao.wechatlite-1.0.json?v=8faba7a0",
-   "sha256": "8faba7a0e44a82412ce6c81b4b08b1154e6d52fe1896ede63c97246189b25838",
-   "app": "com.tencent.xin",
-   "icon": "icons/com.boshao.wechatlite.png"
-  },
-  {
-   "id": "com.34306.wechat-lite",
-   "name": "微信增强精简版 · WeChat Lite",
-   "version": "1.0-zh1",
-   "author": "WeChat Lite（钩点来自开源 WCDuoStyle / DKWechatHelper） · 007over汉化",
-   "description": "微信增强精简版（jinsb JS 版）：液态玻璃 Duo 样式、大标题导航栏、Duo 样式搜索；消息防撤回是实验功能，默认关，8.0.81 里有没有这个方法还没确认。未在真机验证。\n⚠️实验性\n关键词：去广告 广告 净化 防撤回 撤回 实验 应用增强",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.34306.wechat-lite-1.0-zh1.json?v=7c2031d6",
-   "sha256": "7c2031d69a968b73adab0787b79c1aa4717be4b8f32bd56f544afe52acce89c7",
-   "icon": "icons/com.34306.wechat-lite.png"
-  },
-  {
-   "id": "com.luna.wechathelper",
-   "name": "微信小助手 · Luna版",
-   "version": "0.1.0",
-   "author": "Luna",
-   "description": "微信消息防撤回（第一版）：注入微信后在应用页开启，日志会写明挂上了哪个入口。\n⚠️实验性：目标适配微信 iOS 8.0.81，未真机验证；自己撤回的消息也会被拦。防撤回同类勿同时启用多个。\n关键词：微信 防撤回 Luna",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.luna.wechathelper-0.1.0.json?v=44734729",
-   "sha256": "44734729ca2571935d2b19f2c86c0c04ebdfa59fb0422d1ec534d292c2bdb3c4",
-   "icon": "icons/com.luna.wechathelper.png"
-  },
-  {
-   "id": "com.laoda.wechathelper",
-   "name": "微信常用功能",
-   "version": "1.3",
-   "author": "神话",
-   "description": "微信密友隐藏、消息防撤回与发现页净化。\n关键词：去广告 广告 净化 防撤回 撤回 隐藏 hide 隐私 应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.laoda.wechathelper-1.3.json?v=9a2d4a27",
-   "sha256": "9a2d4a271d0bcad542f6edfa7f8bb472c3439a67a6b02f8b60768de423783758",
-   "icon": "icons/com.laoda.wechathelper.png"
-  },
-  {
-   "id": "cn.cat.wxtts",
-   "name": "微信文字转语音 · WeChat TTS",
-   "version": "0.36",
-   "author": "cat",
-   "description": "把选中或输入的文字用 Fish Audio 合成语音，可试听、确认后发送；需自备接口地址与密钥。\n⚠️注意：文字会发送给所填语音接口，密钥为普通文本设置勿截图分享\n关键词：微信 语音 文字转语音 tts fish audio",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/cn.cat.wxtts-0.36.json?v=ef082756",
-   "sha256": "ef08275621b8c19e9e674de22602093db0ca1e0e7675191426d79e79bc2153a0",
-   "app": "com.tencent.xin",
-   "icon": "icons/cn.cat.wxtts.png"
-  },
-  {
-   "id": "cn.cat.wxtts.host",
-   "name": "微信语音助手 · WeChat Voice Host",
-   "version": "0.24",
-   "author": "cat",
-   "description": "配合文字转语音插件准备并核对临时语音消息，不执行发送；需保持 jinsb 运行。\n关键词：微信 语音 助手 tts host",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/cn.cat.wxtts.host-0.24.json?v=f6077580",
-   "sha256": "f6077580c1754f58e8737c29134e1ca3cc787a7036ad297c397f81b476dc3953",
-   "app": "com.tencent.xin",
-   "icon": "icons/cn.cat.wxtts.host.png"
-  },
-  {
-   "id": "com.fufu523.wcfixglassinputicon",
-   "name": "微信输入栏图标修复 · WCFixGlassInputIcon",
-   "version": "1.1",
-   "author": "huami1314 原作，JS 重写",
-   "description": "修复微信液态玻璃界面切后台回来后输入栏语音/表情/加号图标消失（原作 huami1314，微信 8.0.81 测试）。\n关键词：微信 输入栏 图标修复 玻璃",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.fufu523.wcfixglassinputicon-1.1.json?v=43b2d8bd",
-   "sha256": "43b2d8bdb278e760ee571475d876096083d1abc055279e2d9fb5c096866fe321",
-   "icon": "icons/com.fufu523.wcfixglassinputicon.png",
-   "app": "com.tencent.xin"
-  },
-  {
-   "id": "com.wangwenbo.wechat.norecall",
-   "name": "微信防撤回 · Wang Wenbo 版 · WeChat No Recall",
-   "version": "1.1-zh1",
-   "author": "Wang Wenbo · 007over汉化",
-   "description": "拦截微信撤回处理，保留被撤回的原消息。\n⚠️注意：作者注明未经实测，可能因微信版本不同失效；需在 jinsb 应用页对微信注入。\n同类：微信防撤回多选一，勿同时启用多个防撤回。\n关键词：微信 防撤回 No Recall 注入 未经实测",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.wangwenbo.wechat.norecall-1.1-zh1.json?v=562bdc9e",
-   "sha256": "562bdc9e2f59e069bb4894bcc9b491109b85de94ada33222e1fd86f3930acc31",
-   "icon": "icons/com.wangwenbo.wechat.norecall.png",
-   "app": "com.tencent.xin"
-  },
-  {
-   "id": "com.xuenuo.wechatantirevoke",
-   "name": "微信防撤回 · WeChat Anti-Revoke（雪糯版）",
-   "version": "2.0",
-   "author": "雪糯",
-   "description": "对方撤回保留原消息，自己撤回正常清除；带窗口守卫治上滑重开黑屏。每次打开微信前需在 jinsb 应用页注入。\n同类「微信防撤回」勿同时启用多个防撤回插件\n关键词：微信 防撤回 撤回 wechat antirevoke",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.xuenuo.wechatantirevoke-2.0.json?v=d437729a",
-   "sha256": "d437729a2eaecd5501230a8c83f3b43cb1f939403be1f8a432cba9fbafc29303",
-   "app": "com.tencent.xin",
-   "icon": "icons/com.xuenuo.wechatantirevoke.png"
-  },
-  {
-   "id": "cn.yy.antirevoke",
-   "name": "微信防撤回 · ★ 微信消息防撤回（带提示）",
-   "version": "3.3",
-   "author": "YY",
-   "description": "驻留版：关掉 jinsb 后仍防撤回。自己撤回开 15 秒放行窗口、重新编辑可用；对方撤回保留原消息。\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/cn.yy.antirevoke-3.3.json?v=0d58ac26",
-   "sha256": "0d58ac2674c57299d67b742d91ce826d21298078c03abe22ac4075ed9741084b",
-   "app": "com.tencent.xin",
-   "icon": "icons/cn.yy.antirevoke.png"
-  },
-  {
-   "id": "local.wechat.antirevoke.notice",
-   "name": "微信防撤回 · 带提醒版",
-   "version": "2.9",
-   "author": "custom for jinsb (after chunqing-ios & MikotoHelper)",
-   "description": "拦截对方撤回并保留原消息，聊天内灰字提示加顶部浮窗横幅提醒，可放行自己撤回。\n⚠️注意：新增扩展开关默认全关；自定义微信运动步数、突破转发/多选上限属对抗微信限制，风险自担\n同类「微信防撤回」勿同时启用多个防撤回插件\n更新：2.9 修复常驻引擎下撤回灰字未插入与正文显示「[文字]」的问题，双引擎兼容，保留 6 项默认关闭的扩展功能。\n关键词：微信 防撤回 提醒 横幅 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/local.wechat.antirevoke.notice-2.9.json?v=6b875a14",
-   "sha256": "6b875a145739efb876afda17111646d7561fc3e862c50c127aa6f76c2b527735",
-   "icon": "icons/local.wechat.antirevoke.notice.png",
-   "app": "com.tencent.xin"
-  },
-  {
-   "id": "cn.chunqing.jinsb",
-   "name": "微信防撤回 · 微信消息防撤回",
-   "version": "1.0-zh1",
-   "author": "cpdd18 · 007over汉化",
-   "description": "在微信里拦截撤回消息：对方撤回的消息仍保留在聊天中。基于纯情の助手 2.0 的防撤回实现做简化移植。\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/cn.chunqing.jinsb-1.0-zh1.json?v=e002f97e",
-   "sha256": "e002f97e6d38711b1800efc969754f6980eaadd3b684699bcd34be4c54af6c75",
-   "app": "com.tencent.xin",
-   "icon": "icons/cn.chunqing.jinsb.png"
-  },
-  {
-   "id": "com.jaxson.wx.antirecall",
-   "name": "微信防撤回 · 微信防撤回",
-   "version": "1.1.0",
-   "author": "Jaxson",
-   "description": "对方撤回消息时保留原消息，并在聊天流中插入灰色系统提示，可在设置中开关提示\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.jaxson.wx.antirecall-1.1.0.json?v=c1bb2d71",
-   "sha256": "c1bb2d71e4c08b072d8bbe89d652113351d315c82b16c645d5ed38cb3a65b38f",
-   "app": "com.tencent.xin",
-   "icon": "icons/com.jaxson.wx.antirecall.png"
-  },
-  {
-   "id": "com.qiumingshan.wx.norevoke",
-   "name": "微信防撤回 · 秋名山版",
-   "version": "1.0.0",
-   "author": "秋名山",
-   "description": "拦截微信撤回处理，对方撤回后原消息留在原处，不变成「撤回了一条消息」；只拦撤回链路，不动聊天记录本身。\n⚠️注意：需在 jinsb 应用页选中微信注入，关闭微信后失效。\n同类：微信防撤回多选一，勿同时启用多个防撤回。\n关键词：微信 防撤回 秋名山 注入",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/com.qiumingshan.wx.norevoke-1.0.0.json?v=989114b2",
-   "sha256": "989114b2ae53e52aabec2df25d99f6eee39e538069f0ebef09a4c0fa756e605a",
-   "icon": "icons/com.qiumingshan.wx.norevoke.png",
-   "app": "com.tencent.xin"
-  },
-  {
-   "id": "my.source.wechatantirevoke",
-   "name": "微信防撤回 · 防撤回提示",
-   "version": "1.1.1",
-   "author": "QQ127",
-   "description": "独立插件：对方撤回消息时保留原消息，并在聊天里插入一条居中提示，格式如“张三 在 14:23:05 撤回了：原消息内容”；提示文字颜色可设置。\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：微信 应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/my.source.wechatantirevoke-1.1.1.json?v=7bcf851d",
-   "sha256": "7bcf851d6b67d850a6c2ed3efa0b495660e6621ef7d1f876b5d7150aa70cec6e",
-   "app": "com.tencent.xin",
-   "icon": "icons/my.source.wechatantirevoke.png"
-  },
-  {
-   "id": "local.wechat.antirevoke",
-   "name": "微信防撤回 · （核心版）",
-   "version": "1.1",
-   "author": "after chunqing-ios anti-revoke hooks (MIT)",
-   "description": "对方撤回后原消息保留。v1.1 排查版：默认只挂主入口 MessageRevokeMgr，备用入口 CMessageMgr 默认关且不安装，主入口无效再开。自己撤回在本地也会被拦，没有自制提示和高亮。微信关闭后需重新 Inject。\n同类「微信防撤回」5 选 1，勿同时启用\n关键词：应用增强 wechat",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/local.wechat.antirevoke-1.1.json?v=b60a3e26",
-   "sha256": "b60a3e26fa682c4c19c83bcefe21f8175e16290de23d058750e6858feb538a45",
-   "icon": "icons/local.wechat.antirevoke.png"
-  },
-  {
-   "id": "my.source.momentsoriginal",
-   "name": "朋友圈原图",
-   "version": "2.2",
-   "author": "QQ127",
-   "description": "独立插件：朋友圈发图菜单“从相册选择（原图）”、相册“原图”勾选框；图片跳过客户端压缩。视频由微信服务器压缩，不支持。\n关键词：微信 应用增强 wechat 视频 video",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/my.source.momentsoriginal-2.2.json?v=2166d63b",
-   "sha256": "2166d63b90ab7bd388bef805f010ceccb88a517289e22b1d9f1bd7442d64338c",
-   "icon": "icons/my.source.momentsoriginal.png"
-  },
-  {
-   "id": "my.source.wechatmsgtime",
-   "name": "消息时间",
-   "version": "1.2.2",
-   "author": "QQ127",
-   "description": "在微信聊天中每条消息的头像下方或上方显示发送时间，格式为 HH:MM:SS（时:分:秒）。\n关键词：微信 wechat 应用增强",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/my.source.wechatmsgtime-1.2.2.json?v=6dc09db1",
-   "sha256": "6dc09db1e77905d4d9e9ac4c204b9a75eec9f6fc5a71f5b6b3f93373268cf74b",
-   "app": "com.tencent.xin",
-   "icon": "icons/my.source.wechatmsgtime.png"
-  },
-  {
-   "id": "my.source.wechatvoiceforward",
-   "name": "语音转发",
-   "version": "2.0",
-   "author": "QQ127",
-   "description": "独立插件：长按语音消息出现“转发”，发给好友/群后对方收到可播放的语音。jinsb 2.4 的驻留脚本模式下会自动退回 jinsb 引擎运行（因此需要 jinsb 保持打开）。\n关键词：手势 gesture 下载 download 微信 应用增强",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/my.source.wechatvoiceforward-2.0.json?v=14f31b7d",
-   "sha256": "14f31b7dd76f5ec2c3dcbe027d4d8a4334af75ecd60347117b9f45500ea45354",
-   "app": "com.tencent.xin",
-   "icon": "icons/my.source.wechatvoiceforward.png"
-  },
-  {
-   "id": "my.source.wechatantigroup",
-   "name": "防拉群",
-   "version": "1.0.3",
-   "author": "QQ127",
-   "description": "别人把你拉进群后自动退群（秒退）。微信没有可用的“禁止被拉群”接口，无法阻止服务端先把你加进去，只能检测到入群提示后立刻退出。\n关键词：微信 wechat 群聊 应用增强",
-   "section": "06 应用增强 · 微信",
-   "file": "packages/my.source.wechatantigroup-1.0.3.json?v=4f06a659",
-   "sha256": "4f06a659ac2117897d9cea3ecdde5ba97f006348cb62c1a6a8c7ddc1d75372f0",
-   "app": "com.tencent.xin",
-   "icon": "icons/my.source.wechatantigroup.png"
-  },
-  {
    "id": "com.bs.sinavisopegar",
    "name": "免粘贴确认 · Sin Aviso de Pegar",
    "version": "1.0.0-zh1",
@@ -9432,6 +9501,17 @@
    "file": "packages/com.bsxhb.hbshot-1.0.json?v=775820b4",
    "sha256": "775820b488caffc48077c340c028911b6d441f661d3b9fa465aa41da5a7e041d",
    "icon": "icons/com.bsxhb.hbshot.png"
+  },
+  {
+   "id": "com.lengleng.regionshot",
+   "name": "区域截图 · 冷冷区域截图 · RegionShot",
+   "version": "1.0.1",
+   "author": "冷冷",
+   "description": "上滑或下滑灵动岛框选截图：液态玻璃工具面板，支持选区形状、标注、打码、OCR、本机识别、系统文字翻译、水印、贴图、复制与保存相册。\n与区域截图 HBShot 同类，二选一，勿同时启用\n关键词：截图 框选 灵动岛 标注 打码 OCR 翻译 贴图 regionshot",
+   "section": "08 效率与手势",
+   "file": "packages/com.lengleng.regionshot-1.0.1.json?v=1421461d",
+   "sha256": "1421461d909ebda8fc59f0ea65a45b2e1084cf06db036cdb4071aa3762a887aa",
+   "icon": "icons/com.lengleng.regionshot.png"
   },
   {
    "id": "io.github.jangcuber.jinsb.onehandios",
@@ -9962,6 +10042,42 @@
    "icon": "icons/com.bs.scrollauto.png"
   },
   {
+   "id": "com.yan.autoscroll.wechat",
+   "name": "自动滚动 · 微信自动滚动 · AutoScroll",
+   "version": "1.0.1",
+   "author": "Yan",
+   "description": "微信自动滑动：手指上滑一下，页面按滑动速度一直滚下去，触摸屏幕停下。在 jinsb 的 Apps 页注入微信后生效，关掉微信需重新注入。\n同类：与全系统自动滚动 Scroll automático 同类，按需选一；三件套（支付宝/抖音/微信）各注入对应应用，可分别启用\n关键词：自动滚动 自动滑动 微信 autoscroll",
+   "section": "08 效率与手势",
+   "file": "packages/com.yan.autoscroll.wechat-1.0.1.json?v=778b5e50",
+   "sha256": "778b5e506ec9d8afae000212b0121a5614eefc67eee215552e5b92a98877c58d",
+   "icon": "icons/com.yan.autoscroll.wechat.png",
+   "app": "com.tencent.xin"
+  },
+  {
+   "id": "com.yan.autoscroll.douyin",
+   "name": "自动滚动 · 抖音自动滚动 · AutoScroll",
+   "version": "1.0.1",
+   "author": "Yan",
+   "description": "抖音自动滑动：手指上滑一下，页面按滑动速度一直滚下去，触摸屏幕停下。在 jinsb 的 Apps 页注入抖音后生效，关掉抖音需重新注入。\n同类：与全系统自动滚动 Scroll automático 同类，按需选一；三件套（支付宝/抖音/微信）各注入对应应用，可分别启用\n关键词：自动滚动 自动滑动 抖音 autoscroll",
+   "section": "08 效率与手势",
+   "file": "packages/com.yan.autoscroll.douyin-1.0.1.json?v=06da01be",
+   "sha256": "06da01bec269ccce49d4972c7a31cbf68d1a34e7b858eb6c957ea36079809585",
+   "icon": "icons/com.yan.autoscroll.douyin.png",
+   "app": "com.ss.iphone.ugc.Aweme"
+  },
+  {
+   "id": "com.yan.autoscroll.alipay",
+   "name": "自动滚动 · 支付宝自动滚动 · AutoScroll",
+   "version": "1.0.1",
+   "author": "Yan",
+   "description": "支付宝自动滑动：手指上滑一下，页面按滑动速度一直滚下去，触摸屏幕停下。在 jinsb 的 Apps 页注入支付宝后生效，关掉支付宝需重新注入。\n同类：与全系统自动滚动 Scroll automático 同类，按需选一；三件套（支付宝/抖音/微信）各注入对应应用，可分别启用\n关键词：自动滚动 自动滑动 支付宝 autoscroll",
+   "section": "08 效率与手势",
+   "file": "packages/com.yan.autoscroll.alipay-1.0.1.json?v=549c0381",
+   "sha256": "549c03817b470878346fbb8d27e762f169838d5350f59d2c3f6c71aadcf52807",
+   "icon": "icons/com.yan.autoscroll.alipay.png",
+   "app": "com.alipay.iphoneclient"
+  },
+  {
    "id": "com.martinn000.freepip",
    "name": "自由画中画 · FreePIP",
    "version": "1.1.0-zh1",
@@ -10072,6 +10188,17 @@
    "file": "packages/com.skylo.keyboard18-0.1-zh1.json?v=9a69276f",
    "sha256": "9a69276f04230a4bce3704d6612b207454e38284c409bd3bc90996d018d75290",
    "icon": "icons/com.skylo.keyboard18.png"
+  },
+  {
+   "id": "io.github.flori201.schwarzetastatur",
+   "name": "键盘外观 · 纯黑键盘 · Schwarze Tastatur",
+   "version": "0.1.0-zh1",
+   "author": "Flori201 · 007over汉化",
+   "description": "深色模式下把键盘染成纯黑，不进入 InputUI 键盘进程，听写功能保持可用；黑的程度可调。\n⚠️实验性：作者明示实验性，勿与 KeyboardStyle 同时启用；「写协议日志」开关默认开，会记录键盘/语音服务的类名、状态与崩溃报告名，作者声明不记输入内容，不需要可关。\n同类「键盘外观」多选一，勿同时启用\n关键词：键盘 黑色 深色模式 听写 schwarzetastatur",
+   "section": "08 效率与手势",
+   "file": "packages/io.github.flori201.schwarzetastatur-0.1.0-zh1.json?v=05a76004",
+   "sha256": "05a760043eb26ca5188385e5e55c7e1f8341e11c2bd64ea61860539b394c28b7",
+   "icon": "icons/io.github.flori201.schwarzetastatur.png"
   },
   {
    "id": "com.bs.keyboard",
@@ -10384,12 +10511,12 @@
   {
    "id": "com.bsxhb.hbappdata",
    "name": "应用数据 · HBAppData",
-   "version": "1.3",
+   "version": "1.5",
    "author": "bsxhb",
-   "description": "上滑图标（或长按菜单）查看与管理应用数据：清理缓存/数据、修改角标、降级、卸载、目录与更多信息。\n⚠️注意：清理缓存点按即删（Library/Caches 与 tmp，无确认）；清理数据删 Library/Documents/tmp（有确认）；卸载保留数据、降级/安装指定版本均有确认，降级查询会联网向 Apple 与第三方版本历史服务发送应用标识；含复制路径到剪贴板、改角标与重命名\n与应用数据 AppData 同类，二选一\n更新：1.3 缓存/数据大小统计提速并渐进显示，修正名称/标识符旁图标压字。\n关键词：应用数据 缓存 路径 hbappdata",
+   "description": "上滑图标（或长按菜单）查看与管理应用数据：清理缓存/数据、修改角标、降级、卸载、目录与更多信息。\n⚠️注意：清理缓存点按即删（Library/Caches 与 tmp，无确认）；清理数据删 Library/Documents/tmp（有确认）；卸载保留数据、降级/安装指定版本均有确认，降级查询会联网向 Apple 与第三方版本历史服务（apis.bilin.eu.org、app.agzy.cn、iosdump.apdoilaan.work、itunes.apple.com）发送应用标识；含复制路径到剪贴板、改角标与重命名\n与应用数据 AppData 同类，二选一\n更新：1.5 占用统计改按实际占用（allocated）计算并缓存上次准确扫描结果，打开面板先显示缓存、后台重扫更新；符号链接计零、只统计普通文件。\n关键词：应用数据 缓存 路径 hbappdata",
    "section": "09 系统工具",
-   "file": "packages/com.bsxhb.hbappdata-1.3.json?v=807280d1",
-   "sha256": "807280d1a5b336db992089739da7d5f88ec1e75d69c5e13edac0bc117a9c3509",
+   "file": "packages/com.bsxhb.hbappdata-1.5.json?v=a40de46b",
+   "sha256": "a40de46be0d1c544f94360402544ad025843beabc29ce4acd2003623d79f2d4c",
    "icon": "icons/com.bsxhb.hbappdata.png"
   },
   {
@@ -12073,6 +12200,30 @@
    "app": "com.zhiliaoapp.musically"
   },
   {
+   "id": "com.waplus.whatsapp",
+   "name": "WhatsApp 增强 · WAPlus",
+   "version": "1.0.2-zh1",
+   "author": "mo-mo3ty · 007over汉化",
+   "description": "WhatsApp 全能增强：冻结最后上线、关已读回执、隐藏输入中、匿名看状态、语音不显已播放、防撤回、阅后即焚不限次与截图解锁、无限置顶与转发、界面清理等 15 个开关。\n⚠️特殊栏位：含阅后即焚绕过、防撤回与隐身类功能，可能违反 WhatsApp 服务条款并有封号风险，自行承担后果；请尊重对方隐私预期。\n同类：与 WhatsApp 增强 WeA Lite、WhatsApp++ Lite 同类，多选一，勿同时启用\n关键词：WhatsApp 增强 防撤回 阅后即焚 已读 隐身 waplus",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.waplus.whatsapp-1.0.2-zh1.json?v=195af9ef",
+   "sha256": "195af9ef8fdec754b76a02683756b82d43a9537089b7f4406fdb0f644fd707d7",
+   "icon": "icons/com.waplus.whatsapp.png",
+   "app": "net.whatsapp.WhatsApp"
+  },
+  {
+   "id": "com.waplus.whatsapp.business",
+   "name": "WhatsApp 增强 · WAPlus Business",
+   "version": "1.0.2-zh1",
+   "author": "mo-mo3ty · 007over汉化",
+   "description": "WhatsApp Business 全能增强：冻结最后上线、关已读回执、隐藏输入中、匿名看状态、语音不显已播放、防撤回、阅后即焚不限次与截图解锁、无限置顶与转发、界面清理等 15 个开关。\n⚠️特殊栏位：含阅后即焚绕过、防撤回与隐身类功能，可能违反 WhatsApp 服务条款并有封号风险，自行承担后果；请尊重对方隐私预期。\n同类：与 WhatsApp 增强 WeA Lite、WhatsApp++ Lite 同类，多选一，勿同时启用\n关键词：WhatsApp 增强 防撤回 阅后即焚 已读 隐身 waplus",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.waplus.whatsapp.business-1.0.2-zh1.json?v=44020685",
+   "sha256": "4402068598992939f68d7930b17968bf879739f8b42ec81d89a93a65918e6581",
+   "icon": "icons/com.waplus.whatsapp.business.png",
+   "app": "net.whatsapp.WhatsAppSMB"
+  },
+  {
    "id": "com.houdini27.appkiller",
    "name": "一键关闭应用（已禁用） · AppKiller",
    "version": "1.0-zh1",
@@ -12245,12 +12396,12 @@
   {
    "id": "com.jinsb.meituan.shield",
    "name": "美团众包风控对抗 · 美团盾",
-   "version": "1.8.0",
+   "version": "2.0.0",
    "author": "@leaf5740",
-   "description": "注入美团众包：防封号（环境检测与风控上报拦截）、防 VPN/抓包检测、未上线显示地址、防超速（定位速度限幅+事件拦截）、防红绿灯（事件与取证录制上报拦截）、假装上线（本地状态）、大厅自动取地址、功能开关记忆、防止派单、允许截图录屏、去除截图/录屏中的姓名和地址水印；音量键显隐分组悬浮窗，含官方频道按钮与文字免责声明。\n⚠️特殊栏位·作弊：对抗平台风控与交通安全监测（超速/红绿灯取证），使用可能被封号、处罚并违反平台规则，涉及行车安全与法律风险，自行承担后果。目标为美团众包（作者按 14.2.6 适配），版本不符可能失效或闪退。审计：无外传请求（仅 hook 代理/证书校验等检测点），定位数据在本机限幅改写；官方频道按钮点按才打开 t.me 链接。\n更新：1.8.0 新增记住各功能开关、防止派单、解除截图录屏限制、去除姓名地址水印，重做分组悬浮窗；记住开关/解除截图限制/去水印默认开，地址字段诊断日志默认关。\n关键词：特殊栏位 美团 众包 风控 防封号 meituan",
+   "description": "注入美团众包：防封号（环境检测与风控上报拦截）、防 VPN/抓包检测、未上线显示地址、防超速（定位速度限幅+事件拦截）、防红绿灯（事件与取证录制上报拦截）、假装上线（本地状态）、大厅自动取地址、功能开关记忆、防止派单、允许截图录屏、去除截图/录屏中的姓名和地址水印；音量键显隐分组悬浮窗，含官方频道按钮与文字免责声明；新增安装健康检查、事件目标降级、众包与插件版本检测、配置备份导入/恢复默认、横屏滚动适配。\n⚠️特殊栏位·作弊：对抗平台风控与交通安全监测（超速/红绿灯取证），使用可能被封号、处罚并违反平台规则，涉及行车安全与法律风险，自行承担后果。目标为美团众包（作者按 14.2.6 适配），版本不符可能失效或闪退。审计：无外传请求（仅 hook 代理/证书校验等检测点），定位数据在本机限幅改写；官方频道按钮点按才打开 t.me 链接。\n更新：2.0.0 新增安装健康检查（悬浮窗显示需适配/异常/已升级）、事件目标降级、众包与插件版本检测、配置备份导入（configBackup 输入 export 导出 JSON 回填该项、粘贴 import:{JSON} 导入）与恢复默认设置、横屏滚动适配；新增 fResetDefaults/configBackup/lastPluginVersion/lastTargetVersion 设置项。\n关键词：特殊栏位 美团 众包 风控 防封号 配置备份 meituan",
    "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/com.jinsb.meituan.shield-1.8.0.json?v=8ae9a41a",
-   "sha256": "8ae9a41a4dd19148af4b3d4c7608b16ce49872251ade35227d76fa3615116369",
+   "file": "packages/com.jinsb.meituan.shield-2.0.0.json?v=25c7a032",
+   "sha256": "25c7a032669a0547a2a8541711c8c32747ced1534dc0b51cfa5e16e380c8b51c",
    "icon": "icons/com.jinsb.meituan.shield.png",
    "app": "com.meituan.banma.crowdsource"
   },
