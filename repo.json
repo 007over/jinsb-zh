@@ -13235,6 +13235,17 @@
    "icon": "icons/com.mrp0tat00.gravitylite.png"
   },
   {
+   "id": "com.leoyu.icondance",
+   "name": "蔡徐坤跳舞 · IconDance",
+   "version": "2.0.1-zh1",
+   "author": "Leo 大王 · 007over汉化",
+   "description": "主屏幕三指双击：各页、程序坞与文件夹共 72 个应用图标叠成全身火柴人，抱着旋转发光的篮球跳 420 帧（16.8 秒）「鸡你太美」篮球舞，深色模糊背景，跳完精确恢复主屏幕。\n同类：图标动画类，与哈林摇图标舞、Bad Apple 图标动画等勿同时触发。\n关键词：蔡徐坤 鸡你太美 图标跳舞 篮球 IconDance KunIconDance",
+   "section": "11 趣味娱乐",
+   "file": "packages/com.leoyu.icondance-2.0.1-zh1.json?v=a341dfd4",
+   "sha256": "a341dfd465264f885e861897f896c7c06789e9ca71903d920abe6dbafc09bbf3",
+   "icon": "icons/com.leoyu.icondance.png"
+  },
+  {
    "id": "com.alaaya.autoarabic",
    "name": "Facebook 阿拉伯语界面（自动版） · AutoArabic",
    "version": "1.0.0-zh1",
