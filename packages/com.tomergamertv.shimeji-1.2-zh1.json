@@ -1,6 +1,6 @@
 {
  "id": "com.tomergamertv.shimeji",
- "name": "桌面宠物 · Shimeji",
+ "name": "桌面宠物 · Shimeji（精简版）",
  "version": "1.2-zh1",
  "author": "Skylo, TomerGamerTV · 007over汉化",
  "description": "【优化版·精简】小家伙们住在你的主屏幕上：走来走去、爬屏幕边缘、绕着灵动岛爬并吊在下面、站在程序坞上（iPad 程序坞也可以）、打盹，还能被抓起来扔出去。也可以加载你自己的 Shimeji 宠物包。本版将内置帧图降尺寸、量化并去除重复帧，脚本体积降至驻留上限内，功能与原版一致（画面略柔和）。原作：Skylo 的 Sproutling 分支，TomerGamerTV 制作，受 pixelomer 的 Shijima 启发。\n关键词：桌面宠物 Shimeji Shimeji",
