@@ -2,10 +2,10 @@
  {
   "author": "beinglida",
   "id": "DuoActionButton",
-  "our_version": "1.4-zh1",
-  "upstream_sha256": "626fb77041192675a3f037cd6d5a021b5edb9bd0fa55de369ab6daad7ca9417a",
+  "our_version": "1.5-zh1",
+  "upstream_sha256": "a5beb543da0a38a1ff37edfec18f55abf2dee3f39277ef32bedfb9ec62b201d1",
   "upstream_source": "https://raw.githubusercontent.com/beinglida/DuoActionButton/main/repo/repo.json",
-  "upstream_version": "1.4"
+  "upstream_version": "1.5"
  },
  {
   "author": "Aoiw",
@@ -306,10 +306,10 @@
  {
   "author": "Muse",
   "id": "com.abs571.fanhuadate",
-  "our_version": "2.0.1",
-  "upstream_sha256": "58d3cb46f446d3fb263c8569f8fee3ecfd9652a95f1a857339947b1895b0520e",
+  "our_version": "2.0.2",
+  "upstream_sha256": "79387ff3f1ec4a7b7d892bd4d02fbf9f5380d02e667d241aee6e3261274ef55d",
   "upstream_source": "https://raw.githubusercontent.com/abs571/jinsb-source/main/repo.json",
-  "upstream_version": "2.0.1"
+  "upstream_version": "2.0.2"
  },
  {
   "author": "Muse",
@@ -1142,10 +1142,10 @@
  {
   "author": "贝贝",
   "id": "com.beibei.douyin.doubletapcomment",
-  "our_version": "1.8",
-  "upstream_sha256": "cbaea7e2c1421c5a8f18b5855d316f1ccacf598ec6ba5425e9b7d06e9dc603e7",
+  "our_version": "2.6",
+  "upstream_sha256": "d0118900f870fd253717b1cf96ebd79614c12fca09f8a88c1b8d787e0f9ec185",
   "upstream_source": "https://raw.githubusercontent.com/Mnlk-kk/jinsb-source/main/repo.json",
-  "upstream_version": "1.8"
+  "upstream_version": "2.6"
  },
  {
   "author": "NoisyFlake, belubruh123、Nnnnnnn274",
@@ -1270,18 +1270,18 @@
  {
   "author": "bsxhb",
   "id": "com.bsxhb.hbappdata",
-  "our_version": "1.5",
-  "upstream_sha256": "c804ae279c57e4a0ed68c103bce846e1fc3c435d6ea642a34cd9049489b9534f",
+  "our_version": "1.12",
+  "upstream_sha256": "12ed0d8f6891a6a13acea30d3bd6cf50d845be464bb6e73f241d37269c25d209",
   "upstream_source": "https://raw.githubusercontent.com/yididi11/jinsb-source/main/repo.json",
-  "upstream_version": "1.5"
+  "upstream_version": "1.12"
  },
  {
   "author": "bsxhb",
   "id": "com.bsxhb.hbshot",
-  "our_version": "1.0",
-  "upstream_sha256": "7246487db72169866e38f02ccfa89f2cd90a75d53fea23569b375b17bbd6b96c",
+  "our_version": "1.2",
+  "upstream_sha256": "157116fc804c58c06f3197e9b0537be572df3fbaa403d163a947341fb4ab637c",
   "upstream_source": "https://raw.githubusercontent.com/yididi11/jinsb-source/main/repo.json",
-  "upstream_version": "1.0"
+  "upstream_version": "1.2"
  },
  {
   "author": "butterflycrusader",
@@ -1422,10 +1422,10 @@
  {
   "author": "cla33ic",
   "id": "com.cla33ic.locklyrics",
-  "our_version": "1.1-zh1",
-  "upstream_sha256": "635dfe56cd94fafd7ab980817835685c63671a42257207d426169b2cc37d6edd",
+  "our_version": "1.2-zh1",
+  "upstream_sha256": "034ee77715d5a0fcdf610ecc24e2d79f508adb6fec68ad22ed37a19ae79a6eab",
   "upstream_source": "https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json",
-  "upstream_version": "1.1"
+  "upstream_version": "1.2"
  },
  {
   "id": "com.colin.widgettintlock",
@@ -1565,11 +1565,11 @@
  },
  {
   "id": "com.custom.homegreeting",
-  "author": "Custom",
+  "author": "Custom (emiralpturkyilmaz-dot)",
   "upstream_source": "https://raw.githubusercontent.com/emiralpturkyilmaz-dot/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0",
-  "upstream_sha256": "449ebecdb6d041e7921b23bf5460910ae08601ca530254a0e615bfa2683e71bd",
-  "our_version": "1.0-zh1"
+  "upstream_version": "2.0",
+  "upstream_sha256": "6ba7883a83ac7640a518110ade61d39f256a7a8f2f39ee1031f6d90ca6556dff",
+  "our_version": "2.0-zh1"
  },
  {
   "id": "com.custom.hookman",
@@ -1630,9 +1630,10 @@
  {
   "author": "H250604",
   "id": "com.custom.sbsize",
-  "our_version": "2.2-zh1",
+  "our_version": "2.6-zh1",
   "upstream_source": "https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json",
-  "upstream_version": "2.2"
+  "upstream_version": "2.6",
+  "upstream_sha256": "93daa45a191a6a61fea08e4eb4fe00d84cac76023265e13f9088a680a2473302"
  },
  {
   "author": "H250604",
@@ -4052,9 +4053,9 @@
   "id": "com.katuneko.pulloverpad",
   "author": "c1d3r, Jond_ie",
   "upstream_source": "https://raw.githubusercontent.com/katuneko0/jinsb-repo/main/repo.json",
-  "upstream_version": "0.2.6",
-  "upstream_sha256": "d3eeaa438d57b65490287be90247ff8c85cd8e8574a545401f0e62a37dc48f0d",
-  "our_version": "0.2.6-zh1"
+  "upstream_version": "0.2.9",
+  "upstream_sha256": "fdc867242c687681de9cd3663ef0c5eadfeee96a3d9d6778c184ce02f50d7adc",
+  "our_version": "0.2.9-zh1"
  },
  {
   "id": "com.katuneko.reverseisland",
@@ -4075,18 +4076,18 @@
  {
   "author": "kzlOOO",
   "id": "com.kzlooo.homenowplaying",
-  "our_version": "1.1.4-zh1",
-  "upstream_sha256": "79d2faf4315cdf3094eeb150042684e212163ea86d16c4866dc323e5ae6260af",
+  "our_version": "1.2.1-zh1",
+  "upstream_sha256": "f4958fed318fce64f5d4c2b34e0e4fc721d320b22d66936862f7fcfb320fa1ab",
   "upstream_source": "https://raw.githubusercontent.com/kzlOOO/jinsb-nowplaying/main/repo.json",
-  "upstream_version": "1.1.4"
+  "upstream_version": "1.2.1"
  },
  {
   "author": "宝贝",
   "id": "com.lanan1010.baobeicollection",
-  "our_version": "1.1.1",
-  "upstream_sha256": "c4d5e9bbb65694eba56da7f1d503f1ff5d412cf40669d1a828ce818b04f3fb43",
+  "our_version": "1.1.3",
+  "upstream_sha256": "5663fd91f9fbc152b7cc9f234ec0326a0fa6318ad75c656bf8737dcda8bfcfe5",
   "upstream_source": "https://raw.githubusercontent.com/LanAn1010/jinsb-source/main/repo.json",
-  "upstream_version": "1.1.1"
+  "upstream_version": "1.1.3"
  },
  {
   "id": "com.lanan1010.iconalpha",
@@ -4164,7 +4165,7 @@
   "author": "冷冷",
   "id": "com.lengleng.floatingwindow",
   "our_version": "1.0.38",
-  "upstream_sha256": "0ef6101a0e3bcdf2d51cf0a3153113ad85eae27283641640e30c4f7a68d5351a",
+  "upstream_sha256": "cdfdf6acd6d8de334b60786cf0ee9e15d09b480804ad77ff5d6c9e1a712b2920",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
   "upstream_version": "1.0.38",
   "note": "wsntmnh源整仓镜像我们合集，脚本逐字相同，只对齐指纹止唤醒；该源后续更新先比对脚本"
@@ -4212,10 +4213,10 @@
  {
   "author": "Lober26 Community / Muse 修复",
   "id": "com.leslie.duobarjs",
-  "our_version": "2.9",
-  "upstream_sha256": "e9beea9df4f89bf2f5dc16d5f45cf9c26f7500998749d5e4feefcde73d359697",
+  "our_version": "3.0",
+  "upstream_sha256": "e45516f6b322d028b92439c0322ff7ae1f1e7ee02c0a8b9c8f00be67068e8196",
   "upstream_source": "https://raw.githubusercontent.com/Lesliecheung1144/jinsb-tweaks/main/repo.json",
-  "upstream_version": "2.9"
+  "upstream_version": "3.0"
  },
  {
   "id": "com.leslie.duobarjs.dual",
@@ -6304,8 +6305,8 @@
   "id": "com.vityaig1.tilcayo",
   "author": "VityaIG1 · 007over汉化",
   "upstream_source": "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main/repo.json",
-  "upstream_version": "2.2-zh1",
-  "upstream_sha256": "a544ba9696b700713a4d8bc05acd162cf5480d387c0900be2ef8ff27780241f0",
+  "upstream_version": "2.2",
+  "upstream_sha256": "01e2f7a579cce95a7a9a8d34d83a9743e348c2179868ccb6ddaada98a06236ee",
   "our_version": "2.2-zh1",
   "note": "rAze-ux 源转载我们汉化包的机翻越语版，脚本与合集版相同（tilcayo 仅尾部多越语 choice 值映射）"
  },
@@ -6334,12 +6335,12 @@
   "upstream_version": "2.0.0"
  },
  {
-  "author": "WorkBuddy",
+  "author": "WorkBuddy（基于 eskaseptian SKyislandGlow 逻辑）",
   "id": "com.workbuddy.notifyglow",
-  "our_version": "2.0",
-  "upstream_sha256": "f29fc4bac6ab50b7786bdf5bc7e1bb43134afe7f7ba945799fca89265251d4c3",
+  "our_version": "4.1",
+  "upstream_sha256": "66290785daff9a69a796501c0e72a45f6eba928bad259c0b02157a0ffb7d9287",
   "upstream_source": "https://raw.githubusercontent.com/y03110619/jinsb-plugins/main/repo.json",
-  "upstream_version": "2.0"
+  "upstream_version": "4.1"
  },
  {
   "author": "WuBarlynn",
@@ -6472,58 +6473,58 @@
  {
   "author": "小m",
   "id": "com.xiaom.baidunetdisk.adloc",
-  "our_version": "1.13",
-  "upstream_sha256": "1eaa0b4242d73d15f53519a36022afbfc90d0883bc2001146bc9d951fec81405",
+  "our_version": "1.14",
+  "upstream_sha256": "700b3d371ecbb9a09328ab0e3081aa20f79e907424313a3bf332883cb24cbe47",
   "upstream_source": "https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json",
-  "upstream_version": "1.13"
+  "upstream_version": "1.14"
  },
  {
   "author": "小m",
   "id": "com.xiaom.bluedx.adloc",
-  "our_version": "3.10",
-  "upstream_sha256": "1e3236ad08d30595895a796ca4c4a7701fb0f9c1db4805934e6be782ab4359ea",
+  "our_version": "3.11",
+  "upstream_sha256": "00f4fc8e4beee4282bf0937a01dc2147eba1d80868e1bcea924fb2e87e7dc820",
   "upstream_source": "https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json",
-  "upstream_version": "3.10"
+  "upstream_version": "3.11"
  },
  {
   "author": "小m",
   "id": "com.xiaom.chinatelecom.adloc",
-  "our_version": "1.13",
-  "upstream_sha256": "77957f6518522b83f3612df239c4c918c03bfdd247e3439802213bd6522c60e4",
+  "our_version": "1.14",
+  "upstream_sha256": "179a03e5ebd422f9231f857e3807d6a92fce74e25e6978b48b32c318200e6215",
   "upstream_source": "https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json",
-  "upstream_version": "1.13"
+  "upstream_version": "1.14"
  },
  {
   "author": "小m",
   "id": "com.xiaom.fanka.adloc",
-  "our_version": "2.13",
-  "upstream_sha256": "5f6ba599d70efd3f01730fc986afd44e1e868202e10803bdf6ad9193575da375",
+  "our_version": "2.14",
+  "upstream_sha256": "09fa053c6e5fddf942e391140fddc29622c583cd648e6399dd9375c1d93e9378",
   "upstream_source": "https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json",
-  "upstream_version": "2.13"
+  "upstream_version": "2.14"
  },
  {
   "author": "小m",
   "id": "com.xiaom.fankanew.adloc",
-  "our_version": "1.13",
-  "upstream_sha256": "89ae059436a88ba5159712b316e1450494db64f639e4675c4cf6aad6ee067914",
+  "our_version": "1.14",
+  "upstream_sha256": "539fce755b0dd83a2dd4c8edbb36659af8a264201c5874cd22c935064905c58c",
   "upstream_source": "https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json",
-  "upstream_version": "1.13"
+  "upstream_version": "1.14"
  },
  {
   "author": "小m",
   "id": "com.xiaom.meitu.adloc",
-  "our_version": "1.13",
-  "upstream_sha256": "0b9d19903866c801ce4a4fd91c56a4480708c1c74b7744e00b7f0a0da80f54bd",
+  "our_version": "1.14",
+  "upstream_sha256": "7b9fb0ad4ec462a299df6cfd0d3d071e50d73261c3ab4b908838d7113910e90c",
   "upstream_source": "https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json",
-  "upstream_version": "1.13"
+  "upstream_version": "1.14"
  },
  {
   "author": "小m",
   "id": "com.xiaom.quarkdrive.adloc",
-  "our_version": "1.13",
-  "upstream_sha256": "71960686d74f7af0f0f4fb8627d5be3e483c597fe78a4a1eae7ffb0ae9011824",
+  "our_version": "1.14",
+  "upstream_sha256": "d5f3c99e3ebcc797739e2c5ca2b2f45fbeaa658d01232c9431d6076895e6f2a6",
   "upstream_source": "https://raw.githubusercontent.com/wang-guang42/jinsb-adloc-source/main/repo.json",
-  "upstream_version": "1.13"
+  "upstream_version": "1.14"
  },
  {
   "id": "com.xiaomiu.nopaste-deny",
@@ -6681,18 +6682,18 @@
  {
   "author": "Yaryk007",
   "id": "com.yaryk007.dynamicstage",
-  "our_version": "1.0-zh1",
-  "upstream_sha256": "318f968fb8424c583b831384dcac91f5cd1a80c8f1bfe69d5ab9b95a21c86e03",
+  "our_version": "2.0-zh1",
+  "upstream_sha256": "460ae60079b245cf4a6882aa1bcabc3ea245a227596a57c458b570c01b303ac3",
   "upstream_source": "https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json",
-  "upstream_version": "1.0"
+  "upstream_version": "2.0"
  },
  {
   "author": "Yaryk007",
   "id": "com.yaryk007.tweakinstaller",
-  "our_version": "1.1-zh1",
-  "upstream_sha256": "ce63e1a596d84ab337f26fa683b9998b896c73817642d1680795db153eba2953",
+  "our_version": "1.1.1-zh1",
+  "upstream_sha256": "aaa7532ff05b351e15a8921ecfa6424c43fbf6bacc7edb9ababda701a9def107",
   "upstream_source": "https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json",
-  "upstream_version": "1.1"
+  "upstream_version": "1.1.1"
  },
  {
   "author": "R71il",
@@ -6948,17 +6949,17 @@
   "id": "dev.nezumi.musichud",
   "author": "nezumi0627",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.22",
-  "upstream_sha256": "47a3a8dc25de4be24b1d2b12ebd0041dab841ad8fdd3aac770310b60b0bf227a",
-  "our_version": "0.1.22-zh1"
+  "upstream_version": "0.1.24",
+  "upstream_sha256": "2ba27c5fa4259b9f53b04f311c6567eb3427c6b315916247b75e18b5a1f76aa8",
+  "our_version": "0.1.24-zh1"
  },
  {
   "author": "nezumi0627",
   "id": "dev.nezumi.podshud",
-  "our_version": "0.1.30-zh1",
-  "upstream_sha256": "d4ab24b7bc8fd1adac561a1fcea6234e079fd3da7e085710ca51cbf98ca766cf",
+  "our_version": "0.1.32-zh1",
+  "upstream_sha256": "e3ba7bd25d9d3e065a9cfa46b9b2731278bbd17871ea4e9f72d538bb4efbe2be",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.30"
+  "upstream_version": "0.1.32"
  },
  {
   "id": "dev.nezumi.roundicons",
@@ -7544,8 +7545,8 @@
   "id": "local.classichomebar",
   "author": "Lumid · 007over汉化",
   "upstream_source": "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main/repo.json",
-  "upstream_version": "0.1-zh1",
-  "upstream_sha256": "c00a1b36e9a32576127e99357c45b85bf1c8e762c8a91c3234dcc1bc6c10dd71",
+  "upstream_version": "0.1",
+  "upstream_sha256": "17b34614e3f2fb61f5443a2f5e4f1c899598ce3309eb9840b8c0739048f3f7d6",
   "our_version": "0.1-zh1",
   "note": "rAze-ux 源转载我们汉化包的机翻越语版，脚本逐字相同；不降级不替换，仅对齐指纹止唤醒"
  },
@@ -7845,9 +7846,9 @@
   "id": "local.whatsapp.glass",
   "author": "rodrialo1302",
   "upstream_source": "https://raw.githubusercontent.com/rodrialo1302/jinsb-tweaks/main/repo.json",
-  "upstream_version": "0.2.3",
-  "upstream_sha256": "5ea34d59b059bfc8c6f66308f822ed68f51bc99b01f2bcac8be3a6290fe58635",
-  "our_version": "0.2.3-zh1"
+  "upstream_version": "0.6",
+  "upstream_sha256": "58a80ed2c031478736259e760d91eea7605fced1f4d174c9e42f1ca3dab07cf1",
+  "our_version": "0.6-zh1"
  },
  {
   "id": "local.whatsapppluspluslite.whatsapp",
@@ -7957,7 +7958,7 @@
   "author": "QQ127",
   "id": "my.source.islandlyrics",
   "our_version": "0.117.0",
-  "upstream_sha256": "484535ee74f7ae27f17e262aebd2673c871745071df9b1659170800305f5cbab",
+  "upstream_sha256": "816972c413e2b3e303feba7d8517afca9fcd772f3780c203679bd75e06ddddc5",
   "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
   "upstream_version": "0.117.0"
  },
@@ -8255,10 +8256,10 @@
  {
   "author": "King Tuất",
   "id": "vn.kingtuat.notchcall",
-  "our_version": "0.5-zh1",
-  "upstream_sha256": "b942cce26e707848e15274da4232282b54008a14c9307b8368da775d767d600f",
+  "our_version": "0.6-zh1",
+  "upstream_sha256": "568d42266ae4799742fd7882f37a4052ca78681c9402491728985b52653c0661",
   "upstream_source": "https://raw.githubusercontent.com/naq209/jinsb-tweaks/main/repo.json",
-  "upstream_version": "0.5"
+  "upstream_version": "0.6"
  },
  {
   "id": "vn.kingtuat.pianopad",
@@ -8327,10 +8328,10 @@
  {
   "author": "beinglida, based on ClipLog of jinsb",
   "id": "ClipLog-Duo",
-  "our_version": "1.0-zh1",
-  "upstream_sha256": "a167420ef83c6b4b21d6913860e68dde1f0b4377bc51c86da4919866f5e2d911",
+  "our_version": "1.0.1-zh1",
+  "upstream_sha256": "646ad0dd6b9210ff463637f06b5262316fccb297377045d78367760a49abf25d",
   "upstream_source": "https://raw.githubusercontent.com/beinglida/DuoActionButton/main/repo/repo.json",
-  "upstream_version": "1.0"
+  "upstream_version": "1.0.1"
  },
  {
   "author": "beinglida, based on NetHUD of jinsb",
@@ -8416,7 +8417,7 @@
   "author": "Skylo",
   "id": "com.skylo.keyboard18",
   "our_version": "0.1-zh1",
-  "upstream_sha256": "ed96bfa2184c27d14b437c95542e47f83501a585491d0541634ee33fc97e12c3",
+  "upstream_sha256": "9a69276f04230a4bce3704d6612b207454e38284c409bd3bc90996d018d75290",
   "upstream_source": "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main/repo.json",
   "upstream_version": "0.1-zh1",
   "note": "rAze-ux 源转载我们汉化包的机翻越语版，脚本逐字相同；不降级不替换，仅对齐指纹止唤醒"
@@ -8433,9 +8434,9 @@
   "id": "com.tiendz2k.passcodetheme",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "1.2",
-  "upstream_sha256": "e3938bb4115804c16bc12bfd0010c9f76fa6cda30f670282bbff3d17f45d37e7",
-  "our_version": "1.2-zh1"
+  "upstream_version": "1.4",
+  "upstream_sha256": "64eed539b45a4c51d0d43d2dfbeb10507bca4bdd1e21ac6b5c7c529a58c01e03",
+  "our_version": "1.4-zh1"
  },
  {
   "id": "com.tiendz2k.passcode",
@@ -8521,11 +8522,11 @@
  },
  {
   "id": "local.floatwindow.fan",
-  "author": "John Herry · 007over 汉化 · 扇形交互参考 xiaochen 的 ArcWin",
+  "author": "hfut-szt 二改",
   "upstream_source": "https://raw.githubusercontent.com/hfut-szt/jinsb-pinyin-search/main/dist/repo.json",
-  "upstream_version": "1.2.2",
-  "upstream_sha256": "8db3dcf9ffacf674dbe57ddeaffa9eac566cf0523acb56dc11d9236323fda499",
-  "our_version": "1.2.2"
+  "upstream_version": "1.2.4",
+  "upstream_sha256": "e781455c9064c8e3ee8b7e9ce24014c369cc1f1aab67cf9031270801291e4856",
+  "our_version": "1.2.4"
  },
  {
   "id": "com.tiendz2k.dockipad",
@@ -8587,25 +8588,25 @@
   "id": "com.jinsb.meituan.shield",
   "author": "@leaf5740",
   "upstream_source": "https://raw.githubusercontent.com/leaf5740/meituan-shield/main/repo.json",
-  "upstream_version": "2.0.0",
-  "upstream_sha256": "7cd14df1aaa7a76bb1d8aa19e7f6de9be2753ba817a755744886f4bc5de93dd2",
-  "our_version": "2.0.0"
+  "upstream_version": "2.1.0",
+  "upstream_sha256": "12d564733c7ab712ffb350ba411ebfe46b879a1e3dff02a1bcbfdf07826af545",
+  "our_version": "2.1.0"
  },
  {
   "id": "com.libraryhome.tweak",
-  "author": "Me",
+  "author": "Me（backroom-app）· 007over汉化",
   "upstream_source": "https://raw.githubusercontent.com/backroom-app/library-home/main/repo.json",
-  "upstream_version": "1.19",
-  "upstream_sha256": "528b1f04880a9bb738a99d6b8ad3613f20dbde1eda79e61c02fa0e86822539d5",
-  "our_version": "1.19-zh1"
+  "upstream_version": "1.22",
+  "upstream_sha256": "40195a910bc22fa664e7fee39057a0a242aaaf4f145b19c57108922b7030677c",
+  "our_version": "1.22-zh1"
  },
  {
   "id": "CamControl-Duo",
   "author": "beinglida",
   "upstream_source": "https://raw.githubusercontent.com/beinglida/DuoActionButton/main/repo/repo.json",
-  "upstream_version": "0.7",
-  "upstream_sha256": "1afec2522d676d8d083a9d95c5335566af9fff71687ffc010b1f5bf02b13d8a0",
-  "our_version": "0.7-zh1"
+  "upstream_version": "0.9.1",
+  "upstream_sha256": "6c08982e5835d45d8a3507fd478445fbca508b13674a0c149a55f2a8f9675272",
+  "our_version": "0.9.1-zh1"
  },
  {
   "id": "com.exlon360.fpsbooster",
@@ -8796,10 +8797,10 @@
  {
   "id": "com.exlon360.exlonmanager",
   "author": "Exlon360",
-  "our_version": "1.0.0-zh1",
+  "our_version": "1.2.0-zh1",
   "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0.0",
-  "upstream_sha256": "54aa8fb4d5e957b8d5e7ccf4d53534716020369ccc58b37a3e464137d25cda2b"
+  "upstream_version": "1.2.0",
+  "upstream_sha256": "0b191220a63dfe8012451c403f448ea274331e367d87d3850b587bcba4e40dcc"
  },
  {
   "id": "com.exlon360.iconblackhole",
@@ -8868,10 +8869,10 @@
  {
   "id": "com.adnan120hz.controlcenter19",
   "author": "Adnan (adnan120hz)",
-  "our_version": "1.0.0-zh1",
+  "our_version": "1.0.3-zh1",
   "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
-  "upstream_version": "1.0.0",
-  "upstream_sha256": "af54072aec2817dd67ca9ad0bb67c1cc62e80c32b683b751428a3ba8088b0b7b"
+  "upstream_version": "1.0.3",
+  "upstream_sha256": "6a4a52b014dba1adaeb3b2ab182c75031d33ef03374806205a5eaef573f7f602"
  },
  {
   "id": "com.custom.sunshadow",
@@ -8884,10 +8885,10 @@
  {
   "id": "com.lengleng.floatingwindow.custom",
   "author": "冷冷 / Eilan 定制",
-  "our_version": "1.0.37.4",
+  "our_version": "1.0.37.8",
   "upstream_source": "https://raw.githubusercontent.com/heyElian/jinsb-source/main/repo.json",
-  "upstream_version": "1.0.37.4",
-  "upstream_sha256": "e6aa8039f847daa28ab7c3ef304da5e8404140e3e469e7d4af72d477f82cc120"
+  "upstream_version": "1.0.37.8",
+  "upstream_sha256": "5b43b035cfbebe1a4f9b15d59f7ffb23ac74eedca79b90b0692cc985d07a20d9"
  },
  {
   "id": "com.lengleng.siricapsule",
@@ -8895,24 +8896,24 @@
   "our_version": "1.0.2",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
   "upstream_version": "1.0.2",
-  "upstream_sha256": "3f94bf272d97daafa88880fd003df5252b3f2ae0ff2f5cc884f87c26b88ac556",
+  "upstream_sha256": "e7a3d1bd4e5c798c88dc76c9ae64381725a41907c1d91c9f86fd58569b391467",
   "note": "wsntmnh源整仓镜像我们合集，脚本逐字相同，只对齐指纹止唤醒；该源后续更新先比对脚本"
  },
  {
   "id": "com.ting.snip",
   "author": "ting",
-  "our_version": "0.6.5-zh1",
+  "our_version": "0.6.9-zh1",
   "upstream_source": "https://raw.githubusercontent.com/siesta9650/jinsb-source/main/source.json",
-  "upstream_version": "0.6.5",
-  "upstream_sha256": "41b9321026b75578c626b6c42a08a0189a391781656db1d0be2ff31691fb0115"
+  "upstream_version": "0.6.9",
+  "upstream_sha256": "2a51e81e8159b80d201c3f8ccc47e9b0c84b17924b48bfc9373e7db829181047"
  },
  {
   "id": "com.yaryk007.dynamicpeninsula",
   "author": "qwenwork（Yaryk007 移植）· 007over汉化",
-  "our_version": "2.5.0-zh1",
+  "our_version": "2.6.1-zh1",
   "upstream_source": "https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json",
-  "upstream_version": "2.5.0",
-  "upstream_sha256": "ff4bd877fc8edaee37add28b2a8788bee8a9ba283a23e95ff3a6b99918bb0c83"
+  "upstream_version": "2.6.1",
+  "upstream_sha256": "a0c22fc1a8df0e80c7021439a28f9a123ef79c2e98b0aa786c812a3206ac4525"
  },
  {
   "id": "lol.two1.milkysidebar",
@@ -8925,10 +8926,10 @@
  {
   "id": "com.wgj.touchdot",
   "author": "王冠军 / Muse",
-  "our_version": "0.2.1",
+  "our_version": "0.3.3",
   "upstream_source": "https://raw.githubusercontent.com/wgj16620182231-jpg/jinsb-touchdot/main/repo.json",
-  "upstream_version": "0.2.1",
-  "upstream_sha256": "9e7406314540b4efc69e44bfd161f53789808f615cca992f5cd6ed9eaa9b7a85"
+  "upstream_version": "0.3.3",
+  "upstream_sha256": "0d3df18f11584c3c3d877e960b72d83f829391acf7201b0b126c7738e61306c3"
  },
  {
   "id": "com.ngd.boutons",
@@ -8989,25 +8990,25 @@
  {
   "author": "YV5B0",
   "id": "com.yv5b0.dockduo",
-  "our_version": "0.6-zh1",
-  "upstream_sha256": "215397488a8d7030272976d585b2199c1fea3566de1b9c2462ec40a07211ef89",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "1b843441ffd1b565bed954a4f3d30908a47f83d02d3b385c64ba2c808b8936d2",
   "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-  "upstream_version": "0.6",
+  "upstream_version": "1.0.0",
   "note": "上游条目内联脚本无 file/sha256，upstream_sha256 为下载包文件 sha；rAze-ux 源 0.2 为旧版转载勿用"
  },
  {
   "author": "Flori201",
   "id": "io.github.flori201.videohintergrund",
-  "our_version": "0.4-zh1",
-  "upstream_sha256": "2cd2f24fab16f956b558ecf14d5e1f12d943a603e56c12fb1bdbebe1d665735e",
+  "our_version": "0.4.1-zh1",
+  "upstream_sha256": "c7195034e46e9f602426c71e14c8a4098e398530f5b774ae9a1af4a82b4b183c",
   "upstream_source": "https://raw.githubusercontent.com/Flori201/jinsb-tweaks/main/docs/repo.json",
-  "upstream_version": "0.4"
+  "upstream_version": "0.4.1"
  },
  {
   "author": "manboy",
   "id": "com.manboy.jinsb.clocknethud",
   "our_version": "1.0.3",
-  "upstream_sha256": "71766083af0a3e112667f4180da4daccd188dac26f62067a1c0c1b9901c4d1fd",
+  "upstream_sha256": "9c8c278f0c16ba007ab3cfb14781bf0f017220d5e8ca9a19084028086af6083c",
   "upstream_source": "https://raw.githubusercontent.com/czhui2017-ctrl/jinsb-clock-nethud/main/docs/repo.json",
   "upstream_version": "1.0.3",
   "note": "新源 czhui2017-ctrl/jinsb-clock-nethud 已登记盯梢（docs/repo.json）"
@@ -9031,9 +9032,9 @@
  },
  {
   "id": "com.lengleng.regionshot",
-  "our_version": "1.0.1",
-  "upstream_version": "1.0.1",
-  "upstream_sha256": "57cad2c948424ca690ef4cc7d7445882c0446dee968b8e964e68284ea1e71f95",
+  "our_version": "1.0.3",
+  "upstream_version": "1.0.3",
+  "upstream_sha256": "eefef8e6052f7d11e886e18a476e10a0088ef4c13b1df9eaee9bec4a2b968a0a",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
   "author": "冷冷"
  },
@@ -9041,7 +9042,7 @@
   "id": "com.winaero.colorosabout",
   "our_version": "1.0.0-zh1",
   "upstream_version": "1.0.0",
-  "upstream_sha256": "a5d5e866ab1307cab59673c1e1dea258f031c7b4c91c606ecdec7613b783c307",
+  "upstream_sha256": "df2d5f7d97fdcef1d578bdcd8f152ce1ea3007deb947afacdc34824a5e14fb41",
   "upstream_source": "https://raw.githubusercontent.com/flixmc/winaero-jinsb/main/repo.json",
   "author": "Winaero"
  },
@@ -9049,7 +9050,7 @@
   "id": "com.yan.autoscroll.alipay",
   "our_version": "1.0.1",
   "upstream_version": "1.0.1",
-  "upstream_sha256": "1826c7324bf291de01c49b4d63b93893523c929ca408ae995fc693b30385306b",
+  "upstream_sha256": "21e27445304ca8dbeab0e03a81e587267de6065284199347eca4311789cf9a58",
   "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
   "author": "Yan"
  },
@@ -9057,7 +9058,7 @@
   "id": "com.yan.autoscroll.douyin",
   "our_version": "1.0.1",
   "upstream_version": "1.0.1",
-  "upstream_sha256": "85bed335c876327210608c2dea18e6a3406d15172a0b7aff9bb36b9cfcebc0c8",
+  "upstream_sha256": "cc32125a33f3bf3362905ba44b4cbccc5edcf0766003adea2a751a07446b758e",
   "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
   "author": "Yan"
  },
@@ -9065,7 +9066,7 @@
   "id": "com.yan.autoscroll.wechat",
   "our_version": "1.0.1",
   "upstream_version": "1.0.1",
-  "upstream_sha256": "6c780694c5a27a5232ea8606992b3edfd82101cba52ca0185f4062ca1e96dcdc",
+  "upstream_sha256": "84989fc651e7d79fc913e77ad516b9032f02d7b8c805ac0f38e214bb350fdeb7",
   "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
   "author": "Yan"
  },
@@ -9073,7 +9074,7 @@
   "id": "io.github.flori201.schwarzetastatur",
   "our_version": "0.1.0-zh1",
   "upstream_version": "0.1.0",
-  "upstream_sha256": "f0f2be287ccc0d51ab81084340041b4b4e43fc232c27de45dbfcfef5a211742f",
+  "upstream_sha256": "a55cb3a9d5eb412ed44eed8709b0a0c26f4ac1bc0d2b3189dc01eeb59ff7acae",
   "upstream_source": "https://raw.githubusercontent.com/Flori201/jinsb-tweaks/main/docs/repo.json",
   "author": "Flori201"
  },
@@ -9081,15 +9082,15 @@
   "id": "com.overlaycast.scene",
   "our_version": "1.2-zh1",
   "upstream_version": "1.2",
-  "upstream_sha256": "c274f26fe4e696ed7c78c6a9ed1c8aa650aac946b6a9e873edcea96f5d855953",
+  "upstream_sha256": "adedcfc0a122daeea060f8bea07537d2acc0383cd36fad8b79c022c66915ec62",
   "upstream_source": "https://raw.githubusercontent.com/anhtuan119/jinsb-tweaks/main/repo.json",
   "author": "operator"
  },
  {
   "id": "com.yuchen.snowfall",
-  "our_version": "2.4.3",
-  "upstream_version": "2.4.3",
-  "upstream_sha256": "ca706ec31e3d5986527d6a4394934c58ecebb11eb718edcae71888853d5dfdb8",
+  "our_version": "2.4.4",
+  "upstream_version": "2.4.4",
+  "upstream_sha256": "3575bab4414fcdd06bb112e5a4d5c7bb628078dda313f21ba2250efd0cb1ea3a",
   "upstream_source": "https://raw.githubusercontent.com/dapao547/screen-snowfall/main/snowfall-repo.json",
   "author": "砲少（抖音同名）"
  },
@@ -9097,32 +9098,800 @@
   "id": "local.ibrahim.standby-unplugged",
   "our_version": "0.1.3-zh1",
   "upstream_version": "0.1.3",
-  "upstream_sha256": "db1ba0c7a35e7def78dfc6fa30fcd5b2aa828b5d1bb0ce73ab1eefea3d60f67e",
+  "upstream_sha256": "89dddf120f930a5e0f706a4021d90174d5684d08fb0ae6c9135fbc7cb5cf149f",
   "upstream_source": "https://raw.githubusercontent.com/ibrahimnabil12/ibrahims-tweaks/main/repo.json",
   "author": "Ibrahim"
  },
  {
   "id": "com.waplus.whatsapp",
-  "our_version": "1.0.2-zh1",
-  "upstream_version": "1.0.2",
-  "upstream_sha256": "b2d865e011bee0aa55117194510bd5e6cdc2f11d789f207379c89ff299f43a61",
+  "our_version": "1.1.10-zh1",
+  "upstream_version": "1.1.10",
+  "upstream_sha256": "c078ec563acc58bb727033771275df54eabe7fe3ed01af2886c75b9c06c4b6f9",
   "upstream_source": "https://raw.githubusercontent.com/mo-mo3ty/waplus-jinsb/main/docs/repo.json",
   "author": "mo-mo3ty"
  },
  {
   "id": "com.waplus.whatsapp.business",
-  "our_version": "1.0.2-zh1",
-  "upstream_version": "1.0.2",
-  "upstream_sha256": "2de44babe7e1de44753c5608180d89c54e9dc1d6524bb02e908b402381146a04",
+  "our_version": "1.1.10-zh1",
+  "upstream_version": "1.1.10",
+  "upstream_sha256": "af0c699c507a7f480a0b227c1c063ccae34cb31b50d4e2fd3abf6ebd7a92e815",
   "upstream_source": "https://raw.githubusercontent.com/mo-mo3ty/waplus-jinsb/main/docs/repo.json",
   "author": "mo-mo3ty"
  },
  {
   "id": "com.potato.douyinsaver",
-  "our_version": "1.0",
-  "upstream_version": "1.0",
-  "upstream_sha256": "fc5f617b0deea067cfe062b843316108589e529d69543ff732afd9f052b3c15e",
+  "our_version": "1.1",
+  "upstream_version": "1.1",
+  "upstream_sha256": "93352625e6bc8203f773b17f8b456649db8f47d65d2447f593d20638c7281268",
   "upstream_source": "https://raw.githubusercontent.com/ppppotato0321/jinsb-dy/main/repo.json",
   "author": "potato"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.airpodsbatterypop",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "bfb9d25527c6ea866350ccb1e51c4561f8146356fa939ba3231359c26ee52807",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.apphider",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "711779219fb27b5061a0d7c52d38c909c1f3efe6b26ed0f0e8887ee707f8eec2",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.applaunchconfirm",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "b9fda505e4cf668edd93b1cc291e4bd4b64c4246700bb638efbeda9594787914",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.appstorenoarcade",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "b2b7b6f8190d4feb95c6962c14108fddab3e6aac39ed4bc62822541622dd0f87",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.apptrampoline",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "5b75397d7b7d30b2acadc001e0ea8196dd92dc06e453e47215c72ab5d05fe132",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.autodismissalerts",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "9610bcb9539ec5fbb8c38b90b6df02d234a3896b12272168f2341af2aeccb194",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.autoselectall",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "e3322620b5df4391fce23fd73a2d16440cba63f53ac0e90dc1653aefb8a915aa",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.autounlockx",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "7861ad8d06561bac62cb67f8ccce07f4655c9ecaa08d80dc58809e0cdab28ef9",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.barmoji",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "c8c3032fbd5238e1263e68412e584ce321c886b7ebc58834ab738bf946d47066",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.batterychargelimitalert",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "e8429c432c52b664b6135d3389a47a2657f25e11697c30909148d1a82b37485f",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.calchistory",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "02ef3566dfd1401954818c84a877e6b1499091b9da7456e3cb32006524348644",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.calendarweeknumbers",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "ed2df55a490ff621101d9e0b9c119639f36127c4272c6505649ee32e5c473ab2",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.cameralevelpro",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "7d71a1c4b701cbd0b9cd78667b6f5903a37738a611dab2fe7d08ae7952708810",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.cask3",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "3cb7a1b4c904e6a5fd47a804a07dd0cce30896e8a6821b643a370c8228f5f05e",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.clockbigdigits",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "13bbb49179c667a7381557abca864f8698c4213dd822e41a582350441acb0806",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.colorpickerpipette",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "e8e87010b74d230672e133b2f9fcd9afeff6d79ee60c94fe33ac0d25394fb3fd",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.contactsqrshare",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "4f27e1387837c2ffaa78409d37a06edfdca3f2fc768060f5538bc704ff9e5ca4",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.copylogmini",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "37d80c40181327497527be831be2d76a27b39e69dc714b12af82074c3a40f794",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.custombadgetext",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "be7c6d7f7214b38c6c187487ae7e142af9f4fa3cec5767fe8ea1acadd468adbc",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.discordoled",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "a0795710aba6be08fdb40a0bc9fe304285daa4e3a8479d668ba8547ba325a47c",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.doubletaplock",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "6eeb14796e476a81f649fcded1cbe60e50d9c8bf69b3a5d6d36e57fbb026fad3",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.edgeglow",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "f0723233394b75bbfb29904b4effdf2d0e7de74b0573a4ee253c883dd4f06a48",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.fileshexviewer",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "da91a4c58f221bd0ff78869d05aa9c57f5be231aecb46aed70b9de63d47ef7ab",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.flashlightdimmer",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "2af4d45f8b18d508e11ff132a0f9f59db365c1dccf0df66d25e002ad7c729e8b",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.flatalerts",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "580fa2a7f0169eb4ba098872b4fdb147ac4c61ad64ef0fbcabd48bfb6d6f4534",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.floatingcalc",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "4cf648fdfdd11d619ac69db7d8c391017643c8cde78850f5784f9070fd7c0bb2",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.folderpop",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "0989697b52ceeaba1292a2f977fad6cf5bfc2bd6693eb3a8277ad92d0fff311d",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.ghostfolders",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "137aee0840e4f84553d06bef8c32f2569dcaef49e4910052895824a02f6ec3d3",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.gravitykeys",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "573fb865021a731ebfe7e1203198fe71143882e5ea2a668e060205f71e334987",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.hiddenpagedots",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "8db37e1886d65828447b9c9d87dce0c7a41ac8aa7e5d916e5406bdc166c50a9b",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.iconpulse",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "c4d6aee20150f82bf5632c7ba60d321a57de7ac248d06c5e53a11bb71122060b",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.iconspin",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "93ee7182a906a0e35eb2ae82a0bedc1b718eb3f8bdb358afd1216647284b2d49",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.instaclean",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "ff016b64d39b125aa30a4bc2a064b9566c73896e1c6dd13657b0f165cbd86da9",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.keysparks",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "00e8fc1947d729bbd573919af479326cbeba0b8967d2f4ea6da8f13067019349",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.laserscroll",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "c4ecae68169833c0b77753125aa193149ca119e642e12b060efc362b3d9fe26e",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.lightningcharge",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "710b31a107f8ea53778c6cb70d78982ffc13a622642acbfb15dffcb7eee806b7",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.linkcleaner",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "a8eb69e1b33449b1993ddcb312840b4f9039e130f590145dc59e15c645f5fd9b",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.lockquote",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "c160bd0de2c8ecca63a3a6e807f8a393d1bcd4e2748218b90e6af700056ef9b3",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.lockweather",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "8eedd9afbf457f97a695739491211e27fa973db963a522346169b8a6dbd99bdd",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.lowbatterydimmer",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "d7542b1974406fa2bf2a2cfcbf791cb2b473e87d94ca6c43b7e9cadf86e6d007",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.mailmarkallread",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "79ae2aca697abde86009ec8995870ad3acbd915b36193fa9055ea384964ef5df",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.mapsspeedometer",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "955ab2b02085491117c81ace55bdd4bc577f7e43036185470116204191bf133b",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.matrixkeys",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "000587455a4034e04f02e3367cfdb7c80d791d70755b78cfb5927382a3c46618",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.matrixrain",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "4c4ac835dcd690449c7a94c3e7472988f684ead6fc50d85645bdd84667beec62",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.mediaartworklock",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "aa50c254450c4bd1c8b7b0c8fa21fae6ab71499c0b76c3f19f93400a21989fac",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.mediaskipbuttons",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "e712a6bd317a1613aab358953a2f5e5bfae145d87f53faf9fa95aa04ec9fd159",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.ministopwatch",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "3690b20559a89da13af39bdefc605e6a781f6765c905a54c2f6980a2063ea96a",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.musiclyricscopy",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "f0eab8d9e041978747d8db9f466b0b976bb7583aa716152b3e7450fab10a26c0",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.neonkeys",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "0dbabb0b892ae6f2b0ebd93f7098ec1f75808a42f63df9db9e2165d7834ae1b2",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.nobreadcrumb",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "bbbb7e0c90da5f31ece3dab675edc626d839fb43911c1c1421e1e9e2902ffe5d",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.nocallbanner",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "578641ab99e92fc8b0468fb3710a23d72135393448d571897e94aea009dfbf47",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.nolockbounce",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "1fbade3db153f65aeccbc12e8d9153a3fad0953119d7ae45daa8536c7aaac2da",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.notesmarkdown",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "4fa6ffa2837a54103930a1a8826e5bd38c25e9777b10ae4cd90a7586cd99a8c9",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.photosvault",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "f92131545ae7e90f938c718956df0c84f38781aa3ab7d19d3f552fe8766f6eb9",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.precisebatterytext",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "980e1d8e39a2e01be48f6f1956dcf0a35f7a15dc1c87177dd86225712679cc46",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.quickflashlighttimer",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "8f042f0b3ec801962e858076c466dda9bba40f87b74d6900b8c2de01bb70d018",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.quickqr",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "9f68a368a1e06a0f56f0cb2116a57e3c7204cdf7f20ec1fc136558b7e1a8db62",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.quiethoursauto",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "7af331b3e3e5b06cd77bf13616a8ae5571a61b221a384c2cfd00a8f277884ffb",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.redditzen",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "f226872c117aa7449e0b9000299226ecea4b5e286c098595fecb035d1d02d3bd",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.safaripluslite",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "fbebebfc6677497cdb95ac7c78317adf9fc5fab48af127cb2253215b587285c9",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.screenawaketoggle",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "6cad1d2267347b3a181a60e7432ba8ccbbf8ea7d4062b406c3519a921283d6de",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.screenruler",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "ff70c714be71f4e68d3226b1cbd498822c342a5112a1399810f59867393cda8e",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.secondsclock",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "65ec49fb17ef6f16aeef0b8218be2a23486b7e45c38a2e24aec8e17d2cd49a42",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.smartrotate",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "c70a452ae7d46aac3691db75e053a5b1937e22f41b12b0e1cb4f50253f056ebd",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.snowfalllock",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "cb0ca5f3dc79792bea295a8d9cf2875eac942fe188cb134a63f36938a78a4006",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.tapcounter",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "68ae43537efb61e494cf0dc1421badd42b9bf7c04c4e585c33d64afc51400334",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.taptoscroll",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "e9c167b3caf5348ad9a690277766262cc2da8bd83e16bcd1d0c46c07ac0042c6",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.trueblackmodals",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "8b4ceb7957fb94f0ae830b8fd47a43826ff9d87ee62b543fe33e9191f4c1afdd",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.typewriterkeys",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "a25665ac1714b0a1f45784c02bbae425428ef788a5a0713d2f5c0ffbe85f4b0d",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.undoshakeoff",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "57e0179791d6a9892e87a1467de5ad25468cec40297746fb221531efe8b1f8b5",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.usagetimerbadge",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "2fec01681238d5597d9e3d89e7df97553385e31489da3cb464f0ee2ffb90ae14",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.voicememostrimquick",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "5657f1f02864f7534ef9534cf26e4b6e99ba8dab9b79d06609c12cad58e3bc8f",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.volumestep100",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "66ed5b0603f3fbd447cda35cdcec9f51bc489edc30750aa7b9e2edcd91e3ca56",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.weatherradarfull",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "1f82d784e70fb3b22a939cc50b0dc57398e6da059be4a325e73d42e2b85b53b6",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "exlon360",
+  "id": "com.exlon360.zenstatusbar",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "c044957a48cf9c4e1f5aacc88a33fc43f3885f2a315f45d4553c7db641298758",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "beinglida",
+  "id": "Translate-Duo",
+  "our_version": "0.8-zh1",
+  "upstream_sha256": "48b806fd2dcd596a4e243e192b1eb82ccdc170898cfed5efc3dfb11bb3c40408",
+  "upstream_source": "https://raw.githubusercontent.com/beinglida/DuoActionButton/main/repo/repo.json",
+  "upstream_version": "0.8"
+ },
+ {
+  "author": "Alaaaya",
+  "id": "com.alaaya.autoarabic",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "ce2d6ebc0335ba6285aac1bbf9dfd3ccbfc4f5cb598b8e0728ffa5cd18d4e13f",
+  "upstream_source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "Eilan / miyou",
+  "id": "com.eilan.lagcheck",
+  "our_version": "1.0",
+  "upstream_sha256": "c08c9837e755aea4c0686e8956064e919d805268ab0e0588cb38dd3000db3dab",
+  "upstream_source": "https://raw.githubusercontent.com/heyElian/jinsb-source/main/repo.json",
+  "upstream_version": "1.0"
+ },
+ {
+  "author": "manboy",
+  "id": "com.manboy.jinsb.duosignalhud",
+  "our_version": "1.3.1",
+  "upstream_sha256": "401c47f71d3d7b9a8b92513396d85280ae94050f0eb9e65624df7512173c99f5",
+  "upstream_source": "https://raw.githubusercontent.com/czhui2017-ctrl/jinsb-clock-nethud/main/docs/repo.json",
+  "upstream_version": "1.3.1"
+ },
+ {
+  "author": "Mr Mohsen",
+  "id": "com.mrmohsen.airpodsbar",
+  "our_version": "0.1.3-zh1",
+  "upstream_sha256": "6a36552b730981270fe5732ca1c4c62cb64ab2f10a9b69ec6a5b32546883fadb",
+  "upstream_source": "https://raw.githubusercontent.com/mahasenovic/jinsb-mohsen-source/main/repo.json",
+  "upstream_version": "0.1.3"
+ },
+ {
+  "author": "potato",
+  "id": "com.potato.sparkkeeper",
+  "our_version": "1.0",
+  "upstream_sha256": "7ccd3d4a1f5356f8d7e4ca5b77b4bdb167a6c2588940f490ab0b10180cf9455c",
+  "upstream_source": "https://raw.githubusercontent.com/ppppotato0321/jinsb-dy/main/repo.json",
+  "upstream_version": "1.0"
+ },
+ {
+  "author": "Skylo",
+  "id": "com.skylo.dynamicnotch",
+  "our_version": "0.1-zh1",
+  "upstream_sha256": "e8574ba163a17304d0d06f27a26d4042a13b209d8711e1dba4ca098aa09f2291",
+  "upstream_source": "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main/repo.json",
+  "upstream_version": "0.1"
+ },
+ {
+  "author": "Tiến",
+  "id": "com.tiendz2k.lockcalendar",
+  "our_version": "1.4-zh1",
+  "upstream_sha256": "b6d649262f23a829d9dd7a294b0a019ee9d5bf714f4f64bfb113ad5b25e700ff",
+  "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
+  "upstream_version": "1.4"
+ },
+ {
+  "author": "常熟阿诺",
+  "id": "com.yu.actionsilent",
+  "our_version": "1.0",
+  "upstream_sha256": "b1d220656dedce8b87a48e3ab63800e7e19d43ab1174b11d1af4a37ce230b45b",
+  "upstream_source": "https://raw.githubusercontent.com/liu1694959932/jinsb-source/main/repo.json",
+  "upstream_version": "1.0"
+ },
+ {
+  "author": "liquid-me",
+  "id": "local.statusnotifier",
+  "our_version": "1.0-zh1",
+  "upstream_sha256": "e034d09e13144fe9f98379e6d22ed1cdffec997b8cb3c8e10234f6353c9780ea",
+  "upstream_source": "https://liquid-me.github.io/jinsb-repo/repo.json",
+  "upstream_version": "1.0"
+ },
+ {
+  "author": "rodrialo1302",
+  "id": "local.whatsapp.accent",
+  "our_version": "0.2-zh1",
+  "upstream_sha256": "e0e6081b37b43f177e159dbb916a998ad38138c45e06b4c9e7387fe3bd169048",
+  "upstream_source": "https://raw.githubusercontent.com/rodrialo1302/jinsb-tweaks/main/repo.json",
+  "upstream_version": "0.2"
+ },
+ {
+  "author": "CraneWay",
+  "id": "com.craneway.cranelite",
+  "our_version": "1.0.14-zh1",
+  "upstream_sha256": "35de1ec580f57a23b60b6756cd25158a8d87653767511737e70adba79348dc9c",
+  "upstream_source": "https://raw.githubusercontent.com/gabella38000-ux/craneway-jinsb/main/docs/repo.json",
+  "upstream_version": "1.0.14"
+ },
+ {
+  "author": "MAZEN",
+  "id": "com.mazen.pointerlab",
+  "our_version": "2.1-zh1",
+  "upstream_sha256": "97a731642fec766f6f449cb6cf8fd4ac21fe80928c32c1c45d3ffe4b45f7ea1c",
+  "upstream_source": "https://raw.githubusercontent.com/maaazn/pointerlab-source/main/repo.json",
+  "upstream_version": "2.1"
+ },
+ {
+  "author": "newbie",
+  "id": "com.newbie.cliplogtrigger",
+  "our_version": "1.2.0-zh1",
+  "upstream_sha256": "7ed706defccbbae4be2d685a1e82eee1891a1eb7a26107d947511eec0d98d622",
+  "upstream_source": "https://raw.githubusercontent.com/rookiemz/jinsb-source/main/repo.json",
+  "upstream_version": "1.2.0"
+ },
+ {
+  "author": "newbie",
+  "id": "com.newbie.sbshot",
+  "our_version": "2.0.1",
+  "upstream_sha256": "58fbfd2b41e0ff526f4a781d1bc1f65f337413f4bd76e796d44894ef2bafccc5",
+  "upstream_source": "https://raw.githubusercontent.com/rookiemz/jinsb-source/main/repo.json",
+  "upstream_version": "2.0.1"
+ },
+ {
+  "author": "newbie",
+  "id": "com.newbie.newbieclip",
+  "our_version": "1.0.0",
+  "upstream_sha256": "99ca082d218fdd288f301413c959d7db06100eaa3ff2bc42961ca2bed657e68e",
+  "upstream_source": "https://raw.githubusercontent.com/rookiemz/jinsb-source/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "小欣",
+  "id": "com.xin.snowfall",
+  "our_version": "1.0.1",
+  "upstream_sha256": "5a37eddf0fe957cbf5298f64138c71c2a574944a22e5cc5f92924806522b58eb",
+  "upstream_source": "https://raw.githubusercontent.com/xindanrushui-cloud/jinsb-snow/main/repo.json",
+  "upstream_version": "1.0.1"
+ },
+ {
+  "author": "小欣",
+  "id": "com.xin.gravitystage",
+  "our_version": "1.0.1",
+  "upstream_sha256": "83bbc4189f02b7e7c4f6ebaf04f43d21dca5c7f1701e86d9ca243826604ddb4b",
+  "upstream_source": "https://raw.githubusercontent.com/xindanrushui-cloud/jinsb-snow/main/repo.json",
+  "upstream_version": "1.0.1"
+ },
+ {
+  "author": "小欣",
+  "id": "com.xin.islandsnow",
+  "our_version": "1.0.1",
+  "upstream_sha256": "4d10b28f9f436385a8b416e80429da5d3e8682944601ffdc6b6a246aa7f6a1fa",
+  "upstream_source": "https://raw.githubusercontent.com/xindanrushui-cloud/jinsb-snow/main/repo.json",
+  "upstream_version": "1.0.1"
+ },
+ {
+  "author": "xqf, adapted for jinsb",
+  "id": "com.xqf.grabberex.jinsb",
+  "our_version": "1.0.0-zh1",
+  "upstream_sha256": "9ef01bb2ede0112a601e7993fe0740c66ea6ef070ef7ce17981b4d09ef45d7bf",
+  "upstream_source": "https://raw.githubusercontent.com/xqf400/jinsbrepo/main/repo.json",
+  "upstream_version": "1.0.0"
+ },
+ {
+  "author": "Yves (Yves000), adapted for jinsb",
+  "id": "com.yves.nextup3.jinsb",
+  "our_version": "0.2.0-zh1",
+  "upstream_sha256": "4c1fe6378881ba0e601f3d6b410bb878575759a95e63b291026ab211c0f251bd",
+  "upstream_source": "https://raw.githubusercontent.com/xqf400/jinsbrepo/main/repo.json",
+  "upstream_version": "0.2.0"
  }
 ]

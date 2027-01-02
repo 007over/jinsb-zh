@@ -1,0 +1,94 @@
+{
+ "id": "com.xin.islandsnow",
+ "name": "灵动岛飘雪 · IslandSnow",
+ "version": "1.0.1",
+ "author": "小欣",
+ "description": "灵动岛里面飘雪（雪花球）：中型雪花密密填满岛内下落带摇摆旋转，底部积雪微光，不挡触摸。岛宽/高/上下/左右可调对齐，可开黑色岛底当假岛。注销后重新注入。",
+ "section": "01 状态栏与灵动岛",
+ "prefs": [
+  {
+   "key": "density",
+   "title": "雪花密度",
+   "kind": "slider",
+   "default": 24,
+   "min": 4,
+   "max": 60,
+   "step": 1
+  },
+  {
+   "key": "size",
+   "title": "雪花大小 (%)",
+   "kind": "slider",
+   "default": 100,
+   "min": 40,
+   "max": 220,
+   "step": 5
+  },
+  {
+   "key": "speed",
+   "title": "飘落速度 (%)",
+   "kind": "slider",
+   "default": 100,
+   "min": 30,
+   "max": 250,
+   "step": 5
+  },
+  {
+   "key": "opacity",
+   "title": "不透明度 (%)",
+   "kind": "slider",
+   "default": 95,
+   "min": 10,
+   "max": 100,
+   "step": 5
+  },
+  {
+   "key": "pillW",
+   "title": "岛宽度 (pt)",
+   "kind": "slider",
+   "default": 124,
+   "min": 80,
+   "max": 220,
+   "step": 1
+  },
+  {
+   "key": "pillH",
+   "title": "岛高度 (pt)",
+   "kind": "slider",
+   "default": 37,
+   "min": 24,
+   "max": 60,
+   "step": 1
+  },
+  {
+   "key": "top",
+   "title": "距顶部 (pt)",
+   "kind": "slider",
+   "default": 11,
+   "min": 0,
+   "max": 40,
+   "step": 1
+  },
+  {
+   "key": "xoff",
+   "title": "左右偏移 (pt)",
+   "kind": "slider",
+   "default": 0,
+   "min": -60,
+   "max": 60,
+   "step": 1
+  },
+  {
+   "key": "bg",
+   "title": "黑色岛底（假岛）",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "kind": "note",
+   "title": "默认按 14 Pro 岛对齐（124×37，距顶 11）。雪飘出岛外或没盖满就调宽/高/距顶/左右。岛闲置消失时开黑色岛底。"
+  }
+ ],
+ "script": "// IslandSnow 灵动岛飘雪 v1.0.1 for jinsb (iOS 27) — snow falling inside the\n// Dynamic Island pill. A touch-pass-through window holds one clipped\n// rounded-rect container aligned to the island (default 124x37pt, top inset\n// 11pt, centered); medium snowflake glyphs fall within its bounds via Core\n// Animation. Alignment is tunable (width/height/top/x) because software\n// islands vary. Optional dark pill background (default off) makes a fake\n// island when the real one is idle-hidden. All private classes/selectors\n// are runtime-resolved and guarded; failure logs, never crashes.\n\nconst TAG = 'IslandSnow';\nconst WIN_ID = 'com.xin.islandsnow.window';\nlet on = true;\nlet ui = null; // { window, flakes:[], w, h, sig }\n\nconst make = name => { const c = cls(name); return c ? c.alloc() : null; };\nconst has = (obj, sel) => { try { return !!obj && !!obj.call('respondsToSelector:', sel); } catch (e) { return false; } };\nconst send = (obj, sel, ...args) => { try { return has(obj, sel) ? obj.call(sel, ...args) : null; } catch (e) { return null; } };\nconst clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);\nconst num = (k, f, lo, hi) => clamp(Number(pref(k) ?? f) || f, lo, hi);\nconst flag = (k, f) => { const x = pref(k); return x == null ? f : !!x; };\n\nfunction scene() {\n  const app = send(cls('UIApplication'), 'sharedApplication');\n  const mgr = send(app, 'windowSceneManager');\n  return send(mgr, 'embeddedDisplayWindowScene');\n}\nfunction prefsSig() {\n  return [num('density', 24, 4, 60), num('size', 100, 40, 220),\n          num('speed', 100, 30, 250), num('opacity', 95, 10, 100),\n          num('pillW', 124, 80, 220), num('pillH', 37, 24, 60),\n          num('top', 11, 0, 40), num('xoff', 0, -60, 60),\n          flag('bg', false) ? 1 : 0].join('/');\n}\n\nfunction teardown() {\n  if (!ui) return;\n  try { ui.window.setHidden_(true); } catch (e) {}\n  try { for (const f of ui.flakes) f.removeFromSuperview(); } catch (e) {}\n  ui = null;\n}\nfunction sweepOld() {\n  for (const name of ['SBFTouchPassThroughWindow', 'UIWindow']) {\n    try {\n      for (const w of views(name)) {\n        try {\n          if (String(send(w, 'accessibilityIdentifier') || '') === WIN_ID) w.setHidden_(true);\n        } catch (e) {}\n      }\n    } catch (e) {}\n  }\n}\n\nconst GLYPHS = ['❄', '❅', '❆', '❄', '❅'];\nfunction flakeView(fontSize) {\n  const box = Math.ceil(fontSize * 1.5);\n  const v = make('UILabel');\n  if (v) {\n    try {\n      v.initWithFrame_([0, 0, box, box]);\n      v.setText_(GLYPHS[Math.floor(Math.random() * GLYPHS.length)]);\n      const font = send(cls('UIFont'), 'systemFontOfSize:', fontSize);\n      if (font) v.setFont_(font);\n      v.setTextColor_(cls('UIColor').whiteColor());\n      send(v, 'setTextAlignment:', 1);\n      v.setBackgroundColor_(cls('UIColor').clearColor());\n      v.setUserInteractionEnabled_(false);\n      send(v, 'setClipsToBounds:', false);\n      return v;\n    } catch (e) { /* fall through */ }\n  }\n  const d = make('UIView');\n  if (!d) return null;\n  const size = Math.max(2, fontSize / 3);\n  d.initWithFrame_([0, 0, size, size]);\n  d.setBackgroundColor_(cls('UIColor').whiteColor());\n  d.setUserInteractionEnabled_(false);\n  const layer = send(d, 'layer');\n  if (layer) { send(layer, 'setCornerRadius:', size / 2); send(layer, 'setMasksToBounds:', true); }\n  return d;\n}\n\n// Fall inside the pill: from just above its top edge to just below bottom.\nfunction animateFlake(v, pillW, pillH) {\n  const layer = send(v, 'layer');\n  const Anim = cls('CABasicAnimation');\n  const Value = cls('NSValue');\n  if (!layer || !Anim || !Value) return false;\n  const speed = num('speed', 100, 30, 250) / 100;\n  const x = 6 + Math.random() * Math.max(4, pillW - 12);\n  const dur = (2.2 + Math.random() * 2.6) / speed;\n  const fall = Anim.animationWithKeyPath_('position');\n  if (!fall) return false;\n  fall.setFromValue_(Value.valueWithCGPoint_([x, -14]));\n  fall.setToValue_(Value.valueWithCGPoint_([x + (Math.random() * 16 - 8), pillH + 14]));\n  fall.setDuration_(dur);\n  fall.setRepeatCount_(1e30);\n  fall.setTimeOffset_(Math.random() * dur);\n  send(fall, 'setRemovedOnCompletion:', false);\n  layer.addAnimation_forKey_(fall, 'islandsnow.fall');\n  const sway = Anim.animationWithKeyPath_('transform.translation.x');\n  if (sway) {\n    sway.setFromValue_(-(2 + Math.random() * 4));\n    sway.setToValue_(2 + Math.random() * 4);\n    sway.setDuration_(0.9 + Math.random() * 1.2);\n    sway.setAutoreverses_(true);\n    sway.setRepeatCount_(1e30);\n    sway.setTimeOffset_(Math.random() * 2);\n    send(sway, 'setRemovedOnCompletion:', false);\n    layer.addAnimation_forKey_(sway, 'islandsnow.sway');\n  }\n  const spin = Anim.animationWithKeyPath_('transform.rotation.z');\n  if (spin) {\n    const dir = Math.random() < 0.5 ? -1 : 1;\n    spin.setFromValue_(0);\n    spin.setToValue_(dir * Math.PI * 2);\n    spin.setDuration_(5 + Math.random() * 6);\n    spin.setRepeatCount_(1e30);\n    spin.setTimeOffset_(Math.random() * 5);\n    send(spin, 'setRemovedOnCompletion:', false);\n    layer.addAnimation_forKey_(spin, 'islandsnow.spin');\n  }\n  return true;\n}\n\nfunction build() {\n  const sc = scene();\n  if (!sc) { after(1.5, () => { if (on && !ui) build(); }); return; }\n  const bounds = send(send(sc, 'screen'), 'bounds');\n  if (!bounds || bounds.length < 4) { log(TAG + ': no screen bounds'); return; }\n  const W = bounds[2], H = bounds[3];\n\n  sweepOld();\n  let win = make('SBFTouchPassThroughWindow');\n  if (win && has(win, 'initWithWindowScene:role:debugName:')) {\n    win = win.call('initWithWindowScene:role:debugName:', sc, null, 'IslandSnow');\n  } else {\n    win = make('UIWindow');\n    if (win && has(win, 'initWithWindowScene:')) win = win.call('initWithWindowScene:', sc);\n    else if (win) win.initWithFrame_([0, 0, W, H]);\n  }\n  if (!win) { log(TAG + ': window creation failed'); return; }\n  win.setFrame_([0, 0, W, H]);\n  send(win, 'setWindowLevel:', 3000);\n  send(win, 'setBackgroundColor:', cls('UIColor').clearColor());\n  send(win, 'setUserInteractionEnabled:', false);\n  send(win, 'setAccessibilityIdentifier:', WIN_ID);\n  try { whenGone(win, 'setHidden:', 1); } catch (e) {}\n\n  const pillW = num('pillW', 124, 80, 220);\n  const pillH = num('pillH', 37, 24, 60);\n  const top = num('top', 11, 0, 40);\n  const xoff = num('xoff', 0, -60, 60);\n  const pillX = (W - pillW) / 2 + xoff;\n\n  const pill = make('UIView');\n  if (!pill) { log(TAG + ': pill creation failed'); return; }\n  pill.initWithFrame_([pillX, top, pillW, pillH]);\n  pill.setUserInteractionEnabled_(false);\n  if (flag('bg', false)) {\n    const black = send(cls('UIColor'), 'blackColor');\n    if (black) pill.setBackgroundColor_(black);\n  } else {\n    pill.setBackgroundColor_(cls('UIColor').clearColor());\n  }\n  const player = send(pill, 'layer');\n  if (player) {\n    send(player, 'setCornerRadius:', pillH / 2);\n    send(player, 'setMasksToBounds:', true);\n  }\n  send(pill, 'setClipsToBounds:', true);\n  win.addSubview_(pill);\n\n  // snow accumulation glow along the pill bottom\n  const glow = make('UIView');\n  if (glow) {\n    glow.initWithFrame_([4, pillH - 10, pillW - 8, 12]);\n    glow.setUserInteractionEnabled_(false);\n    const wc = send(cls('UIColor'), 'colorWithWhite:alpha:', 1, 0.35);\n    if (wc) glow.setBackgroundColor_(wc);\n    const gl = send(glow, 'layer');\n    if (gl) { send(gl, 'setCornerRadius:', 6); send(gl, 'setMasksToBounds:', true); }\n    pill.addSubview_(glow);\n  }\n  const density = Math.round(num('density', 24, 4, 60));\n  const sizePct = num('size', 100, 40, 220) / 100;\n  const opacity = num('opacity', 95, 10, 100) / 100;\n  const flakes = [];\n  for (let i = 0; i < density; i++) {\n    const fontSize = (11 + Math.random() * 10) * sizePct; // 11-21pt medium, snow-globe dense\n    const v = flakeView(fontSize);\n    if (!v) continue;\n    v.setAlpha_(opacity * (0.7 + Math.random() * 0.3));\n    pill.addSubview_(v);\n    if (animateFlake(v, pillW, pillH)) flakes.push(v);\n    else v.removeFromSuperview();\n  }\n  ui = { window: win, flakes, w: W, h: H, sig: prefsSig() };\n  win.setHidden_(!on);\n  log(TAG + ': started, ' + flakes.length + ' flakes, pill ' + pillW + 'x' + pillH +\n      ' at x=' + pillX.toFixed(1) + ' top=' + top + ' screen ' + W + 'x' + H);\n}\n\nfunction refresh() {\n  if (!on) { if (ui) ui.window.setHidden_(true); return; }\n  if (!ui) { build(); return; }\n  const sc = scene();\n  const bounds = sc && send(send(sc, 'screen'), 'bounds');\n  if (bounds && (Math.abs(bounds[2] - ui.w) > 1 || Math.abs(bounds[3] - ui.h) > 1)) {\n    teardown(); build(); return;\n  }\n  if (ui.sig !== prefsSig()) { teardown(); build(); return; }\n}\n\nonSwitch(enabled => { on = !!enabled; if (!on) teardown(); else refresh(); });\nonPrefs(() => refresh());\nevery(2, refresh);\nbuild();\nlog(TAG + ': loaded on ' + device.model + ' iOS ' + device.system);\n",
+ "iconData": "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"
+}
