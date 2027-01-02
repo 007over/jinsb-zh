@@ -175,6 +175,17 @@
    "icon": "icons/com.yan.quietstatus.png"
   },
   {
+   "id": "com.exlon360.batteryaura",
+   "name": "屏幕边缘电量光 · 电量光晕 · BatteryAura",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "主屏幕与锁屏边缘按电量发光变色：20% 及以下红色、50% 以内琥珀色、50% 以上薄荷绿。\n同类：与屏幕边缘电量线 BatteryLine 同类，二选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：电量光晕 边缘发光 batteryaura 电量 锁屏",
+   "section": "01 状态栏与灵动岛",
+   "file": "packages/com.exlon360.batteryaura-1.0.0-zh1.json?v=ef78943d",
+   "sha256": "ef78943dbb04db4042d504f3b99c3a0bb05782a600028a226e089eb18c7e7905",
+   "icon": "icons/com.exlon360.batteryaura.png"
+  },
+  {
    "id": "com.custom.batteryline",
    "name": "屏幕边缘电量线 · BatteryLine",
    "version": "2.0-zh1",
@@ -195,6 +206,17 @@
    "file": "packages/com.lxr.rainbowbar-1.0-zh1.json?v=18d73fc3",
    "sha256": "18d73fc34f6e49c1a90c0f0a564926964fd96dd6761e9e871501731aa03d1302",
    "icon": "icons/com.lxr.rainbowbar.png"
+  },
+  {
+   "id": "com.user.aim",
+   "name": "时钟位置 · AIM 时钟移位",
+   "version": "0.1-zh1",
+   "author": "@weepek · 007over汉化",
+   "description": "移动并缩放状态栏时钟与锁屏时钟的位置和大小。\n⚠️实验性：作者标注 Beta、未真机验证\n关键词：时钟 位置 移动 AIM",
+   "section": "01 状态栏与灵动岛",
+   "file": "packages/com.user.aim-0.1-zh1.json?v=04094c3e",
+   "sha256": "04094c3e20a7f42660a9995d632f485e97771d982e7006bb8eaab25ec2c1731d",
+   "icon": "icons/com.user.aim.png"
   },
   {
    "id": "com.lxr.fliptime",
@@ -251,6 +273,17 @@
    "file": "packages/aoiw.dynamicisland-1.0-zh1.json?v=9ebbc18a",
    "sha256": "9ebbc18a49974bdcedde76c6ad18fb89e50c87803b21516d0e33f8fe61382bfe",
    "icon": "icons/aoiw.dynamicisland.png"
+  },
+  {
+   "id": "com.yaryk007.dynamicpeninsula",
+   "name": "灵动岛 · 动态半岛 · Dynamic Peninsula",
+   "version": "2.2.0-zh1",
+   "author": "qwenwork（Yaryk007 移植）· 007over汉化",
+   "description": "Beta：音乐、通话、计时器、通知、手电筒等活动环绕灵动岛或刘海显示；自动测量开孔并绕开它，开孔较小时可留出按钮位置、同时显示三个活动。移植自 qwenwork 的 DynamicPeninsula。\n⚠️注意：Beta 版，脚本接近驻留上限；需要开启「关闭 jinsb 后继续运行」。歌词功能开启后会把歌名与歌手发送到 music.163.com 查询歌词，不需要可保持关闭。\n同类：与灵动岛 Dynamic Island、刘海灵动岛 Cove 等同类，多选一，勿同时启用。\n更新：首次收录（上游 2.2.0，界面语言默认改为中文）。\n关键词：动态半岛 dynamicpeninsula 灵动岛 歌词 通知",
+   "section": "01 状态栏与灵动岛",
+   "file": "packages/com.yaryk007.dynamicpeninsula-2.2.0-zh1.json?v=3416de25",
+   "sha256": "3416de25f8f70b50997b0de0701aad98ca01a979b39103a940e7a0c723f82816",
+   "icon": "icons/com.yaryk007.dynamicpeninsula.png"
   },
   {
    "id": "com.amania.islandoffset",
@@ -488,12 +521,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词 · Island Lyrics",
-   "version": "0.113.0",
+   "version": "0.115.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词：歌词显示在灵动岛，外圈进度、液态玻璃、歌词与外圈颜色可调。QQ 音乐歌词需配合「QQ音乐歌词源」注入 QQ 音乐。\n⚠️注意：脚本约 183k，接近 192KB 驻留上限；0.113.0 为封面探测诊断版\n与 F1Z 版灵动岛歌词同类，二选一，勿同时启用\n更新：0.113.0 移除已确认无效的截图/宿主渲染回退，继续探测封面 URL 字段（诊断版）。\n关键词：灵动岛 歌词 lyrics 音乐 island",
+   "description": "系统级灵动岛歌词：歌词显示在灵动岛，外圈进度、液态玻璃、歌词与外圈颜色可调。QQ 音乐歌词需配合「QQ音乐歌词源」注入 QQ 音乐。\n⚠️注意：脚本约 186k，接近 192KB 驻留上限；含封面探测诊断\n与 F1Z 版灵动岛歌词同类，二选一，勿同时启用\n更新：0.115.0 修复 0.114 可选封面接口调用崩溃（改传本地 MROrigin），封面探测继续。\n关键词：灵动岛 歌词 lyrics 音乐 island",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/my.source.islandlyrics-0.113.0.json?v=aa9c7c7b",
-   "sha256": "aa9c7c7bc6f306a1ce50f101b8fdcba68aaba759dbdb7aa6fc93feff7f7c4109",
+   "file": "packages/my.source.islandlyrics-0.115.0.json?v=a596b701",
+   "sha256": "a596b701954bfd064799c6ecd4bb83579c0e157953d1220620a55d496ad5c45e",
    "icon": "icons/my.source.islandlyrics.png"
   },
   {
@@ -1191,12 +1224,12 @@
   {
    "id": "dev.nezumi.musichud",
    "name": "状态栏音乐 · MusicHUD",
-   "version": "0.1.21-zh1",
+   "version": "0.1.22-zh1",
    "author": "nezumi0627 · 007over汉化",
-   "description": "状态栏时钟下方两行显示正在播放的歌曲：标题与艺人（字号可调），长行横向滚动。点按播放/暂停，双击下一首；停止播放时隐藏。\n更新：0.1.21 正在播放信息改为与当前播放器绑定，避免误用其他应用的队列或标题。\n关键词：音乐 状态栏 歌名 MusicHUD now playing",
+   "description": "状态栏时钟下方两行显示正在播放的歌曲：标题与艺人（字号可调），长行横向滚动。点按播放/暂停，双击下一首；停止播放时隐藏。\n更新：0.1.22 切歌时按曲目 ID 关联队列与内容更新，避免串歌或残留旧标题。\n关键词：音乐 状态栏 歌名 MusicHUD now playing",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/dev.nezumi.musichud-0.1.21-zh1.json?v=80764c25",
-   "sha256": "80764c258e84b1ab43765575c5d8c4e866e189cc3867dbe8bff59502f5ad061f",
+   "file": "packages/dev.nezumi.musichud-0.1.22-zh1.json?v=a1a51a8a",
+   "sha256": "a1a51a8a90ec2f2082b871f91e6725ae59cc043c559c91000dc380175903f5a1",
    "icon": "icons/dev.nezumi.musichud.png"
   },
   {
@@ -1533,6 +1566,17 @@
    "icon": "icons/com.shef.carriertext.png"
   },
   {
+   "id": "com.exlon360.customstatustext",
+   "name": "运营商文字 · 状态栏自定义文字 · CustomStatusText",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "把状态栏运营商文字与返回面包屑改成你自己的短文字或表情。\n⚠️注意：只改 SpringBoard 已有的标签；运营商文字需要有信号才显示。\n同类：与运营商文字 Carrier Name、CarrierText 等同类，多选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：运营商文字 状态栏 自定义文字 carrier 面包屑",
+   "section": "01 状态栏与灵动岛",
+   "file": "packages/com.exlon360.customstatustext-1.0.0-zh1.json?v=faba63f3",
+   "sha256": "faba63f376b1f72c99b6dd3282900884f4078a01778e1db113e22a54abdb0c81",
+   "icon": "icons/com.exlon360.customstatustext.png"
+  },
+  {
    "id": "com.cyanide.carrieralias",
    "name": "运营商文字 · 运营商名称自定义 · Carrier Alias",
    "version": "1.0.0-zh1",
@@ -1599,17 +1643,6 @@
    "icon": "icons/gohu.volumesliders.png"
   },
   {
-   "id": "com.user.aim",
-   "name": "时钟位置 · AIM 时钟移位",
-   "version": "0.1-zh1",
-   "author": "@weepek · 007over汉化",
-   "description": "移动并缩放状态栏时钟与锁屏时钟的位置和大小。\n⚠️实验性：作者标注 Beta、未真机验证\n关键词：时钟 位置 移动 AIM",
-   "section": "01 状态栏与灵动岛",
-   "file": "packages/com.user.aim-0.1-zh1.json?v=04094c3e",
-   "sha256": "04094c3e20a7f42660a9995d632f485e97771d982e7006bb8eaab25ec2c1731d",
-   "icon": "icons/com.user.aim.png"
-  },
-  {
    "id": "com.nmt3325.sixls",
    "name": "iOS 6 锁屏 · Six (LS)",
    "version": "1.0.6-zh1",
@@ -1630,6 +1663,17 @@
    "file": "packages/com.johndie.cleanlock-1.1.1-zh1.json?v=d7c9face",
    "sha256": "d7c9facec880764d8508e8329d78d87e68acda6302bc5f777da19b72fc10a646",
    "icon": "icons/com.johndie.cleanlock.png"
+  },
+  {
+   "id": "com.exlon360.cleanlock",
+   "name": "净化锁屏 · 隐藏快捷按钮 · CleanLock",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "分别隐藏锁屏快捷按钮（手电筒/相机）、上滑提示与页码点，每个都有独立开关，可随时恢复。\n同类：与净化锁屏 CleanLock（隐藏时间/日期版）同名同类，二选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：净化锁屏 cleanlock 隐藏 快捷按钮 锁屏",
+   "section": "02 锁屏与通知",
+   "file": "packages/com.exlon360.cleanlock-1.0.0-zh1.json?v=6059f2a7",
+   "sha256": "6059f2a7455c8b1095143da357f755ecfee9a969131bc296bf96530d101df28b",
+   "icon": "icons/com.exlon360.cleanlock.png"
   },
   {
    "id": "io.github.justaiden9.driftclips",
@@ -1731,6 +1775,17 @@
    "icon": "icons/com.34306.videolockscreen.png"
   },
   {
+   "id": "com.ngd.nofavorite",
+   "name": "去收藏星 · No Favorite Button",
+   "version": "1.4-zh1",
+   "author": "n-gd · 007over汉化",
+   "description": "去掉锁屏与控制中心播放器上的收藏星标按钮，可只对 Apple Music 或对所有应用生效。\n关键词：收藏 星标 播放器 锁屏 控制中心 NoFavorite",
+   "section": "02 锁屏与通知",
+   "file": "packages/com.ngd.nofavorite-1.4-zh1.json?v=600020c7",
+   "sha256": "600020c7b17186599870f49110888199a8a8dcda60a57a70d59134537a4a9fb6",
+   "icon": "icons/com.ngd.nofavorite.png"
+  },
+  {
    "id": "cn.nodim.jinsb",
    "name": "取消锁屏压暗",
    "version": "1.4",
@@ -1740,6 +1795,17 @@
    "file": "packages/cn.nodim.jinsb-1.4.json?v=963a309f",
    "sha256": "963a309fba96149db2e04adee01de8bfaf651ab58d2e18b289305c5db8dd8dd4",
    "icon": "icons/cn.nodim.jinsb.png"
+  },
+  {
+   "id": "com.ngd.patternlock",
+   "name": "图案解锁 · Pattern Lock",
+   "version": "1.3-zh1",
+   "author": "n-gd · 007over汉化",
+   "description": "在密码界面画图案代替逐个点数字：圆点对应键盘 1–9，按现有 4/6 位密码顺序画出，密码不变且不存储；点 123 切回键盘，重启后首次解锁仍用键盘。\n⚠️注意：安全相关——图案即密码顺序，旁人看清轨迹等于看清密码；可关轨迹/圆点并隐藏于截屏录屏\n关键词：图案解锁 密码 锁屏 九宫格 PatternLock",
+   "section": "02 锁屏与通知",
+   "file": "packages/com.ngd.patternlock-1.3-zh1.json?v=63962984",
+   "sha256": "6396298403135df7bd77000f7c6ddb35d1f3a79c0726e218b458b2284200a0a1",
+   "icon": "icons/com.ngd.patternlock.png"
   },
   {
    "id": "com.rok.ios18back.date",
@@ -2184,6 +2250,17 @@
    "icon": "icons/com.katuneko.locklyrics.png"
   },
   {
+   "id": "com.exlon360.doodlelock",
+   "name": "锁屏图案解锁 · 涂鸦解锁 · DoodleLock",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "在锁屏点「涂鸦解锁」，在 16 个点上划出路径即可解锁；面容 ID 与密码仍由 iOS 处理。\n⚠️注意：路径以明文存在 jinsb 设置里，只作可选手势；请新编一个涂鸦，绝不要用设备密码。点「输入密码」或照常上滑仍可走 iOS 解锁。\n同类：与应用锁 AppLocker 同作者同机制，一个管锁屏入口、一个管应用，可按需选用。\n更新：首次收录（上游 1.0.0）。\n关键词：涂鸦解锁 图案解锁 doodlelock 锁屏",
+   "section": "02 锁屏与通知",
+   "file": "packages/com.exlon360.doodlelock-1.0.0-zh1.json?v=f54ffc44",
+   "sha256": "f54ffc448ade2276d10d086a263e6e2fef376aec7fecc1a34d4a2f0aba04826f",
+   "icon": "icons/com.exlon360.doodlelock.png"
+  },
+  {
    "id": "com.yv5b0.weatherlock",
    "name": "锁屏天气时钟 · WeatherTime",
    "version": "2.0.3-zh1",
@@ -2559,17 +2636,6 @@
    "icon": "icons/com.diditweaks.lockbattery.png"
   },
   {
-   "id": "com.tiendz2k.passcode",
-   "name": "锁屏粒子特效 · 精简版 · Hiệu ứng màn hình khoá",
-   "version": "3.6-zh1",
-   "author": "Tiến · 007over汉化",
-   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 168k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.6 新增启用开关，特效引擎更新，移除手动导入特效与主题数据项；脚本超 192KB，分原版与精简版并列。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k",
-   "section": "02 锁屏与通知",
-   "file": "packages/com.tiendz2k.passcode-3.6-zh1.json?v=3e752db7",
-   "sha256": "3e752db79b61b5ffc00f7b179f5cd0545c20516b51ff2703a7eeaa1139b6bd16",
-   "icon": "icons/com.tiendz2k.passcode.png"
-  },
-  {
    "id": "com.tiendz2k.passcode.orig",
    "name": "锁屏粒子特效 · 原版 · Hiệu ứng màn hình khoá",
    "version": "3.6-zh1",
@@ -2578,6 +2644,17 @@
    "section": "02 锁屏与通知",
    "file": "packages/com.tiendz2k.passcode.orig-3.6-zh1.json?v=245a46c0",
    "sha256": "245a46c08e58b2d03059749de590a3b827f27fb8742b3f64a3abaeb870c25095",
+   "icon": "icons/com.tiendz2k.passcode.png"
+  },
+  {
+   "id": "com.tiendz2k.passcode",
+   "name": "锁屏粒子特效 · 精简版 · Hiệu ứng màn hình khoá",
+   "version": "3.6-zh1",
+   "author": "Tiến · 007over汉化",
+   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 168k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。不触碰密码与紧急呼叫\n同类「锁屏飘雪/特效」勿同时启用多个\n更新：3.6 新增启用开关，特效引擎更新，移除手动导入特效与主题数据项；脚本超 192KB，分原版与精简版并列。\n关键词：特效 锁屏 飘雪 粒子 tiendz2k",
+   "section": "02 锁屏与通知",
+   "file": "packages/com.tiendz2k.passcode-3.6-zh1.json?v=3e752db7",
+   "sha256": "3e752db79b61b5ffc00f7b179f5cd0545c20516b51ff2703a7eeaa1139b6bd16",
    "icon": "icons/com.tiendz2k.passcode.png"
   },
   {
@@ -3011,6 +3088,17 @@
    "icon": "icons/com.custom.aquahome.png"
   },
   {
+   "id": "com.exlon360.cylinderreborn",
+   "name": "主屏幕翻页特效 · Cylinder 重制版 · Cylinder Reborn",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "主屏幕翻页时带手指跟随的 3D 转场，三种效果可选：对开门、倾斜滑行、后退缩放。\n⚠️注意：启用前必须先关闭 jinsb 内置 Cylinder，一次只用一个翻页动画。\n同类：与主屏幕翻页特效 PageFX、翻页特效 BarrelLite 及 jinsb 内置 Cylinder 同类，多选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：翻页特效 cylinder 3d 主屏幕 转场",
+   "section": "03 主屏幕",
+   "file": "packages/com.exlon360.cylinderreborn-1.0.0-zh1.json?v=732ade38",
+   "sha256": "732ade386e98298734c79682bf435e7e5ae56da81cc08959c57da48141c78923",
+   "icon": "icons/com.exlon360.cylinderreborn.png"
+  },
+  {
    "id": "com.pomona.pagefx",
    "name": "主屏幕翻页特效 · PageFX",
    "version": "0.2.0-zh1",
@@ -3075,6 +3163,17 @@
    "file": "packages/io.github.jangcuber.jinsb.panoramapages-0.1.0-zh2.json?v=da4dd91c",
    "sha256": "da4dd91cb64c99f518ebd84b8525e06ff41e571248c41f92a4fb49b195fe4c5a",
    "icon": "icons/io.github.jangcuber.jinsb.panoramapages.png"
+  },
+  {
+   "id": "com.tiendz2k.livewallpaper",
+   "name": "动态壁纸 · 视频动态壁纸 · Live Wallpaper",
+   "version": "1.1-zh1",
+   "author": "Tiến · 007over汉化",
+   "description": "用自己的视频做动态壁纸：把 mp4/mov 存到「文件 > 我的 iPhone > jinsb > LiveWP」，自动取第一个视频静音循环播放（图标与时钟之后），可只用于主屏幕或锁屏；无视频时用渐变备用背景。\n同类「动态壁纸」与 VideoWallpaper 类二选一，勿同时启用\n关键词：动态壁纸 视频壁纸 live wallpaper LiveWP",
+   "section": "03 主屏幕",
+   "file": "packages/com.tiendz2k.livewallpaper-1.1-zh1.json?v=9781c6e8",
+   "sha256": "9781c6e89a67c9535719d81c6e7206cf585daf019287d0c1f9e5decb41875a9a",
+   "icon": "icons/com.tiendz2k.livewallpaper.png"
   },
   {
    "id": "com.34306.snow",
@@ -3176,6 +3275,17 @@
    "icon": "icons/my.id.eskaseptian.josjistheme.png"
   },
   {
+   "id": "com.user.snowboardlite",
+   "name": "图标主题 · SnowBoard Lite（轻量版）",
+   "version": "0.2-zh1",
+   "author": "@weepek · 007over汉化",
+   "description": "轻量图标主题：改图标圆角、大小、不透明度，隐藏名称，并可从自设文件夹按 Bundle ID 套用自己的 PNG 图标。\n⚠️实验性：作者标注 Beta、未真机验证\n同类「图标主题」与 SnowBoard 引擎类二选一，勿同时启用\n关键词：图标主题 SnowBoard 换图标",
+   "section": "03 主屏幕",
+   "file": "packages/com.user.snowboardlite-0.2-zh1.json?v=b7016c6f",
+   "sha256": "b7016c6f159eeb158e4710d569c026d945e68737c1a9b28f8affa4c0bb9bd6a5",
+   "icon": "icons/com.user.snowboardlite.png"
+  },
+  {
    "id": "com.tiendz2k.icontheme",
    "name": "图标主题 · Theme biểu tượng",
    "version": "1.2-zh1",
@@ -3207,6 +3317,17 @@
    "file": "packages/com.afnas.liveicons-0.4-zh1.json?v=029cabba",
    "sha256": "029cabba329304ac599961287361371275db302cfce2bfc6067a9b142d676590",
    "icon": "icons/com.afnas.liveicons.png"
+  },
+  {
+   "id": "com.user.solstice",
+   "name": "图标单色染色 · Solstice",
+   "version": "1.0.1-zh1",
+   "author": "@weepek · 007over汉化",
+   "description": "应用图标单色染色（iOS 18 tinted 风格）：黑/白/灰/蓝/紫/红/绿/橙或自定义 RGB，强度可调。\n⚠️实验性：作者标注 Beta、未真机验证\n同类「图标单色染色」与 Tint18 二选一，勿同时启用\n关键词：图标染色 单色 tinted Solstice",
+   "section": "03 主屏幕",
+   "file": "packages/com.user.solstice-1.0.1-zh1.json?v=09c53b19",
+   "sha256": "09c53b19e758cc350f3de42215542f528be292394d39cc35d15ed5d556c6779b",
+   "icon": "icons/com.user.solstice.png"
   },
   {
    "id": "com.custom.tint18",
@@ -3340,6 +3461,17 @@
    "file": "packages/com.diditweaks.iconcornerradius-1.0-zh1.json?v=f78e04c9",
    "sha256": "f78e04c904c6fbe761123eed696bca9c91d108581ea34f03d56f8c9ae819b95e",
    "icon": "icons/com.diditweaks.iconcornerradius.png"
+  },
+  {
+   "id": "com.user.icon18",
+   "name": "图标外观 · iOS 18 扁平图标 · Icon 18",
+   "version": "1.0.0-zh1",
+   "author": "@weepek · 007over汉化",
+   "description": "应用图标恢复 iOS 18 扁平样式：去掉液态玻璃高光与描边（主屏幕、文件夹、程序坞），控制中心不受影响。\n⚠️实验性：作者标注 Beta、未真机验证\n关键词：扁平图标 iOS 18 去玻璃 Icon",
+   "section": "03 主屏幕",
+   "file": "packages/com.user.icon18-1.0.0-zh1.json?v=b74137eb",
+   "sha256": "b74137eb74bb903495b8b47b97be8d9ce13a8e04f6a6f87f8523bb24ae4f166b",
+   "icon": "icons/com.user.icon18.png"
   },
   {
    "id": "com.pomona.patina",
@@ -3762,6 +3894,17 @@
    "icon": "icons/com.lengleng.homebar.png"
   },
   {
+   "id": "izip.homebar-status",
+   "name": "底部横条状态 · Home Bar 状态色条 · Home Bar Status",
+   "version": "0.5.0-zh1",
+   "author": "IZIP (AplAddict) · 007over汉化",
+   "description": "给底部 Home 横条加彩色状态层：手动纯色/渐变/彩虹/呼吸等样式，或从自设 HTTPS JSON 数据源读取状态（空闲/工作中/等待/错误）或 0–100 数值并按色显示，可表示活动、电量、进度等。\n⚠️实验性：作者标注实验性\n⚠️注意：默认手动模式不联网；填了数据源地址后会按间隔请求该地址，服务器可见你的 IP（功能本身）\n同类「底部横条」与彩色小白条类二选一，勿同时启用\n关键词：小白条 Home Bar 状态 颜色",
+   "section": "03 主屏幕",
+   "file": "packages/izip.homebar-status-0.5.0-zh1.json?v=34993366",
+   "sha256": "3499336645318544f5d0c5137dda0a10aeaf5c388bbe98027182f97fea631d96",
+   "icon": "icons/izip.homebar-status.png"
+  },
+  {
    "id": "vn.thinh.huyhieumau",
    "name": "彩色角标 · 0xBadge",
    "version": "1.1.1-zh1",
@@ -3793,6 +3936,17 @@
    "file": "packages/com.custom.rainbowbadges-2.0-zh1.json?v=bf19bd94",
    "sha256": "bf19bd949416779a3376b66c3e9bc4df0b67289ae2997fd1a59925e3c4e9c0f9",
    "icon": "icons/com.custom.rainbowbadges.png"
+  },
+  {
+   "id": "com.exlon360.badgecolor",
+   "name": "彩色角标 · 图标同色角标 · BadgeColor",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "通知角标底色跟随每个应用的图标颜色，数字保持清晰可读。\n同类：与彩色角标 ColorBadge、RainbowBadges、0xBadge 等同类，多选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：彩色角标 角标 badge 图标同色 主屏幕",
+   "section": "03 主屏幕",
+   "file": "packages/com.exlon360.badgecolor-1.0.0-zh1.json?v=da66d171",
+   "sha256": "da66d171206bfc7062c5c1cf82151185356fcc7db17299f6bc770b86ab615d52",
+   "icon": "icons/com.exlon360.badgecolor.png"
   },
   {
    "id": "local.colorbadge.de",
@@ -4059,6 +4213,17 @@
    "icon": "icons/com.pomona.sundial.png"
   },
   {
+   "id": "com.custom.sunshadow",
+   "name": "日光图标阴影 · 太阳阴影 · SunShadow",
+   "version": "1.0-zh1",
+   "author": "Custom (emiralpturkyilmaz-dot) · 007over汉化",
+   "description": "实验性：图标背后投下随太阳时转动的真实阴影——清晨向右拉长偏暖、正午最短、傍晚向左拉长、夜里是淡淡的蓝色月影；冬天更长、夏天更短。\n⚠️实验性：不读取定位，太阳位置只按时间、日期与下面两项设置推算；编辑模式下阴影隐藏，浅色壁纸上更明显。\n同类：与日光图标阴影 Sundial 同类，二选一，勿同时启用。\n更新：首次收录（上游 1.0）。\n关键词：太阳阴影 sunshadow 图标阴影 日光 主屏幕",
+   "section": "03 主屏幕",
+   "file": "packages/com.custom.sunshadow-1.0-zh1.json?v=f56745ce",
+   "sha256": "f56745ce40c6cabcd7431ccc30037a3c4b4831e42ec89d71a6ef37e62b210c60",
+   "icon": "icons/com.custom.sunshadow.png"
+  },
+  {
    "id": "com.yv5b0.labelbadge",
    "name": "标签角标 · LabelBadge",
    "version": "1.4.1-zh1",
@@ -4105,24 +4270,13 @@
   {
    "id": "com.kzlooo.homenowplaying",
    "name": "桌面正在播放卡片 · HomeNowPlaying",
-   "version": "1.0.2-zh1",
+   "version": "1.1.1-zh1",
    "author": "kzlOOO · 007over汉化",
-   "description": "主屏幕 Dock 区液态玻璃正在播放卡片：封面取色、六柱均衡器、灵动岛波形镜像、可拖动进度条。\n⚠️注意：脚本较大（约 175KB），接近驻留上限，个别机型可能不常驻。\n关键词：nowplaying 正在播放 音乐卡片 桌面",
+   "description": "主屏幕 Dock 区液态玻璃正在播放卡片：封面取色、六柱均衡器、灵动岛波形镜像、可拖动进度条。\n⚠️注意：脚本较大（约 172KB），接近驻留上限，个别机型可能不常驻。\n更新：1.1.1 恢复 192KB 内驻留模式，新增封面点按打开应用、长按快退/快进与整理模式防护。\n关键词：nowplaying 正在播放 音乐卡片 桌面",
    "section": "03 主屏幕",
-   "file": "packages/com.kzlooo.homenowplaying-1.0.2-zh1.json?v=f6e7bad8",
-   "sha256": "f6e7bad86471864072c42f4c7cc3a536c2c2d1f32d3e2afc1881a6aa408ee0db",
+   "file": "packages/com.kzlooo.homenowplaying-1.1.1-zh1.json?v=40c611d1",
+   "sha256": "40c611d13a72ae510860dba4c00345bccf06c7d98856662f20208669b74d18d2",
    "icon": "icons/com.kzlooo.homenowplaying.png"
-  },
-  {
-   "id": "com.tiendz2k.snow",
-   "name": "桌面粒子特效 · 精简版 · Hiệu ứng màn hình chính",
-   "version": "2.6-zh1",
-   "author": "Tiến · 007over汉化",
-   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 161k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.6 新增启用开关，特效引擎更新，移除手动导入特效项；脚本超 192KB，分原版与精简版并列。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k",
-   "section": "03 主屏幕",
-   "file": "packages/com.tiendz2k.snow-2.6-zh1.json?v=91e98dc0",
-   "sha256": "91e98dc05f80501d685dafc1168f1757b645e6fe0b0104015fe603bab43b0677",
-   "icon": "icons/com.tiendz2k.snow.png"
   },
   {
    "id": "com.tiendz2k.snow.orig",
@@ -4133,6 +4287,28 @@
    "section": "03 主屏幕",
    "file": "packages/com.tiendz2k.snow.orig-2.6-zh1.json?v=776df9c3",
    "sha256": "776df9c352e5a8f2bb30cdf9d4bbc5aa2f0ffe3a3afaa776c29dc2e0b45c3179",
+   "icon": "icons/com.tiendz2k.snow.png"
+  },
+  {
+   "id": "com.exlon360.confettitap",
+   "name": "桌面粒子特效 · 点按撒花 · ConfettiTap",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "点按已解锁的主屏幕，撒出小火花、爱心或像素粒子，可选形状与配色、调节每次数量与扩散范围。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；编辑主屏幕布局时暂停撒花。\n同类：与桌面粒子特效（季节/原版）同类，勿同时启用以免叠加。\n更新：首次收录（上游 1.0.0）。\n关键词：粒子 撒花 confetti 主屏幕 趣味",
+   "section": "03 主屏幕",
+   "file": "packages/com.exlon360.confettitap-1.0.0-zh1.json?v=6b61ce8e",
+   "sha256": "6b61ce8e5734478b49aade1e0aef5ed2a11ca3eb1008d7206c20e523f9eda3a8",
+   "icon": "icons/com.exlon360.confettitap.png"
+  },
+  {
+   "id": "com.tiendz2k.snow",
+   "name": "桌面粒子特效 · 精简版 · Hiệu ứng màn hình chính",
+   "version": "2.6-zh1",
+   "author": "Tiến · 007over汉化",
+   "description": "主屏幕粒子特效：落雪、气泡、流星、星雨、落叶、花瓣、萤火虫，密度与速度可调。\n⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 161k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。\n同类「桌面飘雪/特效」勿同时启用多个\n更新：2.6 新增启用开关，特效引擎更新，移除手动导入特效项；脚本超 192KB，分原版与精简版并列。\n关键词：特效 飘雪 粒子 主屏幕 tiendz2k",
+   "section": "03 主屏幕",
+   "file": "packages/com.tiendz2k.snow-2.6-zh1.json?v=91e98dc0",
+   "sha256": "91e98dc05f80501d685dafc1168f1757b645e6fe0b0104015fe603bab43b0677",
    "icon": "icons/com.tiendz2k.snow.png"
   },
   {
@@ -4256,6 +4432,17 @@
    "file": "packages/com.kotosti.icons-1.9-zh1.json?v=634d0df8",
    "sha256": "634d0df804e58c2d90e96307e9f3fd7cf67f411b412207ab3f0691fb1bc97971",
    "icon": "icons/com.kotosti.icons.png"
+  },
+  {
+   "id": "com.ngd.pcbattery",
+   "name": "电脑电量小组件 · PC Battery",
+   "version": "1.3-zh1",
+   "author": "n-gd · 007over汉化",
+   "description": "把 Windows 电脑的电量加进 iOS 电池小组件；需在电脑上运行配套程序，电量经 GitHub Gist 中转、约延迟 5 分钟。\n⚠️注意：电量数据会写入 GitHub Gist（地址即凭证，勿外泄）；电脑关机/睡眠后一小时内从小组件消失\n关键词：电脑 电量 电池小组件 Windows PC Battery",
+   "section": "03 主屏幕",
+   "file": "packages/com.ngd.pcbattery-1.3-zh1.json?v=a28fc7c4",
+   "sha256": "a28fc7c42833fa9e983689619a510a8427acb049b9c6e3b93d87f1ee5318aa94",
+   "icon": "icons/com.ngd.pcbattery.png"
   },
   {
    "id": "com.nightvibes33.notodayview",
@@ -4699,6 +4886,17 @@
    "icon": "icons/com.m1omoe.snowboard.jinsb.part9.png"
   },
   {
+   "id": "com.exlon360.appversionspoofer",
+   "name": "长按菜单版本号 · 显示版本伪装 · 3DAppVersionSpoofer",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "在主屏幕长按菜单里为每个应用单独改显示的版本号。\n⚠️注意：只改菜单显示，不改应用本身、也不改应用自报的真实版本。\n更新：首次收录（上游 1.0.0）。\n关键词：版本号 伪装 长按菜单 appversion 主屏幕",
+   "section": "03 主屏幕",
+   "file": "packages/com.exlon360.appversionspoofer-1.0.0-zh1.json?v=31f913f0",
+   "sha256": "31f913f0d8d3dbfeb02383712b3c636c08ac8476590375035649cd99c68c6d05",
+   "icon": "icons/com.exlon360.appversionspoofer.png"
+  },
+  {
    "id": "com.diditweaks.applibraryhide",
    "name": "隐藏 App 资源库 · AppLibraryHide",
    "version": "1.0-zh1",
@@ -4928,61 +5126,6 @@
    "file": "packages/com.diditweaks.pagedotsalpha-1.0-zh1.json?v=1c0052a2",
    "sha256": "1c0052a224b9ffa4347c32bc64fb4d638f99108da843676287fdbd6613d54787",
    "icon": "icons/com.diditweaks.pagedotsalpha.png"
-  },
-  {
-   "id": "com.tiendz2k.livewallpaper",
-   "name": "动态壁纸 · 视频动态壁纸 · Live Wallpaper",
-   "version": "1.1-zh1",
-   "author": "Tiến · 007over汉化",
-   "description": "用自己的视频做动态壁纸：把 mp4/mov 存到「文件 > 我的 iPhone > jinsb > LiveWP」，自动取第一个视频静音循环播放（图标与时钟之后），可只用于主屏幕或锁屏；无视频时用渐变备用背景。\n同类「动态壁纸」与 VideoWallpaper 类二选一，勿同时启用\n关键词：动态壁纸 视频壁纸 live wallpaper LiveWP",
-   "section": "03 主屏幕",
-   "file": "packages/com.tiendz2k.livewallpaper-1.1-zh1.json?v=9781c6e8",
-   "sha256": "9781c6e89a67c9535719d81c6e7206cf585daf019287d0c1f9e5decb41875a9a",
-   "icon": "icons/com.tiendz2k.livewallpaper.png"
-  },
-  {
-   "id": "izip.homebar-status",
-   "name": "底部横条状态 · Home Bar 状态色条 · Home Bar Status",
-   "version": "0.5.0-zh1",
-   "author": "IZIP (AplAddict) · 007over汉化",
-   "description": "给底部 Home 横条加彩色状态层：手动纯色/渐变/彩虹/呼吸等样式，或从自设 HTTPS JSON 数据源读取状态（空闲/工作中/等待/错误）或 0–100 数值并按色显示，可表示活动、电量、进度等。\n⚠️实验性：作者标注实验性\n⚠️注意：默认手动模式不联网；填了数据源地址后会按间隔请求该地址，服务器可见你的 IP（功能本身）\n同类「底部横条」与彩色小白条类二选一，勿同时启用\n关键词：小白条 Home Bar 状态 颜色",
-   "section": "03 主屏幕",
-   "file": "packages/izip.homebar-status-0.5.0-zh1.json?v=34993366",
-   "sha256": "3499336645318544f5d0c5137dda0a10aeaf5c388bbe98027182f97fea631d96",
-   "icon": "icons/izip.homebar-status.png"
-  },
-  {
-   "id": "com.user.snowboardlite",
-   "name": "图标主题 · SnowBoard Lite（轻量版）",
-   "version": "0.2-zh1",
-   "author": "@weepek · 007over汉化",
-   "description": "轻量图标主题：改图标圆角、大小、不透明度，隐藏名称，并可从自设文件夹按 Bundle ID 套用自己的 PNG 图标。\n⚠️实验性：作者标注 Beta、未真机验证\n同类「图标主题」与 SnowBoard 引擎类二选一，勿同时启用\n关键词：图标主题 SnowBoard 换图标",
-   "section": "03 主屏幕",
-   "file": "packages/com.user.snowboardlite-0.2-zh1.json?v=b7016c6f",
-   "sha256": "b7016c6f159eeb158e4710d569c026d945e68737c1a9b28f8affa4c0bb9bd6a5",
-   "icon": "icons/com.user.snowboardlite.png"
-  },
-  {
-   "id": "com.user.icon18",
-   "name": "图标外观 · iOS 18 扁平图标 · Icon 18",
-   "version": "1.0.0-zh1",
-   "author": "@weepek · 007over汉化",
-   "description": "应用图标恢复 iOS 18 扁平样式：去掉液态玻璃高光与描边（主屏幕、文件夹、程序坞），控制中心不受影响。\n⚠️实验性：作者标注 Beta、未真机验证\n关键词：扁平图标 iOS 18 去玻璃 Icon",
-   "section": "03 主屏幕",
-   "file": "packages/com.user.icon18-1.0.0-zh1.json?v=b74137eb",
-   "sha256": "b74137eb74bb903495b8b47b97be8d9ce13a8e04f6a6f87f8523bb24ae4f166b",
-   "icon": "icons/com.user.icon18.png"
-  },
-  {
-   "id": "com.user.solstice",
-   "name": "图标单色染色 · Solstice",
-   "version": "1.0.1-zh1",
-   "author": "@weepek · 007over汉化",
-   "description": "应用图标单色染色（iOS 18 tinted 风格）：黑/白/灰/蓝/紫/红/绿/橙或自定义 RGB，强度可调。\n⚠️实验性：作者标注 Beta、未真机验证\n同类「图标单色染色」与 Tint18 二选一，勿同时启用\n关键词：图标染色 单色 tinted Solstice",
-   "section": "03 主屏幕",
-   "file": "packages/com.user.solstice-1.0.1-zh1.json?v=09c53b19",
-   "sha256": "09c53b19e758cc350f3de42215542f528be292394d39cc35d15ed5d556c6779b",
-   "icon": "icons/com.user.solstice.png"
   },
   {
    "id": "com.alaaya.dockmotion",
@@ -5272,6 +5415,17 @@
    "icon": "icons/aoiw.duohome.png"
   },
   {
+   "id": "lol.two1.milkysidebar",
+   "name": "侧边小窗面板 · MilkyWay侧边栏拓展",
+   "version": "4.7",
+   "author": "21-Eryi",
+   "description": "右侧小白条左划展开液态玻璃面板：已开小窗置顶可关闭、最近与收藏应用，应用内也有效；长按白条上下移位，面板左侧白条右划收回。\n⚠️注意：须先开启 MilkyWay 并保活，否则面板无小窗可管\n同类「侧边快速切换」与 PullOver 类二选一，勿同时启用\n关键词：侧边栏 小窗 MilkyWay 收藏应用 最近应用 sidebar",
+   "section": "04 程序坞与多任务",
+   "file": "packages/lol.two1.milkysidebar-4.7.json?v=926c3e16",
+   "sha256": "926c3e16a19284af24a0dd772bcb27a94426f04c34ca8aa468cbadb2bf4cca4b",
+   "icon": "icons/lol.two1.milkysidebar.png"
+  },
+  {
    "id": "com.vclbeanh.pulloverx.jinsb",
    "name": "侧边快速切换 · PullOver X",
    "version": "0.2.0-zh1",
@@ -5298,13 +5452,24 @@
   {
    "id": "com.lengleng.floatingwindow",
    "name": "分屏小窗 · Floating Window（冷冷版）",
-   "version": "1.0.37",
+   "version": "1.0.38",
    "author": "冷冷",
-   "description": "应用按勾选顺序排成磨砂小窗网格（四列六行可翻页），长按侧边竖条移动，停留图标可全屏跳转；横屏小窗按场景原尺寸旋转显示。\n同类「悬浮窗口」勿与 MilkyWay 类插件同时启用\n更新：1.0.37 横屏小窗按场景原尺寸旋转显示、关闭时整窗同步缩小淡出，扇形选中圈/预览圈/添加按钮用液态玻璃；快捷跳转改填「3s」式时长（0s 关闭），重复设置项已清理。\n关键词：分屏 小窗 悬浮 冷冷 floating window",
+   "description": "应用按勾选顺序排成磨砂小窗网格（四列六行可翻页），长按侧边竖条移动，停留图标可全屏跳转；横屏小窗按场景原尺寸旋转显示。\n同类「悬浮窗口」勿与 MilkyWay 类插件同时启用\n更新：1.0.38 快捷跳转支持 0.1s–5s 小数秒；主页呼出方式改为单项互斥选择（旧开关设置自动迁移）。\n关键词：分屏 小窗 悬浮 冷冷 floating window",
    "section": "04 程序坞与多任务",
-   "file": "packages/com.lengleng.floatingwindow-1.0.37.json?v=aa824067",
-   "sha256": "aa8240672cdca62d82f11d627e0febaa885090dfa60ff347202d495a8b676360",
+   "file": "packages/com.lengleng.floatingwindow-1.0.38.json?v=cdfdf6ac",
+   "sha256": "cdfdf6acd6d8de334b60786cf0ee9e15d09b480804ad77ff5d6c9e1a712b2920",
    "icon": "icons/com.lengleng.floatingwindow.png"
+  },
+  {
+   "id": "com.lengleng.floatingwindow.custom",
+   "name": "分屏小窗 · 定制版（竖条偏移+扇形排序）· Floating Window Custom",
+   "version": "1.0.37.3",
+   "author": "冷冷 / Eilan 定制",
+   "description": "定制版：设置页新增「竖条上下偏移」滑杆（-750~750pt，拉满可贴到屏幕顶部或底部），直接在页面里调侧边小白条的上下位置，实时生效；长按竖条上下拖动仍可调，松手记住位置，两者叠加。新增「扇形顺序」：在设置页打开排序面板，点两个应用即可互换扇形菜单里的位置；勾选页的绿色标记改为序号，就是扇形里的顺序。\n⚠️注意：使用前请先禁用/卸载原版「分屏小窗 · Floating Window（冷冷版）」。\n同类：与分屏小窗原版（冷冷版）二选一；勿与 MilkyWay 类插件同时启用。\n更新：首次收录（定制版 1.0.37.3，基于冷冷原版）。\n关键词：分屏 小窗 悬浮 冷冷 定制 floating window 扇形排序",
+   "section": "04 程序坞与多任务",
+   "file": "packages/com.lengleng.floatingwindow.custom-1.0.37.3.json?v=9259df6e",
+   "sha256": "9259df6e4f1e7109a63f72ecdef80de2680e9a0258f4ab48f877c55b140cb7aa",
+   "icon": "icons/com.lengleng.floatingwindow.custom.png"
   },
   {
    "id": "com.custom.splitstack",
@@ -5563,12 +5728,12 @@
   {
    "id": "com.exlon360.flowdock",
    "name": "悬浮程序坞 · Flow Dock",
-   "version": "1.1.0-zh1",
+   "version": "1.2.0-zh1",
    "author": "Exlon360 · 007over汉化",
-   "description": "给系统 Dock 染色、移动与缩放，应用、文件夹与额外固定项可四向滚动延伸。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；与其它 Dock 布局插件勿同时启用\n更新：1.1.0 改为直接染色、移动、缩放系统 Dock 并四向滚动，移除「替换并镜像系统 Dock」开关。\n关键词：dock 程序坞 悬浮 流动 flowdock",
+   "description": "给系统 Dock 染色、移动与缩放，应用、文件夹与额外固定项可四向滚动延伸。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；与其它 Dock 布局插件勿同时启用\n更新：1.2.0 新增 Dock 圆角半径与「隐藏背景模糊」（只隐藏材质，图标保持不透明）。\n关键词：dock 程序坞 悬浮 流动 flowdock",
    "section": "04 程序坞与多任务",
-   "file": "packages/com.exlon360.flowdock-1.1.0-zh1.json?v=d83dbb77",
-   "sha256": "d83dbb77766bf5bb854551ec743159b30a281320ea2fca75e01641805a8c9073",
+   "file": "packages/com.exlon360.flowdock-1.2.0-zh1.json?v=dccfd1a1",
+   "sha256": "dccfd1a1d5fd4c0e030d83945a8b8744086bfe8b1502869df93a324a962c8f5d",
    "icon": "icons/com.exlon360.flowdock.png"
   },
   {
@@ -5608,12 +5773,12 @@
   {
    "id": "local.floatwindow.fan",
    "name": "悬浮窗专业版（扇形菜单二改）· Floating Window Pro Fan",
-   "version": "1.0.0-zh1",
+   "version": "1.1.0",
    "author": "hfut-szt 二改 · John Herry 原作 · 007over汉化底座 · 扇形交互参考 xiaochen 的 ArcWin",
-   "description": "基于我们 Floating Window Pro 2.9.5-zh1 的二次开发：新增角落扇形快捷菜单，从下角斜滑选应用、松手以小窗打开（最多 5 个快捷应用，「更多应用」可翻页）。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；含更新检查，会向作者仓库请求版本号；底座为 2.9.5，不含已收 3.0.0 的右侧玻璃边栏/记住窗口/半屏自适应等新功能，要扇形菜单选本包、要新功能选原版\n同类「悬浮窗口」与原版 Floating Window Pro、冷冷分屏、ArcWin、MilkyWay 勿同时启用，切换后注销重新注入\n关键词：悬浮窗 扇形菜单 小窗 floating window fan",
+   "description": "基于我们 Floating Window Pro 2.9.5-zh1 的二次开发：新增角落扇形快捷菜单，从下角斜滑选应用、松手以小窗打开（最多 5 个快捷应用，「更多应用」可翻页）。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」；含更新检查，会向作者仓库请求版本号；底座为 2.9.5，不含已收 3.0.0 的右侧玻璃边栏/记住窗口/半屏自适应等新功能，要扇形菜单选本包、要新功能选原版\n同类「悬浮窗口」与原版 Floating Window Pro、冷冷分屏、ArcWin、MilkyWay 勿同时启用，切换后注销重新注入\n更新：1.1.0 扇形菜单跟随深浅色，新增小窗关闭按钮、提示条位置调节与滑动触感反馈，底角起手区默认加宽。\n关键词：悬浮窗 扇形菜单 小窗 floating window fan",
    "section": "04 程序坞与多任务",
-   "file": "packages/local.floatwindow.fan-1.0.0-zh1.json?v=1ee52b85",
-   "sha256": "1ee52b851b20b527f323c0fdf8c83286c47965eef1d0a14676a13b87369c3e4a",
+   "file": "packages/local.floatwindow.fan-1.1.0.json?v=e285ad22",
+   "sha256": "e285ad22cc5c11d4acc75414c523b6d5a9f9f802ea035718b4d496a0479ebfd4",
    "icon": "icons/local.floatwindow.fan.png"
   },
   {
@@ -6185,6 +6350,17 @@
    "icon": "icons/com.houdini27.ios7controlcenter.png"
   },
   {
+   "id": "com.ngd.vibrationtile",
+   "name": "振动开关磁贴 · Vibration Tile",
+   "version": "1.0-zh1",
+   "author": "n-gd · 007over汉化",
+   "description": "把控制中心的一个现成按钮（深色模式/旋转锁定/静音模式）改成振动开关，振动开着时点亮。\n⚠️注意：会占用所选按钮原功能；关振动同时静默紧急警报的振动\n关键词：振动 控制中心 磁贴 开关 Vibration",
+   "section": "05 控制中心",
+   "file": "packages/com.ngd.vibrationtile-1.0-zh1.json?v=f1cc893b",
+   "sha256": "f1cc893b8844c2f5227a7ea2989cc940502438a5c9b5655f6b0a8ddeb01a3fad",
+   "icon": "icons/com.ngd.vibrationtile.png"
+  },
+  {
    "id": "com.nexium.cchud",
    "name": "控制中心 HUD · ControlCenterHUD",
    "version": "1.3.0-zh1",
@@ -6359,6 +6535,17 @@
    "file": "packages/com.crux.cc18-2.0.0-zh1.json?v=dcff80ac",
    "sha256": "dcff80ac9f32d392eb36f6ef2e07de55eeab033afe2acf21c10e047451e2fb7b",
    "icon": "icons/com.crux.cc18.png"
+  },
+  {
+   "id": "com.adnan120hz.controlcenter19",
+   "name": "控制中心样式 · iOS 19 控制中心 · iOS 19 Control Center",
+   "version": "1.0.0-zh1",
+   "author": "Adnan (adnan120hz) · 007over汉化",
+   "description": "iOS 19 风格控制中心：关闭 Solarium 后呈现磨砂玻璃控制中心，使用系统原生圆角（不强加 iOS 18 圆角）。\n⚠️注意：启用前请先移除 iOS 18 控制中心，不要同时应用。机制灵感来自 nou / meowfox 的 noglass（仅学习借鉴），代码为 Adnan 原创。\n同类：与 iOS 18 控制中心、iOS 18 风格控制中心等「控制中心样式」同类，多选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：控制中心 ios19 controlcenter 圆角 磨砂",
+   "section": "05 控制中心",
+   "file": "packages/com.adnan120hz.controlcenter19-1.0.0-zh1.json?v=2cbcd571",
+   "sha256": "2cbcd571ddc9a907eb70d2271be371a68866db1fc6c8904a86fdba14c950341b",
+   "icon": "icons/com.adnan120hz.controlcenter19.png"
   },
   {
    "id": "com.urzex.controlcenter18",
@@ -7820,6 +8007,17 @@
    "icon": "icons/io.github.mattisklein.breitbild.png"
   },
   {
+   "id": "com.user.about18",
+   "name": "关于页面美化 · About 18",
+   "version": "1.0.1-zh1",
+   "author": "@weepek · 007over汉化",
+   "description": "把「设置 > 通用 > 关于本机」做成视频同款照片卡片页：iOS 版本与内部版本、设备名、存储、处理器、电池（数据真实，芯片与电池容量按机型），点按卡片换照片。注入「设置」应用运行，见设置内说明。\n⚠️实验性：作者标注 Beta、未真机验证\n⚠️注意：可自定义显示的版本/处理器/电池文字，截图时勿当真实信息\n同类「关于页面美化」与 AboutCustomizer 二选一\n关键词：关于本机 设置 美化 About",
+   "section": "06 应用增强 · 其他应用",
+   "file": "packages/com.user.about18-1.0.1-zh1.json?v=780f3214",
+   "sha256": "780f3214529cc22601edcf9996df7433b0e910ab56b62fae4018236c4c773163",
+   "icon": "icons/com.user.about18.png"
+  },
+  {
    "id": "com.houdini27.aboutcustomizer",
    "name": "关于页面美化 · AboutCustomizer",
    "version": "1.2-zh1",
@@ -8596,17 +8794,6 @@
    "icon": "icons/com.mingzi.jinsb.drive.png"
   },
   {
-   "id": "com.user.about18",
-   "name": "关于页面美化 · About 18",
-   "version": "1.0.1-zh1",
-   "author": "@weepek · 007over汉化",
-   "description": "把「设置 > 通用 > 关于本机」做成视频同款照片卡片页：iOS 版本与内部版本、设备名、存储、处理器、电池（数据真实，芯片与电池容量按机型），点按卡片换照片。注入「设置」应用运行，见设置内说明。\n⚠️实验性：作者标注 Beta、未真机验证\n⚠️注意：可自定义显示的版本/处理器/电池文字，截图时勿当真实信息\n同类「关于页面美化」与 AboutCustomizer 二选一\n关键词：关于本机 设置 美化 About",
-   "section": "06 应用增强 · 其他应用",
-   "file": "packages/com.user.about18-1.0.1-zh1.json?v=780f3214",
-   "sha256": "780f3214529cc22601edcf9996df7433b0e910ab56b62fae4018236c4c773163",
-   "icon": "icons/com.user.about18.png"
-  },
-  {
    "id": "my.source.wechatswipeback",
    "name": "左滑返回",
    "version": "1.3",
@@ -8955,6 +9142,17 @@
    "icon": "icons/com.ajie.nopaste.png"
   },
   {
+   "id": "com.exlon360.applocker",
+   "name": "应用锁 · 图案应用锁 · AppLocker",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "打开指定应用前先画一幅小图案，只拦截主屏幕图标点按。\n⚠️注意：图案以明文存在设置里，只作提醒门、不是真锁；请新编一个涂鸦图案，绝不要用设备密码或其他真密码。其他启动路径仍可打开应用。需要开启「关闭 jinsb 后继续运行」。\n同类：与涂鸦解锁 DoodleLock 同作者同机制，一个管应用、一个管锁屏入口，可按需选用。\n更新：首次收录（上游 1.0.0）。\n关键词：应用锁 图案锁 applocker 隐私 主屏幕",
+   "section": "07 隐私与隐藏",
+   "file": "packages/com.exlon360.applocker-1.0.0-zh1.json?v=cd41dacf",
+   "sha256": "cd41dacf2958ae0b286309d34ce3b6100977b97f277c4665a5db877cf396e438",
+   "icon": "icons/com.exlon360.applocker.png"
+  },
+  {
    "id": "com.xiaomiu.nopaste-deny",
    "name": "自动拒绝粘贴 · NoPaste Deny",
    "version": "1.0.0-deny",
@@ -9123,6 +9321,17 @@
    "file": "packages/com.leguan.jinsb.edgemusic-1.4.1.json?v=2022d98b",
    "sha256": "2022d98bf30d55b8a60d7efb85fa618f6d62a486fe947d79f3de1c2538e15179",
    "icon": "icons/com.leguan.jinsb.edgemusic.png"
+  },
+  {
+   "id": "com.exlon360.quicknotedrawer",
+   "name": "侧边速记 · 速记抽屉 · QuickNoteDrawer",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "从侧边细标签向内滑，拉出速记抽屉随手记、粘贴片段或复制全文；一份本地草稿跨会话保留。\n⚠️注意：草稿以明文存在 SpringBoard 设置里，请勿记录敏感信息；删掉全部文字即可清除草稿。\n更新：首次收录（上游 1.0.0）。\n关键词：速记 抽屉 quicknote 备忘 侧边",
+   "section": "08 效率与手势",
+   "file": "packages/com.exlon360.quicknotedrawer-1.0.0-zh1.json?v=e2196ca3",
+   "sha256": "e2196ca324e85f1e21588afa3ba4b7cc26302d4447b7cd51178fd4285717fbd2",
+   "icon": "icons/com.exlon360.quicknotedrawer.png"
   },
   {
    "id": "com.pomona.reachdeck",
@@ -9367,6 +9576,17 @@
    "icon": "icons/com.exlon360.navbuttons.png"
   },
   {
+   "id": "com.exlon360.pinchlaunch",
+   "name": "快捷启动 · 双指张开收藏夹 · PinchLaunch",
+   "version": "1.1.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "在主屏幕双指张开，打开收藏应用面板；最多选 12 个应用，可按名称与图标挑选并排序。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」。\n更新：首次收录（上游 1.1.0）。\n关键词：快捷启动 pinchlaunch 收藏夹 双指 手势",
+   "section": "08 效率与手势",
+   "file": "packages/com.exlon360.pinchlaunch-1.1.0-zh1.json?v=04c04b1a",
+   "sha256": "04c04b1a780f7fbdb87e34fc84ee2e8e7c587140368bd847d180078c431bf879",
+   "icon": "icons/com.exlon360.pinchlaunch.png"
+  },
+  {
    "id": "com.bs.atajosensilencio",
    "name": "快捷指令静默 · Atajos en silencio",
    "version": "1.0.0-zh1",
@@ -9376,6 +9596,17 @@
    "file": "packages/com.bs.atajosensilencio-1.0.0-zh1.json?v=20964c11",
    "sha256": "20964c11e141ee58859212e2fac71b3c998bbbeb320348909a0b11aa57ac65a9",
    "icon": "icons/com.bs.atajosensilencio.png"
+  },
+  {
+   "id": "dev.nezumi.gesturehud",
+   "name": "悬浮手势按钮 · GestureHUD",
+   "version": "0.1.2-zh1",
+   "author": "nezumi0627 · 007over汉化",
+   "description": "可移动的悬浮手势按钮：拖动移位，按住滑动向八个方向启动应用或动作（手电筒/截屏/锁定需自填），按住不动松开打开应用抽屉（最多 60 个）。\n⚠️实验性：作者标注原型；自填 HTTPS 图片地址时会联网加载该图片（功能本身）\n关键词：悬浮按钮 手势 启动器 GestureHUD",
+   "section": "08 效率与手势",
+   "file": "packages/dev.nezumi.gesturehud-0.1.2-zh1.json?v=de56e830",
+   "sha256": "de56e830cb6628eb6a0c5b02b07b5f9b000cc98ef28fb264e3a14a46f0d63dc9",
+   "icon": "icons/dev.nezumi.gesturehud.png"
   },
   {
    "id": "com.alaaya.milkywaypro",
@@ -9422,6 +9653,17 @@
    "icon": "icons/com.bs.activador.png"
   },
   {
+   "id": "com.ngd.boutons",
+   "name": "按键动作 · Boutons",
+   "version": "1.3-zh1",
+   "author": "n-gd, Jond_ie · 007over汉化",
+   "description": "自定义操作按钮、侧边按钮、音量键与相机控制键：按一下/两下/三下、长按、双键同按各绑一个动作（开应用/快捷指令/音乐/AirPods/手电筒/截屏/系统开关等），另有按应用或情形切换的规则与三步动作序列；未绑定的按键仍归 iOS，紧急呼叫不变。\n⚠️注意：与 Triggr Lite 同源（GPL-3.0），勿与 Triggr Lite 同时启用，否则一次按键触发两次\n同类「按键动作」与 Triggr Lite、相机键动作类二选一\n关键词：按键 按钮 操作按钮 音量键 相机控制键 快捷动作 Boutons",
+   "section": "08 效率与手势",
+   "file": "packages/com.ngd.boutons-1.3-zh1.json?v=d844f6d1",
+   "sha256": "d844f6d10de33f7ee30ead8763d6396f29f0c3fb390702d612ded23a061cec7f",
+   "icon": "icons/com.ngd.boutons.png"
+  },
+  {
    "id": "com.johndie.triggrlite",
    "name": "按键动作 · Triggr Lite",
    "version": "1.0.6-zh1",
@@ -9464,6 +9706,17 @@
    "file": "packages/com.chesir.snapper-0.4.1.json?v=97381e77",
    "sha256": "97381e77ba47ec8226c5996caffa45a46e3abf5fbcf6a4229b3cb259173d2a79",
    "icon": "icons/com.chesir.snapper.png"
+  },
+  {
+   "id": "com.ting.snip",
+   "name": "框选截图 · 区域长截图翻译 · Screen Snip",
+   "version": "0.6.3-zh1",
+   "author": "ting · 007over汉化",
+   "description": "框选、全屏或手动拼接长截图，支持 Google 译文覆盖、标注、马赛克、OCR、保存、复制与分享。\n⚠️注意：翻译会把 OCR 识别出的文字发给 Google（图片留在本机）；选 Google Cloud 才使用你的 API Key、可能计费，Key 以明文存在本机设置，请限制为 Translation API。\n同类：与框选截图 Snapper、区域截图 HBShot 同类，多选一，勿同时启用。\n更新：首次收录（上游 0.6.3，繁体转简体并去除英文副标题）。\n关键词：框选截图 长截图 ocr 翻译 snip 标注",
+   "section": "08 效率与手势",
+   "file": "packages/com.ting.snip-0.6.3-zh1.json?v=c3355398",
+   "sha256": "c33553986adfce1d4ac71d8ca22d836b9f1f1eeb339c3f09cde025e2d013d696",
+   "icon": "icons/com.ting.snip.png"
   },
   {
    "id": "com.alaaya.snapperlite",
@@ -9552,6 +9805,17 @@
    "file": "packages/io.github.elixss.cameraclick-1.0-zh1.json?v=720eb7fa",
    "sha256": "720eb7fac4b4a457fdbb5d5e9b798716226ffb17e53f53a33cd649524af9823a",
    "icon": "icons/io.github.elixss.cameraclick.png"
+  },
+  {
+   "id": "izip.camera-pop",
+   "name": "相机键动作 · 相机键双击弹出应用 · Camera Pop",
+   "version": "0.6.5-zh1",
+   "author": "IZIP (AplAddict) · 007over汉化",
+   "description": "双击相机控制键，右侧弹出最近应用；单击移动高亮、长按以 PullOver 式悬浮打开、再双击关闭，也可点按图标打开；可选按住屏幕边缘向内拉调出菜单。无屏幕把手。\n⚠️实验性：作者标注 Beta；基于 PullOver Pro 1.1.2（Jond_ie）与原版 PullOver（c1d3r），GPL-3.0\n同类「相机键动作」与 CameraClick 类二选一，勿同时启用\n关键词：相机控制键 最近应用 悬浮 PullOver Camera Pop",
+   "section": "08 效率与手势",
+   "file": "packages/izip.camera-pop-0.6.5-zh1.json?v=4526836a",
+   "sha256": "4526836a365311467df7ddac405864e6c85c16b2af423ab4809c62089e629756",
+   "icon": "icons/izip.camera-pop.png"
   },
   {
    "id": "com.martinn000.cameratorch",
@@ -9787,28 +10051,6 @@
    "icon": "icons/dev.0ruka.skipbuttons.png"
   },
   {
-   "id": "dev.nezumi.gesturehud",
-   "name": "悬浮手势按钮 · GestureHUD",
-   "version": "0.1.2-zh1",
-   "author": "nezumi0627 · 007over汉化",
-   "description": "可移动的悬浮手势按钮：拖动移位，按住滑动向八个方向启动应用或动作（手电筒/截屏/锁定需自填），按住不动松开打开应用抽屉（最多 60 个）。\n⚠️实验性：作者标注原型；自填 HTTPS 图片地址时会联网加载该图片（功能本身）\n关键词：悬浮按钮 手势 启动器 GestureHUD",
-   "section": "08 效率与手势",
-   "file": "packages/dev.nezumi.gesturehud-0.1.2-zh1.json?v=de56e830",
-   "sha256": "de56e830cb6628eb6a0c5b02b07b5f9b000cc98ef28fb264e3a14a46f0d63dc9",
-   "icon": "icons/dev.nezumi.gesturehud.png"
-  },
-  {
-   "id": "izip.camera-pop",
-   "name": "相机键动作 · 相机键双击弹出应用 · Camera Pop",
-   "version": "0.6.5-zh1",
-   "author": "IZIP (AplAddict) · 007over汉化",
-   "description": "双击相机控制键，右侧弹出最近应用；单击移动高亮、长按以 PullOver 式悬浮打开、再双击关闭，也可点按图标打开；可选按住屏幕边缘向内拉调出菜单。无屏幕把手。\n⚠️实验性：作者标注 Beta；基于 PullOver Pro 1.1.2（Jond_ie）与原版 PullOver（c1d3r），GPL-3.0\n同类「相机键动作」与 CameraClick 类二选一，勿同时启用\n关键词：相机控制键 最近应用 悬浮 PullOver Camera Pop",
-   "section": "08 效率与手势",
-   "file": "packages/izip.camera-pop-0.6.5-zh1.json?v=4526836a",
-   "sha256": "4526836a365311467df7ddac405864e6c85c16b2af423ab4809c62089e629756",
-   "icon": "icons/izip.camera-pop.png"
-  },
-  {
    "id": "com.ajie.global120hz",
    "name": "120Hz高刷 · ★ 全局120Hz · Global120Hz",
    "version": "1.0-zh1",
@@ -9930,6 +10172,17 @@
    "icon": "icons/com.diditweaks.nolowbatteryalert.png"
   },
   {
+   "id": "com.exlon360.nolowpoweralert",
+   "name": "关低电量警告 · 隐藏低电量弹窗 · NoLowPowerAlert",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "分别隐藏 20% 与 10% 的低电量弹窗，低电量模式仍由你自己控制。\n⚠️注意：两个都隐藏就没有充电提醒了；查找、危急电量与温度警告不受影响。\n同类：与关低电量警告 NoLowBatteryAlert 同类，二选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：低电量警告 弹窗 nolowpower 电量",
+   "section": "09 系统工具",
+   "file": "packages/com.exlon360.nolowpoweralert-1.0.0-zh1.json?v=8131ce5f",
+   "sha256": "8131ce5fe27bf3cb5825310de4207a54dd6b697698c862a7abea2f42e9b70fdf",
+   "icon": "icons/com.exlon360.nolowpoweralert.png"
+  },
+  {
    "id": "com.diditweaks.noscrollbounce",
    "name": "关滚动回弹 · NoScrollBounce",
    "version": "1.0-zh1",
@@ -9983,6 +10236,17 @@
    "file": "packages/com.diditweaks.cacheclear-1.0-zh1.json?v=1fee0f62",
    "sha256": "1fee0f6243c2abbc1c928d7d85d21a6f3085d01e4e92985cbde05caf5c949ecd",
    "icon": "icons/com.diditweaks.cacheclear.png"
+  },
+  {
+   "id": "com.user.upscale",
+   "name": "屏幕分辨率 · Upscale",
+   "version": "1.0.1-zh1",
+   "author": "@weepek · 007over汉化",
+   "description": "实时改屏幕分辨率（显示放大 Magnify）：历代 iPhone 预设或手动宽高，移植自 bd452 的 Upscale 思路。默认原生分辨率且不自动应用。\n⚠️注意：性：作者标注 Beta、未真机验证；错误分辨率可能让界面难以操作，恢复方法见设置内说明\n关键词：分辨率 显示放大 Upscale Magnify",
+   "section": "09 系统工具",
+   "file": "packages/com.user.upscale-1.0.1-zh1.json?v=92a0085e",
+   "sha256": "92a0085ef912fefa73676d39cec57c06ca9bcd3ce76cb13e15167241861336cb",
+   "icon": "icons/com.user.upscale.png"
   },
   {
    "id": "com.cj.nobetaalert",
@@ -10064,12 +10328,12 @@
   {
    "id": "com.bsxhb.hbappdata",
    "name": "应用数据 · HBAppData",
-   "version": "1.0",
+   "version": "1.1",
    "author": "bsxhb",
-   "description": "长按图标查看应用数据：路径复制、Filza/Fila 打开、清除缓存。\n⚠️注意：清除缓存会删除 Library/Caches，需二次确认；含复制路径到剪贴板\n与应用数据 AppData 同类，二选一\n关键词：应用数据 缓存 路径 hbappdata",
+   "description": "上滑图标（或长按菜单）查看与管理应用数据：清理缓存/数据、修改角标、降级、卸载、目录与更多信息。\n⚠️注意：清理缓存点按即删（Library/Caches 与 tmp，无确认）；清理数据删 Library/Documents/tmp（有确认）；卸载保留数据、降级/安装指定版本均有确认，降级查询会联网向 Apple 与第三方版本历史服务发送应用标识；含复制路径到剪贴板、改角标与重命名\n与应用数据 AppData 同类，二选一\n更新：1.1 大重写面板：上滑打开（长按可选）、深浅外观、清理数据、修改角标、降级、卸载保留数据、目录与更多信息。\n关键词：应用数据 缓存 路径 hbappdata",
    "section": "09 系统工具",
-   "file": "packages/com.bsxhb.hbappdata-1.0.json?v=51f69528",
-   "sha256": "51f695283f32520c1055996e6ea7a5068fba2888dd31c41cbc6e221fa688816e",
+   "file": "packages/com.bsxhb.hbappdata-1.1.json?v=76616637",
+   "sha256": "76616637354b649344cc061bfbd994df8c4dda3f1afc39eea3a5a6f8948bc45f",
    "icon": "icons/com.bsxhb.hbappdata.png"
   },
   {
@@ -10360,6 +10624,28 @@
    "icon": "icons/com.mingzi.jinsb.wbnetlog.png"
   },
   {
+   "id": "com.wgj.touchdot",
+   "name": "触摸圆点 · TouchDot",
+   "version": "0.2.1",
+   "author": "王冠军 / Muse",
+   "description": "录屏用触摸圆点二选一：桌面干净圆点（半透明白点带拖尾，覆盖桌面/锁屏/负一屏，录屏可录，进 App 内没有）；全局调试圆点为系统标记（含 App 内，但带大空心圈和调试文字）。\n⚠️注意：注销桌面/重启后干净版失效，须在 jinsb 里关再开一次恢复；删插件前先关开关\n同类「录屏触摸指示」与 BSTouch 二选一，勿同时启用\n关键词：触摸 圆点 录屏 指示 TouchDot",
+   "section": "09 系统工具",
+   "file": "packages/com.wgj.touchdot-0.2.1.json?v=0c8dec9f",
+   "sha256": "0c8dec9fd8be83c25450018f5d798fda43625f8be0f58dc5680e45e405179f8a",
+   "icon": "icons/com.wgj.touchdot.png"
+  },
+  {
+   "id": "com.exlon360.exlonmanager",
+   "name": "设备管理 · 三指设备管理器 · ExlonManager",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "在主屏幕三指长按，查看设备读数（CPU、内存、温度、电量）、管理正在运行的应用、暂停兼容的 jinsb 插件，或注销桌面。\n⚠️注意：注销桌面会重启 SpringBoard，可能需要重新注入；操作前请先保存正在进行的工作。插件开关只控制经 jinsb 安装并启用的兼容脚本。\n更新：首次收录（上游 1.0.0）。\n关键词：设备管理 exlonmanager 三指 注销 插件开关",
+   "section": "09 系统工具",
+   "file": "packages/com.exlon360.exlonmanager-1.0.0-zh1.json?v=c7fa880a",
+   "sha256": "c7fa880a08f30996b3471b7f975e8e3e7c89f2abaaa8fbe363ac9afdb1013fca",
+   "icon": "icons/com.exlon360.exlonmanager.png"
+  },
+  {
    "id": "com.yv5b0.minibar",
    "name": "迷你横条 · MiniBar",
    "version": "1.1-zh1",
@@ -10391,6 +10677,17 @@
    "file": "packages/com.diditweaks.lowbrightness-1.0-zh1.json?v=12efd3d9",
    "sha256": "12efd3d9aaa538ec90b5716233e74fd20027514386cb8ae6f60df4c8b8dea9c9",
    "icon": "icons/com.diditweaks.lowbrightness.png"
+  },
+  {
+   "id": "com.exlon360.nohomebar",
+   "name": "隐藏小白条 · Exlon 版 · NoHomeBar",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "隐藏系统底部小白条（Home 指示条），上滑手势与底部间距保持不变。\n同类：与隐藏小白条 Hide Home Bar、No Home Bar 等同类，多选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：隐藏小白条 nohomebar 手势条 homebar",
+   "section": "09 系统工具",
+   "file": "packages/com.exlon360.nohomebar-1.0.0-zh1.json?v=e829dbe1",
+   "sha256": "e829dbe1ae17f52b597393d02e21b355e7008e69f233ac96e7a7049ab80bed99",
+   "icon": "icons/com.exlon360.nohomebar.png"
   },
   {
    "id": "com.cyanide.hidehomebar",
@@ -10514,6 +10811,17 @@
    "icon": "icons/com.bs.capturasilenciosa.png"
   },
   {
+   "id": "com.exlon360.silentscreenshot",
+   "name": "静音截屏 · 静音截图 · SilentScreenshot",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "实体按键截图时静音快门声、去掉白色闪光；可选把截图复制到本机剪贴板保留 90 秒。\n⚠️注意：开启复制后会替换本机剪贴板最长 90 秒，有粘贴权限的应用能读到这张图；保存与截图通知仍由 iOS 控制。\n同类：与静音截屏 Captura silenciosa 同类，二选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：静音截图 截屏 silentscreenshot 剪贴板",
+   "section": "09 系统工具",
+   "file": "packages/com.exlon360.silentscreenshot-1.0.0-zh1.json?v=a28d8e71",
+   "sha256": "a28d8e714a6eabe15af2d58161955f6f32d2fd72ceac6c40edee41335011e4ae",
+   "icon": "icons/com.exlon360.silentscreenshot.png"
+  },
+  {
    "id": "com.houdini27.volumex",
    "name": "音量 HUD 美化 · VolumeX",
    "version": "1.0-zh1",
@@ -10523,6 +10831,17 @@
    "file": "packages/com.houdini27.volumex-1.0-zh1.json?v=d5608adb",
    "sha256": "d5608adb2d71f56a5ea8eea644ec30dda871dc4398a9b007d5102e859b46cb87",
    "icon": "icons/com.houdini27.volumex.png"
+  },
+  {
+   "id": "com.exlon360.minimalhud",
+   "name": "音量 HUD 美化 · 极简细条 HUD · MinimalHUD",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "音量与亮度变化时，在顶部安全区下方显示一条细霓虹胶囊；横拖胶囊即可调节系统滑杆。\n同类：与音量 HUD 美化 VolumeX、音量条美化 Volume Bar 同类，多选一，勿同时启用。\n更新：首次收录（上游 1.0.0）。\n关键词：音量hud 亮度 极简 minimalhud 细条",
+   "section": "09 系统工具",
+   "file": "packages/com.exlon360.minimalhud-1.0.0-zh1.json?v=7f6f13cd",
+   "sha256": "7f6f13cdcc409aaf462ddcfb0ff7ca4d67fa80333a9fd3124c380134ca48eb14",
+   "icon": "icons/com.exlon360.minimalhud.png"
   },
   {
    "id": "eu.midkin.smartvolumecontrol3.jinsb",
@@ -10545,17 +10864,6 @@
    "file": "packages/com.jxyytf.volumebar-1.0-zh1.json?v=49f54a9e",
    "sha256": "49f54a9ed8ed23a775782082e55eeee64bc3dc86133ca3c38442c0065f7ff334",
    "icon": "icons/com.jxyytf.volumebar.png"
-  },
-  {
-   "id": "com.user.upscale",
-   "name": "屏幕分辨率 · Upscale",
-   "version": "1.0.1-zh1",
-   "author": "@weepek · 007over汉化",
-   "description": "实时改屏幕分辨率（显示放大 Magnify）：历代 iPhone 预设或手动宽高，移植自 bd452 的 Upscale 思路。默认原生分辨率且不自动应用。\n⚠️注意：性：作者标注 Beta、未真机验证；错误分辨率可能让界面难以操作，恢复方法见设置内说明\n关键词：分辨率 显示放大 Upscale Magnify",
-   "section": "09 系统工具",
-   "file": "packages/com.user.upscale-1.0.1-zh1.json?v=92a0085e",
-   "sha256": "92a0085ef912fefa73676d39cec57c06ca9bcd3ce76cb13e15167241861336cb",
-   "icon": "icons/com.user.upscale.png"
   },
   {
    "id": "local.alpine.springboard.prototype",
@@ -10700,6 +11008,17 @@
    "file": "packages/com.radesau8.springspeed-1.1-zh1.json?v=4fa72be5",
    "sha256": "4fa72be59caba49d518cecc95e0071542692bbaea44c492f1dacd98a1565f884",
    "icon": "icons/com.radesau8.springspeed.png"
+  },
+  {
+   "id": "com.exlon360.fpsbooster",
+   "name": "动画加速 · 主屏幕动画加速 · iOS FPS Booster",
+   "version": "1.1.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "缩短主屏幕转场动画并请求高刷新率：应用缩放、文件夹、App 资源库、搜索、多任务可分别开关，速度四档或自定义。\n同类「动画加速」与 SpringSpeed、FastAnimations 二选一，勿同时启用\n更新：1.1.0 新增更短的 UIKit 图标转场与减少主屏幕视差（图标/壁纸），均默认关、与动画速度独立。\n关键词：动画加速 刷新率 FPS 流畅 fpsbooster",
+   "section": "10 外观动画",
+   "file": "packages/com.exlon360.fpsbooster-1.1.0-zh1.json?v=96423fb2",
+   "sha256": "96423fb2b66bb58456f739c9308775d7d263b811e64679756fe8eb390ebfc145",
+   "icon": "icons/com.exlon360.fpsbooster.png"
   },
   {
    "id": "io.github.strezzy.dragcoefficient",
@@ -10969,13 +11288,24 @@
   {
    "id": "com.custom.siriglow",
    "name": "屏幕边缘光效 · Siri 彩色光晕 · SiriGlow",
-   "version": "2.1-zh1",
+   "version": "2.4-zh1",
    "author": "Custom · 007over汉化",
-   "description": "Siri 打开时在屏幕边缘显示 Apple Intelligence 风格的柔和彩色旋转光晕，可调颜色、粗细、亮度、旋转速度与呼吸效果，可隐藏中间的 Siri 球、播放打开音效；仅改变外观，不改变 Siri 的声音、智能或回答，锁屏时不显示。\n⚠️实验性：作者标注为实验性（Deneysel）。\n同类：与屏幕边缘充电光效/彩色边缘流光同组。\n更新：2.1 新增隐藏中间 Siri 球（仅边缘）、打开音效与音量调节。\n关键词：Siri 光晕 边缘流光 Apple Intelligence 彩虹边框",
+   "description": "Siri 打开时在屏幕边缘显示 Apple Intelligence 风格的柔和彩色旋转光晕，可调颜色、粗细、亮度、旋转速度与呼吸效果，可隐藏中间的 Siri 球、播放打开音效；仅改变外观，不改变 Siri 的声音、智能或回答，锁屏时不显示。\n⚠️实验性：作者标注为实验性（Deneysel）。\n同类：与屏幕边缘充电光效/彩色边缘流光同组。\n更新：2.4 新增 Siri AI 配色（新装默认）与「回答置顶显示」，打开音效可换自定义文件（优先读 Documents 里的 SiriGlow 音频），隐藏 Siri 球识别更全。\n关键词：Siri 光晕 边缘流光 Apple Intelligence 彩虹边框",
    "section": "10 外观动画",
-   "file": "packages/com.custom.siriglow-2.1-zh1.json?v=dbe71238",
-   "sha256": "dbe712383146fac27491857e0141caeab670209abc1534bfc8e9905fda1ee7c0",
+   "file": "packages/com.custom.siriglow-2.4-zh1.json?v=69d3b2a8",
+   "sha256": "69d3b2a88a6af40805f1a9e8755aa195beccca86264414f81636490126ab0f70",
    "icon": "icons/com.custom.siriglow.png"
+  },
+  {
+   "id": "com.user.anim18",
+   "name": "开关应用动画 · iOS 18 风格缩放 · Anim 18",
+   "version": "1.1.6-zh1",
+   "author": "@weepek · 007over汉化",
+   "description": "打开/关闭应用恢复 iOS 18 式图标缩放（关 Genie 吸入效果），打开与关闭速度分别可调。\n⚠️实验性：作者标注 Beta、未真机验证\n同类「动画加速」与 FPS Booster 类叠加可能冲突\n关键词：iOS 18 动画 Genie 缩放 Anim",
+   "section": "10 外观动画",
+   "file": "packages/com.user.anim18-1.1.6-zh1.json?v=0484330d",
+   "sha256": "0484330d4d8fe4778f6562e8e1fe17ed57a9778287454a1451b8bd3b2ab065f3",
+   "icon": "icons/com.user.anim18.png"
   },
   {
    "id": "dev.0ruka.chroma",
@@ -11119,28 +11449,6 @@
    "file": "packages/com.ajie.islandexit-1.0.8.json?v=e7eda504",
    "sha256": "e7eda50402e84487bc574121fc05c133b5f6fb13ffcb80e5c22ae72884b349ca",
    "icon": "icons/com.ajie.islandexit.png"
-  },
-  {
-   "id": "com.exlon360.fpsbooster",
-   "name": "动画加速 · 主屏幕动画加速 · iOS FPS Booster",
-   "version": "1.0.0-zh1",
-   "author": "Exlon360 · 007over汉化",
-   "description": "缩短主屏幕转场动画并请求高刷新率：应用缩放、文件夹、App 资源库、搜索、多任务可分别开关，速度四档或自定义。\n同类「动画加速」与 SpringSpeed、FastAnimations 二选一，勿同时启用\n关键词：动画加速 刷新率 FPS 流畅 fpsbooster",
-   "section": "10 外观动画",
-   "file": "packages/com.exlon360.fpsbooster-1.0.0-zh1.json?v=86b7b4dd",
-   "sha256": "86b7b4ddca937d4279f6f84de3fe01f395f540d551f845b46e85ba169a6eb7db",
-   "icon": "icons/com.exlon360.fpsbooster.png"
-  },
-  {
-   "id": "com.user.anim18",
-   "name": "开关应用动画 · iOS 18 风格缩放 · Anim 18",
-   "version": "1.1.6-zh1",
-   "author": "@weepek · 007over汉化",
-   "description": "打开/关闭应用恢复 iOS 18 式图标缩放（关 Genie 吸入效果），打开与关闭速度分别可调。\n⚠️实验性：作者标注 Beta、未真机验证\n同类「动画加速」与 FPS Booster 类叠加可能冲突\n关键词：iOS 18 动画 Genie 缩放 Anim",
-   "section": "10 外观动画",
-   "file": "packages/com.user.anim18-1.1.6-zh1.json?v=0484330d",
-   "sha256": "0484330d4d8fe4778f6562e8e1fe17ed57a9778287454a1451b8bd3b2ab065f3",
-   "icon": "icons/com.user.anim18.png"
   },
   {
    "id": "com.yv5b0.bonneannee",
@@ -11318,6 +11626,17 @@
    "file": "packages/com.darksword.randomiconflip-1.3.0-zh1.json?v=d8e088f3",
    "sha256": "d8e088f38794e1e0257aef476de75930ba9751f38d2e1b870f5d3cc1f7e32ed1",
    "icon": "icons/com.darksword.randomiconflip.png"
+  },
+  {
+   "id": "com.exlon360.iconblackhole",
+   "name": "图标黑洞 · 漩涡吸图标 · IconBlackHole",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "在应用上双指长按，拖出紫色漩涡把附近图标吸过来，松手图标弹回原位。\n⚠️注意：与 FreePlace 的空位长按手势可能冲突，可改用三指长加以区分。\n更新：首次收录（上游 1.0.0）。\n关键词：图标黑洞 漩涡 iconblackhole 趣味 主屏幕",
+   "section": "11 趣味娱乐",
+   "file": "packages/com.exlon360.iconblackhole-1.0.0-zh1.json?v=6cc0ac38",
+   "sha256": "6cc0ac383ab6a50ba6883033444798010c93a6f02e5b32e7c9be4ec73acfff37",
+   "icon": "icons/com.exlon360.iconblackhole.png"
   },
   {
    "id": "com.skylo.sproutling",
@@ -11607,6 +11926,17 @@
    "icon": "icons/com.custom.dockpet.png"
   },
   {
+   "id": "com.exlon360.pongdock",
+   "name": "程序坞弹球 · Dock 弹球游戏 · PongDock",
+   "version": "1.0.0-zh1",
+   "author": "Exlon360 · 007over汉化",
+   "description": "双指双击程序坞开始弹球：滑动程序坞当挡板接住像素小球，点亮图标得分。\n⚠️注意：需要开启「关闭 jinsb 后继续运行」，且需要原生主屏幕程序坞。\n更新：首次收录（上游 1.0.0）。\n关键词：弹球 pongdock 程序坞 游戏 趣味",
+   "section": "11 趣味娱乐",
+   "file": "packages/com.exlon360.pongdock-1.0.0-zh1.json?v=b36356d1",
+   "sha256": "b36356d1cbbfadd1a07154ea2a8574d81856a3e15df17de1f03277e731137dcf",
+   "icon": "icons/com.exlon360.pongdock.png"
+  },
+  {
    "id": "com.diditweaks.petalfall",
    "name": "花瓣飘落 · PetalFall",
    "version": "1.0-zh1",
@@ -11757,6 +12087,17 @@
    "app": "com.apple.Preferences"
   },
   {
+   "id": "com.ngd.dittolink",
+   "name": "剪贴板同步电脑 · DittoLink",
+   "version": "1.9.1-zh1",
+   "author": "n-gd · 007over汉化",
+   "description": "把手机复制的内容发送到 Windows 电脑的 Ditto 剪贴板，并可查看、取回电脑上复制的内容；需在电脑上运行配套服务端，地址与令牌默认空、不填不发送。\n⚠️注意：剪贴板外传——每次复制自动发送到所填电脑，局域网明文不加密，仅密码管理器标记机密的内容除外；外出可走 Tailscale\n同类「剪贴板」与剪贴板历史类功能不同，可并存；发送/取回动作需配合 Boutons 按键绑定\n关键词：剪贴板 同步 电脑 Ditto Windows 外传",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.ngd.dittolink-1.9.1-zh1.json?v=d668b311",
+   "sha256": "d668b3112470978e6486c2817dd35977943187de6e5e01b83c2b47a2eaaea9b2",
+   "icon": "icons/com.ngd.dittolink.png"
+  },
+  {
    "id": "com.houdini27.motionlab",
    "name": "动画实验室（已停用） · MotionLab",
    "version": "1.0-zh1",
@@ -11792,12 +12133,12 @@
   {
    "id": "io.github.strezzy.slipstream",
    "name": "应用卡片吸入灵动岛 · Slipstream",
-   "version": "1.0.1-zh1",
+   "version": "1.0.3-zh1",
    "author": "Strezzy · 007over汉化",
-   "description": "在应用切换器里上滑应用卡片，把卡片吸入灵动岛；16 种动画配同步触感，受 Billie 的 Swallow 启发，关闭仍由 iOS 处理。\n⚠️注意：脚本约 174k，接近 192KB 驻留上限\n更新：1.0.1 动画由 11 种扩到 16 种（新增啃食、花式切牌、航空信、拉开拉链、UFO 吸走），选择器改为点「效果」展开；脚本约 174k，接近 192KB 驻留上限。\n关键词：应用切换器 灵动岛 卡片 slipstream swallow",
+   "description": "在应用切换器里上滑应用卡片，把卡片吸入灵动岛；16 种动画配同步触感，受 Billie 的 Swallow 启发，关闭仍由 iOS 处理。\n⚠️注意：脚本约 174k，接近 192KB 驻留上限\n更新：1.0.3 修复多控制器切换器退出时场景类动画被误重置。\n关键词：应用切换器 灵动岛 卡片 slipstream swallow",
    "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/io.github.strezzy.slipstream-1.0.1-zh1.json?v=946f3456",
-   "sha256": "946f345664008b912296f619cce5cba32756334c27dcf31ce5b230aa34779395",
+   "file": "packages/io.github.strezzy.slipstream-1.0.3-zh1.json?v=cb237ad3",
+   "sha256": "cb237ad3a00cd5da8427e0185fd8aead34047be32ba1a58f3b4bc26af772203e",
    "icon": "icons/io.github.strezzy.slipstream.png"
   },
   {
@@ -11858,15 +12199,37 @@
    "app": "com.meituan.banma.crowdsource"
   },
   {
+   "id": "com.lengleng.siricapsule",
+   "name": "胶囊 Siri · 实验版 · SiriCapsule",
+   "version": "1.0.2",
+   "author": "冷冷",
+   "description": "实验版：依据真机 198×198 原生 Siri 动画视图及已验证的 Siri 生命周期调整。支持的原生视觉移到顶部，未适配时顶部显示独立液态水滴并保留原生回复和操作。\n⚠️实验性：作者明示为实验版，无设置项；出问题先停用。\n更新：首次收录（上游 1.0.2）。\n关键词：胶囊siri siri 实验 液态水滴",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/com.lengleng.siricapsule-1.0.2.json?v=e7a3d1bd",
+   "sha256": "e7a3d1bd4e5c798c88dc76c9ae64381725a41907c1d91c9f86fd58569b391467",
+   "icon": "icons/com.lengleng.siricapsule.png"
+  },
+  {
    "id": "com.libraryhome.tweak",
    "name": "资源库主屏幕 · Library Home",
-   "version": "1.13-zh1",
+   "version": "1.16-zh1",
    "author": "Me（backroom-app）· 007over汉化",
-   "description": "点按锁屏呼出系统密码输入界面（或亮屏直接呼出），左滑手电筒/右滑相机；以 App 资源库作主屏幕（单面板含最近应用与分类、键盘常开）；可给每个应用设每日时长上限，到时退回资源库。\n⚠️特殊栏位：审计确认它并不显示你的密码数字——只是提前让 iOS 显示其自带密码输入界面，仍须输密码或 Face ID；但 Face ID 已匹配时点按会直接离开锁屏，亮屏直呼也会让任何拿到手机的人立刻面对密码输入。时长限制会强制退出应用（可「再用 5 分钟」）。改动面大（锁屏手势、主屏幕、控制中心、应用限时），慎用。审计：无联网/外传。\n更新：1.13 上游细节修复（锁屏点按与资源库主屏幕），设置不变。\n关键词：特殊栏位 资源库 主屏幕 锁屏 限时 libraryhome",
+   "description": "点按锁屏呼出系统密码输入界面（或亮屏直接呼出），左滑手电筒/右滑相机；以 App 资源库作主屏幕（单面板含最近应用与分类、键盘常开）；可给每个应用设每日时长上限，到时退回资源库。\n⚠️特殊栏位：审计确认它并不显示你的密码数字——只是提前让 iOS 显示其自带密码输入界面，仍须输密码或 Face ID；但 Face ID 已匹配时点按会直接离开锁屏，亮屏直呼也会让任何拿到手机的人立刻面对密码输入。时长限制会强制退出应用（可「再用 5 分钟」）；面板里逐应用设的限时即使设置里限时开关关着也生效。改动面大（锁屏手势、主屏幕、控制中心、应用限时），慎用。审计：无联网/外传。\n更新：1.16 面板新增「编辑分类」（排序/隐藏分类）与「每日限时」逐应用设置，应用菜单可「在窗口中打开」悬浮小窗（最多 4 个）。\n关键词：特殊栏位 资源库 主屏幕 锁屏 限时 libraryhome",
    "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/com.libraryhome.tweak-1.13-zh1.json?v=44b99d89",
-   "sha256": "44b99d897f3630bb38402054b705483fff1b51dc1ecbdc0c898ce1efa30ad779",
+   "file": "packages/com.libraryhome.tweak-1.16-zh1.json?v=bf85d6e8",
+   "sha256": "bf85d6e8a7356f4b3b3f1ecfdde40fe36a00a92f521d2f82d8ab3956d3fb4fc7",
    "icon": "icons/com.libraryhome.tweak.png"
+  },
+  {
+   "id": "izip.intruder-alert",
+   "name": "输错密码警报 · Intruder Alert",
+   "version": "1.3.1-zh1",
+   "author": "IZIP (AplAddict) · 007over汉化",
+   "description": "输错锁屏密码时发出警报：可发到 Discord / ntfy / 通用 Webhook，也可本机大声警报、闪光灯闪烁、震动、键盘数字跳动、复制到剪贴板。\n⚠️特殊栏位·外传风险：填了 Discord/ntfy/Webhook 地址后，输错密码事件（设备名、次数、时间）会发送到你填的地址；默认三渠道地址为空、震动/闪光/警报声/剪贴板全关，不填地址就不会外发。jinsb 日志会记录所填地址，勿分享日志。\n⚠️实验性：作者标注 Beta\n关键词：输错密码 警报 入侵 webhook intruder",
+   "section": "99 特殊 · 实验/损坏/慎用",
+   "file": "packages/izip.intruder-alert-1.3.1-zh1.json?v=e58e5869",
+   "sha256": "e58e586997bc17b5c40784a34dada713a917dbb8784c2c03a737ab9c709daa75",
+   "icon": "icons/izip.intruder-alert.png"
   },
   {
    "id": "com.pornsawas.notisound",
@@ -11889,17 +12252,6 @@
    "file": "packages/aoiw.whalepet-1.20-zh1.json?v=9926f778",
    "sha256": "9926f7788de9d64e363752f9eea16d2c443624046efc91675b4d4daaafad29cb",
    "icon": "icons/aoiw.whalepet.png"
-  },
-  {
-   "id": "izip.intruder-alert",
-   "name": "输错密码警报 · Intruder Alert",
-   "version": "1.3.1-zh1",
-   "author": "IZIP (AplAddict) · 007over汉化",
-   "description": "输错锁屏密码时发出警报：可发到 Discord / ntfy / 通用 Webhook，也可本机大声警报、闪光灯闪烁、震动、键盘数字跳动、复制到剪贴板。\n⚠️特殊栏位·外传风险：填了 Discord/ntfy/Webhook 地址后，输错密码事件（设备名、次数、时间）会发送到你填的地址；默认三渠道地址为空、震动/闪光/警报声/剪贴板全关，不填地址就不会外发。jinsb 日志会记录所填地址，勿分享日志。\n⚠️实验性：作者标注 Beta\n关键词：输错密码 警报 入侵 webhook intruder",
-   "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/izip.intruder-alert-1.3.1-zh1.json?v=e58e5869",
-   "sha256": "e58e586997bc17b5c40784a34dada713a917dbb8784c2c03a737ab9c709daa75",
-   "icon": "icons/izip.intruder-alert.png"
   }
  ]
 }
