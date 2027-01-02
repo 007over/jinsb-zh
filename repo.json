@@ -16,14 +16,25 @@
    "icon": "icons/com.leslie.duobarjs.png"
   },
   {
-   "id": "com.lengleng.duostatus",
-   "name": "状态栏胶囊 · Duo状态栏（冷冷版）",
+   "id": "com.lengleng.duostatus.orig",
+   "name": "状态栏胶囊 · Duo状态栏（冷冷版·原版）",
    "version": "1.0.4-zh1",
    "author": "冷冷",
-   "description": "【优化版·精简】调整双卡信号、紧凑布局、灵动岛跟随与网络制式识别。请勿同时开启其他 DuoBar。 本版将内嵌状态栏素材降至 102px（34pt 显示的 @3x 分辨率）并量化精简，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n关键词：Duo 状态栏 Duo状态栏",
+   "description": "调整双卡信号、紧凑布局、灵动岛跟随与网络制式识别。请勿同时开启其他 DuoBar。 本版将内嵌状态栏素材降至 102px（34pt 显示的 @3x 分辨率）并量化精简，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。与精简版二选一，勿同时启用。\n关键词：Duo 状态栏 Duo状态栏",
    "section": "01 状态栏与灵动岛",
-   "file": "packages/com.lengleng.duostatus-1.0.4-zh1.json?v=f1d19b69",
-   "sha256": "f1d19b69fd7e093226eb49e3964f3e02a5bd0b915edcb6820c6153314915b9ff",
+   "file": "packages/com.lengleng.duostatus.orig-1.0.4-zh1.json?v=beba3b02",
+   "sha256": "beba3b02a8d13c4479a34761e170bb968743d1123c6b4fd2c6d00e03e73f6ffc",
+   "icon": "icons/com.lengleng.duostatus.orig.png"
+  },
+  {
+   "id": "com.lengleng.duostatus",
+   "name": "状态栏胶囊 · Duo状态栏（冷冷版·精简版）",
+   "version": "1.0.4-zh1",
+   "author": "冷冷",
+   "description": "【优化版·精简】调整双卡信号、紧凑布局、灵动岛跟随与网络制式识别。请勿同时开启其他 DuoBar。 本版将内嵌状态栏素材降至 102px（34pt 显示的 @3x 分辨率）并量化精简，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n精简版：可驻留运行；与原版二选一，勿同时启用。\n关键词：Duo 状态栏 Duo状态栏",
+   "section": "01 状态栏与灵动岛",
+   "file": "packages/com.lengleng.duostatus-1.0.4-zh1.json?v=45c526d9",
+   "sha256": "45c526d98eafc010b27925e55ad7d828b842a1d970723bd59ba903af31c95f6c",
    "icon": "icons/com.lengleng.duostatus.png"
   },
   {
@@ -2421,14 +2432,25 @@
    "icon": "icons/com.custom.homegreeting.png"
   },
   {
-   "id": "com.i0czf.themesplus",
-   "name": "图标玻璃遮罩 · ThemesPlus",
+   "id": "com.i0czf.themesplus.orig",
+   "name": "图标玻璃遮罩 · ThemesPlus（原版）",
    "version": "1.0.3-zh1",
    "author": "i0czf · 007over汉化",
-   "description": "【优化版·精简】为图标叠加“全透立体遮罩”的玻璃特效层，并在图标下方加透明贴边阴影（默认 35% / 2pt）。叠加图与 10 档阴影已内嵌，无需把主题文件夹放入 jinsb/Themes；可在设置中开关玻璃叠层/图标阴影，并调节阴影不透明度与模糊。 本版将内嵌图片重编码精简（原尺寸不变，叠加图无损、阴影 alpha 近无损），脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n关键词：全透立体遮罩增强 全透立体遮罩增强",
+   "description": "为图标叠加“全透立体遮罩”的玻璃特效层，并在图标下方加透明贴边阴影（默认 35% / 2pt）。叠加图与 10 档阴影已内嵌，无需把主题文件夹放入 jinsb/Themes；可在设置中开关玻璃叠层/图标阴影，并调节阴影不透明度与模糊。 本版将内嵌图片重编码精简（原尺寸不变，叠加图无损、阴影 alpha 近无损），脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。与精简版二选一，勿同时启用。\n关键词：全透立体遮罩增强 全透立体遮罩增强",
    "section": "03 主屏幕",
-   "file": "packages/com.i0czf.themesplus-1.0.3-zh1.json?v=29941a5a",
-   "sha256": "29941a5a0107a18d9da0de9cae34f27f8db95582919e86ed3d466664ecec8b92",
+   "file": "packages/com.i0czf.themesplus.orig-1.0.3-zh1.json?v=8b970332",
+   "sha256": "8b970332540b384ddddec11b2ae1759d4af9d98516ce1c642452f055c42d79ab",
+   "icon": "icons/com.i0czf.themesplus.orig.png"
+  },
+  {
+   "id": "com.i0czf.themesplus",
+   "name": "图标玻璃遮罩 · ThemesPlus（精简版）",
+   "version": "1.0.3-zh1",
+   "author": "i0czf · 007over汉化",
+   "description": "【优化版·精简】为图标叠加“全透立体遮罩”的玻璃特效层，并在图标下方加透明贴边阴影（默认 35% / 2pt）。叠加图与 10 档阴影已内嵌，无需把主题文件夹放入 jinsb/Themes；可在设置中开关玻璃叠层/图标阴影，并调节阴影不透明度与模糊。 本版将内嵌图片重编码精简（原尺寸不变，叠加图无损、阴影 alpha 近无损），脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致。\n精简版：可驻留运行；与原版二选一，勿同时启用。\n关键词：全透立体遮罩增强 全透立体遮罩增强",
+   "section": "03 主屏幕",
+   "file": "packages/com.i0czf.themesplus-1.0.3-zh1.json?v=6be581a6",
+   "sha256": "6be581a6338f16e17d184db6bcf6533d094e90e9dfa52bf93d859c0c037c452b",
    "icon": "icons/com.i0czf.themesplus.png"
   },
   {
@@ -8744,14 +8766,25 @@
    "icon": "icons/dev.0ruka.goose.png"
   },
   {
-   "id": "com.tomergamertv.shimeji",
-   "name": "桌面宠物 · Shimeji",
+   "id": "com.tomergamertv.shimeji.orig",
+   "name": "桌面宠物 · Shimeji（原版）",
    "version": "1.2-zh1",
    "author": "Skylo, TomerGamerTV · 007over汉化",
-   "description": "【优化版·精简】小家伙们住在你的主屏幕上：走来走去、爬屏幕边缘、绕着灵动岛爬并吊在下面、站在程序坞上（iPad 程序坞也可以）、打盹，还能被抓起来扔出去。也可以加载你自己的 Shimeji 宠物包。本版将内置帧图降尺寸、量化并去除重复帧，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致（画面略柔和）。原作：Skylo 的 Sproutling 分支，TomerGamerTV 制作，受 pixelomer 的 Shijima 启发。\n关键词：桌面宠物 Shimeji Shimeji",
+   "description": "小家伙们住在你的主屏幕上：走来走去、爬屏幕边缘、绕着灵动岛爬并吊在下面、站在程序坞上（iPad 程序坞也可以）、打盹，还能被抓起来扔出去。也可以加载你自己的 Shimeji 宠物包。本版将内置帧图降尺寸、量化并去除重复帧，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致（画面略柔和）。原作：Skylo 的 Sproutling 分支，TomerGamerTV 制作，受 pixelomer 的 Shijima 启发。\n原版：脚本超 192KB 不驻留，划后台可继续运行但效率低一点、关闭 jinsb 即停止；画质为原样。与精简版二选一，勿同时启用。\n关键词：桌面宠物 Shimeji Shimeji",
    "section": "11 趣味娱乐",
-   "file": "packages/com.tomergamertv.shimeji-1.2-zh1.json?v=ffb84e4c",
-   "sha256": "ffb84e4c10bd2aa1f08c3a79f98c278bd8d8047a81794abfea422773b3893a88",
+   "file": "packages/com.tomergamertv.shimeji.orig-1.2-zh1.json?v=a87a77f5",
+   "sha256": "a87a77f506fbb80da05d99c4b3d197687f74269cbe224e2afd7286ba9f7bbce0",
+   "icon": "icons/com.tomergamertv.shimeji.orig.png"
+  },
+  {
+   "id": "com.tomergamertv.shimeji",
+   "name": "桌面宠物 · Shimeji（精简版）",
+   "version": "1.2-zh1",
+   "author": "Skylo, TomerGamerTV · 007over汉化",
+   "description": "【优化版·精简】小家伙们住在你的主屏幕上：走来走去、爬屏幕边缘、绕着灵动岛爬并吊在下面、站在程序坞上（iPad 程序坞也可以）、打盹，还能被抓起来扔出去。也可以加载你自己的 Shimeji 宠物包。本版将内置帧图降尺寸、量化并去除重复帧，脚本体积已降至 192KB 驻留上限内，可驻留运行（超限原版不会被系统杀，但无法驻留、关闭 jinsb 即停止），功能与原版一致（画面略柔和）。原作：Skylo 的 Sproutling 分支，TomerGamerTV 制作，受 pixelomer 的 Shijima 启发。\n精简版：可驻留运行；与原版二选一，勿同时启用。\n关键词：桌面宠物 Shimeji Shimeji",
+   "section": "11 趣味娱乐",
+   "file": "packages/com.tomergamertv.shimeji-1.2-zh1.json?v=efc56c3d",
+   "sha256": "efc56c3df3de677d7ff5f7b030b1f7fef63cf310807adadb0d3c49a9ec14d7b0",
    "icon": "icons/com.tomergamertv.shimeji.png"
   },
   {
@@ -8960,17 +8993,6 @@
    "icon": "icons/com.houdini27.gravity.png"
   },
   {
-   "id": "com.rok.datalite",
-   "name": "应用数据文件管理 · DataLite BROKEN",
-   "version": "3.0-zh1",
-   "author": "Rok · 007over汉化",
-   "description": "长按 App 图标进入「应用数据」文件管理：浏览应用容器/App Group，预览图片、编辑文本/plist（保存留 .bak）、复制/移动/重命名/删除、ZIP 解压压缩、从 iCloud 等导入。\n⚠️特殊栏位：作者名称原文「DataLite BROKEN」，标注已损坏/不稳定。审计：无联网；但会真实删改应用文件、保存/删除/移动前杀掉目标 App 进程，并调用 /usr/bin/zip、unzip，误操作可损坏应用数据。\n关键词：特殊栏位 datalite",
-   "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/com.rok.datalite-3.0-zh1.json?v=b1ec9fd5",
-   "sha256": "b1ec9fd595404b2cb0e860a10f5d7bd10b6f7d39567414860770cb0011028426",
-   "icon": "icons/com.rok.datalite.png"
-  },
-  {
    "id": "com.jonny.wechatplus",
    "name": "微信增强（骨架版） · WeChatPlus",
    "version": "0.1.0-zh1",
@@ -9014,17 +9036,6 @@
    "file": "packages/com.vddhff.espowerlay-2.8-zh1.json?v=439b424b",
    "sha256": "439b424b0c076151f0e04f8a91b1b8742fee66cd204036a3ed0ff12dffed4134",
    "icon": "icons/com.vddhff.espowerlay.png"
-  },
-  {
-   "id": "io.github.strezzy.bannerflux",
-   "name": "通知横幅动画 · Banner Flux (Alpha)",
-   "version": "0.1.10-zh1",
-   "author": "Strezzy · 007over汉化",
-   "description": "通知横幅改成经典横幅或灵动岛样式，三种入场动画（柔和回弹/玻璃药丸/果冻），圆角玻璃、按 App 取色，长文点按展开。\n⚠️特殊栏位：作者源分类原文「Work in Progress, Don’t Download」，名称带 (Alpha)，简介原文称 Experimental；作者明确勿下载，属未完成实验版，可能不稳定。审计：无联网、无文件读写，仅装饰已有通知横幅。\n关键词：特殊栏位 bannerflux",
-   "section": "99 特殊 · 实验/损坏/慎用",
-   "file": "packages/io.github.strezzy.bannerflux-0.1.10-zh1.json?v=295bcb24",
-   "sha256": "295bcb24880492da9e73a42ae44db0c415f4ae3c44667b130c42d2edf7b1ea66",
-   "icon": "icons/io.github.strezzy.bannerflux.png"
   },
   {
    "id": "com.pornsawas.notisound",
