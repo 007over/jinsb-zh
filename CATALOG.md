@@ -4,7 +4,7 @@
 
 > 2027-01-01 补汉化：50 个插件补齐中文名/简介/设置项（Cyanide 13、jangcuber 9、Jamie 7、John Herry 3、Cask 3 系列 5、ting 3、Aiden 3 等），汉化修订版号递增（-zh1/-zh2）。
 
-共 557 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
+共 566 个插件，按分类排列（与 jinsb 里添加源后看到的分类一致）。版本规则：汉化/改过的包为「原版号-zh1」，原样收录的中文原包保持原版本号。⚠️ 为审计风险标记，安装前请看备注。
 
 ## 主屏幕（32）
 
@@ -862,3 +862,32 @@
 - `io.github.strezzy.bannerflux` Banner Flux (Alpha) 0.1.6：作者标注「Work in Progress, Don’t Download」，未收录（已登记排除）。
 - `com.lxrenz.legacycc.diag` LegacyCC Diagnostic 1.1：诊断转储工具，未收录（已登记排除）。
 - `lite.sunbird.probe` Sunbird Probe 2.0、`lite.sunbird.privacyprobe` Sunbird Privacy Probe 1.4：只读诊断探针，未收录（已登记排除）。
+
+## 2027-01-02 09:44 上游盯梢同步（新增 9 · 更新 6，含 09:24 未推送批）
+
+合集共 566 个插件（557 → 566）。09:24 一批（新增 8、更新 6）此前只建好本地包、未推送也未记目录，本次一并推送并补记；其中 BlurTune、Control Center V2.0 在 09:44 又有新版，直接以最新版为准。审计：新增包静态扫描未见网络请求/删文件/剪贴板/通讯录/定位（Backdrop 会向 jinsb 已安装目录写入子插件包、Barmoji 复制粘贴模式会替换剪贴板，已在简介标注；SmoothEnabler 仅给新启动 App 注入 CA_FORCE_120HZ 环境变量）。同类计数更新：「控制中心样式」13 → 14、「120Hz 高刷」7 → 8、「Dock 布局扩容」→ 15、「锁屏时钟」→ 18、「通知样式」→ 6。
+
+### 新增
+
+| 插件 | 功能 | 版本 | 原作者 | 备注 |
+|---|---|---|---|---|
+| 120Hz高刷 · 应用强制120Hz · SmoothEnabler | ⚠️实验性 · App 有动画时直接请求 120Hz，静止仍可降至 10Hz 以下；只对注入后新打开的 App 生效，可填 Bundle ID 排除。作者注明未真机以 jinsb 插件形式测试，面向 ProMotion 机型与 iOS 27.2.1，勿与 SmoothEnabler App / Samae 120Hz 同用。（同类「120Hz 高刷」8 选 1） | 1.0-zh1 | elixss · 007over汉化 | 分类：09 系统工具；保留原图标 |
+| 通知样式 · 锁屏通知分组 · Axon27 | 时钟下方一排通知 App 图标，点选只看该 App 通知。（同类「通知样式」6 选 1） | 1.0-zh1 | jxyytf · 007over汉化 | 分类：02 锁屏与通知 |
+| 键盘表情行 · Barmoji Reborn | 键盘下方加一排表情点选输入；复制粘贴模式会替换剪贴板。 | 1.0-zh1 | jxyytf · 007over汉化 | 分类：08 效率与手势 |
+| 返回手势 · Backdrop | 安卓式边缘返回手势；为 App 添加时向 jinsb 已安装目录写入子插件包。 | 1.0-zh1 | VityaIG1 · 007over汉化 | 分类：08 效率与手势 |
+| 灵动岛光晕 · Island Glow | 灵动岛显示时周围彩色光晕，颜色/大小/强度可调。 | 0.2-zh1 | Lumid · 007over汉化 | 分类：01 状态栏与灵动岛 |
+| 控制中心样式 · 安卓快捷设置 · LineageQS | LineageOS 风格快捷设置面板替代控制中心。（同类「控制中心样式」14 选 1） | 0.4-zh1 | Lumid, after makr · 007over汉化 | 分类：05 控制中心 |
+| 锁屏时钟 · iOS 15 锁屏 · Lock Screen 15 | iOS 15 风格锁屏时钟与挂锁。（同类「锁屏时钟」18 选 1） | 0.1-zh1 | Lumid, after aronsz26 · 007over汉化 | 分类：02 锁屏与通知 |
+| 浏览器重定向 · BrowserRedirect | HTTP(S) 链接转发到目标 App 打开，默认 Reynard 浏览器。 | 1.1.4-zh1 | local · 007over汉化 | 分类：09 系统工具 |
+| 程序坞布局 · 越南 Solo 卡片 · Solo Việt Cards | 竖向程序坞 + DuoBar 电量环。（同类「Dock 布局扩容」15 选 1） | 0.3.10-zh1 | Solo Việt · 007over汉化 | 分类：04 程序坞与多任务 |
+
+### 更新
+
+| 插件 | 功能 | 版本 | 原作者 | 备注 |
+|---|---|---|---|---|
+| 背景模糊调节 · BlurTune | 更新 0.1.29 → 0.1.31：「保持应用活跃」上游改为默认开启（原汉化版默认关），打开控制中心/多任务时不打断 App；⚠️对所有 App 生效，异常时关闭并重启。 | 0.1.31-zh1 | 8DCool · 007over汉化 | 分类：04 程序坞与多任务 |
+| 控制中心样式 · iOS 18 圆角控制中心 V2 · Control Center V2.0 | 更新 2.0.0 → 2.0.12：修复亮度/音量滑杆拖动时圆角变药丸形、媒体面板灰底等问题。 | 2.0.12-zh1 | Adnan (adnan120hz) · 007over汉化 | 分类：05 控制中心 |
+| 动态壁纸 · ★最优 Drift | 更新 1.2.1 → 1.2.2 | 1.2.2-zh1 | Aiden · 007over汉化 | 分类：02 锁屏与通知 |
+| 动态壁纸 · Drift 锁屏过渡视频 · Drift Clips | 更新 1.1.1 → 1.1.2 | 1.1.2-zh1 | Aiden · 007over汉化 | 分类：02 锁屏与通知 |
+| 状态栏胶囊 · 电量信号胶囊 · Volt Capsule | 更新 0.1.11 → 0.1.13：8 种主题（含玻璃水族箱），水面可随倾斜。 | 0.1.13-zh1 | Strezzy · 007over汉化 | 分类：01 状态栏与灵动岛 |
+| Duo 状态栏 | 更新 2.7 → 2.8 | 2.8 | Lober26 Community / Muse 修复 | 分类：01 状态栏与灵动岛 |

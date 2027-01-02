@@ -34,7 +34,7 @@
 | jxyytf's Repo | https://raw.githubusercontent.com/JayyBG/jinsb-cooltweaks/main/repo.json | https://github.com/JayyBG/jinsb-cooltweaks | 无许可证 | 6 |
 | cla33ic | https://raw.githubusercontent.com/Cla33ic/jinsb-tweaks/main/public/repo.json | https://github.com/Cla33ic/jinsb-tweaks | MIT | 4 |
 | My jinsb Tweaks | https://raw.githubusercontent.com/H250604/jinsb-source/main/repo.json | https://github.com/H250604/jinsb-source | 无许可证 | 2 |
-| elixss | https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json | https://github.com/elixss/jinsb-source | GPL-3.0 | 2 |
+| elixss | https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json | https://github.com/elixss/jinsb-source | GPL-3.0 | 3 |
 | Afnas Tweaks | https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json | https://github.com/Afnas-shan/jinsb-source | 无许可证 | 1 |
 | ClearFolders | https://raw.githubusercontent.com/TheTeacherK/jinsb-repo/main/repo.json | https://github.com/TheTeacherK/jinsb-repo | 无许可证 | 1 |
 | EdgeLauncher Source | https://raw.githubusercontent.com/Echtar/Launcher/main/repo.json | https://github.com/Echtar/Launcher | 无许可证 | 1 |
