@@ -1,0 +1,84 @@
+{
+ "id": "2nd-Duo",
+ "name": "状态栏时钟 · Duo 时钟下日期 · 2nd-Duo",
+ "version": "1.0-zh1",
+ "author": "beinglida, based on 2nd of jinsb · 007over汉化",
+ "description": "在 iPhone Duo 状态栏时钟下方显示日期，时间和日期两行的格式、字号与粗细均可调整。\n⚠️Duo 专属：源自 jinsb 内置 2nd，使用前先关闭原版 2nd，同类勿同时启用。\n关键词：Duo 状态栏 时钟 日期 双行 2nd",
+ "section": "01 状态栏与灵动岛",
+ "only": "duo",
+ "prefs": [
+  {
+   "key": "timeFormat",
+   "title": "时间格式",
+   "kind": "text",
+   "default": "HH:mm"
+  },
+  {
+   "key": "dateFormat",
+   "title": "日期格式",
+   "kind": "text",
+   "default": "E MM/dd/yyyy"
+  },
+  {
+   "key": "timeSize",
+   "title": "时间字号",
+   "kind": "slider",
+   "default": 9.5,
+   "min": 6,
+   "max": 24,
+   "step": 0.5
+  },
+  {
+   "key": "dateSize",
+   "title": "日期字号",
+   "kind": "slider",
+   "default": 6.5,
+   "min": 5,
+   "max": 16,
+   "step": 0.5
+  },
+  {
+   "key": "bold",
+   "title": "粗体文字",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "timeWeight",
+   "title": "时间字重",
+   "kind": "choice",
+   "default": "半粗",
+   "options": [
+    "常规",
+    "中等",
+    "半粗",
+    "粗体"
+   ]
+  },
+  {
+   "kind": "link",
+   "title": "GitHub: beinglida/jinsb-tweaks-Sheldon",
+   "url": "https://github.com/beinglida/jinsb-tweaks-Sheldon"
+  },
+  {
+   "kind": "link",
+   "title": "X: @dreamer_in_ca",
+   "url": "https://x.com/dreamer_in_ca"
+  },
+  {
+   "kind": "link",
+   "title": "Telegram: t.me/SDKShift",
+   "url": "https://t.me/SDKShift"
+  },
+  {
+   "kind": "note",
+   "title": "格式使用 Unicode 日期模式：HH:mm、h:mm a、E MM/dd/yyyy、EEEE d MMM 等。关闭「粗体文字」后「时间字重」才起作用。字号太大时可能与其它状态图标挤在一起。"
+  },
+  {
+   "kind": "note",
+   "older": true,
+   "title": "作者：beinglida\nX：@dreamer_in_ca\nTelegram：t.me/SDKShift\nGitHub：beinglida/jinsb-tweaks-Sheldon\n基于 jinsb 内置 2nd"
+  }
+ ],
+ "script": "// 2nd-Duo - the date under the clock in the status bar of the iPhone Duo. A script for jinsb: it lives in SpringBoard. From 2nd of jinsb,\n// with both lines in bold if wanted, and sizes that fit the status column of the iPhone Duo.\nconst VIEW = \"STUIStatusBarStringView\", WEIGHTS = { Regular: 0, Medium: 0.23, Semibold: 0.3, Bold: 0.4, \"常规\": 0, \"中等\": 0.23, \"半粗\": 0.3, \"粗体\": 0.4 };\n// The short time as the status bar writes it: \"17:48\", \"5:48 PM\", \"17.48\", in any digits. Nothing else may be in the text.\nconst CLOCK = /^[\\p{L}.\\p{Z}]{0,8}\\p{Nd}{1,2}[:.]\\p{Nd}{2}([:.]\\p{Nd}{2})?[\\p{L}.\\p{Z}]{0,8}$/u;\nconst isClock = text => typeof text === \"string\" && text.length >= 4 && text.length <= 20 && CLOCK.test(text);\nconst time = cls(\"NSDateFormatter\").alloc().init(), day = cls(\"NSDateFormatter\").alloc().init(), clocks = cls(\"NSHashTable\").weakObjectsHashTable();\nday.setLocale_(cls(\"NSLocale\").autoupdatingCurrentLocale());\nlet theirs = \"\", style = null, shown = \"\", minute = -1;      // what the status bar wrote last, and how it looks there\n\nconst size = (key, other) => { const n = Number(pref(key)); return n >= 4 ? n : other; };\nconst line = (text, points, weight) => cls(\"NSAttributedString\").alloc().initWithString_attributes_(text, { NSFont: cls(\"UIFont\").systemFontOfSize_weight_(points, weight) });\nfunction build() {\n  const now = cls(\"NSDate\").date(), both = cls(\"NSMutableAttributedString\").alloc().init(), bold = pref(\"bold\") !== false;\n  const weight = bold ? 0.4 : WEIGHTS[pref(\"timeWeight\")];           // 0.4 = UIFontWeightBold\n  time.setDateFormat_(pref(\"timeFormat\") || \"HH:mm\"); day.setDateFormat_(pref(\"dateFormat\") || \"E MM/dd/yyyy\");\n  both.appendAttributedString_(line(time.stringFromDate_(now), size(\"timeSize\", 9.5), weight === undefined ? 0.3 : weight));\n  both.appendAttributedString_(cls(\"NSAttributedString\").alloc().initWithString_(\"\\n\"));\n  both.appendAttributedString_(line(day.stringFromDate_(now), size(\"dateSize\", 6.5), bold ? 0.4 : 0)); return both;\n}\nfunction show(view, text) { view.setTextAlignment_(1); view.setNumberOfLines_(2); view.setAttributedText_(text || build()); clocks.addObject_(view); }\nfunction adopt() { for (const view of views(VIEW)) { const text = view.text(); if (isClock(text)) { theirs = text; show(view); } } }        // the clocks on screen\nfunction tick(always) {\n  const now = Math.floor(Date.now() / 60000); if (!always && now === minute && !/[sSA]/.test(pref(\"timeFormat\") + pref(\"dateFormat\"))) return; minute = now;\n  const text = build(), plain = text.string(); if (!always && plain === shown) return; shown = plain;\n  for (const view of clocks.allObjects()) if (view.window() || view.superview()) show(view, text);\n}\n\nconst must = (sel, fn) => { if (!hook(VIEW, sel, fn)) throw new Error(\"no \" + sel); };\n// The style would give both lines the status bar's large font.\nmust(\"applyStyleAttributes:\", (self, orig, attributes) => { const text = self.text(); if (!clocks.containsObject_(self) && !isClock(text) && !(text && text.includes(\"\\n\"))) orig(); else if (attributes) style = attributes; });\nmust(\"setText:\", (self, orig, text) => { if (isClock(text)) { theirs = text; show(self); } else orig(); });\n// The clock of the iPhone Duo is an attributed string. Our own two lines come through here too, and pass.\nmust(\"setAttributedText:\", (self, orig, text) => { const plain = text ? text.string() : null; if (isClock(plain)) { theirs = plain; show(self); } else orig(); });\nmust(\"didMoveToWindow\", (self, orig) => { orig(); if (self.window() && self.numberOfLines() === 2) self.setAttributedText_(build()); });\nadopt(); every(1, () => tick(false)); onPrefs(() => tick(true));\nonSwitch(on => {\n  if (on) { adopt(); tick(true); return; }\n  for (const view of clocks.allObjects()) { view.setNumberOfLines_(1); view.setText_(theirs); if (style) view.applyStyleAttributes_(style); } clocks.removeAllObjects();\n});\n"
+}

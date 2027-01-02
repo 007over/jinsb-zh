@@ -116,3 +116,6 @@
 | Ginsu | https://noahlittle.net/jinsb/repo.json | https://noahlittle.net/jinsb/repo.json | 见上游 | 1 |
 | Alaa（Alaaaya 分支源） | https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json | https://github.com/Alaaaya/jinsb | 见上游 | 1 |
 - MilkyRotate（munteanumadalin193-alt）：https://raw.githubusercontent.com/munteanumadalin193-alt/MilkyRotate/main/repo.json
+
+## 2027-01-02 16:13 新仓库登记
+- exlon360/jinsb-tweaks、tiendz2k/jinsb-tien-tweaks（source.json）、backroom-app/library-home、leaf5740/meituan-shield、hfut-szt/jinsb-pinyin-search：入口见 sources.json 各条 upstream_source，收录数见 CATALOG 同期节。
