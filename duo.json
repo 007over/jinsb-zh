@@ -40,15 +40,39 @@
    "only": "duo"
   },
   {
+   "id": "DuoActionButton",
+   "name": "Duo 状态图标操作键 · DuoActionButton",
+   "version": "1.5-zh1",
+   "author": "beinglida · 007over汉化",
+   "description": "把 iPhone Duo 状态图标（Wi-Fi/时钟/电池）变成第二颗操作按钮：单击、双击、长按各绑一个动作（与 iOS 相同/手电筒/相机/截图/锁屏/ClipLog/屏幕翻译/微信扫一扫/App/快捷指令等），横向滑动调节亮度。\n⚠️注意：仅 Duo 机型（only: duo）；长按未填 App 时无动作。\n更新：1.5 新增横向滑动调亮度（步进/速度/反方向/震动可调）与长按时长设置；动作新增「与 iOS 相同」「屏幕翻译」「微信扫一扫」。\n关键词：duo 操作按钮 action button 状态栏 屏幕翻译 横滑亮度",
+   "section": "08 效率与手势",
+   "file": "packages/DuoActionButton-1.5-zh1.json?v=e3106608",
+   "sha256": "e31066084ca188b63c11493140b90b8af6e695a5f08bd1c3c128dfafe7b066da",
+   "icon": "icons/DuoActionButton.png",
+   "only": "duo"
+  },
+  {
    "id": "ClipLog-Duo",
    "name": "剪贴板历史 · ClipLog-Duo",
-   "version": "1.0-zh1",
+   "version": "1.0.1-zh1",
    "author": "beinglida, based on ClipLog of jinsb · 007over汉化",
-   "description": "保存复制过的文字和图片，在任意 App 上方以面板查看；从键盘长上滑、屏幕边缘上滑或 DuoActionButton 的 ClipLog 动作打开，点按重新复制并可立即粘贴。\n⚠️Duo 专属；⚠️注意：除 App 标记保密的内容外，密码及从 Mac 复制的内容也会保存，列表只存本机且删除插件后仍保留，卸载前先开启「暂停并清空列表」。源自 jinsb 内置 ClipLog，使用前先关闭原版。\n关键词：Duo 剪贴板 历史 复制 粘贴 ClipLog",
+   "description": "保存复制过的文字和图片，在任意 App 上方以面板查看；从键盘长上滑、屏幕边缘上滑或 DuoActionButton 的 ClipLog 动作打开，点按重新复制并可立即粘贴。\n⚠️Duo 专属；⚠️注意：除 App 标记保密的内容外，密码及从 Mac 复制的内容也会保存，列表只存本机且删除插件后仍保留，卸载前先开启「暂停并清空列表」。源自 jinsb 内置 ClipLog，使用前先关闭原版。\n更新：1.0.1 小更新（上游未公布具体内容）。\n关键词：Duo 剪贴板 历史 复制 粘贴 ClipLog",
    "section": "08 效率与手势",
-   "file": "packages/ClipLog-Duo-1.0-zh1.json?v=4d7ece8d",
-   "sha256": "4d7ece8d8dd8d55fbcdb6c1d8a195bc2c3f91fc9ad2c8bb66f2d4f6f930aec78",
+   "file": "packages/ClipLog-Duo-1.0.1-zh1.json?v=a25bc661",
+   "sha256": "a25bc66142dc02421811f1e576272043a3cf2e317914b546509131099d485eae",
    "icon": "icons/ClipLog-Duo.png",
+   "only": "duo"
+  },
+  {
+   "id": "Translate-Duo",
+   "name": "屏幕翻译 · Translate-Duo",
+   "version": "0.8-zh1",
+   "author": "beinglida · 007over汉化",
+   "description": "在原位置翻译屏幕上的内容，不用离开当前 App：用 CamControl-Duo 的「翻译屏幕」动作打开，原位显示译文，也可并排对照原文与译文、选字拷贝。仅 iPhone Duo（only: duo），进 Duo 合集。\n⚠️注意：优先用 iPhone 本机 Apple 翻译（需先在「翻译」App 下载原文与译文语言，注入后 jinsb-Duo 需留在后台）；Apple 翻不了的文字在允许时发往 Google 翻译接口 translate.googleapis.com（屏幕截图不外发，只发文字），该接口非 Google 正式服务、可能失效或限流。选「仅 Apple」则不发送任何内容。试用版（0.8）。\n同类：与框选截图翻译（Screen Snip）不同，这是 Duo 专属的整屏原位翻译，依赖 CamControl-Duo 呼出。\n关键词：屏幕翻译 整屏翻译 Translate-Duo Duo Google翻译",
+   "section": "08 效率与手势",
+   "file": "packages/Translate-Duo-0.8-zh1.json?v=50f27c1e",
+   "sha256": "50f27c1ee1670fdc115ecdd2723a14f55962da9168e2ffb476b1da63c1a95f66",
+   "icon": "icons/Translate-Duo.png",
    "only": "duo"
   },
   {
@@ -78,12 +102,12 @@
   {
    "id": "CamControl-Duo",
    "name": "相机键动作 · Duo 相机控制键 · CamControl-Duo",
-   "version": "0.7-zh1",
+   "version": "0.9.1-zh1",
    "author": "beinglida · 007over汉化",
-   "description": "仅 iPhone Duo。自定义相机控制键：按一下、连按两下、长按各执行一个自选动作（手电筒/相机/静音/截屏/锁定/ClipLog/微信扫一扫/App/快捷指令），轻按滑动调节屏幕亮度。\n⚠️实验性：作者标注试用版\n⚠️Duo 专属\n同类「相机键动作」与 CameraClick 类二选一，勿同时启用\n更新：0.7 新增「微信扫一扫」动作，直接打开微信扫码，无需填写目标。\n关键词：相机控制键 Duo 亮度 快捷指令 微信扫一扫 CamControl",
+   "description": "仅 iPhone Duo。自定义相机控制键：按一下、连按两下、长按各执行一个自选动作（手电筒/相机/静音/截屏/锁定/ClipLog/屏幕翻译/微信扫一扫/App/快捷指令），轻按滑动调节屏幕亮度。\n⚠️实验性：作者标注试用版\n⚠️Duo 专属\n同类「相机键动作」与 CameraClick 类二选一，勿同时启用\n更新：0.9.1 新增「屏幕翻译」动作（需 Translate-Duo）与手电筒动画设置（跟随 iOS/无模糊/无动画）。\n关键词：相机控制键 Duo 亮度 快捷指令 微信扫一扫 CamControl 屏幕翻译",
    "section": "08 效率与手势",
-   "file": "packages/CamControl-Duo-0.7-zh1.json?v=48ef5c74",
-   "sha256": "48ef5c741152fb53fd73679dc8a7201c05302895f02f96b6efaca6a8cdd90edd",
+   "file": "packages/CamControl-Duo-0.9.1-zh1.json?v=5fdbeff5",
+   "sha256": "5fdbeff5b5c4e6e2ae20be676c227d096107dcb004c1c8fd0cd46c57425306ea",
    "icon": "icons/CamControl-Duo.png",
    "only": "duo"
   },
