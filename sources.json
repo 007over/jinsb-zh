@@ -1142,10 +1142,10 @@
  {
   "author": "贝贝",
   "id": "com.beibei.douyin.doubletapcomment",
-  "our_version": "1.4",
-  "upstream_sha256": "6d05d2b406d901592128ed7fda2e08d063c3f006efb13c92a7b4c841567b8566",
+  "our_version": "1.8",
+  "upstream_sha256": "cbaea7e2c1421c5a8f18b5855d316f1ccacf598ec6ba5425e9b7d06e9dc603e7",
   "upstream_source": "https://raw.githubusercontent.com/Mnlk-kk/jinsb-source/main/repo.json",
-  "upstream_version": "1.4"
+  "upstream_version": "1.8"
  },
  {
   "author": "NoisyFlake, belubruh123、Nnnnnnn274",
@@ -1270,10 +1270,10 @@
  {
   "author": "bsxhb",
   "id": "com.bsxhb.hbappdata",
-  "our_version": "1.3",
-  "upstream_sha256": "a4103eda94476796cbbdfe765f3e72e36fd4bbfe8799466f370a85887c7e6563",
+  "our_version": "1.5",
+  "upstream_sha256": "c804ae279c57e4a0ed68c103bce846e1fc3c435d6ea642a34cd9049489b9534f",
   "upstream_source": "https://raw.githubusercontent.com/yididi11/jinsb-source/main/repo.json",
-  "upstream_version": "1.3"
+  "upstream_version": "1.5"
  },
  {
   "author": "bsxhb",
@@ -4164,10 +4164,10 @@
   "author": "冷冷",
   "id": "com.lengleng.floatingwindow",
   "our_version": "1.0.38",
-  "upstream_sha256": "01773dbdab5724ef804e2e4d374023e86cd097f67477bc43a2cdce7117561e63",
+  "upstream_sha256": "0ef6101a0e3bcdf2d51cf0a3153113ad85eae27283641640e30c4f7a68d5351a",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
   "upstream_version": "1.0.38",
-  "note": "聚合源条目仍标 1.0.36 且条目 sha 与文件不符，包内版本为 1.0.37，按包内版本登记"
+  "note": "wsntmnh源整仓镜像我们合集，脚本逐字相同，只对齐指纹止唤醒；该源后续更新先比对脚本"
  },
  {
   "author": "冷冷",
@@ -6336,10 +6336,10 @@
  {
   "author": "WorkBuddy",
   "id": "com.workbuddy.notifyglow",
-  "our_version": "1.9",
-  "upstream_sha256": "703613fef696f51b05c947d04c6feee439013738b2c2b892d222fc75080f8b08",
+  "our_version": "2.0",
+  "upstream_sha256": "f29fc4bac6ab50b7786bdf5bc7e1bb43134afe7f7ba945799fca89265251d4c3",
   "upstream_source": "https://raw.githubusercontent.com/y03110619/jinsb-plugins/main/repo.json",
-  "upstream_version": "1.9"
+  "upstream_version": "2.0"
  },
  {
   "author": "WuBarlynn",
@@ -6955,10 +6955,10 @@
  {
   "author": "nezumi0627",
   "id": "dev.nezumi.podshud",
-  "our_version": "0.1.28-zh1",
-  "upstream_sha256": "4b850123993ff788679f731ae3fc0668eb546e488c54c116f8e9abb6669910c5",
+  "our_version": "0.1.30-zh1",
+  "upstream_sha256": "d4ab24b7bc8fd1adac561a1fcea6234e079fd3da7e085710ca51cbf98ca766cf",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.28"
+  "upstream_version": "0.1.30"
  },
  {
   "id": "dev.nezumi.roundicons",
@@ -7956,10 +7956,10 @@
  {
   "author": "QQ127",
   "id": "my.source.islandlyrics",
-  "our_version": "0.116.0",
-  "upstream_sha256": "438683dfbd35c8eb48664eb8b6f009fd7a2263330650b6985c7906ef21ffa2ed",
+  "our_version": "0.117.0",
+  "upstream_sha256": "484535ee74f7ae27f17e262aebd2673c871745071df9b1659170800305f5cbab",
   "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-  "upstream_version": "0.116.0"
+  "upstream_version": "0.117.0"
  },
  {
   "author": "QQ127",
@@ -8441,26 +8441,26 @@
   "id": "com.tiendz2k.passcode",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "3.6",
-  "upstream_sha256": "af1d57694159a78580f0adb52efbe614b64de463b2ea43445c79cb986270c1b3",
-  "our_version": "3.6-zh1"
+  "upstream_version": "3.7",
+  "upstream_sha256": "938a18d4478d23ffb43414c9b74eb458963c7819773824a6643abc722cbf08d4",
+  "our_version": "3.7-zh1"
  },
  {
   "id": "com.tiendz2k.passcode.orig",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "3.6",
-  "upstream_sha256": "af1d57694159a78580f0adb52efbe614b64de463b2ea43445c79cb986270c1b3",
-  "our_version": "3.6-zh1",
+  "upstream_version": "3.7",
+  "upstream_sha256": "938a18d4478d23ffb43414c9b74eb458963c7819773824a6643abc722cbf08d4",
+  "our_version": "3.7-zh1",
   "note": "超192KB原版并列（精简版为原id），与精简版二选一"
  },
  {
   "id": "com.tiendz2k.icontheme",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "1.2",
-  "upstream_sha256": "8728e7818a52db0bd31db9dd552bc78123323c36e013254a43be5d0a2a6ff0a4",
-  "our_version": "1.2-zh1"
+  "upstream_version": "1.3",
+  "upstream_sha256": "6ad13f8a96966fa163c5ebaa6082a1d94dc399fe9793686146b7b8172723f166",
+  "our_version": "1.3-zh1"
  },
  {
   "id": "com.tiendz2k.iconcorner",
@@ -8498,17 +8498,17 @@
   "id": "com.tiendz2k.snow",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "2.6",
-  "upstream_sha256": "6f76e468048c6382214bfbe75c312cb910b16581c5564b0519efbaecd6813017",
-  "our_version": "2.6-zh1"
+  "upstream_version": "2.7",
+  "upstream_sha256": "9de0f47ef8cfdfdce8e40293b998054d595f40f9cc86de81f0465ac8050b7db7",
+  "our_version": "2.7-zh1"
  },
  {
   "id": "com.tiendz2k.snow.orig",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "2.6",
-  "upstream_sha256": "6f76e468048c6382214bfbe75c312cb910b16581c5564b0519efbaecd6813017",
-  "our_version": "2.6-zh1",
+  "upstream_version": "2.7",
+  "upstream_sha256": "9de0f47ef8cfdfdce8e40293b998054d595f40f9cc86de81f0465ac8050b7db7",
+  "our_version": "2.7-zh1",
   "note": "超192KB原版并列（精简版为原id），与精简版二选一"
  },
  {
@@ -8523,9 +8523,9 @@
   "id": "local.floatwindow.fan",
   "author": "John Herry · 007over 汉化 · 扇形交互参考 xiaochen 的 ArcWin",
   "upstream_source": "https://raw.githubusercontent.com/hfut-szt/jinsb-pinyin-search/main/dist/repo.json",
-  "upstream_version": "1.2.1",
-  "upstream_sha256": "e00e3c235d283ab94a35eee8f961364acbf9f5457f2d43c73f4b09b5e1fdfd57",
-  "our_version": "1.2.1"
+  "upstream_version": "1.2.2",
+  "upstream_sha256": "8db3dcf9ffacf674dbe57ddeaffa9eac566cf0523acb56dc11d9236323fda499",
+  "our_version": "1.2.2"
  },
  {
   "id": "com.tiendz2k.dockipad",
@@ -8587,9 +8587,9 @@
   "id": "com.jinsb.meituan.shield",
   "author": "@leaf5740",
   "upstream_source": "https://raw.githubusercontent.com/leaf5740/meituan-shield/main/repo.json",
-  "upstream_version": "1.8.0",
-  "upstream_sha256": "369e9a5c9005fb3771de3124a468e9f0665452eeafd064823acf1b49cce8e86a",
-  "our_version": "1.8.0"
+  "upstream_version": "2.0.0",
+  "upstream_sha256": "7cd14df1aaa7a76bb1d8aa19e7f6de9be2753ba817a755744886f4bc5de93dd2",
+  "our_version": "2.0.0"
  },
  {
   "id": "com.libraryhome.tweak",
@@ -8895,7 +8895,8 @@
   "our_version": "1.0.2",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
   "upstream_version": "1.0.2",
-  "upstream_sha256": "e056af1e1046c591cb41f4db56aeb326fc5911868cc7bee81c99ffa87fa789f8"
+  "upstream_sha256": "3f94bf272d97daafa88880fd003df5252b3f2ae0ff2f5cc884f87c26b88ac556",
+  "note": "wsntmnh源整仓镜像我们合集，脚本逐字相同，只对齐指纹止唤醒；该源后续更新先比对脚本"
  },
  {
   "id": "com.ting.snip",
@@ -8908,10 +8909,10 @@
  {
   "id": "com.yaryk007.dynamicpeninsula",
   "author": "qwenwork（Yaryk007 移植）· 007over汉化",
-  "our_version": "2.4.0-zh1",
+  "our_version": "2.5.0-zh1",
   "upstream_source": "https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json",
-  "upstream_version": "2.4.0",
-  "upstream_sha256": "746c34ba18d5914bdf7b4ac122eb1c533cb3d089fb22e65261e4aa6035a683a9"
+  "upstream_version": "2.5.0",
+  "upstream_sha256": "ff4bd877fc8edaee37add28b2a8788bee8a9ba283a23e95ff3a6b99918bb0c83"
  },
  {
   "id": "lol.two1.milkysidebar",
@@ -8988,27 +8989,27 @@
  {
   "author": "YV5B0",
   "id": "com.yv5b0.dockduo",
-  "our_version": "0.3-zh1",
-  "upstream_sha256": "2a9d1a31599bbd418749f35efee133b1cf61746a141d0207534fa137850f84ae",
+  "our_version": "0.6-zh1",
+  "upstream_sha256": "215397488a8d7030272976d585b2199c1fea3566de1b9c2462ec40a07211ef89",
   "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-  "upstream_version": "0.3",
+  "upstream_version": "0.6",
   "note": "上游条目内联脚本无 file/sha256，upstream_sha256 为下载包文件 sha；rAze-ux 源 0.2 为旧版转载勿用"
  },
  {
   "author": "Flori201",
   "id": "io.github.flori201.videohintergrund",
-  "our_version": "0.3.1-zh1",
-  "upstream_sha256": "0007d68f8a5dba6548a106265a065ae7beb4bd2d2d041ebd71ca3624b41e713b",
+  "our_version": "0.4-zh1",
+  "upstream_sha256": "2cd2f24fab16f956b558ecf14d5e1f12d943a603e56c12fb1bdbebe1d665735e",
   "upstream_source": "https://raw.githubusercontent.com/Flori201/jinsb-tweaks/main/docs/repo.json",
-  "upstream_version": "0.3.1"
+  "upstream_version": "0.4"
  },
  {
   "author": "manboy",
   "id": "com.manboy.jinsb.clocknethud",
-  "our_version": "1.0.0",
-  "upstream_sha256": "51ba1977cca79f343555e8142d0ccee1eef3e8ea921554b46e32430cc4c01aef",
+  "our_version": "1.0.3",
+  "upstream_sha256": "71766083af0a3e112667f4180da4daccd188dac26f62067a1c0c1b9901c4d1fd",
   "upstream_source": "https://raw.githubusercontent.com/czhui2017-ctrl/jinsb-clock-nethud/main/docs/repo.json",
-  "upstream_version": "1.0.0",
+  "upstream_version": "1.0.3",
   "note": "新源 czhui2017-ctrl/jinsb-clock-nethud 已登记盯梢（docs/repo.json）"
  },
  {
@@ -9019,5 +9020,109 @@
   "upstream_source": "https://raw.githubusercontent.com/dakouwangluo/dakou-tweak-source/main/repo.json",
   "upstream_version": "1.0",
   "note": "dakou 源为同类汉化库镜像，建议加入 PEER 盯梢只看独有项（hook PEER 列表待旁聊更新）；收录时已删简介夸克推广链接、保留署名"
+ },
+ {
+  "id": "com.custom.icons18",
+  "our_version": "1.0-zh1",
+  "upstream_version": "1.0",
+  "upstream_sha256": "cb03ab289e4df7f9188a8eba7488f6f5be9e3175a527a4393ae7ea7c093e294d",
+  "upstream_source": "https://raw.githubusercontent.com/emiralpturkyilmaz-dot/jinsb-tweaks/main/repo.json",
+  "author": "Custom"
+ },
+ {
+  "id": "com.lengleng.regionshot",
+  "our_version": "1.0.1",
+  "upstream_version": "1.0.1",
+  "upstream_sha256": "57cad2c948424ca690ef4cc7d7445882c0446dee968b8e964e68284ea1e71f95",
+  "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
+  "author": "冷冷"
+ },
+ {
+  "id": "com.winaero.colorosabout",
+  "our_version": "1.0.0-zh1",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "a5d5e866ab1307cab59673c1e1dea258f031c7b4c91c606ecdec7613b783c307",
+  "upstream_source": "https://raw.githubusercontent.com/flixmc/winaero-jinsb/main/repo.json",
+  "author": "Winaero"
+ },
+ {
+  "id": "com.yan.autoscroll.alipay",
+  "our_version": "1.0.1",
+  "upstream_version": "1.0.1",
+  "upstream_sha256": "1826c7324bf291de01c49b4d63b93893523c929ca408ae995fc693b30385306b",
+  "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+  "author": "Yan"
+ },
+ {
+  "id": "com.yan.autoscroll.douyin",
+  "our_version": "1.0.1",
+  "upstream_version": "1.0.1",
+  "upstream_sha256": "85bed335c876327210608c2dea18e6a3406d15172a0b7aff9bb36b9cfcebc0c8",
+  "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+  "author": "Yan"
+ },
+ {
+  "id": "com.yan.autoscroll.wechat",
+  "our_version": "1.0.1",
+  "upstream_version": "1.0.1",
+  "upstream_sha256": "6c780694c5a27a5232ea8606992b3edfd82101cba52ca0185f4062ca1e96dcdc",
+  "upstream_source": "https://raw.githubusercontent.com/959612/jinsb-source/main/docs/repo.json",
+  "author": "Yan"
+ },
+ {
+  "id": "io.github.flori201.schwarzetastatur",
+  "our_version": "0.1.0-zh1",
+  "upstream_version": "0.1.0",
+  "upstream_sha256": "f0f2be287ccc0d51ab81084340041b4b4e43fc232c27de45dbfcfef5a211742f",
+  "upstream_source": "https://raw.githubusercontent.com/Flori201/jinsb-tweaks/main/docs/repo.json",
+  "author": "Flori201"
+ },
+ {
+  "id": "com.overlaycast.scene",
+  "our_version": "1.2-zh1",
+  "upstream_version": "1.2",
+  "upstream_sha256": "c274f26fe4e696ed7c78c6a9ed1c8aa650aac946b6a9e873edcea96f5d855953",
+  "upstream_source": "https://raw.githubusercontent.com/anhtuan119/jinsb-tweaks/main/repo.json",
+  "author": "operator"
+ },
+ {
+  "id": "com.yuchen.snowfall",
+  "our_version": "2.4.3",
+  "upstream_version": "2.4.3",
+  "upstream_sha256": "ca706ec31e3d5986527d6a4394934c58ecebb11eb718edcae71888853d5dfdb8",
+  "upstream_source": "https://raw.githubusercontent.com/dapao547/screen-snowfall/main/snowfall-repo.json",
+  "author": "砲少（抖音同名）"
+ },
+ {
+  "id": "local.ibrahim.standby-unplugged",
+  "our_version": "0.1.3-zh1",
+  "upstream_version": "0.1.3",
+  "upstream_sha256": "db1ba0c7a35e7def78dfc6fa30fcd5b2aa828b5d1bb0ce73ab1eefea3d60f67e",
+  "upstream_source": "https://raw.githubusercontent.com/ibrahimnabil12/ibrahims-tweaks/main/repo.json",
+  "author": "Ibrahim"
+ },
+ {
+  "id": "com.waplus.whatsapp",
+  "our_version": "1.0.2-zh1",
+  "upstream_version": "1.0.2",
+  "upstream_sha256": "b2d865e011bee0aa55117194510bd5e6cdc2f11d789f207379c89ff299f43a61",
+  "upstream_source": "https://raw.githubusercontent.com/mo-mo3ty/waplus-jinsb/main/docs/repo.json",
+  "author": "mo-mo3ty"
+ },
+ {
+  "id": "com.waplus.whatsapp.business",
+  "our_version": "1.0.2-zh1",
+  "upstream_version": "1.0.2",
+  "upstream_sha256": "2de44babe7e1de44753c5608180d89c54e9dc1d6524bb02e908b402381146a04",
+  "upstream_source": "https://raw.githubusercontent.com/mo-mo3ty/waplus-jinsb/main/docs/repo.json",
+  "author": "mo-mo3ty"
+ },
+ {
+  "id": "com.potato.douyinsaver",
+  "our_version": "1.0",
+  "upstream_version": "1.0",
+  "upstream_sha256": "fc5f617b0deea067cfe062b843316108589e529d69543ff732afd9f052b3c15e",
+  "upstream_source": "https://raw.githubusercontent.com/ppppotato0321/jinsb-dy/main/repo.json",
+  "author": "potato"
  }
 ]

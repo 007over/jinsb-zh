@@ -1,0 +1,51 @@
+{
+ "id": "com.custom.icons18",
+ "name": "图标圆角 · iOS 18 圆角图标 · Icons18",
+ "version": "1.0-zh1",
+ "author": "Custom · 007over汉化",
+ "description": "给应用图标恢复 iOS 18 的圆角，并裁掉边缘的玻璃亮线；可选 iOS 18 圆角、近方形、圆形或自定义圆角，图标图案本身不变，关闭后全部恢复。\n⚠️实验性：作者明示 Deneysel（实验性）；不碰小组件、文件夹图标与透明玻璃图标，打开应用时图标可能短暂露出原本形状。\n同类「图标形状/圆角」多选一，勿同时启用\n关键词：图标 圆角 iOS 18 玻璃亮线 主屏幕 icons18",
+ "section": "03 主屏幕",
+ "prefs": [
+  {
+   "key": "shape",
+   "title": "形状",
+   "kind": "choice",
+   "default": "iOS 18",
+   "options": [
+    "iOS 18",
+    "近方形",
+    "圆形",
+    "自定义圆角"
+   ]
+  },
+  {
+   "key": "corner",
+   "title": "自定义圆角（占图标宽度百分比，50 为正圆）",
+   "kind": "slider",
+   "default": 18,
+   "min": 10,
+   "max": 50,
+   "step": 1
+  },
+  {
+   "key": "trim",
+   "title": "边缘裁切（pt）",
+   "kind": "slider",
+   "default": 1,
+   "min": 0,
+   "max": 4,
+   "step": 0.5
+  },
+  {
+   "key": "dock",
+   "title": "程序坞 Dock",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "为把圆角收尖，图标会略微放大再裁切。玻璃亮线还在就加大裁切，图标被切太多就减小。不碰小组件、文件夹图标和透明（玻璃）图标。打开应用时图标可能短暂露出原本形状。"
+  }
+ ],
+ "script": "// Icons18: app icons with the corners of iOS 18, without the bright glass line around them. iOS 27 draws its icons rounder, so a\n// smaller corner needs picture where there is none: each icon is enlarged by a few percent inside its own frame and cut to the\n// new outline, and the line at the edge falls outside. Only the layer of the icon's picture is set, no picture is changed.\nlet active = true, waiting = null, turn = 0, round = 0;\nconst told = new Set(), safely = (what, fn) => { try { return fn(); } catch (e) { const line = what + \": \" + e; if (told.size < 20 && !told.has(line)) { told.add(line); log(line); } return null; } };\nconst can = (o, s) => !!o && !!o.respondsToSelector_(s), near = (a, b, d) => Math.abs(Number(a) - b) < d;\nconst num = (k, d, a, b) => { const n = parseFloat(pref(k)); return Number.isFinite(n) ? Math.min(b, Math.max(a, n)) : d; };\nconst NATIVE = 0.2637, SHAPES = { \"iOS 18\": 0.225, \"Kareye yakın\": 0.12, \"Yuvarlak\": 0.5, \"近方形\": 0.12, \"圆形\": 0.5 };           // corner radius, as a part of the width\nconst PLAIN = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1], scaled = s => PLAIN.map((v, i) => i === 0 || i === 5 ? s : v);\n\n// How far to enlarge: until the picture's own corner (radius own) covers the new one (radius r), and the trimmed edge is outside.\nfunction zoom(w, own, r, trim) {\nconst half = w * Math.SQRT1_2, k = Math.SQRT2 - 1, corner = r < own ? (half - k * r) / (half - k * own) + 0.004 : 1;\nreturn Math.max(corner, w / (w - 2 * trim));\n}\n// Our notes: picture view -> what its layer had before, as text. A view that is gone takes its note with it.\nconst notes = cls(\"NSMapTable\").weakToStrongObjectsMapTable();\nfunction undress(image) {\nconst note = notes.objectForKey_(image); if (!note) return; const was = JSON.parse(String(note)), l = image.layer(); notes.removeObjectForKey_(image);\nl.setContentsRect_(was.rect); l.setSublayerTransform_(was.sub); l.setCornerRadius_(was.r); l.setCornerCurve_(was.curve); l.setMasksToBounds_(was.masks);\n}\nfunction cut(image, w) {\nconst l = image.layer(), own = can(image, \"continuousCornerRadius\") ? Number(image.continuousCornerRadius()) : 0, part = SHAPES[pref(\"shape\")] || num(\"corner\", 18, 10, 50) / 100, r = w * part;\nconst s = zoom(w, own > w * 0.05 && own <= w / 2 ? own : w * NATIVE, r, Math.min(num(\"trim\", 1, 0, 4), w * 0.08)), size = 1 / s, rect = [(1 - size) / 2, (1 - size) / 2, size, size], has = l.contentsRect();\nconst noted = !!notes.objectForKey_(image); if (noted && near(l.cornerRadius(), r, 0.05) && near(has[2], size, 0.0005) && l.masksToBounds()) return;\nif (!noted) notes.setObject_forKey_(JSON.stringify({ rect: has, sub: l.sublayerTransform(), r: Number(l.cornerRadius()), curve: String(l.cornerCurve()), masks: !!l.masksToBounds() }), image);\n// The picture is the layer's contents, or a layer of its own inside (calendar, clock): one of the two lines meets it.\nl.setContentsRect_(rect); l.setSublayerTransform_(scaled(s));\nl.setCornerCurve_(part > 0.45 ? \"circular\" : \"continuous\"); l.setCornerRadius_(r); l.setMasksToBounds_(true);\n}\nconst is = (icon, s) => can(icon, s) && !!icon.call(s);\nfunction dress(view, dock) {\nconst image = can(view, \"_iconImageView\") ? view._iconImageView() : null, icon = image && can(view, \"icon\") ? view.icon() : null; if (!image) return false;\nconst b = image.bounds(), w = b[2]; if (w < 1) return null; const fits = w >= 20 && w <= 120 && near(b[3], w, 1);\n// Clear icons are made of live glass: cutting it would show.\nconst want = active && !!icon && fits && ![\"isFolderIcon\", \"isWidgetIcon\", \"isWidgetStackIcon\"].some(s => is(icon, s)) && !is(image, \"sbh_hasGlass\") && !(dock && view.isDescendantOfView_(dock));\nif (want) cut(image, w); else undress(image); return want;              // null: it has no size yet\n}\nconst spared = () => pref(\"dock\") === false ? views(\"SBDockView\")[0] : null;\nfunction all() { const dock = spared(); let n = 0; for (const v of views(\"SBIconView\")) if (safely(\"icon\", () => dress(v, dock))) n++; return n; }\n// A look at every icon now and then, a few at a time: no frame is lost over it.\nfunction patrol() {\nconst list = views(\"SBIconView\"), dock = spared(), mine = ++round;\nconst some = () => { if (mine !== round) return; for (const v of list.splice(0, 8)) safely(\"icon\", () => dress(v, dock)); if (list.length) after(0.05, () => safely(\"patrol\", some)); }; some();\n}\nfunction bare() { for (const image of notes.keyEnumerator().allObjects()) safely(\"undo\", () => undress(image)); }\n// iOS gives an icon view another icon or another picture: it is cut once iOS is done, or a moment later if it is not laid out.\nfunction later(view) {\nif (waiting) { waiting.add(view); return; } waiting = new Set([view]);\nafter(0, () => { const list = waiting; waiting = null; if (!list) return; const dock = safely(\"dock\", spared), early = [], go = (v, miss) => safely(\"icon\", () => { if (dress(v, dock) === null && miss) miss.push(v); });\nfor (const v of list) go(v, early); if (early.length) after(0.4, () => early.forEach(v => go(v))); });\n}\nconst ready = safely(\"layer\", () => { const C = cls(\"CALayer\"), l = C && C.layer(); return [\"setContentsRect:\", \"setSublayerTransform:\", \"setCornerCurve:\", \"setMasksToBounds:\"].every(s => can(l, s)) && l.sublayerTransform().length === 16 && l.contentsRect().length === 4; });\nif (!ready) log(\"Icons18 1.0：图层结构与预期不符，未做任何改动\");\nelse {\nconst I = cls(\"SBIconView\"), hooks = [\"setIcon:\", \"_updateIconImageViewAnimated:\"].map(s => !!I && !!I.instancesRespondToSelector_(s) && hook(\"SBIconView\", s, (self, orig) => { const r = orig(); if (active) safely(\"later\", () => later(self)); return r; }));\nlog(\"Icons18 1.0 已挂钩 \" + JSON.stringify(hooks) + \"，图标数 \" + safely(\"start\", all)); every(hooks.includes(false) ? 4 : 10, () => safely(\"patrol\", patrol));\nonPrefs(() => { const mine = ++turn; after(0.1, () => { if (mine === turn) safely(\"prefs\", all); }); });\nonSwitch(s => { active = s; waiting = null; round++; turn++; if (s) safely(\"on\", all); else safely(\"off\", bare); });\n}"
+}
