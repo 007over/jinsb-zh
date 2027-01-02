@@ -119,3 +119,7 @@
 
 ## 2027-01-02 16:13 新仓库登记
 - exlon360/jinsb-tweaks、tiendz2k/jinsb-tien-tweaks（source.json）、backroom-app/library-home、leaf5740/meituan-shield、hfut-szt/jinsb-pinyin-search：入口见 sources.json 各条 upstream_source，收录数见 CATALOG 同期节。
+
+## 2027-01-02 16:43 新仓库登记
+| brputktest013-design/jinsb-tweaks | https://raw.githubusercontent.com/brputktest013-design/jinsb-tweaks/main/snowboard-source.json | https://github.com/brputktest013-design/jinsb-tweaks | 见上游 | 7 |
+- brputk 源已登记盯梢（snowboard-source.json，作者 @weepek，7 件已收录：SnowBoard Lite/AIM/About 18/Anim 18/Icon 18/Solstice/Upscale，均为 Beta 未真机验证，简介标实验性）。cobumps 镜像不登记（WeA Lite/BatteryGIF 实质更新已收，见 CATALOG 16:43 节）。

@@ -1,0 +1,104 @@
+{
+ "id": "com.custom.siriglow",
+ "name": "屏幕边缘光效 · Siri 彩色光晕 · SiriGlow",
+ "version": "2.1-zh1",
+ "author": "Custom · 007over汉化",
+ "description": "Siri 打开时在屏幕边缘显示 Apple Intelligence 风格的柔和彩色旋转光晕，可调颜色、粗细、亮度、旋转速度与呼吸效果，可隐藏中间的 Siri 球、播放打开音效；仅改变外观，不改变 Siri 的声音、智能或回答，锁屏时不显示。\n⚠️实验性：作者标注为实验性（Deneysel）。\n同类：与屏幕边缘充电光效/彩色边缘流光同组。\n更新：2.1 新增隐藏中间 Siri 球（仅边缘）、打开音效与音量调节。\n关键词：Siri 光晕 边缘流光 Apple Intelligence 彩虹边框",
+ "section": "10 外观动画",
+ "prefs": [
+  {
+   "key": "style",
+   "title": "颜色",
+   "kind": "choice",
+   "default": "Apple Intelligence",
+   "options": [
+    "Apple Intelligence",
+    "蓝色",
+    "紫色",
+    "粉色",
+    "绿色",
+    "日落"
+   ]
+  },
+  {
+   "key": "width",
+   "title": "粗细",
+   "kind": "slider",
+   "default": 18,
+   "min": 6,
+   "max": 44,
+   "step": 2
+  },
+  {
+   "key": "strength",
+   "title": "亮度（%）",
+   "kind": "slider",
+   "default": 100,
+   "min": 30,
+   "max": 100,
+   "step": 5
+  },
+  {
+   "key": "speed",
+   "title": "旋转一圈用时（秒）",
+   "kind": "slider",
+   "default": 4,
+   "min": 1,
+   "max": 10,
+   "step": 0.5
+  },
+  {
+   "key": "pulse",
+   "title": "呼吸式明暗",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "auto",
+   "title": "圆角跟随屏幕",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "corner",
+   "title": "圆角大小（手动）",
+   "kind": "slider",
+   "default": 55,
+   "min": 0,
+   "max": 80,
+   "step": 1
+  },
+  {
+   "key": "onlyEdge",
+   "title": "隐藏中间的 Siri 球（仅边缘光晕）",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "sound",
+   "title": "打开时播放音效",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "volume",
+   "title": "音量（%）",
+   "kind": "slider",
+   "default": 70,
+   "min": 0,
+   "max": 100,
+   "step": 5
+  },
+  {
+   "key": "test",
+   "title": "预览显示 6 秒",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "kind": "note",
+   "title": "修改任一设置后会短暂预览效果，无需打开 Siri。"
+  }
+ ],
+ "script": "// 汉化：choice 中文新值映射回原值，旧值直通（双值兼容）\ntry{var __zhO=pref;pref=function(k){var v=__zhO(k);var m={\"style\": {\"蓝色\": \"Mavi\", \"紫色\": \"Mor\", \"粉色\": \"Pembe\", \"绿色\": \"Yeşil\", \"日落\": \"Gün batımı\"}};return (m[k]&&m[k][v]!==undefined)?m[k][v]:v;};}catch(e){}\n// SiriGlow: a colour wheel turns behind a still, soft frame. The pane exists only while Siri (or a preview) is on screen.\nconst TAG = 0x53495249, LONGEST = 120000, CHIME = \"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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"; let active = true, glow = null, told = null, done = false, turn = 0, player = null, restore = [], orbLogged = false; const live = new Set();\nconst safely = (what, fn) => { try { return fn(); } catch (e) { log(what + \": \" + e); return null; } };\nconst can = (o, s) => !!o && !!o.respondsToSelector_(s);\nconst num = (k, d, a, b) => { const v = pref(k), n = Number(v); return v === null || v === \"\" || !Number.isFinite(n) ? d : Math.min(b, Math.max(a, n)); };\nconst WHEEL = { \"Apple Intelligence\": [[0.92, 0.75], [0.78, 0.65], [0.6, 0.8], [0.5, 0.7], [0.08, 0.85]], \"Mavi\": [[0.58, 0.9], [0.52, 0.65], [0.63, 0.85]], \"Mor\": [[0.77, 0.75], [0.84, 0.6], [0.71, 0.85]], \"Pembe\": [[0.92, 0.7], [0.97, 0.75], [0.87, 0.6]], \"Yeşil\": [[0.38, 0.8], [0.46, 0.7], [0.3, 0.75]], \"Gün batımı\": [[0.13, 0.85], [0.07, 0.9], [0.01, 0.8], [0.92, 0.7]] };\n// one object of a class that has either of the two ways to reach it\nfunction shared(name) { const K = cls(name), way = [\"sharedInstanceIfExists\", \"sharedInstance\"].find(s => can(K, s)); return way ? K.call(way) : null; }\nfunction visible() {\nconst K = cls(\"SBAssistantController\"); if (can(K, \"isVisible\")) return !!K.isVisible();\nconst c = shared(\"SBAssistantController\"); return can(c, \"isVisible\") && !!c.isVisible();\n}\n// Only where iOS says plainly that the phone is unlocked: nothing is drawn over the lock screen or the passcode.\nfunction unlocked() { const m = shared(\"SBLockScreenManager\"); return can(m, \"isUILocked\") && !m.isUILocked(); }\n// Siri's \"will appear\" comes before isVisible follows, so for two seconds the message counts more than the answer.\nfunction siri() {\nconst v = visible(); if (!told) return v;\nif (v === told.on || Date.now() - told.at > 2000) { told = null; return v; } return told.on;\n}\nfunction scene() {\nconst main = cls(\"UIScreen\").mainScreen(); let best = null, most = -1;\nfor (const s of cls(\"UIApplication\").sharedApplication().connectedScenes().allObjects() || []) {\nif (!s.isKindOfClass_(cls(\"UIWindowScene\")) || can(s, \"screen\") && !main.isEqual_(s.screen())) continue;\nconst n = (Number(s.activationState()) === 0 ? 1 : 0) + (String(s.session().role()) === \"UIWindowSceneSessionRoleApplication\" ? 2 : 0); if (n > most) { most = n; best = s; }\n}\nreturn best;\n}\n// The wheel is a small picture (a 24-bit BMP) that iOS enlarges. A CAGradientLayer wants a list of CGColors, and on\n// iPhones without memory tagging a script holds those as plain numbers: the list would reach iOS without any colour in it.\nconst ABC = \"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/\", SIZE = 64; let ready = null;\nfunction paint(hues) {\nconst bgr = hues.map(([h, s]) => [1, 3, 5].map(n => { const k = (n + h * 6) % 6; return 255 * (1 - s * Math.max(0, Math.min(k, 4 - k, 1))); })), size = SIZE * SIZE * 3, out = new Uint8Array(54 + size), put = (at, v) => { for (let i = 0; i < 4; i++) out[at + i] = v >> 8 * i & 255; };\nout[0] = 66; out[1] = 77; put(2, 54 + size); put(10, 54); put(14, 40); put(18, SIZE); put(22, SIZE); out[26] = 1; out[28] = 24; put(34, size);\nlet at = 54; const c = (SIZE - 1) / 2, n = bgr.length;\nfor (let y = 0; y < SIZE; y++) for (let x = 0; x < SIZE; x++) { const a = (Math.atan2(y - c, x - c) / (2 * Math.PI) + 1) % 1 * n, i = Math.floor(a) % n, t = a - Math.floor(a); for (let j = 0; j < 3; j++) out[at++] = Math.round(bgr[i][j] + (bgr[(i + 1) % n][j] - bgr[i][j]) * t); }\nreturn out;\n}\nfunction picture(name) {\nif (ready && ready.name === name) return ready.image; const b = paint(WHEEL[name]), out = [];\nfor (let i = 0; i < b.length; i += 3) { const v = b[i] << 16 | (b[i + 1] || 0) << 8 | (b[i + 2] || 0); out.push(ABC[v >> 18] + ABC[v >> 12 & 63] + (i + 1 < b.length ? ABC[v >> 6 & 63] : \"=\") + (i + 2 < b.length ? ABC[v & 63] : \"=\")); }\nconst data = cls(\"NSData\").alloc().initWithBase64EncodedString_options_(out.join(\"\"), 0), image = data ? cls(\"UIImage\").imageWithData_(data) : null; if (!image) throw new Error(\"no picture\"); ready = { name, image }; return image;\n}\nfunction drop(g) { live.delete(g); if (glow === g) glow = null; safely(\"remove\", () => { g.pane.setHidden_(true); g.pane.setWindowScene_(null); }); }\nfunction clear() { for (const g of [...live]) drop(g); safely(\"orb\", restoreOrb); }\nfunction animate(layer, path, from, to, seconds, loop, back) {\nconst a = cls(\"CABasicAnimation\").animationWithKeyPath_(path); a.setFromValue_(from); a.setToValue_(to); a.setDuration_(seconds); a.setAutoreverses_(!!back); a.setRemovedOnCompletion_(false); a.setFillMode_(\"forwards\");\nif (loop) a.setRepeatCount_(1000000); else a.setTimingFunction_(cls(\"CAMediaTimingFunction\").functionWithName_(\"easeOut\")); layer.addAnimation_forKey_(a, path);\n}\n// Strokes of growing width on the screen's edge, the widest the faintest: a soft fall-off without a blur on every frame.\nfunction frame(W, H) {\nconst depth = num(\"width\", 18, 6, 44), screen = cls(\"UIScreen\").mainScreen(), own = pref(\"auto\") && can(screen, \"_displayCornerRadius\") ? Number(screen._displayCornerRadius()) : -1, r = own >= 0 ? own : num(\"corner\", 55, 0, 80);\nconst C = cls(\"UIColor\"), black = C.blackColor(), none = C.clearColor(), path = cls(\"UIBezierPath\").bezierPathWithRoundedRect_cornerRadius_([0, 0, W, H], r), mask = cls(\"CALayer\").layer(), n = 9; mask.setFrame_([0, 0, W, H]);\nfor (let i = 1; i <= n; i++) { const l = cls(\"CAShapeLayer\").layer(); l.setPath_(path.CGPath()); l.setFillColor_(none.CGColor()); l.setStrokeColor_(black.CGColor()); l.setLineWidth_(2 * depth * i / n); l.setOpacity_(0.5 * (1 - i / (n + 1))); mask.addSublayer_(l); }\nreturn mask;\n}\nfunction show(demo) {\nconst s = scene(); if (!s) return false; const b = cls(\"UIScreen\").mainScreen().bounds(), W = b[2], H = b[3]; if (W < 50 || H < 50) return false;\nconst box = [0, 0, W, H], pane = cls(\"UIWindow\").alloc().initWithWindowScene_(s), g = { pane, demo, at: Date.now() }; live.add(g);\ntry {\npane.setFrame_(box); pane.setWindowLevel_(100000); pane.setUserInteractionEnabled_(false); pane.setBackgroundColor_(cls(\"UIColor\").clearColor());\nconst view = cls(\"UIView\").alloc().initWithFrame_(box), still = cls(\"UIView\").alloc().initWithFrame_(box), side = Math.ceil(Math.hypot(W, H)), wheel = cls(\"UIImageView\").alloc().initWithFrame_([(W - side) / 2, (H - side) / 2, side, side]);\nview.setTag_(TAG); wheel.setImage_(picture(WHEEL[pref(\"style\")] ? pref(\"style\") : \"Apple Intelligence\")); still.setAlpha_(num(\"strength\", 100, 30, 100) / 100); still.layer().setMask_(frame(W, H));\nanimate(wheel.layer(), \"transform.rotation.z\", 0, 2 * Math.PI, num(\"speed\", 4, 1, 10), true); if (pref(\"pulse\")) animate(wheel.layer(), \"opacity\", 1, 0.65, 1.1, true, true);\nstill.addSubview_(wheel); view.addSubview_(still); pane.addSubview_(view); g.layer = view.layer();\nanimate(g.layer, \"opacity\", 0, 1, 0.35); animate(g.layer, \"transform.scale\", 1.08, 1, 0.5); pane.setHidden_(false);\n} catch (e) { drop(g); throw e; }\nif (glow) drop(glow); glow = g; if (!demo) safely(\"sound\", playChime); log(\"SiriGlow: göründü (\" + (demo ? \"deneme\" : \"Siri\") + \")\"); return true;\n}\nfunction fade() { const g = glow; glow = null; safely(\"orb\", restoreOrb); if (!g) return; safely(\"fade\", () => animate(g.layer, \"opacity\", 1, 0, 0.3)); after(0.3, () => drop(g)); }\nfunction playChime() {\nif (!pref(\"sound\")) return; const Cl = cls(\"AVAudioPlayer\"), Data = cls(\"NSData\"); if (!Cl || !Data) return;\nconst d = Data.alloc().initWithBase64EncodedString_options_(CHIME, 1), p = d ? Cl.alloc().initWithData_error_(d, null) : null; if (!p) return; player = p; p.setVolume_(num(\"volume\", 70, 0, 100) / 100); p.play();\n}\nfunction siriRoots() {\nconst out = [], c = shared(\"SBAssistantController\"); if (can(c, \"view\")) safely(\"view\", () => { const v = c.view(); if (v) out.push(v); });\nconst app = cls(\"UIApplication\").sharedApplication(); if (can(app, \"windows\")) safely(\"wins\", () => { for (const w of app.windows() || []) if (/Assistant|Siri/i.test(String(w.class()))) out.push(w); });\nreturn out;\n}\nfunction walkHide(v, d) {\nif (d > 7) return; const n = String(v.class());\nif (/(Orb|Sphere|Glyph|Ball|Blob|Visuali|Flame|Halo|Glow|Nebula)/i.test(n) && !/Background|Glass/i.test(n)) { if (Number(v.alpha()) !== 0) { v.setAlpha_(0); restore.push(v); } return; }\nfor (const s of v.subviews()) walkHide(s, d + 1);\n}\nfunction hideOrb() {\nif (!active || !pref(\"onlyEdge\")) return;\nfor (const root of siriRoots()) { if (!orbLogged) { orbLogged = true; safely(\"kids\", () => log(\"Siri kökü \" + String(root.class()) + \" -> \" + JSON.stringify(root.subviews().map(s => String(s.class()))).slice(0, 300))); } safely(\"walk\", () => walkHide(root, 0)); }\n}\nfunction restoreOrb() { for (const v of restore) safely(\"rest\", () => v.setAlpha_(1)); restore = []; }\nfunction update() {\nif (!active) return; const open = siri(); if (!open) done = false;\nif (!open && (!glow || glow.demo && unlocked())) return; if (!open || !unlocked()) { fade(); return; }\nsafely(\"orb\", hideOrb);\nif (done) return;\nif (!glow) { if (safely(\"show\", () => show(false)) === null) done = true; }\nelse if (glow.demo) { glow.demo = false; glow.at = Date.now(); safely(\"sound\", playChime); }\nelse if (Date.now() - glow.at > LONGEST) { done = true; fade(); }\n}\n// Lets the user see a setting without opening Siri.\nfunction preview() {\nif (!active || !unlocked()) return false; const real = !!safely(\"state\", siri); if (!show(!real)) return false;\nconst g = glow; if (!real) after(pref(\"test\") ? 6 : 3, () => { if (glow === g && g.demo) fade(); }); return true;\n}\nconst hear = (sel, on) => { const K = cls(\"SBAssistantController\"); return !!K && !!K.instancesRespondToSelector_(sel) && hook(\"SBAssistantController\", sel, (self, orig) => { const r = orig(); told = { on, at: Date.now() }; after(0.02, () => safely(\"siri\", update)); return r; }); };\nconst heard = [[\"assistantSession:viewWillAppearInWindowScene:\", true], [\"assistantSession:viewWillDisappearInWindowScene:\", false]].map(([s, on]) => !!safely(\"hook\", () => hear(s, on)));\nlog(\"SiriGlow 2.1: kanca \" + heard.join() + \", siri \" + safely(\"state\", visible) + \", deneme \" + safely(\"preview\", preview));\n// The hooks make it immediate; the timer corrects it, and does the work alone where they are missing.\nevery(heard[0] && heard[1] ? 1 : 0.4, () => safely(\"tick\", update));\nonPrefs(() => { orbLogged = false; const mine = ++turn; after(0.4, () => { if (mine === turn) { done = false; safely(\"prefs\", preview); } }); });\nonSwitch(s => { active = s; turn++; told = null; done = false; orbLogged = false; safely(\"switch\", () => { clear(); if (s) { update(); if (!glow) preview(); } }); });"
+}

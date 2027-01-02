@@ -1,0 +1,21 @@
+{
+ "id": "com.tiendz2k.dock",
+ "name": "程序坞背景 · 隐藏 Dock 背景 · Ẩn nền Dock",
+ "version": "1.2-zh1",
+ "author": "Tiến · 007over汉化",
+ "description": "隐藏 Dock 的玻璃背景，图标浮在壁纸上。\n⚠️注意：与「iPad 式 Dock」是两个插件，不要同时开启\n同类「程序坞背景」多选一，勿同时启用\n更新：1.2 新增启用开关。\n关键词：dock 程序坞 背景 隐藏 tiendz2k",
+ "section": "04 程序坞与多任务",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "启用隐藏 Dock 背景",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "关开关 Dock 即恢复原样；有残留注销可恢复。不影响数据。"
+  }
+ ],
+ "script": "// TienDock - chi an nen Dock. Tach rieng khoi Dock nhu iPad theo yeu cau cua Tien.\nconst T = (fn, or) => { try { const v = fn(); return v === undefined ? or : v; } catch (e) { return or; } };\nconst BG_HINTS = [\"Material\", \"Background\", \"Blur\", \"Backdrop\", \"Platter\", \"Glass\"];\nfunction backgroundsOf(dock) {\n  const out = [];\n  for (const sel of [\"backgroundView\", \"_backgroundView\", \"materialView\", \"_materialView\", \"platterView\"]) {\n    const v = T(() => dock[sel](), null);\n    if (v && out.indexOf(v) < 0) out.push(v);\n  }\n  if (!out.length) for (const s of T(() => dock.subviews(), []) || []) {\n    const c = String(T(() => s.class(), \"\"));\n    if (BG_HINTS.some(h => c.indexOf(h) >= 0)) out.push(s);\n  }\n  return out;\n}\nfunction docks() { return [].concat(T(() => views(\"SBDockView\"), []) || [], T(() => views(\"SBFloatingDockPlatterView\"), []) || []); }\n\nlet on = true, lastLog = \"\";\nfunction apply() {\n  const fxOn = on && T(() => pref(\"enabled\"), true) !== false;\n  let touched = 0;\n  for (const dock of docks()) T(() => {\n    for (const bg of backgroundsOf(dock)) T(() => {\n      touched++;\n      T(() => whenGone(bg, \"setHidden:\", 0));\n      if (T(() => bg.isHidden(), null) !== fxOn) bg.setHidden_(fxOn);\n      bg.setAlpha_(fxOn ? 0 : 1);\n      const layer = T(() => bg.layer(), null);\n      if (layer && !fxOn) { layer.setCornerRadius_(0); layer.setMasksToBounds_(false); }\n    });\n    const dl = T(() => dock.layer(), null);\n    if (dl && !fxOn) T(() => { dl.setShadowOpacity_(0); dl.setShadowRadius_(0); });\n  });\n  const msg = \"[DOCK-HIDE] backgrounds=\" + touched + \" fxOn=\" + fxOn;\n  if (msg !== lastLog) { lastLog = msg; log(msg); }\n}\napply(); onPrefs(apply); onSwitch(s => { on = !!s; apply(); }); every(5, apply);\n"
+}

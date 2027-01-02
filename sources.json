@@ -4148,7 +4148,7 @@
   "author": "冷冷",
   "id": "com.lengleng.desktop",
   "our_version": "1.0.12",
-  "upstream_sha256": "c439fa9a81e2f2c2cd089bcef377269a8a0c7d402e4e6de54b3b8dbecc9ee12b",
+  "upstream_sha256": "a1846a63a6045e96a18c4d830cd5cfa8dac521bb73fddf704ba910a102b8f5a6",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
   "upstream_version": "1.0.12"
  },
@@ -4181,7 +4181,7 @@
   "author": "冷冷",
   "id": "com.lengleng.islandnotify",
   "our_version": "1.0.3",
-  "upstream_sha256": "560bfdd390f2c3129d7a13f395627092b5bf3ec6b1151cc0e97aa5f9714b0c06",
+  "upstream_sha256": "37c7e5389703754da66200cc7be9bde84da840a31d5f21005d0ac9da384a6cc2",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
   "upstream_version": "1.0.3"
  },
@@ -6730,10 +6730,10 @@
  {
   "author": "YV5B0",
   "id": "com.yv5b0.colorbattery",
-  "our_version": "1.0-zh1",
-  "upstream_sha256": "2c42521fe8472c0dc7d8cd9b66470a78800287e2aa86030765dda97592c76a3d",
+  "our_version": "1.1-zh1",
+  "upstream_sha256": "8545eb6b72a8e8a1cef4b11b9aa4f81d336f7578b09dba1fc9ceb1631f2c080c",
   "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-  "upstream_version": "1.0"
+  "upstream_version": "1.1"
  },
  {
   "author": "YV5B0",
@@ -6931,41 +6931,41 @@
   "id": "dev.nezumi.ccbuttonstyle",
   "author": "nezumi0627",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.1",
-  "upstream_sha256": "8f246a88dbb8f43735435f593749cdde6a33fb4b65da1f815ee1202b5309f9de",
-  "our_version": "0.1.1-zh1"
+  "upstream_version": "0.1.4",
+  "upstream_sha256": "624cbae8c858e4d7b3e5401d67321139de0cacf6e588cc9b9d42af1e1bbc7ad3",
+  "our_version": "0.1.4-zh1"
  },
  {
   "author": "nezumi0627",
   "id": "dev.nezumi.controlcanvas",
-  "our_version": "0.1.7-zh1",
-  "upstream_sha256": "bf77fc0fcc2da2bd115803971c83712d30c6a46a2046ac5f510828751bf8f590",
+  "our_version": "0.1.18-zh1",
+  "upstream_sha256": "a9b736f8356e0ab423d977dbdee32fdd8319852975611f580293caca0d52d8b1",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.7"
+  "upstream_version": "0.1.18"
  },
  {
   "id": "dev.nezumi.musichud",
   "author": "nezumi0627",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.18",
-  "upstream_sha256": "8160bfafac2d62e7f51bd2b0fdc483081c7b16c6054ac3b659062247b378d6ed",
-  "our_version": "0.1.18-zh1"
+  "upstream_version": "0.1.21",
+  "upstream_sha256": "1bfd441cbbeb34d25a38263704897601cea97c7bec49615babac68d8ab872937",
+  "our_version": "0.1.21-zh1"
  },
  {
   "author": "nezumi0627",
   "id": "dev.nezumi.podshud",
-  "our_version": "0.1.24-zh1",
-  "upstream_sha256": "1422eec0206c12ee17de0a8acf4c4cb866f28f80303fbf74e2d0ee5b53a6a702",
+  "our_version": "0.1.28-zh1",
+  "upstream_sha256": "4b850123993ff788679f731ae3fc0668eb546e488c54c116f8e9abb6669910c5",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.24"
+  "upstream_version": "0.1.28"
  },
  {
   "id": "dev.nezumi.roundicons",
   "author": "nezumi0627",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.2",
-  "upstream_sha256": "3d025d5fdd1734be89bbb58279977d3ba37b600960cd0430b4ac00e490675b91",
-  "our_version": "0.1.2-zh1"
+  "upstream_version": "0.1.4",
+  "upstream_sha256": "86cc367f7affc4e2bfa6eebde2275460d960578959eb3bb9e03761383bac7a94",
+  "our_version": "0.1.4-zh1"
  },
  {
   "author": "HLVM",
@@ -7426,10 +7426,10 @@
  {
   "author": "Strezzy",
   "id": "io.github.strezzy.slipstream",
-  "our_version": "0.1.2-zh1",
-  "upstream_sha256": "9e068bd5bfcc016a4173c728d1d0b3d297441a5927fbb8d0fc08fde324ee4d2a",
+  "our_version": "1.0.1-zh1",
+  "upstream_sha256": "3780e7daeda96ceba25238b35743e2311bc8179d16db6ab4dd39f4b9355fea39",
   "upstream_source": "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
-  "upstream_version": "0.1.2"
+  "upstream_version": "1.0.1"
  },
  {
   "author": "Strezzy",
@@ -7826,10 +7826,10 @@
  {
   "author": "custom for jinsb (after chunqing-ios MIT)",
   "id": "local.wechat.antirevoke.notice",
-  "our_version": "2.8",
-  "upstream_sha256": "af5ca26f583b443072952303df732c9fa09fc67a63a8db29d7b1a0dc78bbacc2",
+  "our_version": "2.9",
+  "upstream_sha256": "f4cdb92bec1ce3d59434cd181b3e1d3823f77fb3316a9067996b56f737ff7719",
   "upstream_source": "https://raw.githubusercontent.com/xinmingkun/jinsb-wechat/main/repo.json",
-  "upstream_version": "2.8"
+  "upstream_version": "2.9"
  },
  {
   "id": "local.wechat.padlogin",
@@ -7936,9 +7936,10 @@
   "id": "my.id.eskaseptian.wealite",
   "author": "eskaseptian",
   "upstream_source": "https://raw.githubusercontent.com/SK-sep/sk-jinsbrepo/main/stable.json",
-  "upstream_version": "1.11",
-  "upstream_sha256": "c1e82c66fbe71c2fc3f8a7170bce3a57d5466c2a53cd92577619f6328dcf0c28",
-  "our_version": "1.11-zh1"
+  "upstream_version": "1.11.15",
+  "upstream_sha256": "6a7c2f21de5e82d842cbd782ab63f1cd180dfa6f6a263504c2193323a672b983",
+  "our_version": "1.11.15-zh1",
+  "note": "上游 1.11.15 经 cobumps 镜像发现（原出处 fapfap/masganteng），已比对脚本为实质更新后收录"
  },
  {
   "author": "me",
@@ -7953,10 +7954,10 @@
  {
   "author": "QQ127",
   "id": "my.source.islandlyrics",
-  "our_version": "0.108.0",
-  "upstream_sha256": "5764083b3ff5451ef1949914b85a76513dcb7883e535f68343e9dc75e95b83b3",
+  "our_version": "0.113.0",
+  "upstream_sha256": "dcefec9f47d51aced0f2014b97d9d31f9a3bc5198cdf97ffebbd51dee7b8c608",
   "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-  "upstream_version": "0.108.0"
+  "upstream_version": "0.113.0"
  },
  {
   "author": "QQ127",
@@ -8141,10 +8142,11 @@
  {
   "author": "SimplyRin",
   "id": "pink.rin.batterygif",
-  "our_version": "1.0.0-zh1",
-  "upstream_sha256": "8d4d3a04bbd7df5bc6d57deacc39c2478bc1d0b64a9eb9639b7cf8f6d093befc",
+  "our_version": "1.0.3-zh1",
+  "upstream_sha256": "bf2bf609024dbad763a4ee75e7723981ef024648ce55b4454256a1d8d485e936",
   "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/rin.json",
-  "upstream_version": "1.0.0.1"
+  "upstream_version": "1.0.3",
+  "note": "上游 1.0.3 经 cobumps 镜像发现（原出处 fapfap/masganteng），已比对脚本为实质更新后收录"
  },
  {
   "author": "local",
@@ -8347,9 +8349,10 @@
  {
   "author": "Custom",
   "id": "com.custom.siriglow",
-  "our_version": "2.0-zh1",
+  "our_version": "2.1-zh1",
   "upstream_source": "https://raw.githubusercontent.com/emiralpturkyilmaz-dot/jinsb-tweaks/main/repo.json",
-  "upstream_version": "2.0"
+  "upstream_version": "2.1",
+  "upstream_sha256": "b3dbced0f71920f1d5f93027ff607577cc83062031305048138ca236d1bc8b80"
  },
  {
   "author": "Didi Tweaks",
@@ -8427,41 +8430,50 @@
   "id": "com.tiendz2k.passcodetheme",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "1.0",
-  "upstream_sha256": "8f0d6b535dc175226a556780603e1026d78d57441d000fd77fdb9619e3e2f1bb",
-  "our_version": "1.0-zh1"
+  "upstream_version": "1.2",
+  "upstream_sha256": "e3938bb4115804c16bc12bfd0010c9f76fa6cda30f670282bbff3d17f45d37e7",
+  "our_version": "1.2-zh1"
  },
  {
   "id": "com.tiendz2k.passcode",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "3.2",
-  "upstream_sha256": "6141b8b01e742fe068317413cbf73749cac04eb56a7ead2c88e52b103106ae58",
-  "our_version": "3.2-zh1"
+  "upstream_version": "3.6",
+  "upstream_sha256": "af1d57694159a78580f0adb52efbe614b64de463b2ea43445c79cb986270c1b3",
+  "our_version": "3.6-zh1"
+ },
+ {
+  "id": "com.tiendz2k.passcode.orig",
+  "author": "Tiến",
+  "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
+  "upstream_version": "3.6",
+  "upstream_sha256": "af1d57694159a78580f0adb52efbe614b64de463b2ea43445c79cb986270c1b3",
+  "our_version": "3.6-zh1",
+  "note": "超192KB原版并列（精简版为原id），与精简版二选一"
  },
  {
   "id": "com.tiendz2k.icontheme",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "1.0",
-  "upstream_sha256": "6e52e803f424bd9bc8cd7ca23b69fe394219245496ee4fa5e023d008983b83a3",
-  "our_version": "1.0-zh1"
+  "upstream_version": "1.2",
+  "upstream_sha256": "8728e7818a52db0bd31db9dd552bc78123323c36e013254a43be5d0a2a6ff0a4",
+  "our_version": "1.2-zh1"
  },
  {
   "id": "com.tiendz2k.iconcorner",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "1.0",
-  "upstream_sha256": "4bef04306ab5da990c47dc4834cd6c2d7bcb56909d293e15146b6810dbaa5a60",
-  "our_version": "1.0-zh1"
+  "upstream_version": "1.1",
+  "upstream_sha256": "5595872e459e950dc60e2fda73af4ef792707543ea7b76ddfdcac6aa06e5b624",
+  "our_version": "1.1-zh1"
  },
  {
   "id": "com.exlon360.freeplace",
   "author": "Exlon360",
   "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0.0",
-  "upstream_sha256": "5f5c7bd32edb4e3f44c951b9c77c934cf13b0ad70359d9e301a88fef9c53657f",
-  "our_version": "1.0.0-zh1"
+  "upstream_version": "1.1.0",
+  "upstream_sha256": "0dc3899feaa9b445e4cc183363acea57851756a2be9730874d60d90978393519",
+  "our_version": "1.1.0-zh1"
  },
  {
   "id": "com.exlon360.glasslauncher",
@@ -8475,25 +8487,34 @@
   "id": "com.exlon360.appholders",
   "author": "Exlon360",
   "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0.0",
-  "upstream_sha256": "161fc849e5850cef8f266bbb4350c1ffdf56ab8b1c4482a0de4571279105805d",
-  "our_version": "1.0.0-zh1"
+  "upstream_version": "1.2.0",
+  "upstream_sha256": "00231d6bec0425d3a4daa8af6f0476dd38f59b5aac89f1730447c969a5ee7a09",
+  "our_version": "1.2.0-zh1"
  },
  {
   "id": "com.tiendz2k.snow",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "2.2",
-  "upstream_sha256": "cc737b49fcf78b66e6e757d77cb346b466fc64368268a714770afa03a4ced66a",
-  "our_version": "2.2-zh1"
+  "upstream_version": "2.6",
+  "upstream_sha256": "6f76e468048c6382214bfbe75c312cb910b16581c5564b0519efbaecd6813017",
+  "our_version": "2.6-zh1"
+ },
+ {
+  "id": "com.tiendz2k.snow.orig",
+  "author": "Tiến",
+  "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
+  "upstream_version": "2.6",
+  "upstream_sha256": "6f76e468048c6382214bfbe75c312cb910b16581c5564b0519efbaecd6813017",
+  "our_version": "2.6-zh1",
+  "note": "超192KB原版并列（精简版为原id），与精简版二选一"
  },
  {
   "id": "com.exlon360.flowdock",
   "author": "Exlon360",
   "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0.0",
-  "upstream_sha256": "3e6c412eac5bd8e964e0aae8fe55fa1de5479eb4b60d1fd2621224d66b15ff6c",
-  "our_version": "1.0.0-zh1"
+  "upstream_version": "1.1.0",
+  "upstream_sha256": "38021dac2998dd862eb40414b384e55ee7728990368ab3aeb00c111b3604ad8a",
+  "our_version": "1.1.0-zh1"
  },
  {
   "id": "local.floatwindow.fan",
@@ -8507,17 +8528,17 @@
   "id": "com.tiendz2k.dockipad",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "1.0",
-  "upstream_sha256": "6acbeec4ac5dc2290e1b86d9bf7ddaa85ed447b2c4d4c396e29804960880c702",
-  "our_version": "1.0-zh1"
+  "upstream_version": "1.1",
+  "upstream_sha256": "630f308c27810860505e3d3a4f0dfcb7ba6622c41f11274e83e538290312afe1",
+  "our_version": "1.1-zh1"
  },
  {
   "id": "com.tiendz2k.dock",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "1.1",
-  "upstream_sha256": "b244da3f4656d8edc807116679040bc7d3283031a6748e455c8ecacc59b17672",
-  "our_version": "1.1-zh1"
+  "upstream_version": "1.2",
+  "upstream_sha256": "0171b4b99b383f976873bee3c163be64e5c10626f9fd6fef2f724a8fb2093a12",
+  "our_version": "1.2-zh1"
  },
  {
   "id": "com.exlon360.safefirmware",
@@ -8539,17 +8560,17 @@
   "id": "com.exlon360.navbuttons",
   "author": "Exlon360",
   "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0.0",
-  "upstream_sha256": "a0c127f967ce48a6eda0048376831739ef7997bb0166c3e9eab04433bb7ae477",
-  "our_version": "1.0.0-zh1"
+  "upstream_version": "1.1.0",
+  "upstream_sha256": "d4494cb746fd6eebf2a93f4c9b89b824d53bea9d0effcb7eed8310253b8c5bbc",
+  "our_version": "1.1.0-zh1"
  },
  {
   "id": "com.tiendz2k.font",
   "author": "Tiến",
   "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
-  "upstream_version": "1.0",
-  "upstream_sha256": "4301a6dc6af69706cdc201149aea5981c52a6cc935dc86c4a5423dd2985e8b76",
-  "our_version": "1.0-zh1"
+  "upstream_version": "1.1",
+  "upstream_sha256": "2928f22c6744a95fce15d60f664572ed33c169144cedef9c0992bf6f1d177d9e",
+  "our_version": "1.1-zh1"
  },
  {
   "id": "com.exlon360.iconslice",
@@ -8563,16 +8584,138 @@
   "id": "com.jinsb.meituan.shield",
   "author": "@leaf5740",
   "upstream_source": "https://raw.githubusercontent.com/leaf5740/meituan-shield/main/repo.json",
-  "upstream_version": "1.5.0",
-  "upstream_sha256": "508e9046005bb13f5ff3ebd866348092bdac737a01ce214e7ef7b9614fc7fc57",
-  "our_version": "1.5.0"
+  "upstream_version": "1.6.0",
+  "upstream_sha256": "0695a8416340937e717035c14a35c2cd4f2795aa09ff094146b6cdfa7d97fe34",
+  "our_version": "1.6.0"
  },
  {
   "id": "com.libraryhome.tweak",
   "author": "Me",
   "upstream_source": "https://raw.githubusercontent.com/backroom-app/library-home/main/repo.json",
-  "upstream_version": "1.12",
-  "upstream_sha256": "2db2bf5c462fd678fb963390f0a00fe2156fadeef20fc2336fa72038a80542bf",
-  "our_version": "1.12-zh1"
+  "upstream_version": "1.13",
+  "upstream_sha256": "18da28cfb6a8925ec59604bb4e587ca47a07d35b463613d38812157588c2521d",
+  "our_version": "1.13-zh1"
+ },
+ {
+  "id": "CamControl-Duo",
+  "author": "beinglida",
+  "upstream_source": "https://raw.githubusercontent.com/beinglida/DuoActionButton/main/repo/repo.json",
+  "upstream_version": "0.5",
+  "upstream_sha256": "69007bb5e4091742348e26dd9cb311e714b51fbe1de79228d36427fd9e2314f2",
+  "our_version": "0.5-zh1"
+ },
+ {
+  "id": "com.exlon360.fpsbooster",
+  "author": "Exlon360",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "20c7dd01747c2954690aee1c4e14ad0ef3199c38868206c1cee6358740db568e",
+  "our_version": "1.0.0-zh1"
+ },
+ {
+  "id": "com.tiendz2k.livewallpaper",
+  "author": "Tiến",
+  "upstream_source": "https://raw.githubusercontent.com/tiendz2k/jinsb-tien-tweaks/main/source.json",
+  "upstream_version": "1.1",
+  "upstream_sha256": "0072aafe86062428ef8e87ef6b75d497ed496467fe4de9144552a88e7aade8fc",
+  "our_version": "1.1-zh1"
+ },
+ {
+  "id": "dev.nezumi.gesturehud",
+  "author": "nezumi0627",
+  "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
+  "upstream_version": "0.1.2",
+  "upstream_sha256": "453d32153c92cddf9e1b88b2e6e8ba0a9371e29183636ba66b52c915568fe6fc",
+  "our_version": "0.1.2-zh1"
+ },
+ {
+  "id": "izip.camera-pop",
+  "author": "IZIP (AplAddict)",
+  "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
+  "upstream_version": "0.6.5",
+  "upstream_sha256": "c787c8cb99fe892224906a63c9fa97eefffdfe31493c296b1fa3aa11671487be",
+  "our_version": "0.6.5-zh1"
+ },
+ {
+  "id": "izip.homebar-status",
+  "author": "IZIP (AplAddict)",
+  "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
+  "upstream_version": "0.5.0",
+  "upstream_sha256": "ca9914179f207538e94f8c0361f5a6a667388d9cfaa7ca9e21bd6349b4c79293",
+  "our_version": "0.5.0-zh1"
+ },
+ {
+  "id": "izip.intruder-alert",
+  "author": "IZIP (AplAddict)",
+  "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
+  "upstream_version": "1.3.1",
+  "upstream_sha256": "c56d847f7e95522c4b85d6891e29b428995bcaf5219d9059833f9a2a2d3115b9",
+  "our_version": "1.3.1-zh1"
+ },
+ {
+  "id": "com.user.snowboardlite",
+  "author": "@weepek",
+  "upstream_source": "https://raw.githubusercontent.com/brputktest013-design/jinsb-tweaks/main/snowboard-source.json",
+  "upstream_version": "0.2",
+  "upstream_sha256": "6770ba0be8eb52849fb5ae7250dc3054379e309f831b0ccfdfac646d4af63789",
+  "our_version": "0.2-zh1"
+ },
+ {
+  "id": "com.user.aim",
+  "author": "@weepek",
+  "upstream_source": "https://raw.githubusercontent.com/brputktest013-design/jinsb-tweaks/main/snowboard-source.json",
+  "upstream_version": "0.1",
+  "upstream_sha256": "03a9df1a7bab9dbc6f331c59075cf93d0f70389936fda1b4b5204135123557ab",
+  "our_version": "0.1-zh1"
+ },
+ {
+  "id": "com.user.about18",
+  "author": "@weepek",
+  "upstream_source": "https://raw.githubusercontent.com/brputktest013-design/jinsb-tweaks/main/snowboard-source.json",
+  "upstream_version": "1.0.1",
+  "upstream_sha256": "5ee60734ee53a0aeedd91af568301f911c1b3613cd9002bb2a04b241f35dc6b1",
+  "our_version": "1.0.1-zh1"
+ },
+ {
+  "id": "com.user.anim18",
+  "author": "@weepek",
+  "upstream_source": "https://raw.githubusercontent.com/brputktest013-design/jinsb-tweaks/main/snowboard-source.json",
+  "upstream_version": "1.1.6",
+  "upstream_sha256": "07454bd842204f6172a8f49bf5beda06058b7aa751f1bdf694c4b95976d7c0e0",
+  "our_version": "1.1.6-zh1"
+ },
+ {
+  "id": "com.user.icon18",
+  "author": "@weepek",
+  "upstream_source": "https://raw.githubusercontent.com/brputktest013-design/jinsb-tweaks/main/snowboard-source.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "70ff14b7fcd55ebae29c590a62620a0f74877c5d3dc744f024b8f67a59cd27ad",
+  "our_version": "1.0.0-zh1"
+ },
+ {
+  "id": "com.user.solstice",
+  "author": "@weepek",
+  "upstream_source": "https://raw.githubusercontent.com/brputktest013-design/jinsb-tweaks/main/snowboard-source.json",
+  "upstream_version": "1.0.1",
+  "upstream_sha256": "1c7af213054a73c85ff47b2f86e951dc0838c863c6746eb600b4827bfe3450a8",
+  "our_version": "1.0.1-zh1"
+ },
+ {
+  "id": "com.user.upscale",
+  "author": "@weepek",
+  "upstream_source": "https://raw.githubusercontent.com/brputktest013-design/jinsb-tweaks/main/snowboard-source.json",
+  "upstream_version": "1.0.1",
+  "upstream_sha256": "4aa5be5ad8b0b07ad44df2939ea42c1ad0dff2d18db5736131ea6f67f593b5be",
+  "our_version": "1.0.1-zh1"
+ },
+ {
+  "id": "com.skylo.keyboard18.probe",
+  "author": "Skylo",
+  "upstream_source": "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main/repo.json",
+  "upstream_version": "0.1",
+  "upstream_sha256": "c69fdc8363b0c406674d6270bc5c972d41cb46f05f74533feb694cb8dc78a1f9",
+  "our_version": null,
+  "excluded": true,
+  "exclude_reason": "作者明示 test 探针（A test, not a finished tweak），无用户功能，不收录"
  }
 ]

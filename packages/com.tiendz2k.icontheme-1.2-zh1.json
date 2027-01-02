@@ -1,0 +1,27 @@
+{
+ "id": "com.tiendz2k.icontheme",
+ "name": "图标主题 · Theme biểu tượng",
+ "version": "1.2-zh1",
+ "author": "Tiến · 007over汉化",
+ "description": "SnowBoard/Anemone（IconBundles）图标主题：把主题文件夹放进「文件 → 我的 iPhone → jinsb → Themes」并在此填主题名，或直接在 jinsb「插件 → 主题」里选（最标准）。\n⚠️注意：不要与 jinsb 内置主题选择同时开启\n同类「图标主题」与 SnowBoard 二选一\n更新：1.2 新增启用开关，移除主题路径高级项。\n关键词：图标主题 snowboard 主题 tiendz2k",
+ "section": "03 主屏幕",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "启用图标主题",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "themeName",
+   "title": "jinsb → Themes 里的主题文件夹名",
+   "kind": "text",
+   "default": ""
+  },
+  {
+   "kind": "note",
+   "title": "主题须含 IconBundles 文件夹，图片按 Bundle ID 命名（如 com.apple.mobilesafari@3x.png）。看不到 Themes 文件夹就先打开一次 jinsb 的「插件 → 主题」再回「文件」。关插件图标即恢复原样，有残留注销。最标准最轻量的方式仍是在 jinsb「插件 → 主题」里直接选，不要两边同时开。"
+  }
+ ],
+ "script": "// TienIconTheme - theme bieu tuong SnowBoard/Anemone (IconBundles).\n// Cach dung chuan nhat van la co che goc: Files > Tren iPhone > jinsb > Themes >\n// <ten theme>/IconBundles, mo lai jinsb, chon trong Tweaks > Themes.\n// Tweak nay la ban script tuong duong: tu tim thu muc Themes do trong container\n// cua jinsb, nap <bundleID>.png trong IconBundles va thay anh bieu tuong.\n// Tat tweak la tra anh goc da ghi nho; sot thi respring xoa sach.\nconst T = (fn, or) => { try { const v = fn(); return v === undefined ? or : v; } catch (e) { return or; } };\nlet on = true, lastLog = \"\", bundlesDir = null, dirCheckedAt = 0;\nconst original = new WeakMap(); const cache = {};\nfunction listDir(path) {\n  const fm = T(() => cls(\"NSFileManager\").defaultManager(), null); if (!fm) return [];\n  const a = T(() => fm.call(\"contentsOfDirectoryAtPath:error:\", path, null), null);\n  const out = []; if (!a) return out;\n  const n = T(() => Number(a.count()), 0);\n  for (let i = 0; i < n && i < 400; i++) { const s = T(() => String(a.objectAtIndex_(i)), \"\"); if (s) out.push(s); }\n  return out;\n}\nfunction findBundles() {\n  const want = String(T(() => pref(\"themeName\"), \"\") || \"\").trim();\n  const manual = String(T(() => pref(\"themePath\"), \"\") || \"\").trim();\n  if (manual) return manual.replace(/\\/$/, \"\") + (manual.indexOf(\"IconBundles\") >= 0 ? \"\" : \"/IconBundles\");\n  if (!want) return null;\n  const base = \"/var/mobile/Containers/Data/Application\";\n  for (const uuid of listDir(base)) {\n    const dir = base + \"/\" + uuid + \"/Documents/Themes/\" + want + \"/IconBundles\";\n    if (listDir(dir).length) return dir;\n  }\n  return null;\n}\nfunction imageFor(bundleID) {\n  if (!bundlesDir || !bundleID) return null;\n  if (bundleID in cache) return cache[bundleID];\n  let img = null;\n  for (const suffix of [\"@3x.png\", \"@2x.png\", \".png\", \"@3x.jpg\", \".jpg\"]) {\n    img = T(() => cls(\"UIImage\").imageWithContentsOfFile_(bundlesDir + \"/\" + bundleID + suffix), null);\n    if (img) break;\n  }\n  cache[bundleID] = img; return img;\n}\nfunction apply() {\n  const fxOn = on && T(() => pref(\"enabled\"), true) !== false;\n  const now = Date.now();\n  if (!bundlesDir || now - dirCheckedAt > 60000) { bundlesDir = T(findBundles, null); dirCheckedAt = now; for (const k in cache) delete cache[k]; }\n  let themed = 0, seen = 0;\n  for (const v of T(() => views(\"SBIconView\"), []) || []) T(() => {\n    const iv = T(() => v._iconImageView(), null) || T(() => v.iconImageView(), null); if (!iv) return;\n    if (!original.has(iv)) original.set(iv, T(() => iv.image(), null));\n    seen++;\n    const icon = T(() => v.icon(), null);\n    const bid = icon ? String(T(() => icon.applicationBundleID(), \"\") || \"\") : \"\";\n    const img = fxOn ? imageFor(bid) : null;\n    if (img) { iv.setImage_(img); themed++; }\n    else if (original.get(iv)) iv.setImage_(original.get(iv));\n  });\n  const msg = \"[ICONTHEME] fxOn=\" + fxOn + \" dir=\" + (bundlesDir || \"(chua thay)\") + \" themed=\" + themed + \"/\" + seen;\n  if (msg !== lastLog) { lastLog = msg; log(msg); }\n}\nhook(\"SBIconView\", \"setIcon:\", (v, orig, icon) => { const r = orig(icon); T(apply); return r; });\napply(); onPrefs(() => { bundlesDir = null; apply(); }); onSwitch(s => { on = !!s; apply(); }); every(5, apply);\n"
+}
