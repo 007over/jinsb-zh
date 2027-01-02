@@ -1,0 +1,211 @@
+{
+ "id": "CamControl-Duo",
+ "name": "相机键动作 · Duo 相机控制键 · CamControl-Duo",
+ "version": "0.6-zh1",
+ "author": "beinglida · 007over汉化",
+ "description": "仅 iPhone Duo。自定义相机控制键：按一下、连按两下、长按各执行一个自选动作（手电筒/相机/静音/截屏/锁定/ClipLog/App/快捷指令），轻按滑动调节屏幕亮度。\n⚠️实验性：作者标注试用版\n⚠️Duo 专属\n同类「相机键动作」与 CameraClick 类二选一，勿同时启用\n更新：0.6 相机类 App 打开时自动让出相机控制键（恢复 iOS 原生变焦等），关闭后恢复自定义动作与亮度滑动。\n关键词：相机控制键 Duo 亮度 快捷指令 CamControl",
+ "section": "08 效率与手势",
+ "only": "duo",
+ "prefs": [
+  {
+   "key": "single",
+   "title": "按一下",
+   "kind": "choice",
+   "default": "与 iOS 相同",
+   "options": [
+    "与 iOS 相同",
+    "无",
+    "手电筒",
+    "相机",
+    "静音模式",
+    "截屏",
+    "锁定",
+    "ClipLog",
+    "App",
+    "快捷指令"
+   ]
+  },
+  {
+   "key": "singleTarget",
+   "title": "按一下：App 或快捷指令",
+   "kind": "text",
+   "default": ""
+  },
+  {
+   "key": "double",
+   "title": "连按两下",
+   "kind": "choice",
+   "default": "无",
+   "options": [
+    "无",
+    "手电筒",
+    "相机",
+    "静音模式",
+    "截屏",
+    "锁定",
+    "ClipLog",
+    "App",
+    "快捷指令"
+   ]
+  },
+  {
+   "key": "doubleTarget",
+   "title": "连按两下：App 或快捷指令",
+   "kind": "text",
+   "default": ""
+  },
+  {
+   "key": "hold",
+   "title": "长按",
+   "kind": "choice",
+   "default": "与 iOS 相同",
+   "options": [
+    "与 iOS 相同",
+    "无",
+    "手电筒",
+    "相机",
+    "静音模式",
+    "截屏",
+    "锁定",
+    "ClipLog",
+    "App",
+    "快捷指令"
+   ]
+  },
+  {
+   "key": "holdTarget",
+   "title": "长按：App 或快捷指令",
+   "kind": "text",
+   "default": ""
+  },
+  {
+   "key": "timeout",
+   "title": "等待第二下的时间（秒）",
+   "kind": "slider",
+   "default": 0.3,
+   "min": 0.2,
+   "max": 1,
+   "step": 0.05
+  },
+  {
+   "key": "holdTime",
+   "title": "长按需要的时间（秒）",
+   "kind": "slider",
+   "default": 0.5,
+   "min": 0.3,
+   "max": 1.5,
+   "step": 0.1
+  },
+  {
+   "key": "vibrateAction",
+   "title": "触发功能时震动",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "strength",
+   "title": "震动强度",
+   "kind": "choice",
+   "default": "强",
+   "options": [
+    "轻",
+    "中",
+    "强",
+    "很强"
+   ]
+  },
+  {
+   "key": "slide",
+   "title": "滑动调节亮度",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "step",
+   "title": "亮度每次变化（%）",
+   "kind": "slider",
+   "default": 1,
+   "min": 1,
+   "max": 25,
+   "step": 1
+  },
+  {
+   "key": "start",
+   "title": "怎样开始滑动",
+   "kind": "choice",
+   "default": "轻按",
+   "options": [
+    "轻按",
+    "自定义力度",
+    "触碰"
+   ]
+  },
+  {
+   "key": "force",
+   "title": "自定义力度（完全按下的 %）",
+   "kind": "slider",
+   "default": 40,
+   "min": 10,
+   "max": 90,
+   "step": 5
+  },
+  {
+   "key": "keep",
+   "title": "滑动时需要一直按住",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "speed",
+   "title": "滑动速度",
+   "kind": "slider",
+   "default": 1,
+   "min": 0.5,
+   "max": 3,
+   "step": 0.1
+  },
+  {
+   "key": "reverse",
+   "title": "反方向",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "vibrate",
+   "title": "滑动时震动",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "measure",
+   "title": "把测量数据写进日志",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "link",
+   "title": "GitHub: beinglida/jinsb-tweaks-Sheldon",
+   "url": "https://github.com/beinglida/jinsb-tweaks-Sheldon"
+  },
+  {
+   "kind": "link",
+   "title": "X: @dreamer_in_ca",
+   "url": "https://x.com/dreamer_in_ca"
+  },
+  {
+   "kind": "link",
+   "title": "Telegram: t.me/SDKShift",
+   "url": "https://t.me/SDKShift"
+  },
+  {
+   "kind": "note",
+   "title": "“按一下”设为“与 iOS 相同”时，会像平时一样打开相机；“长按”设为“与 iOS 相同”时，执行 iOS 原本的动作。“连按两下”设为“无”时，按一下会立即执行，否则会先等第二下。\n选择“App”时填写桌面上显示的名称（Safari）或 Bundle ID，只填一部分也可以。选择“快捷指令”时填写其名称。"
+  },
+  {
+   "kind": "note",
+   "title": "调亮度：轻轻按住按键，再沿着它滑动。轻按的力度在“设置 > 相机控制 > 轻按力度”里调。选择“自定义力度”时，改用滑块设定的力度。打开“滑动时需要一直按住”后，松一点力亮度就停住，再按重就继续。每次变化 5% 或更多时，每一格都有震动。持续感应手指可能会多用一点电。\n打开相机类 App 时，以及在那个设置页里，这些功能会自动关闭，按键恢复 iOS 原生功能（例如滑动切换 .5x、1x、2x）。"
+  }
+ ],
+ "script": "// 汉化：choice 中文新值映射回原值，旧值直通（双值兼容）\ntry{var __zhO=pref;pref=function(k){var v=__zhO(k);var m={\"single\": {\"与 iOS 相同\": \"As in iOS\", \"无\": \"Nothing\", \"手电筒\": \"Flashlight\", \"相机\": \"Camera\", \"静音模式\": \"Silent mode\", \"截屏\": \"Screenshot\", \"锁定\": \"Lock\", \"快捷指令\": \"Shortcut\"}, \"double\": {\"无\": \"Nothing\", \"手电筒\": \"Flashlight\", \"相机\": \"Camera\", \"静音模式\": \"Silent mode\", \"截屏\": \"Screenshot\", \"锁定\": \"Lock\", \"快捷指令\": \"Shortcut\"}, \"hold\": {\"与 iOS 相同\": \"As in iOS\", \"无\": \"Nothing\", \"手电筒\": \"Flashlight\", \"相机\": \"Camera\", \"静音模式\": \"Silent mode\", \"截屏\": \"Screenshot\", \"锁定\": \"Lock\", \"快捷指令\": \"Shortcut\"}, \"strength\": {\"轻\": \"Light\", \"中\": \"Medium\", \"强\": \"Strong\", \"很强\": \"Very strong\"}, \"start\": {\"轻按\": \"A light press\", \"自定义力度\": \"My own force\", \"触碰\": \"A touch\"}};return (m[k]&&m[k][v]!==undefined)?m[k][v]:v;};}catch(e){}\n// CamControl-Duo - Camera Control of the iPhone Duo: a light press and a slide set the brightness of the display; one press, two presses\n// and a long press do what the settings say. A script for jinsb: it lives in SpringBoard.\n//\n// How the button comes in (SpringBoard and UIKit of 27.2.1): each change of it is an event of its own kind, which UIKit turns into a\n// _UIDynamicButton (-[_UIDynamicButtonEvent _setHIDEvent:]): touched or not, where, how hard, and a stage. The stages are those of\n// the practice button in Settings > Camera Control (-[AXUICameraButtonPracticeCell _updatePackageState:]): up to 1 a touch, 2 and 3 a light\n// press, as light as \"Light-Press Force\" there says, and 4 the full press, the only one iOS opens the camera for. The button feels a finger only while somebody asks for it: SBCaptureHardwareButton has a message\n// for that. An app that uses the button itself (Camera) gets its events directly; SpringBoard and this tweak then hear nothing. The same goes for that page of Settings.\nconst LIGHT = 2, FULL = 4, app = () => cls(\"UIApplication\").sharedApplication(), safe = (what, fn) => { try { return fn(); } catch (e) { log(what + \": \" + e); } };\nconst items = x => { if (!x) return []; if (Array.isArray(x)) return x; const a = []; for (let i = 0, n = Number(x.count()); i < n; i++) a.push(x.objectAtIndex_(i)); return a; };\nconst buttonsOf = event => { const all = event._allDynamicButtons(); return all ? Array.isArray(all) ? all : items(all.allObjects()) : []; };\nconst clamp = n => Math.min(1, Math.max(0, n)), round = n => Math.round(Number(n) * 1000) / 1000;\n\n// ---- who has the button ----\n// SpringBoard keeps two lists of the scenes in front that want it: the ones that take pictures, and the ones that want every event of it\n// (-[SBCaptureHardwareButton _processZStackParticipantSettings:]). With one there, as Camera with its zoom of .5x, 1x and 2x, the button is\n// all theirs: no brightness, no actions, and this tweak does not ask for the feeling of it either.\nconst any = x => { if (!x) return false; try { return Number(Array.isArray(x) ? x.length : x.count()) > 0; } catch (e) { return false; } };\nconst cameraOpen = () => { try { const a = cls(\"SBApplicationController\").sharedInstance().applicationWithBundleIdentifier_(\"com.apple.camera\"), s = a && a.processState(); return !!s && !!s.isForeground(); } catch (e) { return false; } };\nconst wanted = button => [\"_foregroundCaptureSceneTargets\", \"_buttonEventRequestingScenes\"].find(k => { try { return any(button.valueForKey_(k)); } catch (e) { return false; } }) || (cameraOpen() ? \"Camera\" : undefined);\nlet taken = null;                                // by whom\nfunction whose() { const now = wanted(app().captureHardwareButton()) || null; if (now !== taken) { taken = now; log(now ? \"the button is a camera's now (\" + now + \"): no brightness\" : \"the button is ours again\"); } return now; }\n\n// ---- the button feels a finger while the display is on ----\nlet asked = null;\n// (the iPhone Duo has two displays, and this asks for the main one: so it counts as off only when the phone is locked too)\nconst displayOn = () => { try { return !!cls(\"SBBacklightController\").sharedInstanceForMainDisplay().screenIsOn() || !cls(\"SBLockScreenManager\").sharedInstanceForMainDisplay().isUILocked(); } catch (e) { return true; } };\nfunction feel(on) {\n  if (on === !!asked) return;\n  if (!on) { const a = asked; asked = null; a.invalidate(); log(\"the button rests\"); return; }\n  const button = app().captureHardwareButton(); if (!button) throw new Error(\"no Camera Control on this device\"); asked = button.requestActiveScanningModeForReason_(\"CamControl-Duo\"); log(\"the button feels: \" + !!asked);\n}\n\n// ---- the brightness ----\n// (UIScreen's setBrightness: is for apps: it asks SpringBoard, and does nothing in SpringBoard itself. This is what the keys of a keyboard use.)\nconst DISPLAY = 1;                               // the route: 1 is the display, 2 the keyboard\nconst control = () => { const c = app().brightnessControl(), d = c && c._controllerForRoute_(DISPLAY); if (!d) throw new Error(\"no brightness control\"); return d; };\nlet engine = null; const tap = () => { if (pref(\"vibrate\") === false) return; safe(\"vibration\", () => { if (!engine) engine = cls(\"UIImpactFeedbackGenerator\").alloc().initWithStyle_(0); engine.impactOccurred(); }); };\n\n// ---- a finger on the button ----\n// Every stage has a _UIDynamicButton of its own, and an event brings all of them: the one the finger is in (phase 0 began, 1 changed), and\n// those it went through on the way (phase 2), which stay where they were. Only the first counts. Phase 3 is the end of a stage: back to the\n// stage below, or, without a touch, the finger is gone. The position runs along the button, from about -0.5 to 0.5; the other one is no number.\n// now: { from: the position it is measured from, level: the brightness there, set: as it is, light: pressed lightly, since: sliding since, ... }\nlet now = null, slipAt = 0, heard = 0;\nconst START = 0.06, TRAVEL = 1.6, FAR = 0.15;    // less is a finger that lies there; 0.6 of the button is the whole range; a real slide goes this far\n// How hard it has to be pressed: as iOS has it for a light press (the stage), or a force of the user's own, in parts of the force that\n// presses the button in full (about 0.26 in a log of the phone; a light press is from 0.07). To go on, a little less is enough.\nconst PRESSED = 0.26, TOUCH = \"A touch\", OWN = \"My own force\", needed = () => Math.min(90, Math.max(10, Number(pref(\"force\")) || 40)) / 100 * PRESSED;\nconst enough = (stage, force, part = 1) => { const how = pref(\"start\"); return how === TOUCH || (how === OWN ? force >= needed() * part : stage >= LIGHT); };\nconst set = (n, level) => { n.set = level; n.control.setBrightnessLevel_animated_(level, false); };\n// A full press is a slip of the finger only in the middle of a real slide: far, for a while, and still moving. Any other full press counts.\nconst slipping = n => !!n.since && n.far > FAR && Date.now() - n.since > 400 && Date.now() - n.movedAt < 150;\nfunction stop(n) { if (!n.since) return; const c = n.control; n.since = 0; c.noteValueUpdatesDidEnd(); }\nfunction gone() { const n = now; if (!n) return; now = null; const slid = !!n.since; stop(n); if (pref(\"measure\") !== false) log(\"finger gone: \" + n.events + \" events, from \" + round(n.low) + \" to \" + round(n.high) + \", force up to \" + round(n.most) + \" (\" + Math.round(n.most / PRESSED * 100) + \" %)\" + (slid ? \", brightness \" + round(n.begin) + \" -> \" + round(n.set) + \", is \" + round(n.control.brightnessLevel()) : \", no slide\")); }\nfunction told(all) {\n  let b = null, stage = -1, left = false;\n  for (const x of all) { const phase = Number(x._phase()); if (phase > 2) { if (!x._isTouching()) left = true; } else if (phase < 2) { const s = Number(x._stage()); if (s > stage) { b = x; stage = s; } } }\n  if (!b) { if (left) gone(); return; }\n  if (taken) return;\n  const p = b._position(), at = Number.isFinite(p[1]) ? p[1] : p[0], force = Number(b._normalizedForce()); if (!Number.isFinite(at)) return;\n  if (!heard++) log(\"first event: button \" + b._physicalButton() + \", source \" + b._physicalButtonSource());\n  if (now && stage < LIGHT && Number(b._phase()) === 0) gone();       // a new touch, and the end of the last one was not heard\n  if (!now) now = { from: null, level: 0, set: 0, begin: 0, light: false, felt: false, since: 0, start: 0, far: 0, mark: 0, movedAt: 0, full: false, done: false, stage: -1, low: at, high: at, most: 0, events: 0, control: null };\n  const n = now; n.events++; n.most = Math.max(n.most, force); n.low = Math.min(n.low, at); n.high = Math.max(n.high, at);\n  if (stage !== n.stage) { n.stage = stage; if (pref(\"measure\") !== false) log(\"stage \" + stage + \" at \" + round(at) + \", force \" + round(force)); }\n  if (stage >= FULL) {                            // pressed in full: the slide before it was the shaking of the press, or the press is a slip\n    if (!n.full) { n.full = true; if (slipping(n)) slipAt = Date.now(); else { if (n.since && n.far <= FAR) set(n, n.begin); stop(n); n.done = true; } }\n    n.from = null; return;\n  }\n  n.full = false; if (n.done) return;              // nothing more with this touch: the finger comes up from the press\n  if (pref(\"slide\") === false) return;\n  if (n.light && pref(\"keep\") === true && !enough(stage, force, 0.7)) { n.light = n.felt = false; n.from = null; }      // pressed too lightly to go on: the brightness waits for the next press\n  if (!n.light && enough(stage, force)) { n.light = true; n.from = null; if (pref(\"start\") !== TOUCH) { n.felt = true; tap(); } }\n  if (!n.light) return; if (n.from === null) { n.from = at; n.level = n.set; return; }\n  if (!n.since) {\n    if (Math.abs(at - n.from) < START) return;\n    n.control = control(); n.begin = n.level = n.set = clamp(Number(n.control.brightnessLevel())); n.from = n.start = n.mark = at; n.since = n.movedAt = Date.now(); n.control.noteValueUpdatesWillBegin(); if (!n.felt) tap(); return;\n  }\n  n.far = Math.max(n.far, Math.abs(at - n.start)); if (Math.abs(at - n.mark) > 0.02) { n.mark = at; n.movedAt = Date.now(); }\n  // (the position is taken to grow downwards, as everywhere in UIKit: up is brighter)\n  const way = pref(\"reverse\") ? 1 : -1, raw = clamp(n.level + way * (at - n.from) * TRAVEL * (Number(pref(\"speed\")) || 1)), end = raw === 0 || raw === 1;\n  if (end) { n.level = raw; n.from = at; }         // measured anew from the end: turning back counts at once\n  // In steps: 33 % goes to 40 and 50 with steps of 10. A step is taken a little late, so that a still finger does not go back and forth.\n  const step = Math.min(50, Math.max(1, Math.round(Number(pref(\"step\")) || 1))) / 100; if (!end && Math.abs(raw - n.set) < step * 0.6) return;\n  const want = end ? raw : clamp(Math.round(raw / step) * step); if (Math.abs(want - n.set) < 0.001) return; if (want === 0 || want === 1 || step >= 0.05) tap();\n  set(n, want);\n}\nif (!hook(\"_UIDynamicButtonEvent\", \"_setHIDEvent:\", (self, orig) => { orig(); safe(\"button\", () => told(buttonsOf(self))); })) throw new Error(\"not on this version of iOS: no events of the button\");\n\n// ---- what a press can do (as in DuoActionButton) ----\n// An app is given by its bundle identifier, by its name, or by a part of either. An exact match counts more than a part, a name\n// more than an identifier, and of several the one with the shortest name.\nconst found = {};\nfunction bundleID(what) {\n  if (found[what]) return found[what]; const all = cls(\"SBApplicationController\").sharedInstance();\n  if (all.applicationWithBundleIdentifier_(what)) return found[what] = what;\n  const ask = what.toLowerCase(); let best = null, rank = Infinity;\n  for (const a of items(all.allApplications())) {\n    if (a.hasHiddenTag()) continue; const id = String(a.bundleIdentifier() || \"\"), name = String(a.displayName() || \"\").trim(), n = name.toLowerCase(), i = id.toLowerCase();\n    const r = (n === ask ? 0 : i === ask ? 1 : n.startsWith(ask) ? 2 : n.includes(ask) ? 3 : i.includes(ask) ? 4 : Infinity) * 1000 + name.length; if (r < rank) { rank = r; best = id; }\n  }\n  if (!best) { log(\"no app \" + what); return null; } log(what + \" is \" + best); return found[what] = best;\n}\n// Opens an app on the display in use. -launchApplicationWithIdentifier:suspended: names no display, and the iPhone Duo has two; the way\n// accessibility opens an app asks for the scene of the display in use first (SpringBoard of 27.2.1).\nfunction openApp(id) {\n  const a = cls(\"SBApplicationController\").sharedInstance().applicationWithBundleIdentifier_(id); if (!a) { log(\"no app \" + id); return; } let way = \"the display in use\";\n  try { cls(\"SBMainWorkspace\").sharedInstance()._activateApplicationFromAccessibility_(a); }\n  catch (e) { log(\"open: \" + e); way = \"the older way\"; app().launchApplicationWithIdentifier_suspended_(id, false); }\n  after(1.5, () => safe(\"open\", () => { const s = a.processState(); log(id + \" (\" + way + \"): \" + (!s ? \"not running\" : s.isForeground() ? \"in front\" : \"running, not in front\")); }));\n}\nconst ACTIONS = {\n  \"Flashlight\": () => { const c = cls(\"SBUIFlashlightController\").sharedInstance(); c.setLevel_(c.level() ? 0 : 4); },\n  \"Camera\": () => openApp(\"com.apple.camera\"),\n  \"Silent mode\": () => { const r = app().ringerControl(); r.setRingerMuted_withFeedback_reason_clientType_(!r._accessibilityIsRingerMuted(), true, \"CamControl-Duo\", 0); },\n  \"Screenshot\": () => app().takeScreenshot(),\n  \"Lock\": () => app()._simulateLockButtonPress(),\n  \"ClipLog\": () => post(\"com.34306.cliplog.toggle\"),                  // (the tweak ClipLog of jinsb has to be on)\n  \"App\": what => { const id = what && bundleID(what); if (id) openApp(id); },\n  \"Shortcut\": what => { if (what) app().openURL_options_completionHandler_(cls(\"NSURL\").URLWithString_(\"shortcuts://run-shortcut?name=\" + encodeURIComponent(what)), {}, null); },\n};\n// A short tap of the Taptic Engine, as a button gives one. iOS gives its own with silent mode: not two of them.\n// [style of UIImpactFeedbackGenerator, how many]: heavy is the strongest single one there is, so more than that is several in a row.\nconst STRENGTH = { \"Light\": [0, 1], \"Medium\": [1, 1], \"Strong\": [2, 1], \"Very strong\": [2, 4] }, engines = {};\nconst strength = () => { const s = String(pref(\"strength\")); return STRENGTH[s] ? s : \"Strong\"; }, vibrates = () => { const on = pref(\"vibrateAction\"); return on !== false && on !== 0; };\nfunction buzz() {\n  const [style, times] = STRENGTH[strength()], one = () => safe(\"vibration\", () => { if (!engines[style]) engines[style] = cls(\"UIImpactFeedbackGenerator\").alloc().initWithStyle_(style); engines[style].impactOccurred(); });\n  one(); for (let n = 1; n < times; n++) after(n * 0.05, one);\n}\nconst IOS = \"As in iOS\", target = how => String(pref(how + \"Target\") || \"\").trim(), choice = how => String(pref(how) || (how === \"double\" ? \"Nothing\" : IOS));\nfunction run(how) {                              // \"single\", \"double\" or \"hold\"\n  const action = choice(how), what = target(how); log(how + \": \" + action); if (!ACTIONS[action]) return;\n  if ((what || (action !== \"App\" && action !== \"Shortcut\")) && vibrates() && action !== \"Silent mode\") buzz();\n  safe(action, () => ACTIONS[action](what));\n}\n\n// ---- one press, two presses, a long press ----\n// iOS hears of a full press with these two messages, down and up (the recognizer of SBCaptureHardwareButton). While everything is left as\n// in iOS they are passed on as they come. Otherwise they are kept until it is clear what the press is, and one that is for iOS is then sent\n// to it with its own times. A camera app in front (or the page of Settings) gets every press: there the button is the shutter.\nconst B = \"SBCaptureHardwareButton\", DOWN = \"_handleButtonDownAtTimestamp:isAccessibilityEvent:\", UP = \"_handleButtonUpAtTimestamp:forDownTimestamp:isAccessibilityEvent:\";\nlet press = null, waiting = null, passing = false, own = false;      // the press that is down; the one that may become two; iOS has this press; our own message to iOS\nconst asInIOS = () => choice(\"single\") === IOS && choice(\"double\") === \"Nothing\" && choice(\"hold\") === IOS;\nconst seconds = (key, usual, least, most) => { const n = Number(pref(key)); return n >= least && n <= most ? n : usual; };\nfunction give(what, ...times) { own = true; try { const b = app().captureHardwareButton(); if (what === DOWN) b._handleButtonDownAtTimestamp_isAccessibilityEvent_(times[0], false); else b._handleButtonUpAtTimestamp_forDownTimestamp_isAccessibilityEvent_(times[0], times[1], false); } finally { own = false; } }\nfunction single(p) { if (choice(\"single\") === IOS) { log(\"one press: for iOS\"); safe(\"press\", () => { give(DOWN, p.down); give(UP, p.up, p.down); }); } else run(\"single\"); }\nfunction pressed(self, time) {\n  if (waiting) { waiting = null; press = { used: true }; after(0, () => run(\"double\")); return; }\n  const p = press = { down: time, up: 0, used: false, ios: false };\n  after(seconds(\"holdTime\", 0.5, 0.3, 1.5), () => {\n    if (press !== p || p.used) return; p.used = true;\n    if (choice(\"hold\") === IOS) { p.ios = true; log(\"long press: for iOS\"); safe(\"press\", () => give(DOWN, p.down)); } else run(\"hold\");\n  });\n}\nfunction released(time) {\n  const p = press; press = null; if (!p || p.used) return;\n  p.up = time; if (choice(\"double\") === \"Nothing\") { after(0, () => single(p)); return; }\n  waiting = p; after(seconds(\"timeout\", 0.3, 0.15, 1), () => { if (waiting === p) { waiting = null; single(p); } });\n}\nlet kept = false;\nconst downs = hook(B, DOWN, (self, orig, time, byAccessibility) => {\n  if (own) return orig(); kept = Date.now() - slipAt < 300; if (kept) { log(\"a full press in the middle of a slide: left out\"); return; }\n  const why = byAccessibility ? \"accessibility\" : asInIOS() ? \"all as in iOS\" : !displayOn() ? \"the display is off\" : wanted(self); passing = !!why; log(\"pressed\" + (why ? \", passed on to iOS: \" + why : \"\")); if (passing) { waiting = null; press = null; orig(); } else pressed(self, time);\n});\nconst ups = downs && hook(B, UP, (self, orig, time, down) => { if (own) return orig(); if (kept) { kept = false; return; } if (passing) { passing = false; orig(); } else if (press && !press.ios) released(time); else { press = null; orig(); } });\nif (!downs || !ups) log(\"not on this version of iOS: a press stays as it is\");\nhook(B, \"cancelHardwareButtonPress\", (self, orig) => { const ours = press && !press.ios; press = null; passing = kept = false; if (!ours) orig(); });\n\nlet on = true; const look = () => safe(\"feel\", () => { if (on && whose()) gone(); feel(on && !taken && pref(\"slide\") !== false && displayOn()); }); look(); every(1, look);\nlet soon = false; if (!hook(B, \"_processZStackParticipantSettings:\", (self, orig) => { orig(); if (!soon) { soon = true; after(0, () => { soon = false; look(); }); } })) log(\"no word of what is in front: looked at every second\");\nonSwitch(x => { on = x; safe(\"end\", gone); now = press = waiting = null; passing = kept = false; look(); });\nonPrefs(look);\n",
+ "iconData": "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"
+}

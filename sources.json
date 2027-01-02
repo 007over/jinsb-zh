@@ -355,9 +355,9 @@
   "author": "Adnan (adnan120hz)",
   "id": "com.adnan120hz.controlcenterv2",
   "our_version": "2.0.17-zh1",
-  "upstream_sha256": "60647ef170ec6d9e4a512ea9487b3f25606d82924a1b9b9ca8784fcfba97eef9",
+  "upstream_sha256": "d5096d95235e9f8228fdb7e82202ee0f26db0ded6ea8e802c99f37dd4a7f7338",
   "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
-  "upstream_version": "2.0.11"
+  "upstream_version": "2.0.12"
  },
  {
   "author": "Adnan (adnan120hz)",
@@ -1270,10 +1270,10 @@
  {
   "author": "bsxhb",
   "id": "com.bsxhb.hbappdata",
-  "our_version": "1.0",
-  "upstream_sha256": "50326b5e2e99e4b8e3e3a2c9bcf652d2b5976cf0097731d348a72f5bb0ed08ab",
+  "our_version": "1.1",
+  "upstream_sha256": "f087a7304595a883190c9cfefd9860caeac9de59fef95970a147b9a1ede6cafd",
   "upstream_source": "https://raw.githubusercontent.com/yididi11/jinsb-source/main/repo.json",
-  "upstream_version": "1.0"
+  "upstream_version": "1.1"
  },
  {
   "author": "bsxhb",
@@ -3820,7 +3820,7 @@
   "author": "John Herry",
   "id": "com.johnherry.cameraclick",
   "our_version": "1.3-zh1",
-  "upstream_sha256": "1f4e21caf6222632e0b661a424b3742f7fcf4d9466b9175c1c8af84242f9a7bb",
+  "upstream_sha256": "fe1e5123bb261d8b0dd879b46e1df564ce64979c1c58658ec75c3b360d2e5f6c",
   "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
   "upstream_version": "1.3-zh1"
  },
@@ -3828,7 +3828,7 @@
   "author": "John Herry",
   "id": "com.johnherry.cameracontrol",
   "our_version": "1.5-zh1",
-  "upstream_sha256": "e09a68177e57d6d3e3956df981b67b72fc2d5acb2485f16d01a1508f39ca4b5c",
+  "upstream_sha256": "80dfc121c124a10984dcde41cd76fb5755a5c4dcaee28f8cc9861f0128987a78",
   "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
   "upstream_version": "1.5"
  },
@@ -4075,10 +4075,10 @@
  {
   "author": "kzlOOO",
   "id": "com.kzlooo.homenowplaying",
-  "our_version": "1.0.2-zh1",
-  "upstream_sha256": "3fd63eb70519da030b42a506fcc0c2bbb2e409fa11d2fcf7d630a47124882e5e",
+  "our_version": "1.1.1-zh1",
+  "upstream_sha256": "ce60b8fd9240f071554534ccec7971ba3db87bffe43d0c78f9f7ec7909820b5d",
   "upstream_source": "https://raw.githubusercontent.com/kzlOOO/jinsb-nowplaying/main/repo.json",
-  "upstream_version": "1.0.2"
+  "upstream_version": "1.1.1"
  },
  {
   "author": "宝贝",
@@ -4163,17 +4163,17 @@
  {
   "author": "冷冷",
   "id": "com.lengleng.floatingwindow",
-  "our_version": "1.0.37",
-  "upstream_sha256": "cc53b4a3c40f811db235d395cc4998e86721e3b42d3f177bc3f2bc9467b683e0",
+  "our_version": "1.0.38",
+  "upstream_sha256": "01773dbdab5724ef804e2e4d374023e86cd097f67477bc43a2cdce7117561e63",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
-  "upstream_version": "1.0.37",
+  "upstream_version": "1.0.38",
   "note": "聚合源条目仍标 1.0.36 且条目 sha 与文件不符，包内版本为 1.0.37，按包内版本登记"
  },
  {
   "author": "冷冷",
   "id": "com.lengleng.homebar",
   "our_version": "1.0.5",
-  "upstream_sha256": "d0f5e1b5626cd083ac333bd2f751c497be57862cdcd33d7abae1b93de9b3ae90",
+  "upstream_sha256": "27ecc93d5de23ec7280c1766034442d1ea9f45be981e9c270e1080fccb11bf19",
   "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
   "upstream_version": "1.0.5"
  },
@@ -5986,7 +5986,7 @@
   "author": "Skylo",
   "id": "com.skylo.sproutling",
   "our_version": "0.12-zh1",
-  "upstream_sha256": "f2abb5e9090c95d27f93a34ccfed68f4ecf3ddd97562018acb446310264d94ba",
+  "upstream_sha256": "23465a0ddb5b2c87ff68e00a955e0d9aa620122a629cc33a1dfd2186723ee84a",
   "upstream_source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/master/repo.json",
   "upstream_version": "0.12"
  },
@@ -6947,9 +6947,9 @@
   "id": "dev.nezumi.musichud",
   "author": "nezumi0627",
   "upstream_source": "https://nezumi0627.github.io/nezu-tweaks/repo.json",
-  "upstream_version": "0.1.21",
-  "upstream_sha256": "1bfd441cbbeb34d25a38263704897601cea97c7bec49615babac68d8ab872937",
-  "our_version": "0.1.21-zh1"
+  "upstream_version": "0.1.22",
+  "upstream_sha256": "47a3a8dc25de4be24b1d2b12ebd0041dab841ad8fdd3aac770310b60b0bf227a",
+  "our_version": "0.1.22-zh1"
  },
  {
   "author": "nezumi0627",
@@ -7426,10 +7426,10 @@
  {
   "author": "Strezzy",
   "id": "io.github.strezzy.slipstream",
-  "our_version": "1.0.1-zh1",
+  "our_version": "1.0.3-zh1",
   "upstream_sha256": "3780e7daeda96ceba25238b35743e2311bc8179d16db6ab4dd39f4b9355fea39",
   "upstream_source": "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0.1"
+  "upstream_version": "1.0.3"
  },
  {
   "author": "Strezzy",
@@ -7936,10 +7936,10 @@
   "id": "my.id.eskaseptian.wealite",
   "author": "eskaseptian",
   "upstream_source": "https://raw.githubusercontent.com/SK-sep/sk-jinsbrepo/main/stable.json",
-  "upstream_version": "1.11.15",
-  "upstream_sha256": "6a7c2f21de5e82d842cbd782ab63f1cd180dfa6f6a263504c2193323a672b983",
+  "upstream_version": "1.11",
+  "upstream_sha256": null,
   "our_version": "1.11.15-zh1",
-  "note": "上游 1.11.15 经 cobumps 镜像发现（原出处 fapfap/masganteng），已比对脚本为实质更新后收录"
+  "note": "合集 1.11.15-zh1 实际取自 cobumps 镜像 fapfap.space.wealite 1.11.15(sha256 6a7c2f21de5e82d842cbd782ab63f1cd180dfa6f6a263504c2193323a672b983,原出处 masganteng/fapfap);登记源 SK-sep 现 1.11 低于合集,不降级。upstream_version/sha 对齐登记源现状止唤醒;SK-sep 超过 1.11.15 或 cobumps/fapfap 出现更高版时再比对脚本收录。"
  },
  {
   "author": "me",
@@ -7954,10 +7954,10 @@
  {
   "author": "QQ127",
   "id": "my.source.islandlyrics",
-  "our_version": "0.113.0",
-  "upstream_sha256": "dcefec9f47d51aced0f2014b97d9d31f9a3bc5198cdf97ffebbd51dee7b8c608",
+  "our_version": "0.115.0",
+  "upstream_sha256": "24582840e4faee60e83aaf0b4ff4f644db211d9b9528269769ed7a59545b1dd4",
   "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-  "upstream_version": "0.113.0"
+  "upstream_version": "0.115.0"
  },
  {
   "author": "QQ127",
@@ -8143,10 +8143,10 @@
   "author": "SimplyRin",
   "id": "pink.rin.batterygif",
   "our_version": "1.0.3-zh1",
-  "upstream_sha256": "bf2bf609024dbad763a4ee75e7723981ef024648ce55b4454256a1d8d485e936",
+  "upstream_sha256": "8d4d3a04bbd7df5bc6d57deacc39c2478bc1d0b64a9eb9639b7cf8f6d093befc",
   "upstream_source": "https://raw.githubusercontent.com/Tieyingcai1/jinsb-zh-sources/main/rin.json",
-  "upstream_version": "1.0.3",
-  "note": "上游 1.0.3 经 cobumps 镜像发现（原出处 fapfap/masganteng），已比对脚本为实质更新后收录"
+  "upstream_version": "1.0.0.1",
+  "note": "合集 1.0.3-zh1 实际取自 cobumps 镜像 fapfap.space.batterygif 1.0.3(包 sha256 bf2bf609024dbad763a4ee75e7723981ef024648ce55b4454256a1d8d485e936,原出处 masganteng/fapfap);登记源 Tieyingcai1 现 1.0.0.1 低于合集,不降级。upstream_version/sha 对齐登记源现状止唤醒;登记源超过 1.0.3 或作者源 repo.rin.pink 核实后换登记。"
  },
  {
   "author": "local",
@@ -8349,9 +8349,9 @@
  {
   "author": "Custom",
   "id": "com.custom.siriglow",
-  "our_version": "2.1-zh1",
+  "our_version": "2.4-zh1",
   "upstream_source": "https://raw.githubusercontent.com/emiralpturkyilmaz-dot/jinsb-tweaks/main/repo.json",
-  "upstream_version": "2.1",
+  "upstream_version": "2.4",
   "upstream_sha256": "b3dbced0f71920f1d5f93027ff607577cc83062031305048138ca236d1bc8b80"
  },
  {
@@ -8512,17 +8512,17 @@
   "id": "com.exlon360.flowdock",
   "author": "Exlon360",
   "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.1.0",
-  "upstream_sha256": "38021dac2998dd862eb40414b384e55ee7728990368ab3aeb00c111b3604ad8a",
-  "our_version": "1.1.0-zh1"
+  "upstream_version": "1.2.0",
+  "upstream_sha256": "09bcbd663e0a5bcdbecd0fbed11ff8b25be9ed1a02f5873e832634badf703926",
+  "our_version": "1.2.0-zh1"
  },
  {
   "id": "local.floatwindow.fan",
   "author": "John Herry · 007over 汉化 · 扇形交互参考 xiaochen 的 ArcWin",
   "upstream_source": "https://raw.githubusercontent.com/hfut-szt/jinsb-pinyin-search/main/dist/repo.json",
-  "upstream_version": "1.0.0",
-  "upstream_sha256": "34f4c22e141f57713ed835671e81114b15d868c4ff5c5094cb891b630d7d1108",
-  "our_version": "1.0.0-zh1"
+  "upstream_version": "1.1.0",
+  "upstream_sha256": "d3aa1af4f5ddc3ed73f48c33f6d765d3801589ca06bb2530101238e6f2b0c912",
+  "our_version": "1.1.0"
  },
  {
   "id": "com.tiendz2k.dockipad",
@@ -8592,25 +8592,25 @@
   "id": "com.libraryhome.tweak",
   "author": "Me",
   "upstream_source": "https://raw.githubusercontent.com/backroom-app/library-home/main/repo.json",
-  "upstream_version": "1.13",
-  "upstream_sha256": "18da28cfb6a8925ec59604bb4e587ca47a07d35b463613d38812157588c2521d",
-  "our_version": "1.13-zh1"
+  "upstream_version": "1.16",
+  "upstream_sha256": "24ec2d641f7e9b7b9d003ac76792011c06614ab8b0678414953af7ddd439d97b",
+  "our_version": "1.16-zh1"
  },
  {
   "id": "CamControl-Duo",
   "author": "beinglida",
   "upstream_source": "https://raw.githubusercontent.com/beinglida/DuoActionButton/main/repo/repo.json",
-  "upstream_version": "0.5",
-  "upstream_sha256": "69007bb5e4091742348e26dd9cb311e714b51fbe1de79228d36427fd9e2314f2",
-  "our_version": "0.5-zh1"
+  "upstream_version": "0.6",
+  "upstream_sha256": "fea25c84de0bb6843c71d8c6164a8433c6d5136a3ed54e5fe1f5db0199235389",
+  "our_version": "0.6-zh1"
  },
  {
   "id": "com.exlon360.fpsbooster",
   "author": "Exlon360",
   "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0.0",
-  "upstream_sha256": "20c7dd01747c2954690aee1c4e14ad0ef3199c38868206c1cee6358740db568e",
-  "our_version": "1.0.0-zh1"
+  "upstream_version": "1.1.0",
+  "upstream_sha256": "590fe4a7d391f35b908de8869279bbc5ccb97960db5fcf07c67033dcb0b59fff",
+  "our_version": "1.1.0-zh1"
  },
  {
   "id": "com.tiendz2k.livewallpaper",
@@ -8717,5 +8717,261 @@
   "our_version": null,
   "excluded": true,
   "exclude_reason": "作者明示 test 探针（A test, not a finished tweak），无用户功能，不收录"
+ },
+ {
+  "id": "com.exlon360.applocker",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "af9d95a4ddbe8ae37bec4f5ae4d52149fe61b88c755a53f1e65ee2a2fdc2e0cb"
+ },
+ {
+  "id": "com.exlon360.appversionspoofer",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "fad28bef086b68dc1d0f0d6573aea6c0a97c64777fbb61d633024fd18ae4e871"
+ },
+ {
+  "id": "com.exlon360.badgecolor",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "0f925dc56549c16f1ed9539f6f2ffaadcc38a60cfbfc77965ef3024c9dbc0a04"
+ },
+ {
+  "id": "com.exlon360.batteryaura",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "728431371c053597f4b0457f456d46e31faba07845397d10b0f3d6aa9c621e11"
+ },
+ {
+  "id": "com.exlon360.cleanlock",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "a8b7198da68d748f4623ddb6e2e4364a61ed4a40ad1f128cd761a816f7613bd3"
+ },
+ {
+  "id": "com.exlon360.confettitap",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "5897aa65cb0e2b93e77980e1c20d5ece085a2fb1d3e9de4364c95a7bcd6fd480"
+ },
+ {
+  "id": "com.exlon360.customstatustext",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "3d12553ba7f02dd87e17c654e9ed4328388ceaafd62ce0e467928306e2255a62"
+ },
+ {
+  "id": "com.exlon360.cylinderreborn",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "1f0e128190ca2bacadf4f3bdad6503730e49e4445c63c05854987a39957cb2d4"
+ },
+ {
+  "id": "com.exlon360.doodlelock",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "2131679cc13895d9d4d46513c3e143e9b14046118d4a676bac94c0b44d27be08"
+ },
+ {
+  "id": "com.exlon360.exlonmanager",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "54aa8fb4d5e957b8d5e7ccf4d53534716020369ccc58b37a3e464137d25cda2b"
+ },
+ {
+  "id": "com.exlon360.iconblackhole",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "b9aa1b00ef2eb10e5f34728f46de8f73930be414670009bd0a63e2e087555018"
+ },
+ {
+  "id": "com.exlon360.minimalhud",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "c98736f58ab2d9473850d5da984a941e2413fdc3df36805b8e773e9f9bc986c4"
+ },
+ {
+  "id": "com.exlon360.nohomebar",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "448c2da7aab69d4bd267ed30a67f1c478d1bdc8d20a63969293e982f6ebff71c"
+ },
+ {
+  "id": "com.exlon360.nolowpoweralert",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "20f7b7dc854a1a5da4fda4770fe36fad85132d404af510007d4c62ebe1e4bb8e"
+ },
+ {
+  "id": "com.exlon360.pinchlaunch",
+  "author": "Exlon360",
+  "our_version": "1.1.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.1.0",
+  "upstream_sha256": "6e602d419ac175fb97e2d574c9f20531d5b22e35cf90f7994195606940ff6fe6"
+ },
+ {
+  "id": "com.exlon360.pongdock",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "24ba98bb021735985a85816969b57de19cca7d29f6adfd3a5f6e4e359068f558"
+ },
+ {
+  "id": "com.exlon360.quicknotedrawer",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "bff80aa7b872a18e59c169fed541fdd98b8fbc82ca4215b2eae13a9609463d88"
+ },
+ {
+  "id": "com.exlon360.silentscreenshot",
+  "author": "Exlon360",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/exlon360/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "0972d56269de9dbf2695378e3d57ff5dba564260076a3bdf3a5f4bcccc6df4bc"
+ },
+ {
+  "id": "com.adnan120hz.controlcenter19",
+  "author": "Adnan (adnan120hz)",
+  "our_version": "1.0.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/main/public/repo.json",
+  "upstream_version": "1.0.0",
+  "upstream_sha256": "af54072aec2817dd67ca9ad0bb67c1cc62e80c32b683b751428a3ba8088b0b7b"
+ },
+ {
+  "id": "com.custom.sunshadow",
+  "author": "Custom (emiralpturkyilmaz-dot)",
+  "our_version": "1.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/emiralpturkyilmaz-dot/jinsb-tweaks/main/repo.json",
+  "upstream_version": "1.0",
+  "upstream_sha256": null
+ },
+ {
+  "id": "com.lengleng.floatingwindow.custom",
+  "author": "冷冷 / Eilan 定制",
+  "our_version": "1.0.37.3",
+  "upstream_source": "https://raw.githubusercontent.com/heyElian/jinsb-source/main/repo.json",
+  "upstream_version": "1.0.37.3",
+  "upstream_sha256": "2380f0d4faadd3782b44b3220c55fd1796ff4313d3f804d8815946a213979391"
+ },
+ {
+  "id": "com.lengleng.siricapsule",
+  "author": "冷冷",
+  "our_version": "1.0.2",
+  "upstream_source": "https://raw.githubusercontent.com/wsntmnh/jinsb-source-all/main/repo.json",
+  "upstream_version": "1.0.2",
+  "upstream_sha256": "e056af1e1046c591cb41f4db56aeb326fc5911868cc7bee81c99ffa87fa789f8"
+ },
+ {
+  "id": "com.ting.snip",
+  "author": "ting",
+  "our_version": "0.6.3-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/siesta9650/jinsb-source/main/source.json",
+  "upstream_version": "0.6.3",
+  "upstream_sha256": "a9118f33e1d7bde520eb1bf36b750738cebd41ef623cc61bfc2d0494a1393134"
+ },
+ {
+  "id": "com.yaryk007.dynamicpeninsula",
+  "author": "qwenwork（Yaryk007 移植）· 007over汉化",
+  "our_version": "2.2.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json",
+  "upstream_version": "2.2.0",
+  "upstream_sha256": "431510cd586c4802d0a4167c6073a24dd3b6a8e884a8aa2f990c52f5ed600dee"
+ },
+ {
+  "id": "lol.two1.milkysidebar",
+  "author": "21-Eryi",
+  "our_version": "4.7",
+  "upstream_source": "https://raw.githubusercontent.com/21-eryi/jinsb-source/main/repo.json",
+  "upstream_version": "4.7",
+  "upstream_sha256": "bf26b6e373a215bf79a03b367a76ebeb837025eed4386b2bcd18a2dfac41fd3c"
+ },
+ {
+  "id": "com.wgj.touchdot",
+  "author": "王冠军 / Muse",
+  "our_version": "0.2.1",
+  "upstream_source": "https://raw.githubusercontent.com/wgj16620182231-jpg/jinsb-touchdot/main/repo.json",
+  "upstream_version": "0.2.1",
+  "upstream_sha256": "9e7406314540b4efc69e44bfd161f53789808f615cca992f5cd6ed9eaa9b7a85"
+ },
+ {
+  "id": "com.ngd.boutons",
+  "author": "n-gd, Jond_ie",
+  "our_version": "1.3-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/n-gd/jinsb-repo-button-actions/main/source.json",
+  "upstream_version": "1.3",
+  "upstream_sha256": null
+ },
+ {
+  "id": "com.ngd.dittolink",
+  "author": "n-gd",
+  "our_version": "1.9.1-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/n-gd/jinsb-repo-button-actions/main/source.json",
+  "upstream_version": "1.9.1",
+  "upstream_sha256": null
+ },
+ {
+  "id": "com.ngd.nofavorite",
+  "author": "n-gd",
+  "our_version": "1.4-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/n-gd/jinsb-repo-button-actions/main/source.json",
+  "upstream_version": "1.4",
+  "upstream_sha256": null
+ },
+ {
+  "id": "com.ngd.pcbattery",
+  "author": "n-gd",
+  "our_version": "1.3-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/n-gd/jinsb-repo-button-actions/main/source.json",
+  "upstream_version": "1.3",
+  "upstream_sha256": null
+ },
+ {
+  "id": "com.ngd.patternlock",
+  "author": "n-gd",
+  "our_version": "1.3-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/n-gd/jinsb-repo-button-actions/main/source.json",
+  "upstream_version": "1.3",
+  "upstream_sha256": null
+ },
+ {
+  "id": "com.ngd.vibrationtile",
+  "author": "n-gd",
+  "our_version": "1.0-zh1",
+  "upstream_source": "https://raw.githubusercontent.com/n-gd/jinsb-repo-button-actions/main/source.json",
+  "upstream_version": "1.0",
+  "upstream_sha256": null
  }
 ]
