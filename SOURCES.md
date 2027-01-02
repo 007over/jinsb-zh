@@ -127,3 +127,7 @@
 ## 2027-01-02 17:43 新仓库登记
 | czhui2017-ctrl/jinsb-clock-nethud | https://raw.githubusercontent.com/czhui2017-ctrl/jinsb-clock-nethud/main/docs/repo.json | https://github.com/czhui2017-ctrl/jinsb-clock-nethud | 见上游 | 1 |
 - czhui 源已登记盯梢（左上角时钟网速 manboy 1.0.0）。dakouwangluo/dakou-tweak-source 为同类汉化库镜像（487 包独有仅大口桌面美化 1.0，已收录并删夸克推广链接），建议加入 PEER 盯梢只看独有项，hook 脚本 PEER 列表待旁聊更新；入口 https://raw.githubusercontent.com/dakouwangluo/dakou-tweak-source/main/repo.json 。
+
+## 2027-01-02 jing 发源核对登记
+| Leo 大王 | https://sonic-entry-k2xb.here.now/repo.json | https://sonic-entry-k2xb.here.now/ | 见上游 | 1 |
+- 蔡徐坤跳舞 IconDance 2.0.1 已收录汉化 2.0.1-zh1，登记盯梢；packages/ 内另有 1.3.1–2.0.0 旧版不收。

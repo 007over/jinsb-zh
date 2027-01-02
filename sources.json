@@ -9893,5 +9893,13 @@
   "upstream_sha256": "4c1fe6378881ba0e601f3d6b410bb878575759a95e63b291026ab211c0f251bd",
   "upstream_source": "https://raw.githubusercontent.com/xqf400/jinsbrepo/main/repo.json",
   "upstream_version": "0.2.0"
+ },
+ {
+  "id": "com.leoyu.icondance",
+  "author": "Leo 大王",
+  "upstream_source": "https://sonic-entry-k2xb.here.now/repo.json",
+  "upstream_version": "2.0.1",
+  "upstream_sha256": "9ff58e8469ca9c4ff7a509cb0795fa8d5d0b6970f6855cb276dc4b9e05e7ac1c",
+  "our_version": "2.0.1-zh1"
  }
 ]
