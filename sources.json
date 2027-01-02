@@ -1270,10 +1270,10 @@
  {
   "author": "bsxhb",
   "id": "com.bsxhb.hbappdata",
-  "our_version": "1.1",
-  "upstream_sha256": "f087a7304595a883190c9cfefd9860caeac9de59fef95970a147b9a1ede6cafd",
+  "our_version": "1.3",
+  "upstream_sha256": "a4103eda94476796cbbdfe765f3e72e36fd4bbfe8799466f370a85887c7e6563",
   "upstream_source": "https://raw.githubusercontent.com/yididi11/jinsb-source/main/repo.json",
-  "upstream_version": "1.1"
+  "upstream_version": "1.3"
  },
  {
   "author": "bsxhb",
@@ -4075,10 +4075,10 @@
  {
   "author": "kzlOOO",
   "id": "com.kzlooo.homenowplaying",
-  "our_version": "1.1.1-zh1",
-  "upstream_sha256": "ce60b8fd9240f071554534ccec7971ba3db87bffe43d0c78f9f7ec7909820b5d",
+  "our_version": "1.1.4-zh1",
+  "upstream_sha256": "79d2faf4315cdf3094eeb150042684e212163ea86d16c4866dc323e5ae6260af",
   "upstream_source": "https://raw.githubusercontent.com/kzlOOO/jinsb-nowplaying/main/repo.json",
-  "upstream_version": "1.1.1"
+  "upstream_version": "1.1.4"
  },
  {
   "author": "宝贝",
@@ -5873,10 +5873,10 @@
  {
   "author": "c0ldra1n, Nepeta, Ryan Nair (MIT), ported to jinsb",
   "id": "com.sidescroll.mitsuha",
-  "our_version": "0.1.0-zh1",
-  "upstream_sha256": "7b713be87cc1d8eea06d6d0cb9bebdd610e2779946ef32fa1263ad621b11bd05",
+  "our_version": "0.1.1-zh1",
+  "upstream_sha256": null,
   "upstream_source": "https://raw.githubusercontent.com/sosiska-killer-of/sidescroll-jinsb/main/repo.json",
-  "upstream_version": "0.1.0"
+  "upstream_version": "0.1.1"
  },
  {
   "author": "original (sosiska-killer-of)",
@@ -6304,9 +6304,10 @@
   "id": "com.vityaig1.tilcayo",
   "author": "VityaIG1 · 007over汉化",
   "upstream_source": "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main/repo.json",
-  "upstream_version": "2.2",
-  "upstream_sha256": "",
-  "our_version": "2.2-zh1"
+  "upstream_version": "2.2-zh1",
+  "upstream_sha256": "a544ba9696b700713a4d8bc05acd162cf5480d387c0900be2ef8ff27780241f0",
+  "our_version": "2.2-zh1",
+  "note": "rAze-ux 源转载我们汉化包的机翻越语版，脚本与合集版相同（tilcayo 仅尾部多越语 choice 值映射）"
  },
  {
   "author": "Wang Wenbo",
@@ -6914,10 +6915,10 @@
  {
   "author": "Licht",
   "id": "dev.licht.glassisland",
-  "our_version": "0.1.1-zh1",
-  "upstream_sha256": "e1cb916d3f62dad0f1fe5f5458370bf051832a5d21b40eb0a59e433b1be2076b",
+  "our_version": "0.1.2-zh1",
+  "upstream_sha256": "f8542447b434121decdfb4784b910328e8ca18bfcdbe3c9177259e5fe62ae94d",
   "upstream_source": "https://licht.dev/jinsb/repo.json",
-  "upstream_version": "0.1.1"
+  "upstream_version": "0.1.2"
  },
  {
   "author": "Licht",
@@ -7193,25 +7194,25 @@
   "id": "io.github.flori201.musiksperrbildschirm",
   "author": "Flori201",
   "upstream_source": "https://raw.githubusercontent.com/Flori201/jinsb-tweaks/main/docs/repo.json",
-  "upstream_version": "0.6",
-  "upstream_sha256": "eeba42b6e878ea911f3e6e6d0aca2a7959d517ffa4fc432d2ee573e9b94357c9",
-  "our_version": "0.6-zh1"
+  "upstream_version": "0.6.2",
+  "upstream_sha256": "07580fc055aadd17ff938e78721665030def6a747d464ba4ad43f519431c70a9",
+  "our_version": "0.6.2-zh1"
  },
  {
   "id": "io.github.flori201.whatsappohneagenten",
   "author": "Flori201, Methodennamen aus WeA Lite von eskaseptian",
   "upstream_source": "https://raw.githubusercontent.com/Flori201/jinsb-tweaks/main/docs/repo.json",
-  "upstream_version": "0.1",
-  "upstream_sha256": "b1b98851f81c0723f369f93353f8eed02b18ae62967bf413ff9671a36bd9b00a",
-  "our_version": "0.1-zh1"
+  "upstream_version": "0.1.2",
+  "upstream_sha256": "522675f299dbdc6a5fa1ba6f91efad9e77935f540040ab2c187f25db081025d7",
+  "our_version": "0.1.2-zh1"
  },
  {
   "id": "io.github.flori201.youtubeliteplus",
   "author": "Flori201, nach YouTube Lite von 34306, YouTube-X von PoomSmart und YouMod von Tonwalter888",
   "upstream_source": "https://raw.githubusercontent.com/Flori201/jinsb-tweaks/main/docs/repo.json",
-  "upstream_version": "0.1",
-  "upstream_sha256": "eebfc6c090b4daf03c8e47d00e631099a618016ab8f58360632f12577b164263",
-  "our_version": "0.1-zh1"
+  "upstream_version": "0.1.2",
+  "upstream_sha256": "7a6844d788efdddd3eea5bf5a658805cd97ae690e7df9df8fbf5bc01a944944f",
+  "our_version": "0.1.2-zh1"
  },
  {
   "author": "jangcuber",
@@ -7426,10 +7427,10 @@
  {
   "author": "Strezzy",
   "id": "io.github.strezzy.slipstream",
-  "our_version": "1.0.3-zh1",
-  "upstream_sha256": "3780e7daeda96ceba25238b35743e2311bc8179d16db6ab4dd39f4b9355fea39",
+  "our_version": "1.1.0-zh1",
+  "upstream_sha256": null,
   "upstream_source": "https://raw.githubusercontent.com/Strezzy/jinsb-tweaks/main/repo.json",
-  "upstream_version": "1.0.3"
+  "upstream_version": "1.1.0"
  },
  {
   "author": "Strezzy",
@@ -7543,9 +7544,10 @@
   "id": "local.classichomebar",
   "author": "Lumid · 007over汉化",
   "upstream_source": "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main/repo.json",
-  "upstream_version": "0.1",
-  "upstream_sha256": "",
-  "our_version": "0.1-zh1"
+  "upstream_version": "0.1-zh1",
+  "upstream_sha256": "c00a1b36e9a32576127e99357c45b85bf1c8e762c8a91c3234dcc1bc6c10dd71",
+  "our_version": "0.1-zh1",
+  "note": "rAze-ux 源转载我们汉化包的机翻越语版，脚本逐字相同；不降级不替换，仅对齐指纹止唤醒"
  },
  {
   "author": "skoobertsigma",
@@ -7954,10 +7956,10 @@
  {
   "author": "QQ127",
   "id": "my.source.islandlyrics",
-  "our_version": "0.115.0",
-  "upstream_sha256": "24582840e4faee60e83aaf0b4ff4f644db211d9b9528269769ed7a59545b1dd4",
+  "our_version": "0.116.0",
+  "upstream_sha256": "438683dfbd35c8eb48664eb8b6f009fd7a2263330650b6985c7906ef21ffa2ed",
   "upstream_source": "https://raw.githubusercontent.com/QQ127/jinsb-my-source/main/repo.json",
-  "upstream_version": "0.115.0"
+  "upstream_version": "0.116.0"
  },
  {
   "author": "QQ127",
@@ -8349,10 +8351,10 @@
  {
   "author": "Custom",
   "id": "com.custom.siriglow",
-  "our_version": "2.4-zh1",
+  "our_version": "2.5-zh1",
   "upstream_source": "https://raw.githubusercontent.com/emiralpturkyilmaz-dot/jinsb-tweaks/main/repo.json",
-  "upstream_version": "2.4",
-  "upstream_sha256": "b3dbced0f71920f1d5f93027ff607577cc83062031305048138ca236d1bc8b80"
+  "upstream_version": "2.5",
+  "upstream_sha256": null
  },
  {
   "author": "Didi Tweaks",
@@ -8414,9 +8416,10 @@
   "author": "Skylo",
   "id": "com.skylo.keyboard18",
   "our_version": "0.1-zh1",
-  "upstream_sha256": "f52bf9f9cfc0bcbf1a6270bb38be9e64589497ee148742273128c258e75c4f28",
+  "upstream_sha256": "ed96bfa2184c27d14b437c95542e47f83501a585491d0541634ee33fc97e12c3",
   "upstream_source": "https://raw.githubusercontent.com/rAze-ux/jinsb_repo/main/repo.json",
-  "upstream_version": "0.1"
+  "upstream_version": "0.1-zh1",
+  "note": "rAze-ux 源转载我们汉化包的机翻越语版，脚本逐字相同；不降级不替换，仅对齐指纹止唤醒"
  },
  {
   "author": "Kh1zSn0w",
@@ -8520,9 +8523,9 @@
   "id": "local.floatwindow.fan",
   "author": "John Herry · 007over 汉化 · 扇形交互参考 xiaochen 的 ArcWin",
   "upstream_source": "https://raw.githubusercontent.com/hfut-szt/jinsb-pinyin-search/main/dist/repo.json",
-  "upstream_version": "1.1.0",
-  "upstream_sha256": "d3aa1af4f5ddc3ed73f48c33f6d765d3801589ca06bb2530101238e6f2b0c912",
-  "our_version": "1.1.0"
+  "upstream_version": "1.2.1",
+  "upstream_sha256": "e00e3c235d283ab94a35eee8f961364acbf9f5457f2d43c73f4b09b5e1fdfd57",
+  "our_version": "1.2.1"
  },
  {
   "id": "com.tiendz2k.dockipad",
@@ -8584,25 +8587,25 @@
   "id": "com.jinsb.meituan.shield",
   "author": "@leaf5740",
   "upstream_source": "https://raw.githubusercontent.com/leaf5740/meituan-shield/main/repo.json",
-  "upstream_version": "1.6.0",
-  "upstream_sha256": "0695a8416340937e717035c14a35c2cd4f2795aa09ff094146b6cdfa7d97fe34",
-  "our_version": "1.6.0"
+  "upstream_version": "1.8.0",
+  "upstream_sha256": "369e9a5c9005fb3771de3124a468e9f0665452eeafd064823acf1b49cce8e86a",
+  "our_version": "1.8.0"
  },
  {
   "id": "com.libraryhome.tweak",
   "author": "Me",
   "upstream_source": "https://raw.githubusercontent.com/backroom-app/library-home/main/repo.json",
-  "upstream_version": "1.16",
-  "upstream_sha256": "24ec2d641f7e9b7b9d003ac76792011c06614ab8b0678414953af7ddd439d97b",
-  "our_version": "1.16-zh1"
+  "upstream_version": "1.19",
+  "upstream_sha256": "528b1f04880a9bb738a99d6b8ad3613f20dbde1eda79e61c02fa0e86822539d5",
+  "our_version": "1.19-zh1"
  },
  {
   "id": "CamControl-Duo",
   "author": "beinglida",
   "upstream_source": "https://raw.githubusercontent.com/beinglida/DuoActionButton/main/repo/repo.json",
-  "upstream_version": "0.6",
-  "upstream_sha256": "fea25c84de0bb6843c71d8c6164a8433c6d5136a3ed54e5fe1f5db0199235389",
-  "our_version": "0.6-zh1"
+  "upstream_version": "0.7",
+  "upstream_sha256": "1afec2522d676d8d083a9d95c5335566af9fff71687ffc010b1f5bf02b13d8a0",
+  "our_version": "0.7-zh1"
  },
  {
   "id": "com.exlon360.fpsbooster",
@@ -8881,10 +8884,10 @@
  {
   "id": "com.lengleng.floatingwindow.custom",
   "author": "冷冷 / Eilan 定制",
-  "our_version": "1.0.37.3",
+  "our_version": "1.0.37.4",
   "upstream_source": "https://raw.githubusercontent.com/heyElian/jinsb-source/main/repo.json",
-  "upstream_version": "1.0.37.3",
-  "upstream_sha256": "2380f0d4faadd3782b44b3220c55fd1796ff4313d3f804d8815946a213979391"
+  "upstream_version": "1.0.37.4",
+  "upstream_sha256": "e6aa8039f847daa28ab7c3ef304da5e8404140e3e469e7d4af72d477f82cc120"
  },
  {
   "id": "com.lengleng.siricapsule",
@@ -8897,18 +8900,18 @@
  {
   "id": "com.ting.snip",
   "author": "ting",
-  "our_version": "0.6.3-zh1",
+  "our_version": "0.6.5-zh1",
   "upstream_source": "https://raw.githubusercontent.com/siesta9650/jinsb-source/main/source.json",
-  "upstream_version": "0.6.3",
-  "upstream_sha256": "a9118f33e1d7bde520eb1bf36b750738cebd41ef623cc61bfc2d0494a1393134"
+  "upstream_version": "0.6.5",
+  "upstream_sha256": "41b9321026b75578c626b6c42a08a0189a391781656db1d0be2ff31691fb0115"
  },
  {
   "id": "com.yaryk007.dynamicpeninsula",
   "author": "qwenwork（Yaryk007 移植）· 007over汉化",
-  "our_version": "2.2.0-zh1",
+  "our_version": "2.4.0-zh1",
   "upstream_source": "https://raw.githubusercontent.com/Yaryk007/jinsb-source/main/repo.json",
-  "upstream_version": "2.2.0",
-  "upstream_sha256": "431510cd586c4802d0a4167c6073a24dd3b6a8e884a8aa2f990c52f5ed600dee"
+  "upstream_version": "2.4.0",
+  "upstream_sha256": "746c34ba18d5914bdf7b4ac122eb1c533cb3d089fb22e65261e4aa6035a683a9"
  },
  {
   "id": "lol.two1.milkysidebar",
@@ -8973,5 +8976,48 @@
   "upstream_source": "https://raw.githubusercontent.com/n-gd/jinsb-repo-button-actions/main/source.json",
   "upstream_version": "1.0",
   "upstream_sha256": null
+ },
+ {
+  "author": "常熟阿诺",
+  "id": "com.yu.sidebutton",
+  "our_version": "1.0",
+  "upstream_sha256": "aa3b5e6989f396116923d0bbbae5cc206c3c9cdb4cf908a52282e57e772606a7",
+  "upstream_source": "https://raw.githubusercontent.com/liu1694959932/jinsb-source/main/repo.json",
+  "upstream_version": "1.0"
+ },
+ {
+  "author": "YV5B0",
+  "id": "com.yv5b0.dockduo",
+  "our_version": "0.3-zh1",
+  "upstream_sha256": "2a9d1a31599bbd418749f35efee133b1cf61746a141d0207534fa137850f84ae",
+  "upstream_source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+  "upstream_version": "0.3",
+  "note": "上游条目内联脚本无 file/sha256，upstream_sha256 为下载包文件 sha；rAze-ux 源 0.2 为旧版转载勿用"
+ },
+ {
+  "author": "Flori201",
+  "id": "io.github.flori201.videohintergrund",
+  "our_version": "0.3.1-zh1",
+  "upstream_sha256": "0007d68f8a5dba6548a106265a065ae7beb4bd2d2d041ebd71ca3624b41e713b",
+  "upstream_source": "https://raw.githubusercontent.com/Flori201/jinsb-tweaks/main/docs/repo.json",
+  "upstream_version": "0.3.1"
+ },
+ {
+  "author": "manboy",
+  "id": "com.manboy.jinsb.clocknethud",
+  "our_version": "1.0.0",
+  "upstream_sha256": "51ba1977cca79f343555e8142d0ccee1eef3e8ea921554b46e32430cc4c01aef",
+  "upstream_source": "https://raw.githubusercontent.com/czhui2017-ctrl/jinsb-clock-nethud/main/docs/repo.json",
+  "upstream_version": "1.0.0",
+  "note": "新源 czhui2017-ctrl/jinsb-clock-nethud 已登记盯梢（docs/repo.json）"
+ },
+ {
+  "author": "大口吃饭（抖音@大口吃饭网络）",
+  "id": "com.dakou.desktopbeauty",
+  "our_version": "1.0",
+  "upstream_sha256": "0838276e71eb1ea1ae5517b053b0f173c26b801bc95e6f13c42ebb007d5ef6f2",
+  "upstream_source": "https://raw.githubusercontent.com/dakouwangluo/dakou-tweak-source/main/repo.json",
+  "upstream_version": "1.0",
+  "note": "dakou 源为同类汉化库镜像，建议加入 PEER 盯梢只看独有项（hook PEER 列表待旁聊更新）；收录时已删简介夸克推广链接、保留署名"
  }
 ]

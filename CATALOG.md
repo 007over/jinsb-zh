@@ -1212,3 +1212,10 @@
 ## 2027-01-02 17:13 盯梢批次
 更新12：CamControl-Duo 0.6-zh1(duo)、Siri光晕2.4-zh1、FlowDock1.2.0-zh1、FPSBooster1.1.0-zh1、HBAppData1.1、冷冷分屏1.0.38、LibraryHome1.16-zh1(99)、MusicHUD0.1.22-zh1、Slipstream1.0.3-zh1(99)、悬浮窗扇形1.1.0、灵动岛歌词0.115.0、桌面正在播放1.1.1-zh1。同版无实质变化不重发2：CameraControl1.5-zh1、Sproutling0.12-zh1（只对齐指纹）。指纹不降级对齐5：CameraClick、冷冷HomeBar、ControlCenterV2、WeaLite、BatteryGIF。
 新增32：exlon360十八件、iOS19控制中心、SunShadow、冷冷分屏定制版、胶囊Siri(99)、ScreenSnip、DynamicPeninsula、MilkySidebar、TouchDot、n-gd六件（Boutons/DittoLink(99剪贴板外传)/NoFavorite/PCBattery/PatternLock/VibrationTile，组包验证通过）。合集1102+duo9。DuoBar去线版同id变体未收待jing决定；二货网速仍403挂账。
+
+## 2027-01-02 17:43 盯梢批次（新增5+转载指纹3）
+新增5：侧边功能按钮 1.0（常熟阿诺中文原包，08 效率与手势，单击/双击静默运行快捷指令，与 PullOver Pro 同侧重叠已标注）；程序坞布局 · 侧边程序坞 · DockDuo 0.3-zh1（YV5B0 汉化，04，Beta，勿与 iPad Dock/Dock5/ArcDock/Atria/DuoBar 同开，choice 右侧/左侧双值兼容 Right/Left）；动态壁纸 · 视频壁纸 · Video Hintergrund 0.3.1-zh1（Flori201 汉化，02，照片/文件/Mixkit/Apple/自填链接选源，联网下载已标注，choice 两者/主屏幕/锁屏与填充/适应双值兼容德语原值，面板全中文）；状态栏时钟 · 左上角时钟网速 1.0.0（manboy 中文原包，01，only:bar，关内置 2nd/NetHUD 防重复）；桌面美化 · 大口桌面美化 1.0（大口吃饭中文原包，03，已删简介夸克推广链接保留署名）。合集1107+duo9。sidebutton/clocknethud 无图标补 B 深空发光图标；videohintergrund/desktopbeauty 上游图标文件不在下载包内，亦补 B 图标（dockduo 用原 iconData），5 图标在 icons.zip。
+转载指纹3（不替换包）：com.skylo.keyboard18、local.classichomebar、com.vityaig1.tilcayo 为 rAze-ux 源机翻转载我们汉化包，sources.json 已对齐 upstream_version/sha256 止唤醒；该源后续「更新」先比对脚本防误收。
+
+## 2027-01-02 17:43 盯梢批次（更新17）
+真更新15：CamControl-Duo 0.7-zh1(duo，新增微信扫一扫)、HBAppData 1.3、Siri光晕 2.5-zh1、美团盾 1.8.0(99，功能记忆/防止派单/解除截图限制/去水印)、桌面正在播放 1.1.4-zh1、冷冷分屏定制版 1.0.37.4、LibraryHome 1.19-zh1(99，灵动岛移出刘海)、Mitsuha 0.1.1-zh1、框选截图 0.6.5-zh1（截图外框效果）、动态半岛 2.4.0-zh1（应用实时活动，脚本贴192KB上限已标注）、玻璃灵动岛 0.1.2-zh1、锁屏音乐波浪 0.6.2-zh1（上游仅升版本号）、Slipstream 1.1.0-zh1(99，上游改名Chomp+饥饿小怪，脚本贴192KB上限已标注)、悬浮窗扇形 1.2.1（红黄绿点）、灵动岛歌词 0.116.0（紧急回滚0.113）。纯版本号2：WhatsApp隐藏AI按钮 0.1.2-zh1、YouTube增强 0.1.2-zh1（脚本逐字相同）。合集1107+duo9不变。
